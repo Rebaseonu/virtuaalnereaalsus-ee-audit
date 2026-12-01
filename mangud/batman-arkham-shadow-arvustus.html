@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Batman: Arkham Shadow arvustus – parim Quest 3 mäng? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Batman: Arkham Shadow arvustus eesti keeles 2026. Metacritic 85, IGN 8/10. Ole Batman Quest 3-l — lahing, detektiivitöö ja Gotham VR-is. Hind ja ostunõuanded." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Batman: Arkham Shadow arvustus – parim Quest 3 mäng?" />
+  <meta property="og:description" content="Metacritic 85, IGN 8/10. Ole Batman päriselt — Arkham seeria jõuab VR-i Quest 3-l. Aus arvustus eesti keeles." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/batman-arkham-shadow-arvustus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/batman-arkham-shadow-arvustus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    .score-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(245,197,24,0.12); border: 1px solid rgba(245,197,24,0.35); border-radius: 12px; padding: 8px 16px; }
+    .score-num { font-size: 28px; font-weight: 800; color: #f5c518; line-height: 1; }
+    .score-label { font-size: 12px; color: var(--muted); line-height: 1.3; }
+    .score-source { font-weight: 700; color: var(--text); }
+
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+    @media (max-width: 640px) { .pros-cons { grid-template-columns: 1fr; } }
+    .pros-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.25); border-radius: 14px; padding: 20px; }
+    .cons-box { background: rgba(239,68,68,0.07); border: 1px solid rgba(239,68,68,0.25); border-radius: 14px; padding: 20px; }
+    .pros-box h3 { color: #22c55e; margin: 0 0 12px; font-size: 16px; }
+    .cons-box h3 { color: #ef4444; margin: 0 0 12px; font-size: 16px; }
+    .pros-box li, .cons-box li { font-size: 14px; line-height: 1.6; color: var(--text); margin-bottom: 6px; }
+
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+    .feature-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-align: center; transition: transform 0.2s; }
+    .feature-card:hover { transform: translateY(-3px); }
+    .feature-icon { font-size: 36px; margin-bottom: 10px; display: block; }
+    .feature-title { font-size: 15px; font-weight: 700; color: var(--text); margin: 0 0 6px; }
+    .feature-desc { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    .verdict-box { background: linear-gradient(135deg, rgba(124,92,255,0.12), rgba(34,211,238,0.08)); border: 1px solid rgba(124,92,255,0.3); border-radius: 18px; padding: 28px; margin: 32px 0; }
+    .verdict-score { font-size: 72px; font-weight: 900; color: #f5c518; line-height: 1; text-align: center; text-shadow: 0 0 30px rgba(245,197,24,0.3); }
+    .verdict-title { font-size: 22px; font-weight: 800; text-align: center; margin: 8px 0; }
+    .verdict-text { font-size: 15px; line-height: 1.7; color: var(--muted); text-align: center; margin: 0; }
+
+    .compare-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 14px; }
+    .compare-table th { background: rgba(124,92,255,.15); color: var(--purple); padding: 14px 12px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 12px; border-bottom: 1px solid var(--stroke); vertical-align: middle; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table .winner { color: #22c55e; font-weight: 700; }
+    .compare-table .highlight-row { background: rgba(245,197,24,0.05); }
+
+    .critic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+    .critic-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-align: center; }
+    .critic-score { font-size: 36px; font-weight: 900; color: #f5c518; line-height: 1; margin-bottom: 4px; }
+    .critic-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .critic-quote { font-size: 12px; color: var(--muted); line-height: 1.5; font-style: italic; }
+
+    .buy-box { background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(124,92,255,0.08)); border: 1px solid rgba(34,197,94,0.3); border-radius: 18px; padding: 28px; margin: 32px 0; }
+    .buy-price { font-size: 42px; font-weight: 900; color: #22c55e; line-height: 1; }
+    .buy-platform { font-size: 13px; color: var(--muted); margin: 4px 0 16px; }
+    .buy-note { font-size: 13px; color: var(--muted); margin-top: 12px; line-height: 1.5; }
+
+    .faq-accordion .faq-item { border-bottom: 1px solid var(--stroke); }
+    .faq-accordion .faq-item:last-child { border-bottom: none; }
+    .faq-question { width: 100%; background: none; border: none; color: var(--text); font-size: 15px; font-weight: 600; padding: 18px 0; cursor: pointer; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .faq-question span { color: var(--muted); font-size: 18px; transition: transform 0.2s; flex-shrink: 0; }
+    .faq-item.open .faq-question span { transform: rotate(180deg); }
+    .faq-answer { display: none; padding: 0 0 18px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .faq-item.open .faq-answer { display: block; }
+
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+    .related-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-decoration: none; color: var(--text); transition: transform 0.2s, border-color 0.2s; display: block; }
+    .related-card:hover { transform: translateY(-3px); border-color: rgba(124,92,255,0.4); }
+    .related-card-icon { font-size: 28px; margin-bottom: 8px; display: block; }
+    .related-card-title { font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--text); }
+    .related-card-desc { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    .info-box { background: rgba(34,211,238,0.07); border: 1px solid rgba(34,211,238,0.25); border-radius: 12px; padding: 16px 20px; margin: 16px 0; font-size: 14px; color: var(--text); line-height: 1.6; }
+    .info-box strong { color: #22d3ee; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Batman: Arkham Shadow arvustus – parim Quest 3 mäng?",
+    "url": "https://virtuaalnereaalsus.ee/mangud/batman-arkham-shadow-arvustus.html",
+    "description": "Batman: Arkham Shadow arvustus eesti keeles. Metacritic 85, IGN 8/10. Ole Batman Quest 3-l — lahing, detektiivitöö ja Gotham VR-is.",
+    "inLanguage": "et",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud & Rakendused", "item": "https://virtuaalnereaalsus.ee/mangud/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Batman: Arkham Shadow arvustus", "item": "https://virtuaalnereaalsus.ee/mangud/batman-arkham-shadow-arvustus.html"}
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Batman: Arkham Shadow arvustus – parim Quest 3 mäng?",
+    "description": "Batman: Arkham Shadow põhjalik arvustus eesti keeles. Metacritic 85, IGN 8/10. Quest 3 eksklusiiv mis paneb sind päriselt Batmaniks.",
+    "url": "https://virtuaalnereaalsus.ee/mangud/batman-arkham-shadow-arvustus.html",
+    "datePublished": "2026-06-04",
+    "dateModified": "2026-06-04",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kas Batman: Arkham Shadow töötab Quest 2-l?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ei. Batman: Arkham Shadow on eksklusiivne Quest 3 ja Quest 3S mäng — Quest 2-l see ei tööta. Mäng on optimeeritud just Quest 3 tugevama riistvara jaoks."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Arkham Shadow on järg eelmistele Batman mängudele?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Arkham Shadow on kronoloogiliselt kolmas mäng Arkham sarjas — sündmused toimuvad pärast Arkham Origins'i (2013), enne Arkham Asylum'it (2009). Eelnevaid mänge pole vaja mängida, kuid Arkham fännid saavad rohkem vihjeid ja nüansse."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kui pikk on Batman: Arkham Shadow?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Peamisüžee kestab umbes 8–12 tundi. Koos lisaülesannete ja kogutavatega on kogumaht 15–20 tundi. See on lühem kui Asgard's Wrath 2, kuid tihedam ja fokuseeritum kogemus."}
+      },
+      {
+        "@type": "Question",
+        "name": "Mis on Batman: Arkham Shadow hind?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Batman: Arkham Shadow hind Meta Quest poes on 49,99 USD (umbes 46€). Quest 3S ostjad said mängu tasuta koos peakomplektiga kuni teatud kuupäevani."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Batman: Arkham Shadow põhjustab VR-iiveldust?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Mäng sisaldab liikumist (sildamine, jooksmine), mis võib algajatel iiveldust tekitada. Mängul on aga mugavussätted — telekõnd, liikumise piiramine ja muud valikud. Soovitatav on alustada lühikeste seanssidega ja tasapisi harjuda."}
+      }
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","w1qiihnlv2");
+  </script>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span> <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kokkuvote">⚡ Kiirkokkuvõte</a>
+  <a href="#mis-teeb-eriliseks">🦇 Miks see erineb</a>
+  <a href="#ulevaade">🎮 Ülevaade</a>
+  <a href="#hind">💰 Hind ja ostmine</a>
+  <a href="#vordlus">📊 Võrdlus</a>
+  <a href="#kriitikud">⭐ Kriitikud</a>
+  <a href="#kkk">❓ KKK</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Batman: Arkham Shadow arvustus</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="hero-kicker">🦇 VR-mängu arvustus · Quest 3 eksklusiiv</div>
+        <h1><span class="gradient-text">Batman: Arkham Shadow — ole Batman päriselt</span></h1>
+        <p>Unistasid kunagi Batmaniks olemisest? Camouflaj tegi selle võimalikuks. Quest 3-l saad kätte Arkham seeria lahingumehhanism, detektiivitöö ja Gotham'i atmosfäär — kõik VR-is. Metacritic 85, IGN 8/10.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; align-items:center;">
+          <div class="score-badge">
+            <div>
+              <div class="score-num">85</div>
+              <div class="score-label"><span class="score-source">Metacritic</span><br>Generally Favorable</div>
+            </div>
+          </div>
+          <div class="score-badge">
+            <div>
+              <div class="score-num">8/10</div>
+              <div class="score-label"><span class="score-source">IGN</span><br>Editors' Review</div>
+            </div>
+          </div>
+          <div class="score-badge">
+            <div>
+              <div class="score-num">9/10</div>
+              <div class="score-label"><span class="score-source">God is a Geek</span><br>Must Play</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img src="/assets/img/mangud/batman-arkham-shadow-vr-mang-quest3-arvustus.webp"
+             alt="Batman: Arkham Shadow VR mäng Meta Quest 3"
+             loading="eager" width="600" height="400"
+             onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRKOKKUVÕTE -->
+  <section class="card reveal" id="kokkuvote" style="margin-top:24px;">
+    <div class="pad">
+      <h2>⚡ Kiirkokkuvõte — kellele sobib, kellele mitte</h2>
+      <div class="pros-cons">
+        <div class="pros-box">
+          <h3>✅ Sobib sulle, kui...</h3>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li>✔ Oled Batman / Arkham seeria fänn</li>
+            <li>✔ Sul on Meta Quest 3 või Quest 3S</li>
+            <li>✔ Tahad tõelist AAA VR-kogemust</li>
+            <li>✔ Naudid lahingut, varjamist ja mõistatusi</li>
+            <li>✔ Tahad näha Quest 3 graafilist tippu</li>
+            <li>✔ Oled valmis 10–15 tunniseks seikluseks</li>
+          </ul>
+        </div>
+        <div class="cons-box">
+          <h3>❌ Ei sobi, kui...</h3>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li>✖ Sul on Quest 2 — mäng ei tööta sellel</li>
+            <li>✖ Tahad väga pikka mängu (vt AW2)</li>
+            <li>✖ VR-iiveldus on sinu probleem</li>
+            <li>✖ Eelistad avatud maailma freeform mänge</li>
+            <li>✖ Batman ei paku sulle huvi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS TEEB ERILISEKS -->
+  <section class="card reveal" id="mis-teeb-eriliseks" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🦇 Mis teeb Batman: Arkham Shadow nii eriliseks?</h2>
+      <p>See pole lihtsalt veel üks VR-mäng. See on esimene kord ajaloos, kui saad päriselt Batmaniks astuda.</p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <span class="feature-icon">👊</span>
+          <div class="feature-title">Arkham lahing VR-is</div>
+          <p class="feature-desc">Ikooniline vastulöögisüsteem töötab VR-is suurepäraselt. Löögid, klotsid, Batarangid — kõik käte liigutusega.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🔍</span>
+          <div class="feature-title">Detektiivitöö VR-is</div>
+          <p class="feature-desc">Detektiivimood on VR-is täiesti uuel tasemel — vaatad ümber, uurid jälgi, analüüsid sündmuskohti päriselt.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🌆</span>
+          <div class="feature-title">Gotham atmosfäär</div>
+          <p class="feature-desc">Blackgate'i vangla ja Gotham'i tänavad on hingematvalt detailsed. Köied, vihmavesi, neoontuled — see on Gotham.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🦅</span>
+          <div class="feature-title">Varjamine ja predaator</div>
+          <p class="feature-desc">Gargoyle'idelt hüppamine, vaenlaste varitsamine ülalt — klassikaline Batman mänguviis VR-is on absoluutne elamus.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🎭</span>
+          <div class="feature-title">Tuttavad tegelased</div>
+          <p class="feature-desc">Kohtu Harvey Denti, Jim Gordoni, noor Harley Quinn ja The Scarecrowiga enne, kui neist said kurikuulsad kurjategijad.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🎨</span>
+          <div class="feature-title">Parim standalone graafika</div>
+          <p class="feature-desc">Quest 3-l on see visuaalselt üks kaunimaid standalone VR-mänge. Valgustus, varjud ja detailid ületavad kõik eelnevad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PÕHJALIK ÜLEVAADE -->
+  <section class="card reveal" id="ulevaade" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🎮 Põhjalik ülevaade</h2>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Lugu ja maailm</h3>
+      <p>Sündmused toimuvad Blackgate'i vanglas neljandat juulit tähistavas Gotham'is. Uus salapärane vaenlane — Rat King — on kogunud fanaatikutest kultuse ja ähvardab linna uppuda kaosse. Batman peab ta peatama enne, kui "Viha Päev" saabub.</p>
+      <p>Lugu on Arkham seeriale omaselt kompaktne ja hästi kirjutatud. Kohtud Harvey Denti ja Jim Gordoniga enne, kui neist said ikoonilised tegelased — see on Arkham fännidele eriti nauditav. Kronoloogiliselt on see kolmas mäng sarjas, kuid täiesti iseseisev kogemus.</p>
+
+      <div class="info-box">
+        <strong>ℹ️ Arkham sarjas uus?</strong> Pole muret — Batman: Arkham Shadow on täiesti iseseisev lugu. Eelnevaid mänge pole vaja mängida, kuid Arkham fännid tunnevad ära palju nüansse ja vihjeid.
+      </div>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Lahingumehhanism</h3>
+      <p>See on üks kõige suuremaid saavutusi mängus — Rocksteady ikooniline vastulöögisüsteem töötab VR-is üllatavalt hästi. Vaenlased tulevad su peale, sa näed indikaatorit, pöördud ja lööd — kõik keha liigutusega. See tekitab tunde, mida ühelgi tasapinnalisel ekraanil saavutada ei suuda.</p>
+      <p>Lisaks lahingule on Batarangid, Batclaw, suitsupommid ja muud Batmani gadgetid — kõik VR-iga loomulikult integreeritud. Varjamismissioonid (predator sections), kus varitsetakse vaenlasi gargoyle'idelt, on Quest 3 üks paremaid VR-kogemusi üldse.</p>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Detektiivitöö VR-is</h3>
+      <p>Detektiivimood — üks Arkham seeria tunnusmärke — on VR-is täiesti uuel tasemel. Selle asemel et lihtsalt nuppu vajutada, vaatad päriselt ringi, kummardud jälgede juurde, pöördud ümber. See on elamus, mida tasapinnaline ekraan anda ei suuda.</p>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Graafika ja tehniline pool</h3>
+      <p>Quest 3-l on Batman: Arkham Shadow visuaalselt muljetavaldav. Blackgate'i vangla on detailselt elav — märg kivi, varjud gargoyle'idel, neontuled Gotham'i tänavatel. Mäng töötab sujuvalt ja stabiilselt, mis on VR-is kriitilise tähtsusega.</p>
+      <p>Mõned mängijad on raporteerinud aeg-ajalt krahhidest ja bugidest, eriti varasemas versioonis. Hilisemad paigatused on neid probleeme parandanud, kuid tasub silmas pidada.</p>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Kus on puudused?</h3>
+      <p>Peamine puudus on pikkus — 10–12 tundi on tänapäeva mängu jaoks keskmisest lühem. Asgard's Wrath 2 kõrval tundub see märkimisväärselt kompaktsem. Maailm on ka suhteliselt lineaarne — see on rohkem koridor kui avatud uurimismaailm.</p>
+      <p>Osade varjamismissioonide AI võib olla kohati ennustatav, ja mõned lahingud tunduvad korduvad. Kuid kogupildis on need väiksed puudused, mis ei riku muljet.</p>
+    </div>
+  </section>
+
+  <!-- HIND JA OSTMINE -->
+  <section class="card reveal" id="hind" style="margin-top:24px;">
+    <div class="pad">
+      <h2>💰 Hind ja ostmine</h2>
+      <div class="buy-box">
+        <div style="display:flex; flex-wrap:wrap; gap:32px; align-items:center; justify-content:space-between;">
+          <div>
+            <div class="buy-price">~46€</div>
+            <div class="buy-platform">Meta Quest Store · ainult Quest 3 ja Quest 3S</div>
+            <p class="buy-note">💡 Quest 3S ostjad said mängu tasuta koos peakomplektiga. Mäng on aeg-ajalt allahindlusel olnud.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <a href="#" class="btn good" rel="nofollow noopener" target="_blank">🛒 Vaata Meta Quest poes</a>
+            <a href="/ostujuhid/meta-quest-3-arvustus.html" class="btn">📖 Meta Quest 3 ülevaade</a>
+          </div>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);">Mäng töötab ainult Meta Quest 3 ja Quest 3S peakomplektidel. Quest 2 ei ole toetatud. PCVR ega PlayStation VR2 versiooni pole.</p>
+    </div>
+  </section>
+
+  <!-- VÕRDLUS -->
+  <section class="card reveal" id="vordlus" style="margin-top:24px;">
+    <div class="pad">
+      <h2>📊 Batman: Arkham Shadow vs teised Quest 3 tippmängud</h2>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Mäng</th>
+              <th>Pikkus</th>
+              <th>Žanr</th>
+              <th>Hind</th>
+              <th>Kriitikute skoor</th>
+              <th>Sobib algajale?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td><strong>Batman: Arkham Shadow</strong> 🦇</td>
+              <td>10–15 h</td>
+              <td>Action / Stealth</td>
+              <td>~46€</td>
+              <td class="winner">85/100</td>
+              <td>Keskmiselt</td>
+            </tr>
+            <tr>
+              <td>Asgard's Wrath 2</td>
+              <td class="winner">80–100+ h</td>
+              <td>RPG / Action</td>
+              <td>~55€</td>
+              <td>87/100</td>
+              <td>Pigem mitte</td>
+            </tr>
+            <tr>
+              <td>Beat Saber</td>
+              <td>Lõputu</td>
+              <td>Rütmimäng</td>
+              <td>~30€</td>
+              <td>90/100</td>
+              <td class="winner">Jah</td>
+            </tr>
+            <tr>
+              <td>Superhot VR</td>
+              <td>3–5 h</td>
+              <td>Puzzle / Action</td>
+              <td>~25€</td>
+              <td>84/100</td>
+              <td class="winner">Jah</td>
+            </tr>
+            <tr>
+              <td>Half-Life: Alyx</td>
+              <td>15–20 h</td>
+              <td>FPS / Horror</td>
+              <td>~60€</td>
+              <td>93/100</td>
+              <td>Keskmiselt</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin-top:8px;">Kui tahad tuntud brändi ja tihedat lugu — Batman. Kui tahad maksimaalset sisu — Asgard's Wrath 2. Algajale on Beat Saber parim sissejuhatus.</p>
+    </div>
+  </section>
+
+  <!-- KRIITIKUTE HINNANGUD -->
+  <section class="card reveal" id="kriitikud" style="margin-top:24px;">
+    <div class="pad">
+      <h2>⭐ Mida kriitikud ütlesid?</h2>
+      <div class="critic-grid">
+        <div class="critic-card">
+          <div class="critic-score">85</div>
+          <div class="critic-name">Metacritic</div>
+          <p class="critic-quote">Generally Favorable — 98% kriitikutest positiivsed. Üks kõrgemaid VR-mängude hinnanguid.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">8/10</div>
+          <div class="critic-name">IGN</div>
+          <p class="critic-quote">Arkham seeria lahing töötab VR-is üllatavalt hästi ja müsteeriumi lugu on veenev.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">9/10</div>
+          <div class="critic-name">God is a Geek</div>
+          <p class="critic-quote">Mitte üksnes üks parimaid VR-kogemusi, vaid üks parimaid Batman mänge üldse.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">8.8</div>
+          <div class="critic-name">Game Informer</div>
+          <p class="critic-quote">Arkham Shadow tõestab, et VR-is on võimalik teha täisväärtuslikke AAA mänge.</p>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);margin-top:16px;">Kasutajate hinnang Metacritic-is: 8.5/10 175 hinnangust. TechRadar nimetas seda "peaaegu veatu VR-kogemuseks".</p>
+    </div>
+  </section>
+
+  <!-- MEIE VERDICT -->
+  <section class="reveal" style="margin-top:24px;">
+    <div class="verdict-box">
+      <div class="verdict-score">8.5/10</div>
+      <div class="verdict-title">Virtuaalnereaalsus.ee hinnang</div>
+      <p class="verdict-text">Batman: Arkham Shadow on Quest 3 kohustuslik mäng igale Arkham fännile. Lahing, atmosfäär ja detektiivitöö on VR-is elamus omaette. Mäng on lühem kui sooviksin ja maailm mõnevõrra lineaarne — aga tunnid, mis seal veedame, on Quest 3 parimad hetked. Kui sul on Quest 3, on see ost ilma pikema mõtlemiseta.</p>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card reveal" id="kkk" style="margin-top:24px;">
+    <div class="pad">
+      <h2>❓ Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas Batman: Arkham Shadow töötab Quest 2-l? <span>▾</span></button>
+          <div class="faq-answer"><p>Ei. Batman: Arkham Shadow on eksklusiivne Quest 3 ja Quest 3S mäng — Quest 2-l see ei tööta. Mäng on optimeeritud just Quest 3 tugevama Snapdragon XR2 Gen 2 protsessori jaoks, mis võimaldab paremat graafikat ja stabiilsemat jõudlust.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Arkham Shadow on järg eelmistele Batman mängudele? <span>▾</span></button>
+          <div class="faq-answer"><p>Arkham Shadow on kronoloogiliselt kolmas mäng Arkham sarjas — sündmused toimuvad pärast Arkham Origins'i (2013), enne Arkham Asylum'it (2009). Eelnevaid mänge pole vaja mängida, kuid Arkham fännid saavad rohkem vihjeid ja nüansse. Lugu on iseseisev ja arusaadav ilma eelneva kogemuseta.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kui pikk on Batman: Arkham Shadow? <span>▾</span></button>
+          <div class="faq-answer"><p>Peamisüžee kestab umbes 8–12 tundi. Koos lisaülesannete, kogutavate ja lahinguväljakutega on kogumaht 15–20 tundi. See on lühem kui Asgard's Wrath 2, kuid tihedam ja fokuseeritum kogemus — iga tund on sisutihe.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on Batman: Arkham Shadow hind? <span>▾</span></button>
+          <div class="faq-answer"><p>Batman: Arkham Shadow hind Meta Quest poes on 49,99 USD (umbes 46€). Quest 3S ostjad said mängu tasuta koos peakomplektiga teatud perioodil. Mäng on aeg-ajalt allahindlusel olnud — tasub jälgida Meta Quest poe sooduspakkumisi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Batman: Arkham Shadow põhjustab VR-iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p>Mäng sisaldab liikumist (sildamine, jooksmine, hüppamine), mis võib algajatel iiveldust tekitada. Mängul on aga mugavussätted — telekõnd, liikumise piiramine ja muud valikud, mis aitavad. Soovitatav on alustada lühikeste seanssidega ja tasapisi harjuda VR-liikumisega.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEOTUD LEHED -->
+  <section class="card reveal" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🔗 Vaata ka</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/mangud/asgards-wrath-2-arvustus.html">
+          <span class="related-card-icon">⚔️</span>
+          <div class="related-card-title">Asgard's Wrath 2 arvustus</div>
+          <p class="related-card-desc">Quest 3 teine suurmäng — 100+ tundi eepilise RPG-d. Kumb on parem?</p>
+        </a>
+        <a class="related-card" href="/mangud/parimad-vr-mangud-2026.html">
+          <span class="related-card-icon">🏆</span>
+          <div class="related-card-title">Parimad VR-mängud 2026</div>
+          <p class="related-card-desc">Toimetuse valik — parimad mängud žanrite kaupa kõigile tasemetele.</p>
+        </a>
+        <a class="related-card" href="/ostujuhid/meta-quest-3-arvustus.html">
+          <span class="related-card-icon">🥽</span>
+          <div class="related-card-title">Meta Quest 3 ülevaade</div>
+          <p class="related-card-desc">Parim platvorm Batman: Arkham Shadow mängimiseks — loe miks.</p>
+        </a>
+        <a class="related-card" href="/mangud/half-life-alyx-arvustus.html">
+          <span class="related-card-icon">🔫</span>
+          <div class="related-card-title">Half-Life: Alyx arvustus</div>
+          <p class="related-card-desc">PCVR meistriteos — kas parem kui Batman VR-is?</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SARNASED MÄNGUD -->
+  <section class="card reveal" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🎮 Kui sulle meeldis Batman: Arkham Shadow, proovi ka neid</h2>
+      <div class="feature-grid" style="margin-top:16px;">
+        <div class="feature-card">
+          <span class="feature-icon">⚔️</span>
+          <div class="feature-title">Asgard's Wrath 2</div>
+          <p class="feature-desc">Kui tahad Quest 3 pikima ja sügavaima RPG kogemuse — AW2 on vastus. 100+ tundi eepilise seiklust.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🧊</span>
+          <div class="feature-title">Lone Echo 2</div>
+          <p class="feature-desc">Narratiivilt Batmaniga sarnane — sügav lugu, fantastilised tegelased ja imepärane atmosfäär nullgravitatsioonis.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🔴</span>
+          <div class="feature-title">Superhot VR</div>
+          <p class="feature-desc">Lühem, kuid sama intensiivne. Aeg liigub ainult siis, kui sina liigud — ainulaadne ja sõltuvust tekitav.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🏹</span>
+          <div class="feature-title">In Death: Unchained</div>
+          <p class="feature-desc">Suur korduvmängitavus, roguelike struktuur ja vibu-põhine lahing — sobib neile, kes tahavad väljakutset.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UUDISKIRI -->
+  <section class="card reveal" style="margin-top:24px; background:linear-gradient(135deg,rgba(124,92,255,0.08),rgba(34,211,238,0.05)); border-color:rgba(124,92,255,0.25);">
+    <div class="pad" style="text-align:center;">
+      <div class="kicker">Ära maga maha</div>
+      <h2 style="font-size:1.5rem;margin:8px 0 12px;"><span class="gradient-text">Teavita mind uutest VR-mängudest ja allahindlustest</span></h2>
+      <p style="color:var(--muted);font-size:15px;max-width:500px;margin:0 auto 20px;">Liitu uudiskirjaga — saad teada kui Quest 3 uued mängud ilmuvad ja Batman: Arkham Shadow odavamaks läheb.</p>
+      <a href="/blog/index.html" class="btn good">📧 Liitu uudiskirjaga</a>
+      <p style="font-size:12px;color:var(--muted);margin-top:12px;">Rämpsposti pole. Ainult parimad VR-uudised ja pakkumised.</p>
+    </div>
+  </section>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding:0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width:100%;margin-top:8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+function closeAffiliateModal(event) {
+  const modal = document.getElementById('affiliateModal');
+  if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      if (window.scrollY > 400 && (articleRight - tocLeft) < 20) { toc.classList.add('active'); } else { toc.classList.remove('active'); }
+      let current = '';
+      sections.forEach(sec => { if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id; });
+      tocLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === current); });
+    });
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  })
+"></script>
+
+</body>
+</html>

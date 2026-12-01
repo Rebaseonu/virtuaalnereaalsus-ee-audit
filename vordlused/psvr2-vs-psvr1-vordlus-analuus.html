@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PSVR2 vs PSVR1 2026 – kas tasub uuendada? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="PSVR2 vs PSVR1 võrdlus 2026 – ekraan, kontrolleri, mängud, hind. Kas PS4/PS5 omanikul tasub PSVR1-lt PSVR2-le üle minna? Aus vastus." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="PSVR2 vs PSVR1 2026 – kas tasub uuendada?" />
+  <meta property="og:description" content="PSVR2 vs PSVR1 – ekraan, kontrolleri, mängud, hind. Aus vastus PS-omanikule." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/vordlused/psvr2-vs-psvr1-vordlus-analuus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/vordlused/psvr2-vs-psvr1-vordlus-analuus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* VS hero kaart */
+    .vs-hero {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--stroke);
+      margin-bottom: 18px;
+    }
+    .vs-hero-side {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .vs-hero-side.old {
+      background: rgba(161,161,170,0.06);
+      border-right: 1px solid var(--stroke);
+    }
+    .vs-hero-side.new {
+      background: rgba(96,165,250,0.06);
+      border-left: 1px solid var(--stroke);
+    }
+    .vs-hero-gen {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .vs-hero-side.old .vs-hero-gen { color: #a1a1aa; }
+    .vs-hero-side.new .vs-hero-gen { color: #60a5fa; }
+    .vs-hero-name { font-size: 26px; font-weight: 900; line-height: 1.1; margin: 0; }
+    .vs-hero-price { font-size: 28px; font-weight: 900; line-height: 1; margin-top: 4px; }
+    .vs-hero-side.old .vs-hero-price { color: #a1a1aa; }
+    .vs-hero-side.new .vs-hero-price { color: #60a5fa; }
+    .vs-hero-req { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .vs-hero-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+    .vs-hero-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 20px;
+    }
+    .badge-old { background: rgba(161,161,170,0.12); color: #a1a1aa; border: 1px solid rgba(161,161,170,0.25); }
+    .badge-new { background: rgba(96,165,250,0.12); color: #60a5fa; border: 1px solid rgba(96,165,250,0.25); }
+    .badge-win { background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); }
+    .badge-warn { background: rgba(245,197,24,0.12); color: #f5c518; border: 1px solid rgba(245,197,24,0.25); }
+
+    /* VS keskel */
+    .vs-hero-mid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px;
+      gap: 10px;
+      background: rgba(255,255,255,0.02);
+    }
+    .vs-big { font-size: 22px; font-weight: 900; background: linear-gradient(135deg, #a1a1aa, #60a5fa); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .vs-verdict-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: rgba(96,165,250,0.15);
+      color: #60a5fa;
+      border: 1px solid rgba(96,165,250,0.3);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* Võrdlustabel */
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+    }
+    .comp-table th {
+      padding: 12px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--stroke);
+      text-align: left;
+    }
+    .comp-table th.psvr1 { color: #a1a1aa; }
+    .comp-table th.psvr2 { color: #60a5fa; }
+    .comp-table td {
+      padding: 12px 14px;
+      font-size: 13px;
+      border-bottom: 1px solid var(--stroke);
+      vertical-align: top;
+    }
+    .comp-table tr:last-child td { border-bottom: none; }
+    .comp-table td.spec-label {
+      font-weight: 700;
+      color: var(--text);
+      width: 140px;
+    }
+    .comp-table td.psvr1-val { color: #a1a1aa; }
+    .comp-table td.psvr2-val { color: #60a5fa; }
+    .comp-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .win-marker {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 10px;
+      background: rgba(34,197,94,0.12);
+      color: #22c55e;
+      border: 1px solid rgba(34,197,94,0.25);
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* Skoor rida */
+    .score-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--stroke);
+      border-radius: 14px;
+      overflow: hidden;
+      margin: 20px 0;
+    }
+    .score-col {
+      padding: 20px;
+      text-align: center;
+      border-right: 1px solid var(--stroke);
+    }
+    .score-col:last-child { border-right: none; }
+    .score-col.old { background: rgba(161,161,170,0.04); }
+    .score-col.new { background: rgba(96,165,250,0.06); }
+    .score-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px; }
+    .score-num { font-size: 48px; font-weight: 900; line-height: 1; }
+    .score-col.old .score-num { color: #a1a1aa; }
+    .score-col.new .score-num { color: #60a5fa; }
+    .score-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    /* Otsuse kaardid */
+    .decision-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 16px 0;
+    }
+    .decision-card {
+      border-radius: 14px;
+      padding: 18px;
+      border: 1px solid;
+    }
+    .decision-card.stay {
+      background: rgba(161,161,170,0.06);
+      border-color: rgba(161,161,170,0.2);
+    }
+    .decision-card.upgrade {
+      background: rgba(96,165,250,0.06);
+      border-color: rgba(96,165,250,0.2);
+    }
+    .decision-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin: 0 0 10px;
+    }
+    .decision-card.stay .decision-title { color: #a1a1aa; }
+    .decision-card.upgrade .decision-title { color: #60a5fa; }
+    .decision-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .decision-list li {
+      font-size: 13px;
+      color: var(--muted);
+      padding-left: 18px;
+      position: relative;
+    }
+    .decision-list li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    /* Täiustuse riba */
+    .upgrade-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--stroke);
+    }
+    .upgrade-bar:last-child { border-bottom: none; }
+    .upgrade-label { font-size: 13px; font-weight: 700; width: 140px; flex-shrink: 0; }
+    .upgrade-track {
+      flex: 1;
+      height: 8px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+    .upgrade-fill {
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa);
+    }
+    .upgrade-val { font-size: 12px; font-weight: 700; color: #60a5fa; width: 50px; text-align: right; flex-shrink: 0; }
+
+    @media (max-width: 640px) {
+      .vs-hero { grid-template-columns: 1fr; }
+      .vs-hero-side.old { border-right: none; border-bottom: 1px solid var(--stroke); }
+      .vs-hero-side.new { border-left: none; border-top: 1px solid var(--stroke); }
+      .vs-hero-mid { flex-direction: row; padding: 12px; }
+      .decision-grid { grid-template-columns: 1fr; }
+      .score-strip { grid-template-columns: 1fr; }
+      .score-col { border-right: none; border-bottom: 1px solid var(--stroke); }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/vordlused/psvr2-vs-psvr1-vordlus-analuus.html"
+    },
+        "headline": "PSVR2 vs PSVR1 2026 – kas tasub uuendada?",
+    "description": "PSVR2 vs PSVR1 võrdlus 2026 – ekraan, kontrolleri, mängud, hind. Aus vastus PS-omanikule.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": { "@type": "Organization", "name": "virtuaalnereaalsus.ee" },
+    "inLanguage": "et",
+    "datePublished": "2026-02-23",
+    "dateModified": "2026-02-23"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kas PSVR1 mängud töötavad PSVR2-l?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. PSVR1 ja PSVR2 on täiesti erinevad platvormid – mängud ei ole ühilduvad. PSVR1 mängud töötavad ainult PSVR1 seadmega, olenemata sellest kas kasutad PS4 või PS5. PSVR2-l on oma eraldi mängukataloog."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas PSVR2 töötab PS4-ga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei – PSVR2 töötab ainult PS5-ga. PSVR1 töötas nii PS4 kui PS5-ga (PS5-l vaja USB-adaptrit). Kui sul on PS4, siis PSVR2 ei ole sinu jaoks praegu valik."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas PSVR2 saab PC-ga ühendada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – USB-C kaabliga. Sony lisas hilisema uuendusega PC ühenduse võimaluse. See avab Steam VR kataloogi – märkimisväärne boonus PSVR2 ostjale. Pildikvaliteet on sama hea kui PS5-ga."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas tasub oodata PSVR3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PSVR3 kohta ei ole Sony midagi ametlikult öelnud. PSVR2 tuli 2023 ja eelmise põlvkonna vahel oli 6 aastat. Ehk PSVR3 ei ole lähiajal tõenäoline. Kui tahad nüüd head VR-kogemust – PSVR2 on õige valik."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kust saab PSVR1 odavalt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kuna PSVR2 on välja tulnud, müüvad paljud oma PSVR1 maha. Järelturul (osta-müü, Facebook Marketplace) on PSVR1 saadaval €50–150 eest – see on fantastiline hind sissejuhatuseks VR-i maailma."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Võrdlused", "item": "https://virtuaalnereaalsus.ee/vordlused/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "PSVR2 vs PSVR1 – kas tasub uuendada?", "item": "https://virtuaalnereaalsus.ee/vordlused/psvr2-vs-psvr1-vordlus-analuus.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/vordlused/psvr2-vs-psvr1-vordlus-eestis.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "PSVR2 vs PSVR1 2026 – kas tasub uuendada?",
+  "url": "https://virtuaalnereaalsus.ee/vordlused/psvr2-vs-psvr1-vordlus-analuus.html",
+  "description": "PSVR2 vs PSVR1 võrdlus 2026 – ekraan, kontrolleri, mängud, hind. Kas PS4/PS5 omanikul tasub PSVR1-lt PSVR2-le üle minna? Aus vastus.",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#specs">📊 Täiustused põlvkonnalt põlvkonnale</a>
+  <a href="#ekraan">🖥️ Ekraan – öö ja päev</a>
+  <a href="#kontrolleri">📌 Kontrolleri – Sense vs Move</a>
+  <a href="#mangud">🎮 Mängukataloog – PSVR1 võidab numbri…</a>
+  <a href="#yhilduvus">📌 Ühilduvus – kriitilised erinevused</a>
+  <a href="#otsus">✅ Kumba valida?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/vordlused/index.html">Võrdlused</a></li>
+      <li>PSVR2 vs PSVR1 – kas tasub uuendada?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Võrdlus 2026 · PlayStation VR</div>
+        <h1><span class="gradient-text">PSVR2 vs PSVR1</span> – kas tasub uuendada?</h1>
+        <p>
+          Sul on PSVR1 ja mõtled kas uuendada.
+          Või sul on PS5 ja kaalud kumba valida.
+          <strong>Vastus ei ole nii lihtne kui arvad.</strong>
+          PSVR2 on tehniliselt üle kõiges –
+          aga mängukataloog ja hind tekitavad küsimusi.
+        </p>
+        <p>
+          Siin on aus võrdlus, mis vastab
+          ühele küsimusele: <strong>kas see €599 on
+          õigustatud samm PS-omanikule?</strong>
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/vordlused/psvr2-vs-psvr1-vordlus-eestis.webp"
+             alt="PSVR2 vs PSVR1 võrdlus 2026 Eestis -– 4K OLED vs Full HD, eye tracking, Sense controllerid " loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>PSVR2 on PSVR1-st igas mõttes parem – aga kas see on piisav põhjus uuendamiseks?</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#specs" class="quick-link">📊 Tehnilised andmed</a>
+    <a href="#ekraan" class="quick-link">🖥️ Ekraan</a>
+    <a href="#kontrolleri" class="quick-link">🎮 Kontrolleri</a>
+    <a href="#mangud" class="quick-link">🕹️ Mängud</a>
+    <a href="#yhilduvus" class="quick-link">⚠️ Ühilduvus</a>
+    <a href="#otsus" class="quick-link">✅ Otsus</a>
+  </div>
+
+  <!-- VS HERO KAART -->
+  <div class="vs-hero" style="margin-top: 18px;">
+    <div class="vs-hero-side old">
+      <span class="vs-hero-gen">1. Põlvkond · 2016</span>
+      <h2 class="vs-hero-name">PlayStation VR1</h2>
+      <div class="vs-hero-price">~€50–150</div>
+      <div class="vs-hero-req">Nõuab: PS4 või PS5 + kaamerat</div>
+      <div class="vs-hero-badges">
+        <span class="vs-hero-badge badge-old">LCD ekraan</span>
+        <span class="vs-hero-badge badge-old">Move kontrolleri</span>
+        <span class="vs-hero-badge badge-old">Juhtmega</span>
+        <span class="vs-hero-badge badge-win">500+ mängu</span>
+      </div>
+    </div>
+    <div class="vs-hero-mid">
+      <span class="vs-big">VS</span>
+      <span class="vs-verdict-badge">PSVR2 võidab<br>tehniliselt</span>
+    </div>
+    <div class="vs-hero-side new">
+      <span class="vs-hero-gen">2. Põlvkond · 2023</span>
+      <h2 class="vs-hero-name">PlayStation VR2</h2>
+      <div class="vs-hero-price">~€599</div>
+      <div class="vs-hero-req">Nõuab: ainult PS5</div>
+      <div class="vs-hero-badges">
+        <span class="vs-hero-badge badge-new">OLED ekraan</span>
+        <span class="vs-hero-badge badge-new">Eye-tracking</span>
+        <span class="vs-hero-badge badge-new">Sense kontrolleri</span>
+        <span class="vs-hero-badge badge-warn">~40 mängu</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKOOR -->
+  <div class="score-strip">
+    <div class="score-col old">
+      <div class="score-label">PSVR1 kokkuvõte</div>
+      <div class="score-num">6.5</div>
+      <div class="score-sub">Hea hinnaga, suur kataloog –<br>aga tehnika on vananenud</div>
+    </div>
+    <div class="score-col new">
+      <div class="score-label">PSVR2 kokkuvõte</div>
+      <div class="score-num">8.5</div>
+      <div class="score-sub">Parim konsooli VR –<br>aga kallis ja väike kataloog</div>
+    </div>
+  </div>
+
+  <!-- TÄIUSTUSE RIBAD -->
+  <section class="card" id="specs">
+    <div class="pad">
+      <div class="kicker">Kui palju parem on PSVR2?</div>
+      <h2><span class="gradient-text">Täiustused põlvkonnalt põlvkonnale</span></h2>
+      <p>Numbrid näitavad kui suure hüppe PSVR2 igas kategoorias tegi – 100% = revolutsiooniline muutus.</p>
+
+      <div class="upgrade-bar">
+        <span class="upgrade-label">Ekraani kvaliteet</span>
+        <div class="upgrade-track"><div class="upgrade-fill" style="width:90%"></div></div>
+        <span class="upgrade-val">+90%</span>
+      </div>
+      <div class="upgrade-bar">
+        <span class="upgrade-label">Vaateväli (FOV)</span>
+        <div class="upgrade-track"><div class="upgrade-fill" style="width:30%"></div></div>
+        <span class="upgrade-val">+30%</span>
+      </div>
+      <div class="upgrade-bar">
+        <span class="upgrade-label">Kontrolleri täpsus</span>
+        <div class="upgrade-track"><div class="upgrade-fill" style="width:85%"></div></div>
+        <span class="upgrade-val">+85%</span>
+      </div>
+      <div class="upgrade-bar">
+        <span class="upgrade-label">Seadistuse lihtsus</span>
+        <div class="upgrade-track"><div class="upgrade-fill" style="width:70%"></div></div>
+        <span class="upgrade-val">+70%</span>
+      </div>
+      <div class="upgrade-bar">
+        <span class="upgrade-label">Mängukataloog</span>
+        <div class="upgrade-track"><div class="upgrade-fill" style="width:10%"></div></div>
+        <span class="upgrade-val">−80%</span>
+      </div>
+      <div class="upgrade-bar">
+        <span class="upgrade-label">Hinna väärtus</span>
+        <div class="upgrade-track"><div class="upgrade-fill" style="width:40%"></div></div>
+        <span class="upgrade-val">−60%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EKRAAN -->
+  <section class="card" id="ekraan">
+    <div class="pad">
+      <div class="kicker">Kõige suurem erinevus</div>
+      <h2><span class="gradient-text">Ekraan – öö ja päev</span></h2>
+
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Omadus</th>
+            <th class="psvr1">PSVR1</th>
+            <th class="psvr2">PSVR2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="spec-label">Tüüp</td>
+            <td class="psvr1-val">LCD</td>
+            <td class="psvr2-val">OLED <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Resolutsioon</td>
+            <td class="psvr1-val">1920×1080 kokku<br><small>(960×1080 silma kohta)</small></td>
+            <td class="psvr2-val">4000×2040 kokku<br><small>(2000×2040 silma kohta)</small> <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Värskendussagedus</td>
+            <td class="psvr1-val">90 / 120 Hz</td>
+            <td class="psvr2-val">90 / 120 Hz</td>
+          </tr>
+          <tr>
+            <td class="spec-label">Vaateväli</td>
+            <td class="psvr1-val">~100°</td>
+            <td class="psvr2-val">~110° <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Mustad toonid</td>
+            <td class="psvr1-val">Hallikas (LCD lekkimine)</td>
+            <td class="psvr2-val">Absoluutne must (OLED) <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Eye-tracking</td>
+            <td class="psvr1-val">Puudub</td>
+            <td class="psvr2-val">Olemas – foveated rendering <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        OLED ekraan on PSVR2 kõige olulisem uuendus.
+        <strong>Absoluutsed mustad toonid muudavad VR-kogemust fundamentaalselt</strong> –
+        eriti tumeda atmosfääriga mängudes ja õuduses.
+        PSVR1-l on LCD ekraan mis "lekib" valgust ka mustades toonides –
+        see vähendab immersioonitunnet märgatavalt.
+        Resolutsioon on rohkem kui kahekordistunud – tekst on loetav,
+        kauged detailid on teravad.
+      </p>
+    </div>
+  </section>
+
+  <!-- KONTROLLERI -->
+  <section class="card" id="kontrolleri">
+    <div class="pad">
+      <div class="kicker">Käed VR-is</div>
+      <h2><span class="gradient-text">Kontrolleri – Sense vs Move</span></h2>
+
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Omadus</th>
+            <th class="psvr1">PSVR1 (Move)</th>
+            <th class="psvr2">PSVR2 (Sense)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="spec-label">Kuju</td>
+            <td class="psvr1-val">Pikk kepp – 2006. aasta disain</td>
+            <td class="psvr2-val">Ümar "orb" – ergonoomilisem <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Jälgimine</td>
+            <td class="psvr1-val">LED-pallid + kaamera</td>
+            <td class="psvr2-val">Inside-out (seadmesse sisse ehitatud) <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Sõrme jälgimine</td>
+            <td class="psvr1-val">Puudub</td>
+            <td class="psvr2-val">Kapasitiivsed andurid <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Adaptive triggers</td>
+            <td class="psvr1-val">Puudub</td>
+            <td class="psvr2-val">DualSense-tüüp päästikud <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Haptic feedback</td>
+            <td class="psvr1-val">Tavaline vibratsioon</td>
+            <td class="psvr2-val">Täiustatud haptics <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Kaamera vajadus</td>
+            <td class="psvr1-val">Nõuab eraldi PS-kaamerat</td>
+            <td class="psvr2-val">Ei vaja kaamerat <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        Sense kontrolleri on üks suurimaid praktilist erinevusi.
+        Move kontrolleri on disainitud 2010. aastaks –
+        neil puuduvad analoogkangid, sõrme jälgimine ja adaptive triggers.
+        <strong>Sense kontrollerid tunnevad nagu järgmine põlvkond –
+        käed VR-is on reaalsed, mitte lihtsalt asendid ruumis.</strong>
+        Sõrme kapasitiivsed andurid tähendavad et mäng "näeb" kas hoiad
+        sõrmi sirgelt, kõverdan neid või pigistan – ilma et peaks nuppu vajutama.
+      </p>
+    </div>
+  </section>
+
+  <!-- MÄNGUD -->
+  <section class="card" id="mangud">
+    <div class="pad">
+      <div class="kicker">Kõige olulisem küsimus</div>
+      <h2><span class="gradient-text">Mängukataloog – PSVR1 võidab numbrites</span></h2>
+
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Omadus</th>
+            <th class="psvr1">PSVR1</th>
+            <th class="psvr2">PSVR2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="spec-label">Mängude arv</td>
+            <td class="psvr1-val">500+ mängu <span class="win-marker">✓ PSVR1</span></td>
+            <td class="psvr2-val">~40–50 mängu</td>
+          </tr>
+          <tr>
+            <td class="spec-label">AAA tiitlid</td>
+            <td class="psvr1-val">Astro Bot, Resident Evil 7, Moss</td>
+            <td class="psvr2-val">RE Village, RE4, Horizon, GT7 <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Tagasiühilduvus</td>
+            <td class="psvr1-val">–</td>
+            <td class="psvr2-val">PSVR1 mängud ei tööta PSVR2-l</td>
+          </tr>
+          <tr>
+            <td class="spec-label">PC ühendus</td>
+            <td class="psvr1-val">Puudub</td>
+            <td class="psvr2-val">Steam VR USB-C kaudu <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Uued mängud</td>
+            <td class="psvr1-val">Praktiliselt ei tule enam</td>
+            <td class="psvr2-val">Jätkuvalt tuleb uusi <span class="win-marker">✓ PSVR2</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div style="background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin-top: 14px;">
+        <strong style="color: #f5c518;">⚠️ Oluline teada:</strong>
+        <span style="color: var(--muted);"> PSVR1 mängud ei tööta PSVR2-l – need on täiesti erinevad platvormid.
+        Kui sul on suur PSVR1 mängukogu, siis need ei kandu üle.
+        Aga PSVR2-l on PC ühendus USB-C kaudu – see avab Steam VR kataloogi,
+        mis on märkimisväärne boonus.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜHILDUVUS -->
+  <section class="card" id="yhilduvus">
+    <div class="pad">
+      <div class="kicker">Enne ostmist kontrolli</div>
+      <h2><span class="gradient-text">Ühilduvus – kriitilised erinevused</span></h2>
+
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Omadus</th>
+            <th class="psvr1">PSVR1</th>
+            <th class="psvr2">PSVR2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="spec-label">PS4</td>
+            <td class="psvr1-val">✅ Töötab</td>
+            <td class="psvr2-val">❌ Ei tööta</td>
+          </tr>
+          <tr>
+            <td class="spec-label">PS5</td>
+            <td class="psvr1-val">✅ Töötab (vaja adaptrit)</td>
+            <td class="psvr2-val">✅ Töötab</td>
+          </tr>
+          <tr>
+            <td class="spec-label">PC / Steam VR</td>
+            <td class="psvr1-val">❌ Ei tööta</td>
+            <td class="psvr2-val">✅ USB-C kaabliga</td>
+          </tr>
+          <tr>
+            <td class="spec-label">Eraldi kaamera</td>
+            <td class="psvr1-val">⚠️ Nõutav (PS-kaamera)</td>
+            <td class="psvr2-val">✅ Ei vaja</td>
+          </tr>
+          <tr>
+            <td class="spec-label">Juhtmevaba</td>
+            <td class="psvr1-val">❌ Juhtmega</td>
+            <td class="psvr2-val">❌ Juhtmega (üks kaabel)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>Kui sul on PS4 – PSVR2 ei ole sulle valik.</strong>
+        PSVR2 töötab ainult PS5-ga.
+        PSVR1 töötas nii PS4 kui PS5-ga – seega kui plaanid PS5-le üle minna,
+        siis võid kaaluda kas osta vahepeal odav PSVR1 või oodata ja osta PSVR2.
+      </p>
+    </div>
+  </section>
+
+  <!-- OTSUS -->
+  <section class="card" id="otsus" style="background: rgba(96,165,250,0.04); border-color: rgba(96,165,250,0.2);">
+    <div class="pad">
+      <div class="kicker">Lõplik vastus</div>
+      <h2><span class="gradient-text">Kumba valida?</span></h2>
+
+      <div class="decision-grid">
+        <div class="decision-card stay">
+          <div class="decision-title">🪨 Jää PSVR1 juurde kui...</div>
+          <ul class="decision-list">
+            <li>Sul on PS4 (PSVR2 ei tööta)</li>
+            <li>Sul on suur PSVR1 mängukogu mida hindad</li>
+            <li>Eelarve on alla €300</li>
+            <li>Kasutad VR-i harva</li>
+            <li>Mängukataloog on sulle tähtsam kui pildikvaliteet</li>
+          </ul>
+        </div>
+        <div class="decision-card upgrade">
+          <div class="decision-title">🚀 Uuenda PSVR2-le kui...</div>
+          <ul class="decision-list">
+            <li>Sul on PS5 ja tahad parimat konsooli VR-i</li>
+            <li>Õudus ja atmosfäär on tähtis (OLED mustad toonid)</li>
+            <li>Huvitab ka Steam VR PC kaudu</li>
+            <li>RE Village ja RE4 VR mode on sinu nimekirjas</li>
+            <li>€599 ei ole takistus</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: rgba(96,165,250,0.08); border: 1px solid rgba(96,165,250,0.25); border-radius: 14px; padding: 18px; margin-top: 14px;">
+        <strong style="color: #60a5fa; font-size: 16px;">Meie soovitus:</strong>
+        <p style="margin: 8px 0 0; color: var(--text);">
+          <strong>PS5 omanikule on PSVR2 selge valik</strong> – tehniline hüpe on reaalne ja märkimisväärne.
+          OLED ekraan, Sense kontrolleri ja eye-tracking on asjad mida peab ise kogema.
+          Aga kui sul on PS4 või eelarve on piiratud – PSVR1 on endiselt väärtuslik
+          ja odavalt saadaval järelturul.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Otsustasid PSVR2 kasuks?</div>
+        <h2>PSVR2 täielik ülevaade</h2>
+        <p>Kõik mida pead teadma enne ostmist – hind, mängud, seadistus, kust osta Eestis.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PSVR2 ülevaade →</a>
+          <a class="btn" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta Eestis</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Rohkem võrdlusi</div>
+        <h2>PSVR2 vs Quest 3 vs Valve Index</h2>
+        <p>Kas PSVR2 on parim valik üldse – või võidab Quest 3 või Valve Index?</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html">Suur kolmene võrdlus →</a>
+          <a class="btn" href="/vordlused/index.html">Kõik võrdlused</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR1 mängud töötavad PSVR2-l? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Ei.</strong> PSVR1 ja PSVR2 on täiesti erinevad platvormid –
+        mängud ei ole ühilduvad. PSVR1 mängud töötavad ainult PSVR1 seadmega,
+        olenemata sellest kas kasutad PS4 või PS5.
+        PSVR2-l on oma eraldi mängukataloog.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR2 töötab PS4-ga? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Ei – PSVR2 töötab ainult PS5-ga.</strong>
+        PSVR1 töötas nii PS4 kui PS5-ga (PS5-l vaja USB-adaptrit).
+        Kui sul on PS4, siis PSVR2 ei ole sinu jaoks praegu valik.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR2 saab PC-ga ühendada? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah – USB-C kaabliga.</strong>
+        Sony lisas hilisema uuendusega PC ühenduse võimaluse.
+        See avab Steam VR kataloogi – märkimisväärne boonus PSVR2 ostjale.
+        Pildikvaliteet on sama hea kui PS5-ga.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas tasub oodata PSVR3? <span>▾</span></button>
+          <div class="faq-answer"><p>PSVR3 kohta ei ole Sony midagi ametlikult öelnud.
+        PSVR2 tuli 2023 ja eelmise põlvkonna vahel oli 6 aastat.
+        Ehk PSVR3 ei ole lähiajal tõenäoline.
+        <strong>Kui tahad nüüd head VR-kogemust – PSVR2 on õige valik.</strong></p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kust saab PSVR1 odavalt? <span>▾</span></button>
+          <div class="faq-answer"><p>Kuna PSVR2 on välja tulnud, müüvad paljud oma PSVR1 maha.
+        <strong>Järelturul (osta-müü, Facebook Marketplace) on PSVR1
+        saadaval €50–150 eest</strong> – see on fantastiline hind
+        sissejuhatuseks VR-i maailma.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+  <p></p>
+  <p class="meta-info">
+    <time datetime="2026-02-23">Avaldatud: 23. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~8 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Valmis PSVR2-le üle minema?</h2>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/sony-psvr2.html" rel="nofollow noopener">Sony PSVR2 hinnad (alates 429€) →</a>
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

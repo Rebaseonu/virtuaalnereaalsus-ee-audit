@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR anatoomia rakendused 2026 – 3 parimat (Human Anatomy VR, Organon) | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Võrdleme 3 parimat VR anatoomia rakendust: Human Anatomy VR, VRLab Academy ja 3D Organon. Milline sobib sulle? Vaata kiiret võrdlust ja vali õige." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="VR anatoomia rakendused 2026 – 3 parimat (Human Anatomy VR, Organon)" />
+  <meta property="og:description" content="Võrdleme 3 parimat VR anatoomia rakendust: Human Anatomy VR, VRLab Academy ja 3D Organon. Milline sobib sulle? Vaata kiiret võrdlust ja vali õige." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/vr-anatoomia-rakendused.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/vr-anatoomia-rakendused.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    .app-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .app-card-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .app-card-title { flex: 1; min-width: 200px; }
+    .app-card-title h3 { margin: 0 0 4px; font-size: 20px; }
+    .app-card-title .app-meta { font-size: 13px; color: var(--muted); }
+    .app-price {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .app-price.free { color: #22c55e; }
+    .app-price small { font-size: 12px; font-weight: 400; color: var(--muted); display: block; }
+    .pro-con-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .pro-box, .con-box {
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .pro-box {
+      background: rgba(34,197,94,0.06);
+      border: 1px solid rgba(34,197,94,0.2);
+    }
+    .con-box {
+      background: rgba(239,68,68,0.06);
+      border: 1px solid rgba(239,68,68,0.2);
+    }
+    .pro-box h4 { color: #22c55e; font-size: 13px; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .con-box h4 { color: #f87171; font-size: 13px; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .pro-con-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .pro-con-list li { font-size: 13px; color: var(--muted); line-height: 1.5; padding-left: 18px; position: relative; }
+    .pro-box .pro-con-list li::before { content: "✓"; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .con-box .pro-con-list li::before { content: "✗"; position: absolute; left: 0; color: #f87171; font-weight: 700; }
+    .platform-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid var(--stroke);
+      color: var(--muted);
+      margin-right: 4px;
+      margin-bottom: 4px;
+    }
+    .verdict-box {
+      background: linear-gradient(135deg, rgba(124,92,255,0.08), rgba(34,197,94,0.05));
+      border: 1px solid rgba(124,92,255,0.25);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 8px;
+    }
+    .verdict-box h3 { margin: 0 0 12px; font-size: 17px; }
+    .who-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .who-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .who-card .who-icon { font-size: 28px; margin-bottom: 8px; }
+    .who-card h4 { margin: 0 0 6px; font-size: 15px; }
+    .who-card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .compare-table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+    .compare-table th { text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--stroke); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .compare-table td { padding: 12px; border-bottom: 1px solid var(--stroke); vertical-align: top; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table .good { color: #22c55e; font-weight: 600; }
+    .compare-table .warn { color: #f5c518; font-weight: 600; }
+    .compare-table .bad { color: #f87171; font-weight: 600; }
+    @media (max-width: 600px) {
+      .pro-con-grid { grid-template-columns: 1fr; }
+      .app-card-header { flex-direction: column; }
+      .compare-table { font-size: 12px; }
+      .compare-table th, .compare-table td { padding: 8px 6px; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/" },
+      { "@type": "ListItem", "position": 2, "name": "Mängud &amp; Rakendused", "item": "https://virtuaalnereaalsus.ee/mangud/" },
+      { "@type": "ListItem", "position": 3, "name": "VR anatoomia rakendused", "item": "https://virtuaalnereaalsus.ee/mangud/vr-anatoomia-rakendused.html" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/vr-anatoomia-rakendused.html"
+    },
+        "headline": "VR anatoomia rakendused 2026 – 3 parimat (Human Anatomy VR, Organon)",
+    "description": "Võrdleme 3 parimat VR anatoomia rakendust: Human Anatomy VR, VRLab Academy ja 3D Organon. Milline sobib sulle? Vaata kiiret võrdlust ja vali õige.",
+    "image": "https://virtuaalnereaalsus.ee/assets/img/mangud/human-anatomy-vr.webp",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-04-08",
+    "dateModified": "2026-04-08"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Kas VR anatoomia rakendused töötavad Meta Quest 3-ga?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Human Anatomy VR ja VRLab Academy töötavad Steamis PC VR kaudu – vajad arvutit ja Link-kaablit või Air Linki. 3D Organon on saadaval ka otse Quest Store'is, mis tähendab et see töötab standalone ilma arvutita." }
+    },{
+      "@type": "Question",
+      "name": "Mis vahe on Human Anatomy VR ja 3D Organon VR vahel?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Human Anatomy VR on lihtsam ja odavam – sobib hästi üldhariduseks ja uudishimulikele. 3D Organon on professionaalsem ja põhjalikum – üle 4000 anatoomilise mudeli, sobib meditsiinitudengitele ja õpetajatele." }
+    },{
+      "@type": "Question",
+      "name": "Kas VR-is anatoomia õppimine on päriselt efektiivne?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Uuringud näitavad et 3D ruumilised mudelid VR-is aitavad kehstruktuuride mõistmisel paremini kui 2D pildid või raamatud. Eriti kasulik on komplekssete süsteemide – näiteks vereringesüsteem või närvid – ruumiliseks mõistmiseks." }
+    }]
+  }
+  </script>
+
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/human-anatomy-vr.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Parimad VR anatoomia rakendused 2026",
+    "description": "Kolme parima VR anatoomia rakenduse võrdlus 2026. aastal",
+    "numberOfItems": 3,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Human Anatomy VR",
+        "url": "https://store.steampowered.com/app/1187140/Elementary_Anatomy_With_Story_Mode/",
+        "description": "Kuni 7000 anatoomilise struktuuriga VR rakendus, ainulaadse AntMode funktsiooniga. ~5€ Steamis."
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "VRLab Academy: Anatomy VR",
+        "url": "https://store.steampowered.com/app/1007230/VRLab_Academy_Anatomy_VR/",
+        "description": "Interaktiivne anatoomia atlas futuristliku labori kujundusega. 8 kehasüsteemi, tasuta demo saadaval."
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "3D Organon VR Anatomy",
+        "url": "https://store.steampowered.com/app/548010/",
+        "description": "Professionaalne VR anatoomia atlas üle 4000 struktuuriga. Saadaval ka Meta Quest standalone. ~15–30€."
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud &amp; Rakendused</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#mis-see-on">🔬 Mis on VR anatoomia?</a>
+  <a href="#human-anatomy-vr">📌 Human Anatomy VR</a>
+  <a href="#vrlab">📌 VRLab Academy</a>
+  <a href="#organon">📌 3D Organon VR</a>
+  <a href="#vordlus">📊 Võrdlustabel</a>
+  <a href="#kellele">👤 Kellele sobib?</a>
+  <a href="#kkk">❓ KKK</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>VR anatoomia rakendused</li>
+    </ol>
+  </nav>
+
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Haridus · VR rakendused · 2026</div>
+        <h1><span class="gradient-text">VR anatoomia rakendused – inimkeha uurimine uuel tasemel</span></h1>
+        <p>
+          Anatoomia õppimine raamatust on tasane. Anatoomia õppimine VR-is on midagi muud —
+          <strong>saad hoida südant käes, pöörata luu igast küljest, näha kuidas vereringesüsteem töötab päriselt.</strong>
+        </p>
+        <p>
+          See leht võrdleb kolme parimat VR anatoomia rakendust 2026. aastal:
+          kellele sobib, mis platvormi vajab ja kumb tasub osta.
+        </p>
+        <div class="btnrow" style="margin-top: 20px;">
+          <a class="btn primary" href="#vordlus">Vaata võrdlust →</a>
+          <a class="btn" href="#kellele">Kellele sobib?</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1200" height="675"
+             src="/assets/img/mangud/vr-anatoomia-meditsiinis-rakendused-virtuaalreaalsuses.webp"
+             alt="VR anatoomia rakendus – inimkeha uurimine virtuaalreaalsuses, skeletisüsteem ja organid 3D mudelina"
+             loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>VR-is saad inimkeha uurida nurgast, mis pole raamatust kunagi võimalik olnud.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- MIS SEE ON -->
+  <section class="card" id="mis-see-on">
+    <div class="pad">
+      <div class="kicker">Taust</div>
+      <h2>Miks õppida anatoomiat VR-is?</h2>
+      <p>
+        Traditsioonilised anatoomia atlased on 2D — leheküljel on pilt, aga su aju peab ise ruumilise mudeli kokku panema.
+        VR teeb selle töö sinu eest: saad keerata luid, eemaldada kihte, vaadata kuidas elundid üksteise kõrval paiknevad.
+      </p>
+      <p>
+        Uuringud näitavad, et ruumiline 3D-õpe aitab anatoomilisi struktuure paremini meelde jätta — eriti
+        keeruliste süsteemide puhul nagu närvid, veresooned ja lihaste kihid.
+        <strong>VR ei asenda dissektsiooni ega loengut, aga täiendab neid märkimisväärselt.</strong>
+      </p>
+      <p>
+        Kolm populaarseimat valikut Steamis on suunatud erinevatele kasutajatele —
+        ühelt poolt lihtsam ja odavam variant uudishimulikule, teisalt professionaalne tööriist tudengile.
+      </p>
+    </div>
+  </section>
+
+  <!-- HUMAN ANATOMY VR -->
+  <section class="card" id="human-anatomy-vr">
+    <div class="pad">
+      <div class="kicker">Rakendus 1 / 3</div>
+      <h2>Human Anatomy VR <small style="font-size:16px;font-weight:400;color:var(--muted)">(Elementary Anatomy)</small></h2>
+
+      <div class="app-card">
+        <div class="app-card-header">
+          <div class="app-card-title">
+            <h3>Human Anatomy VR</h3>
+            <div class="app-meta">
+              <span class="platform-tag">Steam / PC VR</span>
+              <span class="platform-tag">Quest (Link)</span>
+            </div>
+          </div>
+          <div class="app-price">~5€<small>Steamis</small></div>
+        </div>
+
+        <figure style="margin:0 0 16px;">
+          <img src="/assets/img/mangud/human-anatomy-vr.webp"
+               alt="Human Anatomy VR rakendus – inimkeha 3D mudel VR-is, skeletisüsteem ja organid"
+               loading="lazy" style="width:100%;border-radius:12px;max-height:340px;object-fit:cover;">
+        </figure>
+
+        <p>
+          Human Anatomy VR (tuntud ka kui Elementary Anatomy) on kõige ligipääsetavam valik kolmest.
+          Rakendus sisaldab <strong>kuni 7000 täpselt modelleeritud anatoomilise struktuuriga</strong> —
+          skeletisüsteem, lihased, elundid, veresooned ja palju muud.
+        </p>
+        <p>
+          Ainulaadne funktsioon on <strong>AntMode</strong> — muutud 40 korda väiksemaks ja saad
+          uurida keha seestpoolt, näiteks vaadata kuidas veri läbi südame liigub.
+          See on just see kogemus mida ükski raamat ei suuda pakkuda.
+        </p>
+
+        <div class="pro-con-grid">
+          <div class="pro-box">
+            <h4>✓ Plussid</h4>
+            <ul class="pro-con-list">
+              <li>Väga odav (~5€)</li>
+              <li>7000+ anatoomilise struktuuriga</li>
+              <li>AntMode – unikaalne "keha sees" kogemus</li>
+              <li>Sobib ka üldhariduslikult</li>
+              <li>Eesti keele nõue puudub</li>
+            </ul>
+          </div>
+          <div class="con-box">
+            <h4>✗ Miinused</h4>
+            <ul class="pro-con-list">
+              <li>Vajab PC-d (Steam / Link)</li>
+              <li>Interaktiivsus piiratum kui Organonis</li>
+              <li>Inglise keeles</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="btnrow" style="margin-top:20px;">
+          <a class="btn primary" href="https://store.steampowered.com/app/1187140/Elementary_Anatomy_With_Story_Mode/" target="_blank" rel="noopener noreferrer">Vaata Steamis →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VRLAB ACADEMY -->
+  <section class="card" id="vrlab">
+    <div class="pad">
+      <div class="kicker">Rakendus 2 / 3</div>
+      <h2>VRLab Academy: Anatomy VR</h2>
+
+      <div class="app-card">
+        <div class="app-card-header">
+          <div class="app-card-title">
+            <h3>VRLab Academy: Anatomy VR</h3>
+            <div class="app-meta">
+              <span class="platform-tag">Steam / PC VR</span>
+            </div>
+          </div>
+          <div class="app-price free">Tasuta demo<small>Steamis</small></div>
+        </div>
+
+        <figure style="margin:0 0 16px;">
+          <img src="/assets/img/mangud/vr-lab-academy-virtuaalne-interaktiivne-meditsiin.webp"
+               alt="VRLab Academy Anatomy VR rakendus"
+               loading="lazy" style="width:100%;border-radius:12px;max-height:340px;object-fit:cover;">
+        </figure>
+
+        <p>
+          VRLab Academy Anatomy VR on interaktiivne anatoomia atlas futuristliku labori kujundusega.
+          <strong>8 kehasüsteemi</strong> — lihased, skelett, seedetrakt, vereringe, lümfisüsteem,
+          kardiovaskulaarne süsteem, hingamissüsteem ja närvisüsteem — on kõik uuritavad.
+        </p>
+        <p>
+          Steamis on saadaval <strong>tasuta demoversoon</strong>, mis annab hea ülevaate rakenduse
+          võimalustest enne ostmist. Animeeritud elundid — näed kuidas süda lööb, kopsud hingavad
+          ja toit liigub läbi seedetrakti.
+        </p>
+
+        <div class="pro-con-grid">
+          <div class="pro-box">
+            <h4>✓ Plussid</h4>
+            <ul class="pro-con-list">
+              <li>Tasuta demo olemas</li>
+              <li>Animeeritud elundid (süda, kopsud)</li>
+              <li>Futuristlik ja visuaalselt meeldiv</li>
+              <li>Hea sissejuhatus anatoomiarakendustesse</li>
+            </ul>
+          </div>
+          <div class="con-box">
+            <h4>✗ Miinused</h4>
+            <ul class="pro-con-list">
+              <li>Vajab PC-d</li>
+              <li>Vähem struktuure kui konkurentidel</li>
+              <li>Arendamine on aeglasem</li>
+              <li>Inglise keeles</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="btnrow" style="margin-top:20px;">
+          <a class="btn primary" href="https://store.steampowered.com/app/1007230/VRLab_Academy_Anatomy_VR/" target="_blank" rel="noopener noreferrer">Vaata Steamis →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D ORGANON -->
+  <section class="card" id="organon">
+    <div class="pad">
+      <div class="kicker">Rakendus 3 / 3</div>
+      <h2>3D Organon VR Anatomy</h2>
+
+      <div class="app-card">
+        <div class="app-card-header">
+          <div class="app-card-title">
+            <h3>3D Organon VR Anatomy</h3>
+            <div class="app-meta">
+              <span class="platform-tag">Steam / PC VR</span>
+              <span class="platform-tag">Meta Quest Store</span>
+            </div>
+          </div>
+          <div class="app-price">~15–30€<small>Sõltub versioonist</small></div>
+        </div>
+
+        <figure style="margin:0 0 16px;">
+          <img src="/assets/img/mangud/3d-organon-vr-anatomy-meditsiinis-anatoomias-2026.webp"
+               alt="VRLab Academy Anatomy VR rakendus"
+               loading="lazy" style="width:100%;border-radius:12px;max-height:340px;object-fit:cover;">
+        </figure>
+
+        <!-- Siia tuleb pilt kui olemas -  assets/img/mangud/3d-organon-vr-anatomy-meditsiinis-anatoomias.webp-->
+
+        <p>
+          3D Organon on kolmest kõige professionaalsem valik.
+          <strong>Üle 4000 anatoomilise mudeli ja struktuuri</strong>, kõik annoteeritud ja
+          seotud anatoomiliste kirjeldustega. Terminoloogia põhineb ametlikul
+          Terminologia Anatomica standardil — see on valik, mida meditsiinitudengid
+          ja õpetajad päriselt kasutavad.
+        </p>
+        <p>
+          Suur eelis teiste ees: saadaval otse <strong>Meta Quest Store'is</strong> —
+          töötab standalone Quest 3-ga ilma arvutita.
+        </p>
+
+        <div class="pro-con-grid">
+          <div class="pro-box">
+            <h4>✓ Plussid</h4>
+            <ul class="pro-con-list">
+              <li>4000+ anatoomilise struktuuriga</li>
+              <li>Töötab ka standalone Quest 3-ga</li>
+              <li>Professionaalse taseme sisu</li>
+              <li>Ametlik anatoomia terminoloogia</li>
+              <li>Sobib meditsiinitudengile</li>
+            </ul>
+          </div>
+          <div class="con-box">
+            <h4>✗ Miinused</h4>
+            <ul class="pro-con-list">
+              <li>Kallim (~15–30€)</li>
+              <li>Võib algajale liiga keeruline tunduda</li>
+              <li>Inglise keeles</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="btnrow" style="margin-top:20px;">
+          <a class="btn primary" href="https://store.steampowered.com/app/548010/" target="_blank" rel="noopener noreferrer">Vaata Steamis →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VÕRDLUSTABEL -->
+  <section class="card" id="vordlus">
+    <div class="pad">
+      <div class="kicker">Kiire ülevaade</div>
+      <h2>Võrdlustabel</h2>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Rakendus</th>
+              <th>Hind</th>
+              <th>Platvorm</th>
+              <th>Struktuuride arv</th>
+              <th>Sobib</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Human Anatomy VR</strong></td>
+              <td class="good">~5€</td>
+              <td>PC VR (Steam)</td>
+              <td>7000+</td>
+              <td>Uudishimulik, õpilane</td>
+            </tr>
+            <tr>
+              <td><strong>VRLab Academy</strong></td>
+              <td class="good">Tasuta demo</td>
+              <td>PC VR (Steam)</td>
+              <td>8 süsteemi</td>
+              <td>Sissejuhatus, proovimiseks</td>
+            </tr>
+            <tr>
+              <td><strong>3D Organon</strong></td>
+              <td class="warn">~15–30€</td>
+              <td>PC VR + Quest standalone</td>
+              <td>4000+</td>
+              <td>Meditsiinitudeng, õpetaja</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- KELLELE SOBIB -->
+  <section class="card" id="kellele">
+    <div class="pad">
+      <div class="kicker">Soovitus</div>
+      <h2>Kellele mis valik sobib?</h2>
+
+      <div class="who-grid">
+        <div class="who-card">
+          <div class="who-icon">🎓</div>
+          <h4>Meditsiinitudeng</h4>
+          <p>Vali <strong>3D Organon</strong> — professionaalne terminoloogia, sügav sisu, töötab ka Quest 3-ga standalone.</p>
+        </div>
+        <div class="who-card">
+          <div class="who-icon">🔬</div>
+          <h4>Uudishimulik</h4>
+          <p>Vali <strong>Human Anatomy VR</strong> — odav, põhjalik ja AntMode on lihtsalt vapustav kogemus.</p>
+        </div>
+        <div class="who-card">
+          <div class="who-icon">👀</div>
+          <h4>Tahad enne proovida</h4>
+          <p>Alusta <strong>VRLab Academy tasuta demoga</strong> — saad aimu kas see formaat sulle sobib enne ostmist.</p>
+        </div>
+        <div class="who-card">
+          <div class="who-icon">🏫</div>
+          <h4>Õpetaja / kool</h4>
+          <p>Vali <strong>3D Organon</strong> — on olemas ka ettevõtte/hariduse litsentsid mitme kasutaja jaoks.</p>
+        </div>
+      </div>
+
+      <div class="verdict-box" style="margin-top:24px;">
+        <h3>💡 Meie soovitus</h3>
+        <p>
+          Kui sul on juba Quest 3 ja tahad midagi kohe proovida — alusta <strong>VRLab Academy tasuta demoga</strong>.
+          Kui meeldib formaat, investeeri <strong>3D Organon</strong> (Quest standalone) või <strong>Human Anatomy VR</strong>
+          (PC VR, soodsam). Kõik kolm on inglise keeles — eestikeelseid VR anatoomia rakendusi kahjuks veel ei eksisteeri.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <div class="kicker">Vastused</div>
+      <h2>Korduma kippuvad küsimused</h2>
+
+      <div class="faq-accordion">
+      <div class="faq-item">
+        <button class="faq-question">Kas VR anatoomia rakendused töötavad Meta Quest 3-ga? <span>▾</span></button>
+        <div class="faq-answer"><p style="margin-top:12px;">
+          Human Anatomy VR ja VRLab Academy töötavad Steamis PC VR kaudu — vajad arvutit ja Link-kaablit või Air Linki.
+          <strong>3D Organon on saadaval ka otse Quest Store'is</strong>, mis tähendab et see töötab standalone ilma arvutita.
+        </p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Mis vahe on Human Anatomy VR ja 3D Organon VR vahel? <span>▾</span></button>
+        <div class="faq-answer"><p style="margin-top:12px;">
+          Human Anatomy VR on lihtsam ja odavam (~5€) — sobib hästi üldhariduseks ja uudishimulikele.
+          3D Organon on professionaalsem ja põhjalikum — üle 4000 anatoomilise mudeli, sobib meditsiinitudengitele ja õpetajatele.
+        </p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Kas VR-is anatoomia õppimine on päriselt efektiivne? <span>▾</span></button>
+        <div class="faq-answer"><p style="margin-top:12px;">
+          Uuringud näitavad et 3D ruumilised mudelid VR-is aitavad kehstruktuuride mõistmisel paremini kui 2D pildid või raamatud.
+          Eriti kasulik on komplekssete süsteemide — näiteks vereringesüsteem või närvid — ruumiliseks mõistmiseks.
+          VR ei asenda loengut ega praktikat, aga täiendab oluliselt.
+        </p></div>
+      </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA LÕPUS -->
+  <section class="card" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.05) 100%); border-color: rgba(124,92,255,0.3);">
+    <div class="pad">
+      <div class="kicker">💡 Järgmine samm</div>
+      <h2><span class="gradient-text">Valmis VR-prille ostma?</span></h2>
+      <p>
+        Kui anatoomia rakendused kõlavad huvitavalt, siis Quest 3 on parim viis neid proovida —
+        3D Organon töötab otse standalone, ilma arvutita.
+        <strong>Vaata meie ostujuhendit, et leida endale sobiv VR-seade.</strong>
+      </p>
+      <div class="btnrow">
+        <a class="btn primary" href="/ostujuhid/index.html">VR ostujuhendid →</a>
+        <a class="btn" href="/vordlused/index.html">Võrdlused</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-04-08">Avaldatud: 8. aprill 2026</time>
+    •
+    <span>Lugemisaeg: ~6 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color:var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <h2>Affiliate avalikustus</h2>
+    <p>Virtuaalnereaalsus.ee kasutab affiliate linke. See tähendab, et kui ostad toote meie lingi kaudu, võime saada väikese komisjonitasu — sulle ei lisa see lisakulu.</p>
+    <button onclick="closeAffiliateModal()" class="btn">Sulge</button>
+  </div>
+</div>
+
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="new PagefindUI({ element: '#pagefind-container', showSubResults: false })"></script>
+</body>
+</html>

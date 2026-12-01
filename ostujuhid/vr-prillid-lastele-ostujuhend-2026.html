@@ -1,0 +1,1093 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR-prillid lastele 2026 – vanema täielik ostujuhend | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="VR-prillid lastele 2026 – milline sobib, mis vanusest alates, parimad mängud ja kuidas ekraaniaega hallata. Vanema täielik ostujuhend." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="VR-prillid lastele 2026 – vanema täielik ostujuhend" />
+  <meta property="og:description" content="Millised VR-prillid sobivad lapsele? Mis vanusest alates? Parimad mängud lastele. Aus vastus muredele." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* Vanusegrupid */
+    .age-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .age-card {
+      border-radius: 14px;
+      padding: 20px;
+      border: 1px solid;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .age-card.young { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.25); }
+    .age-card.teen  { background: rgba(96,165,250,0.06); border-color: rgba(96,165,250,0.25); }
+    .age-card.older { background: rgba(167,139,250,0.06); border-color: rgba(167,139,250,0.25); }
+    .age-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+    .age-card.young .age-label { color: #22c55e; }
+    .age-card.teen  .age-label { color: #60a5fa; }
+    .age-card.older .age-label { color: #a78bfa; }
+    .age-title { font-size: 22px; font-weight: 900; color: var(--text); }
+    .age-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .age-rec { font-size: 12px; font-weight: 700; margin-top: 6px; padding: 8px 12px; border-radius: 8px; }
+    .age-card.young .age-rec { background: rgba(34,197,94,0.1); color: #22c55e; }
+    .age-card.teen  .age-rec { background: rgba(96,165,250,0.1); color: #60a5fa; }
+    .age-card.older .age-rec { background: rgba(167,139,250,0.1); color: #a78bfa; }
+
+    /* Hinnaklassi kaardid */
+    .price-tier-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 16px 0;
+    }
+    .price-tier {
+      border-radius: 14px;
+      padding: 20px;
+      border: 1px solid var(--stroke);
+    }
+    .price-tier-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .price-tier-name { font-size: 15px; font-weight: 800; color: var(--text); }
+    .price-tier-price { font-size: 20px; font-weight: 900; }
+    .price-tier-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .price-tier-tag { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-top: 8px; }
+
+    /* Mängukaardid */
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .game-card {
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: border-color 0.2s;
+    }
+    .game-card:hover { border-color: rgba(34,211,238,0.3); }
+    .game-emoji { font-size: 28px; flex-shrink: 0; line-height: 1; }
+    .game-info { flex: 1; min-width: 0; }
+    .game-name { font-size: 14px; font-weight: 800; color: var(--text); margin-bottom: 3px; }
+    .game-desc { font-size: 12px; color: var(--muted); line-height: 1.4; }
+    .game-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; }
+    .game-tag { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 10px; }
+    .tag-free { background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); }
+    .tag-age { background: rgba(96,165,250,0.12); color: #60a5fa; border: 1px solid rgba(96,165,250,0.25); }
+    .tag-edu { background: rgba(245,197,24,0.12); color: #f5c518; border: 1px solid rgba(245,197,24,0.25); }
+    .tag-active { background: rgba(251,146,60,0.12); color: #fb923c; border: 1px solid rgba(251,146,60,0.25); }
+    .tag-creative { background: rgba(167,139,250,0.12); color: #a78bfa; border: 1px solid rgba(167,139,250,0.25); }
+    .tag-social { background: rgba(34,211,238,0.12); color: #22d3ee; border: 1px solid rgba(34,211,238,0.25); }
+
+    /* Kontrollnimekiri */
+    .check-item { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border: 1px solid var(--stroke); border-radius: 10px; margin: 5px 0; cursor: pointer; transition: all 0.15s; user-select: none; }
+    .check-item:hover { border-color: rgba(34,197,94,0.3); }
+    .check-item.checked { border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.06); }
+    .check-item.neg:hover { border-color: rgba(248,113,113,0.3); }
+    .check-item.neg.checked { border-color: rgba(248,113,113,0.4); background: rgba(248,113,113,0.06); }
+    .check-box { width: 20px; height: 20px; border-radius: 5px; border: 2px solid var(--stroke); flex-shrink: 0; position: relative; transition: all 0.15s; }
+    .check-item.checked .check-box { background: #22c55e; border-color: #22c55e; }
+    .check-item.neg.checked .check-box { background: #f87171; border-color: #f87171; }
+    .check-box::after { content: "\2713"; display: none; position: absolute; top: -1px; left: 3px; font-size: 13px; font-weight: 900; color: white; }
+    .check-item.checked .check-box::after { display: block; }
+    .check-label { font-size: 13px; color: var(--muted); flex: 1; line-height: 1.4; }
+    .check-item.checked .check-label { color: var(--text); }
+    .score-display { background: rgba(34,211,238,0.06); border: 1px solid rgba(34,211,238,0.2); border-radius: 14px; padding: 24px; margin: 20px 0; text-align: center; }
+    .score-num { font-size: 52px; font-weight: 900; color: #22d3ee; line-height: 1; }
+    .score-verdict-text { font-size: 16px; font-weight: 800; margin-top: 12px; min-height: 24px; }
+
+    /* Ekraaniaja tabel */
+    .screentime-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; }
+    .screentime-table th { padding: 10px 14px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--stroke); text-align: left; color: var(--muted); }
+    .screentime-table td { padding: 10px 14px; border-bottom: 1px solid var(--stroke); color: var(--muted); vertical-align: top; }
+    .screentime-table tr:last-child td { border-bottom: none; }
+    .screentime-table td:first-child { font-weight: 700; color: var(--text); }
+    .screentime-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+    .faq-answer p:last-child { margin: 0; }
+
+    .reveal { transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    main.wrap > section, main.wrap > div { margin-bottom: 20px; }
+
+    @media (max-width: 640px) {
+      .age-grid { grid-template-columns: 1fr; }
+      .price-tier-grid { grid-template-columns: 1fr; }
+      .games-grid { grid-template-columns: 1fr; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"
+    },{
+      "@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/"
+    },{
+      "@type": "ListItem", "position": 3, "name": "VR-prillid lastele 2026", "item": "https://virtuaalnereaalsus.ee/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html"
+    }]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html"
+    },
+        "headline": "VR-prillid lastele 2026 – vanema täielik ostujuhend",
+    "description": "Millised VR-prillid sobivad lapsele? Mis vanusest alates? Parimad mängud ja kuidas ekraaniaega hallata. Aus vastus vanema muredele.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-03-10",
+    "dateModified": "2026-03-10",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mis vanusest alates sobib VR lapsele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta soovitab Quest 3 ja Quest 3S kasutajate miinimumvanuseks 13 aastat. See põhineb uuringutel silmade arengu ja ruumitaju kohta. Alla 13-aastastele ei ole ükski suur VR-tootja oma seadet ametlikult soovitanud. See ei tähenda et 10-aastane ei saa üldse kasutada – aga seansid peavad olema lühikesed (15–20 min) ja vanema järelevalve all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR kahjustab lapse silmi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Praegused uuringud ei näita püsivat kahju lühiajalisel kasutamisel. Peamised mured on silmade väsimus ja iiveldus – need on ajutised. Pikaajalisi uuringuid on vähe, seega ettevaatlikkus on mõistlik. Kasuta 20-20-20 reeglit ja lõpeta kohe kui laps kaebab ebamugavust."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millised VR-prillid sobivad lapsele kõige paremini?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 3S (~329 €) on parim valik enamikule lastele vanuses 13+. Juhtmevaba, lihtne seadistada, 500+ mängu ja sisseehitatud parental controls. Ei ole kindel kas VR meeldib? Osta esmalt kasutatud Quest 2 (~150 €) järelturult. Kui meeldib – müü edasi ja osta Quest 3S."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR tekitab sõltuvust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VR ise ei ole keemiliselt sõltuvust tekitav – aga põnevad mängud on kaasahaaravad nagu iga mäng. Selge reeglid ekraaniaja kohta enne seadme andmist on parim ennetav meede. Enamik lapsi kasutab VR-i aktiivselt 2–4 nädalat, seejärel stabiliseerub kasutus. Uudsuse efekt kaob ja VR muutub üheks meelelahutuse vormiks teiste seas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Quest 3S-l on parental controls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – Meta on loonud spetsiaalselt Meta Accounts for Teens süsteemi. See võimaldab piirata kasutusaega, blokeerida vanusepiiranguga sisu, takistada oste ilma vanema kinnituseta ja näha kasutusaruandeid. Seadista see kohe pärast ostmist enne lapsele andmist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas epilepsiaga laps saab VR-i kasutada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei – VR ei sobi epilepsiaga lastele. Kiiresti vilkuvad visuaalsed efektid ja immersiivne keskkond võivad esile kutsuda episoode. Konsulteeri kindlasti arstiga enne mis tahes otsuse tegemist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas laps saab VR-is ka midagi kasulikku teha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absoluutselt! National Geographic Explore VR, Titans of Space, The Body VR ja Mission: ISS on kõik harivad kogemused mida koolid üle maailma kasutavad. Open Brush ja Quill arendavad 3D ruumilist mõtlemist ja loomingulisust. Wander võimaldab avastada maailma geograafiat. VR on üks võimsamaid haridustööriistu mis praegu olemas on – kui seda õigesti kasutada."
+      }
+    }
+  ]
+}
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/vr-prillid-lastele-lapsed-vr-kogemus-2026.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "VR-prillid lastele 2026 – vanema täielik ostujuhend",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html",
+    "description": "VR-prillid lastele 2026 – milline sobib, mis vanusest alates, parimad mängud ja kuidas ekraaniaega hallata. Vanema täielik ostujuhend."
+  }
+  </script>
+</head>
+
+<body>
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap"><div class="headgrid">
+    <div class="row1">
+      <a href="/index.html" class="logo"><img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227"></a>
+      <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">          <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul></nav>
+      <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+    </div>
+    <div class="row2">
+      <div class="slogan">VR-prillid &bull; Ostujuhid &bull; Mängud</div>
+      <div id="pagefind-container"></div>
+    </div>
+  </div></div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#vanus">👤 Mis vanusest alates sobib VR?</a>
+  <a href="#ohutus">⚠️ Kas VR kahjustab lapse silmi?</a>
+  <a href="#seadmed">📌 Seadmed eelarve ja vanuse järgi</a>
+  <a href="#mangud">🎮 Parimad VR-mängud lastele ja noorte…</a>
+  <a href="#ekraaniaeg">🖥️ Ekraaniaeg &ndash; kui palju on lii…</a>
+  <a href="#kontroll">📌 Kas laps on VR-iks valmis?</a>
+  <a href="#kkk">❓ KKK &ndash; VR-prillid lastele</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+      <li>VR-prillid lastele &ndash;vanema täielik juhend</li>
+    </ol>
+  </nav>
+  <article>
+
+<!-- HERO -->
+<section class="card hero-card">
+  <div class="pad hero-flex">
+    <div class="hero-text">
+      <div class="kicker">Ostujuhend &bull; Lastele &bull; 2026</div>
+      <h1>VR-prillid lastele &ndash;<br><span class="gradient-text">vanema täielik juhend</span></h1>
+      <p>
+        Laps soovib saada VR-prille...<br>
+        Sa küsid: <br>
+        &ndash;<strong>kas see on ohutu? <br>&ndash;mis vanusest? <br>&ndash;milline seade? <br>&ndash;kui palju aega lubada?</strong><br>
+        Kõik õiged küsimused &ndash; ja kõik vastused on siin lehel.
+      </p>
+      <p>
+        <text style="color: #22c55e;"> <strong>13-aastasele ja vanemale on Quest 3S suurepärane valik.</strong>
+        Nooremale lapsele soovitame lühikesi sessioone ja kasutatud Quest 2-t proovimiseks.
+        Aga loe edasi &ndash; vanuse ja eelarve järgi on vastus erinev.</text>
+      </p>
+    </div>
+    <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/ostujuhid/vr-prillid-lastele-lapsed-vr-kogemus-2026.webp"
+           alt="Laps VR-prillid peas – laste VR-kogemus 2026, Meta Quest 3S lastele"
+           loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>VR lastele nõuab kaalutletud otsust – vanus, mängude sisu ja kasutusaeg on kõik olulised tegurid.</figcaption>
+      </figure>
+  </div>
+</section>
+
+<!-- KIIRLINGID -->
+<div class="quick-links">
+  <a href="#vanus" class="quick-link">👶 Vanus</a>
+  <a href="#ohutus" class="quick-link">👁️ Ohutus</a>
+  <a href="#seadmed" class="quick-link">🥽 Seadmed</a>
+  <a href="#mangud" class="quick-link">🎮 Mängud</a>
+  <a href="#ekraaniaeg" class="quick-link">⏱️ Ekraaniaeg</a>
+  <a href="#kontroll" class="quick-link">☑️ Kontrollnimekiri</a>
+  <a href="#kkk" class="quick-link">❓ KKK</a>
+</div>
+
+<!-- VANUS -->
+<section class="card" id="vanus">
+  <div class="pad">
+    <div class="kicker">Esimene küsimus</div>
+    <h2><span class="gradient-text">Mis vanusest alates sobib VR?</span></h2>
+    <p>
+      Kõik suuremad VR-tootjad on seadnud <strong>miinimumvanuseks 13 aastat.</strong>
+      See ei ole juhuslik arv &ndash; see põhineb uuringutel silmade arengu,
+      ruumitaju ja iiveldusriski kohta.
+    </p>
+    <p>
+      See ei tähenda et 10- või 11-aastane ei saa üldse kasutada &ndash;
+      aga <strong>vastutus langeb vanemale</strong> ja seansid peavad olema lühikesed.
+    </p>
+
+    <div class="age-grid">
+      <div class="age-card young">
+        <span class="age-label">Noorem laps</span>
+        <div class="age-title">8&ndash;12 a</div>
+        <p class="age-desc">
+          Silmad on veel arengujärgus. VR võib tekitada silmade väsimust kiiremini.
+          Lühikesed seansid (15&ndash;20 min) vanema järelevalve all on OK.
+          Ametlikult ei ole ükski tootja sellele vanusegrupile seadet soovitanud.
+        </p>
+        <div class="age-rec">✅ Kasutatud Quest 2 proovimiseks</div>
+      </div>
+      <div class="age-card teen">
+        <span class="age-label">Teismeline</span>
+        <div class="age-title">13&ndash;16 a</div>
+        <p class="age-desc">
+          Tootjate soovitatud miinimumvanus. Silmad on piisavalt arenenud,
+          ruumitaju toimib hästi. Seansid kuni 45&ndash;60 minutit on mõistlikud.
+          Suurim oht on lihtsalt liiga pikk istumisaeg.
+        </p>
+        <div class="age-rec">✅ Quest 3S on parim valik</div>
+      </div>
+      <div class="age-card older">
+        <span class="age-label">Vanem teismeline</span>
+        <div class="age-title">16+ a</div>
+        <p class="age-desc">
+          Praktiliselt täiskasvanu kasutus. Kõik seadmed sobivad.
+          Eelarve ja huvid määravad valiku. Quest 3, PSVR2 (kui on PS5)
+          või isegi PCVR on kõik mõistlikud valikud.
+        </p>
+        <div class="age-rec">✅ Kõik seadmed sobivad</div>
+      </div>
+    </div>
+
+    <div class="warn-box">
+      <strong>⚠️ Alla 13-aastastele:</strong>
+      <span style="color:var(--muted);"> Meta Quest võimaldab konto loomist, mis vajab 13+ vanust.<br>
+      Lapsevanem saab luua <strong>Family Sharing</strong> konto ja hallata lapse kasutust &ndash;
+      aga seade on ametlikult 13+ soovitusega. Otsus on vanema kätes.</span>
+    </div>
+  </div>
+</section>
+
+<!-- OHUTUS -->
+<section class="card" id="ohutus">
+  <div class="pad">
+    <div class="kicker">Vanema peamine mure</div>
+    <h2><span class="gradient-text">Kas VR kahjustab lapse silmi?</span></h2>
+    <p>
+      See on kõige sagedamini küsitud küsimus &ndash; ja vastus on
+      <strong>pigem ei, aga ettevaatlik peaks olema.</strong>
+    </p>
+    <p>
+      Praegused teadusuuringud ei näita püsivat kahju mõõduka kasutamise korral.
+      Peamised mured on <strong>silmade väsimus, peavalu ja iiveldus</strong> &ndash;
+      need on ajutised ja kaovad puhkamisel.
+      Pikaajalisi uuringuid laste VR-kasutuse kohta on veel vähe,
+      mistõttu ettevaatlikkus on põhjendatud.
+    </p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0;">
+      <div style="background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.2);border-radius:12px;padding:16px;">
+        <div style="font-size:12px;font-weight:800;color:#22c55e;margin-bottom:10px;">✅ Teaduslikult selge</div>
+        <ul style="list-style:none;padding:0;margin:0;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;">
+          <li>→ Lühiajaline kasutus ei kahjusta silmi</li>
+          <li>→ Iiveldus on ajutine, kaob harjumisega</li>
+          <li>→ Peavalu = märk puhkuse vajadusest</li>
+          <li>→ Quest 3S on eriti mugav ja kerge (230g esiosa)</li>
+        </ul>
+      </div>
+      <div style="background:rgba(245,197,24,0.06);border:1px solid rgba(245,197,24,0.2);border-radius:12px;padding:16px;">
+        <div style="font-size:12px;font-weight:800;color:#f5c518;margin-bottom:10px;">⚠️ Ettevaatlikkus soovitav</div>
+        <ul style="list-style:none;padding:0;margin:0;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;">
+          <li>→ Pikaajalisi uuringuid on vähe</li>
+          <li>→ Alla 13-aastastel silmad arenevad veel</li>
+          <li>→ Istuv eluviis kui liiga palju aega</li>
+          <li>→ Sotsiaalne isolatsioon pikaaegsel kasutamisel</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 20-20-20 reegel:</strong>
+      <span style="color:var(--muted);"> Iga <strong style="color:var(--text);">20 minuti</strong> järel tee paus,
+      vaata <strong style="color:var(--text);">20 sekundit</strong> vähemalt
+      <strong style="color:var(--text);">20 jala (6m) kaugusele.</strong>
+      See reegel kehtib kõigile ekraanidele &ndash; VR pole erand.</span>
+    </div>
+  </div>
+</section>
+
+<!-- SEADMED HINNAKLASSI JÄRGI -->
+<section class="card" id="seadmed">
+  <div class="pad">
+    <div class="kicker">Millised VR-prillid valida?</div>
+    <h2><span class="gradient-text">Seadmed eelarve ja vanuse järgi</span></h2>
+    <p>
+      Ei ole ühte "parimat" valikut &ndash; vastus sõltub lapse vanusest,
+      teie eelarvest ja sellest kas lapsel on juba mängukonsooli.
+    </p>
+
+    <div class="price-tier-grid">
+      <div class="price-tier" style="border-color:rgba(34,197,94,0.3);background:rgba(34,197,94,0.04);">
+        <div class="price-tier-top">
+          <div>
+            <div class="price-tier-name">Meta Quest 2 (kasutatud)</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Proovimiseks &bull; 10+ a</div>
+          </div>
+          <div class="price-tier-price" style="color:#22c55e;">~150&ndash;200 €</div>
+        </div>
+        <p class="price-tier-desc">
+          Enam ei toodeta aga järelturul saadaval. Hea viis proovida
+          kas VR üldse meeldib enne suurema investeeringu tegemist.
+          Läätsed on Fresnel (veidi hägusem äär) aga 13-aastasele piisavalt hea.
+          Facebook/Meta konto nõutav.
+        </p>
+        <span class="price-tier-tag" style="background:rgba(34,197,94,0.1);color:#22c55e;">Parim proovimiseks</span>
+      </div>
+
+      <div class="price-tier" style="border-color:rgba(34,211,238,0.3);background:rgba(34,211,238,0.04);">
+        <div class="price-tier-top">
+          <div>
+            <div class="price-tier-name">Meta Quest 3S</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Parim valik &bull; 13+ a</div>
+          </div>
+          <div class="price-tier-price" style="color:#22d3ee;">~329 €</div>
+        </div>
+        <p class="price-tier-desc">
+          <strong style="color:var(--text);">Meie soovitus enamikule lastele.</strong>
+          Snapdragon XR2 Gen 2 protsessor (sama mis Quest 3-l!),
+          500+ mängu, juhtmevaba, lihtne seadistada.
+          Fresnel läätsed on kompromiss aga lapse jaoks täiesti piisav.
+          Family Sharing ja parental controls olemas.
+        </p>
+        <span class="price-tier-tag" style="background:rgba(34,211,238,0.1);color:#22d3ee;">Parim hinna-kvaliteet</span>
+      </div>
+
+      <div class="price-tier" style="border-color:rgba(96,165,250,0.3);background:rgba(96,165,250,0.04);">
+        <div class="price-tier-top">
+          <div>
+            <div class="price-tier-name">Meta Quest 3</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Parema pildiga &bull; 14+ a</div>
+          </div>
+          <div class="price-tier-price" style="color:#60a5fa;">~549 €</div>
+        </div>
+        <p class="price-tier-desc">
+          Pancake läätsed annavad teravama ja heledama pildi.
+          Sobib vanemale lapsele kes hindab graafikat
+          ja kelle jaoks VR on tõsisem hobi.
+          Hinnavahe Quest 3S-ga on ~220 € &ndash;
+          enamiku noorte jaoks ei ole see vahe märgatav.
+        </p>
+        <span class="price-tier-tag" style="background:rgba(96,165,250,0.1);color:#60a5fa;">Entusiastile</span>
+      </div>
+
+      <div class="price-tier" style="border-color:rgba(167,139,250,0.3);background:rgba(167,139,250,0.04);">
+        <div class="price-tier-top">
+          <div>
+            <div class="price-tier-name">Sony PSVR2</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">PS5 perele &bull; 13+ a</div>
+          </div>
+          <div class="price-tier-price" style="color:#a78bfa;">~549 €</div>
+        </div>
+        <p class="price-tier-desc">
+          Kui perel on juba PlayStation 5 &ndash; suurepärane valik.
+          OLED ekraan, haptiline tagasiside, eksklusiivsed mängud
+          (Horizon Call of the Mountain, Gran Turismo 7 VR).
+          Nõuab PS5-t, on juhtmega &ndash; aga pildi- ja mängukvaliteet on tipptasemel.
+        </p>
+        <span class="price-tier-tag" style="background:rgba(167,139,250,0.1);color:#a78bfa;">PS5 perele</span>
+      </div>
+    </div>
+
+    <div class="good-box">
+      <strong>✅ Meie soovitus enamikule:</strong>
+      <span style="color:var(--muted);"> <strong style="color:var(--text);">Quest 3S ~329 €</strong> on parimad esimesed VR-prillid lapsele vanuses 13+.
+      Kui ei ole kindel kas VR meeldib &ndash; osta esmalt kasutatud Quest 2 (~150 €)
+      ja kui meeldib, müü see edasi ja osta Quest 3S.</span>
+    </div>
+  </div>
+</section>
+
+<!-- MÄNGUD -->
+<section class="card reveal" id="mangud">
+  <div class="pad">
+    <div class="kicker">Mida mängida?</div>
+    <h2><span class="gradient-text">Parimad VR-mängud lastele ja noortele</span></h2>
+    <p>
+      VR-mängude maailm on palju rikkalikum kui paljud arvavad.
+      Siin ei ole ainult tulistamismängud &ndash;
+      <strong>on harivaid, loomingulisi, aktiivseid ja sotsiaalseid kogemusi</strong>
+      mis sobivad erinevatele vanustele ja huvidele.
+    </p>
+
+    <h3 style="font-size:14px;font-weight:800;color:#22c55e;margin:20px 0 10px;">🌍 Harivad ja avastuslikud</h3>
+    <div class="games-grid">
+      <div class="game-card">
+        <div class="game-emoji">🐧</div>
+        <div class="game-info">
+          <div class="game-name">National Geographic Explore VR</div>
+          <div class="game-desc">Sõua kanuuga Antarktika jääliustike vahel ja rongi Machu Picchu mägedesse. Iga samm on dokumentaalfilm mida sa elad läbi &ndash; mitte ei vaata.</div>
+          <div class="game-tags"><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🪐</div>
+        <div class="game-info">
+          <div class="game-name">Titans of Space</div>
+          <div class="game-desc">Sõida läbi päikesesüsteemi &ndash; Jupiterist Saturnini, Päikesest Plutonini. Planeetide tegelik suurus on kogemus mida ei unusta. Kosmoseteaduse õppetund läbi immersiivse kogemuse.</div>
+          <div class="game-tags"><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🧬</div>
+        <div class="game-info">
+          <div class="game-name">The Body VR</div>
+          <div class="game-desc">Reisi inimkeha sees &ndash; veresoonte kaudu rakuni. Bioloogia õppetund mis on tuhandeid kordi elavamalt kui õpik. Kooliõpilastele erakordne kogemus.</div>
+          <div class="game-tags"><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🚀</div>
+        <div class="game-info">
+          <div class="game-name">Mission: ISS</div>
+          <div class="game-desc">NASA koostöös loodud kosmosejaamasimulaator. Uiju kaalutuses, paranda satelliiti, vaata Maad 400km kõrguselt. Tasuta, hariduslik, erakordne.</div>
+          <div class="game-tags"><span class="game-tag tag-free">Tasuta</span><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">📖</div>
+        <div class="game-info">
+          <div class="game-name">Anne Frank House VR</div>
+          <div class="game-desc">Kõnni läbi Anne Franki perekonna peidiku Amsterdamis. Ajalooõppetund mis jätab jälje &ndash; palju mõjusam kui raamat. Sobib vanemale lapsele ja koos perega.</div>
+          <div class="game-tags"><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">12+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🦁</div>
+        <div class="game-info">
+          <div class="game-name">David Attenborough: First Life</div>
+          <div class="game-desc">BBC ja David Attenborough koostöös &ndash; sukeld 500 miljonit aastat ajas tagasi ja vaatle esimesi eluvorme ookeanis. Loodusfilm milles oled ise sees.</div>
+          <div class="game-tags"><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:800;color:#a78bfa;margin:20px 0 10px;">🎨 Loomingulised</h3>
+    <div class="games-grid">
+      <div class="game-card">
+        <div class="game-emoji">🖌️</div>
+        <div class="game-info">
+          <div class="game-name">Open Brush (endine Tilt Brush)</div>
+          <div class="game-desc">Joonista 3D-s õhus &ndash; pintslid, tähed, tuli, suits. Loominguline laps saab siin vabalt lennata. Avatud lähtekoodiga ja tasuta. Igale vanusele.</div>
+          <div class="game-tags"><span class="game-tag tag-free">Tasuta</span><span class="game-tag tag-creative">Loominguline</span><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🎬</div>
+        <div class="game-info">
+          <div class="game-name">Quill</div>
+          <div class="game-desc">Professionaalne 3D animatsiooni ja illustratsiooni tööriist VR-is. Disainerite ja animaatorite seas populaarne &ndash; aga sobib ka loomingulisele lapsele esimese 3D kunstikogemuse jaoks.</div>
+          <div class="game-tags"><span class="game-tag tag-creative">Loominguline</span><span class="game-tag tag-age">12+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🏗️</div>
+        <div class="game-info">
+          <div class="game-name">Minecraft VR (Bedrock)</div>
+          <div class="game-desc">Klassikaline Minecraft täielikus VR-is &ndash; ehita, uuri, selvi maailmu sees olles. Kui laps armastab Minecrafti, on VR-versioon mõistuse-lõhkuv kogemus. Nõuab eraldi Minecraft litsentsi.</div>
+          <div class="game-tags"><span class="game-tag tag-creative">Loominguline</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🎵</div>
+        <div class="game-info">
+          <div class="game-name">Unplugged: Air Guitar</div>
+          <div class="game-desc">Mängi õhukitarri VR-is &ndash; süsteem tuvastab sõrmede liigutused ja mängid päriselt. Muusika, rütm ja lavaliste tunnete kombinatsioon. Noorte seas väga populaarne.</div>
+          <div class="game-tags"><span class="game-tag tag-creative">Loominguline</span><span class="game-tag tag-active">Aktiivne</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:800;color:#fb923c;margin:20px 0 10px;">⚡ Aktiivsed ja spordimängud</h3>
+    <div class="games-grid">
+      <div class="game-card">
+        <div class="game-emoji">🎵</div>
+        <div class="game-info">
+          <div class="game-name">Synth Riders</div>
+          <div class="game-desc">Muusika + keha liikumine &ndash; Beat Saberi stiil aga pehmemate liigutustega. Sobib hästi neile kes tahavad aktiivset mängu ilma liiga kiire tempota. Fantastiline muusikavalik.</div>
+          <div class="game-tags"><span class="game-tag tag-active">Aktiivne</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🎯</div>
+        <div class="game-info">
+          <div class="game-name">Pistol Whip</div>
+          <div class="game-desc">Rütmi ja tegevuse kombinatsioon &ndash; kõnni läbi filmistseeni laskmas vaenlasi muusika taktis. Väga kaasahaarav, treening ja mäng ühes. Filmlik atmosfäär noorele muljet avaldav.</div>
+          <div class="game-tags"><span class="game-tag tag-active">Aktiivne</span><span class="game-tag tag-age">13+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">⛳</div>
+        <div class="game-info">
+          <div class="game-name">Walkabout Mini Golf</div>
+          <div class="game-desc">Parim peremäng VR-is. Imeline disainiga minigolf erinevates maailmades &ndash; džungel, ookean, kosmosebaas. Mängib kuni 8 inimest koos online. Sobib kõigile vanustele täielikult.</div>
+          <div class="game-tags"><span class="game-tag tag-social">Sotsiaalne</span><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🥊</div>
+        <div class="game-info">
+          <div class="game-name">Thrill of the Fight</div>
+          <div class="game-desc">Realistlik poksimulaator &ndash; treening ja mäng ühes. 30 minutit mängimist = korralik higistamine. Parim VR-fitness kogemus noortele kes tahavad aktiivset hobi.</div>
+          <div class="game-tags"><span class="game-tag tag-active">Aktiivne</span><span class="game-tag tag-age">13+</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:800;color:#22d3ee;margin:20px 0 10px;">👥 Sotsiaalsed ja pere mängud</h3>
+    <div class="games-grid">
+      <div class="game-card">
+        <div class="game-emoji">🏠</div>
+        <div class="game-info">
+          <div class="game-name">Rec Room</div>
+          <div class="game-desc">Tasuta sotsiaalne VR-maailm kus saab ehitada ruume, mängida minigolfi, paintballi, keegelraja ja palju muud. Üks populaarsemaid noorte seas &ndash; turvaline keskkond moderaatoritega. Platvormiülene.</div>
+          <div class="game-tags"><span class="game-tag tag-free">Tasuta</span><span class="game-tag tag-social">Sotsiaalne</span><span class="game-tag tag-age">13+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🎣</div>
+        <div class="game-info">
+          <div class="game-name">Bait!</div>
+          <div class="game-desc">Rahulik kalapüügisimulaator kaunites maailmades. Lõõgastav, lihtne, ilusad visuaalid. Sobib nooremale lapsele kes on VR-is uus &ndash; liigutused on aeglased ja iiveldust ei teki.</div>
+          <div class="game-tags"><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🍳</div>
+        <div class="game-info">
+          <div class="game-name">Job Simulator</div>
+          <div class="game-desc">Mängi kokka, kontoritöötajat, automehaanikut &ndash; absurdse huumoriga simulaator kus robotid õpivad inimeste töid. Laste seas klassika. Lihtne, naljakas, ei tekita iiveldust.</div>
+          <div class="game-tags"><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🦊</div>
+        <div class="game-info">
+          <div class="game-name">Moss</div>
+          <div class="game-desc">Jutuvestmise meistriteos &ndash; sa oled nii jutustaja kui ka mängumaailma osa. Juhid hiirt Quillut läbi puumaailma. Ilus, rahulik, emotsionaalne. Sobib kõigile vanustele täielikult.</div>
+          <div class="game-tags"><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">😨</div>
+        <div class="game-info">
+          <div class="game-name">Richie's Plank Experience</div>
+          <div class="game-desc">Sõida liftiga pilvelõhkuja tippu ja kõnni üle õhus ripuva laua. Silmad teavad et oled kodus &ndash; keha ei usu. Parim viis selgitada mis VR-is eriline on. Sobib perega koos proovimiseks.</div>
+          <div class="game-tags"><span class="game-tag tag-social">Peremäng</span><span class="game-tag tag-age">10+</span></div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="game-emoji">🌌</div>
+        <div class="game-info">
+          <div class="game-name">Wander</div>
+          <div class="game-desc">Google Street View VR-is &ndash; telepordi ennast ükskõik millisesse paika maailmas. Tallinna vanalinn, Eiffeli torn, Himaalaja. Geograafiaõppetund ja avastusreis ühes.</div>
+          <div class="game-tags"><span class="game-tag tag-edu">Hariv</span><span class="game-tag tag-age">8+</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Nõuanne vanemale:</strong>
+      <span style="color:var(--muted);"> Proovi ise kõigepealt mängu, enne kui laps mängib.
+      5-minutiline test annab aimu kas mäng on vanusele sobiv ja
+      kas tekitab iiveldust. Eriti kehtib see õudusmängude ja kiiresti liikuvate mängude puhul.</span>
+    </div>
+  </div>
+</section>
+
+<!-- EKRAANIAEG -->
+<section class="card reveal" id="ekraaniaeg">
+  <div class="pad">
+    <div class="kicker">Praktilised reeglid</div>
+    <h2><span class="gradient-text">Ekraaniaeg &ndash; kui palju on liiga palju?</span></h2>
+    <p>
+      VR on intensiivsem kogemus kui televiisori vaatamine &ndash;
+      silmad ja aju töötavad rohkem. Seetõttu on VR-i puhul
+      ekraaniaja piirangud eriti olulised.
+    </p>
+
+    <table class="screentime-table">
+      <thead>
+        <tr>
+          <th>Vanus</th>
+          <th>Sessiooni pikkus</th>
+          <th>Paus</th>
+          <th>Maksimaalselt päevas</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8&ndash;12 a</td>
+          <td>15&ndash;20 minutit</td>
+          <td>Vähemalt 30 min paus</td>
+          <td>Kuni 45 minutit</td>
+        </tr>
+        <tr>
+          <td>13&ndash;15 a</td>
+          <td>30&ndash;45 minutit</td>
+          <td>Vähemalt 20 min paus</td>
+          <td>Kuni 90 minutit</td>
+        </tr>
+        <tr>
+          <td>16+ a</td>
+          <td>45&ndash;60 minutit</td>
+          <td>Vähemalt 15 min paus</td>
+          <td>Kuni 2 tundi</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warn-box">
+      <strong>⚠️ Lõpetage kohe kui:</strong>
+      <span style="color:var(--muted);"> laps kaebab peavalu, iiveldust, silmade "kõrvetust" või pearinglust.
+      Need on keha signaalid, et piisab. Jätka järgmisel päeval &ndash;
+      keha harjub VR-iga aja jooksul ja sümptomid vähenevad.</span>
+    </div>
+
+    <h3 style="font-size:15px;margin:20px 0 12px;">Meta Quest parental controls</h3>
+    <p style="font-size:13px;color:var(--muted);line-height:1.6;">
+      Meta Quest 3S-l on sisseehitatud vanemliku järelevalve tööriistad:
+    </p>
+    <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--muted);">
+      <li style="padding-left:20px;position:relative;"><span style="position:absolute;left:0;color:#22d3ee;">→</span> <strong style="color:var(--text);">Meta Accounts for Teens</strong> &ndash; eraldi konto alla 18-aastasele</li>
+      <li style="padding-left:20px;position:relative;"><span style="position:absolute;left:0;color:#22d3ee;">→</span> <strong style="color:var(--text);">Kasutusaja piiramine</strong> &ndash; sead päevalimiidi rakenduses</li>
+      <li style="padding-left:20px;position:relative;"><span style="position:absolute;left:0;color:#22d3ee;">→</span> <strong style="color:var(--text);">Sisu filtreerimine</strong> &ndash; vanusepiiranguga mängud blokeeritud</li>
+      <li style="padding-left:20px;position:relative;"><span style="position:absolute;left:0;color:#22d3ee;">→</span> <strong style="color:var(--text);">Ostude kinnitamine</strong> &ndash; laps ei saa ise osta</li>
+      <li style="padding-left:20px;position:relative;"><span style="position:absolute;left:0;color:#22d3ee;">→</span> <strong style="color:var(--text);">Aruanded</strong> &ndash; näed mida laps mänginud on</li>
+    </ul>
+  </div>
+</section>
+
+<!-- INTERAKTIIVNE KONTROLLNIMEKIRI -->
+<section class="card reveal" id="kontroll">
+  <div class="pad">
+    <div class="kicker">Tee see ise</div>
+    <h2><span class="gradient-text">Kas laps on VR-iks valmis?</span></h2>
+    <p>Märgi kõik mis teie puhul kehtib &ndash; tulemus arvutatakse automaatselt:</p>
+
+    <div style="font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin:16px 0 8px;">Pluspunktid</div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Laps on 13-aastane või vanem</span></div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Laps on tehnoloogiaga tuttav ja oskab seadet käsitseda</span></div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Meil on piisavalt ruumi (vähemalt 2×2 meetrit)</span></div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Laps on huvitatud hariduslikust või loomingulisest sisust</span></div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Laps oskab ise lõpetada kui tunneb end halvasti</span></div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Oleme arutanud ekraaniaja reegleid ja laps nõustub</span></div>
+    <div class="check-item" onclick="toggleCheck(this,1)"><div class="check-box"></div><span class="check-label">Eelarve on vähemalt 329 € (Quest 3S) ja see on mõistlik investeering</span></div>
+
+    <div style="font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin:18px 0 8px;">Miinuspunktid (iga linnuke vähendab sobivust)</div>
+    <div class="check-item neg" onclick="toggleCheck(this,-1)"><div class="check-box"></div><span class="check-label">Laps on alla 10-aastane</span></div>
+    <div class="check-item neg" onclick="toggleCheck(this,-1)"><div class="check-box"></div><span class="check-label">Lapsel on probleeme ekraaniajaga juba praegu</span></div>
+    <div class="check-item neg" onclick="toggleCheck(this,-1)"><div class="check-box"></div><span class="check-label">Lapsel on teadaolevad silmaprobleemid (küsi arstilt)</span></div>
+    <div class="check-item neg" onclick="toggleCheck(this,-1)"><div class="check-box"></div><span class="check-label">Lapsel on anamneesis epilepsia (VR ei sobi)</span></div>
+
+    <div class="score-display">
+      <div><span class="score-num" id="scoreNum">0</span><span style="font-size:22px;color:var(--muted);">/7</span></div>
+      <div style="font-size:13px;color:var(--muted);margin-top:6px;">Sobivuse skoor</div>
+      <div class="score-verdict-text" id="scoreVerdict" style="color:var(--muted);">Märgi linnukesi, et näha tulemust</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="card"><div class="pad">
+    <div class="kicker">Parim valik lastele</div>
+    <h2>Meta Quest 3S &ndash; ~329 €</h2>
+    <p>Juhtmevaba, 500+ mängu, lihtne seadistada. Parimad esimesed VR-prillid lapsele vanuses 13+.</p>
+    <div class="btnrow">
+      <a class="btn primary" href="/ostujuhid/meta-quest-3s-ulevaade.html">Quest 3S täielik ülevaade &rarr;</a>
+      <a class="btn" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta Eestis</a>
+    </div>
+  </div></div>
+  <div class="card"><div class="pad">
+    <div class="kicker">PS5 perele</div>
+    <h2>Sony PSVR2 &ndash; OLED VR konsoolis</h2>
+    <p>Kui perel on PlayStation 5 &ndash; PSVR2 on tipptasemel kogemus lapsele ja vanemale.</p>
+    <div class="btnrow">
+      <a class="btn good" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PSVR2 ülevaade &rarr;</a>
+      <a class="btn" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs Quest 3S</a>
+    </div>
+  </div></div>
+</section>
+
+<!-- KKK -->
+<section class="card reveal" id="kkk">
+  <div class="pad">
+    <div class="kicker">Sagedased küsimused</div>
+    <h2><span class="gradient-text">KKK &ndash; VR-prillid lastele</span></h2>
+    <div class="faq-accordion">
+      <div class="faq-item">
+        <button class="faq-question">Mis vanusest alates sobib VR lapsele? <span>▾</span></button>
+        <div class="faq-answer">
+          <p>Meta soovitab Quest 3 ja Quest 3S kasutajate miinimumvanuseks <strong>13 aastat.</strong> See põhineb uuringutel silmade arengu ja ruumitaju kohta.</p>
+          <p>Alla 13-aastastele ei ole ükski suur VR-tootja oma seadet ametlikult soovitanud. See ei tähenda et 10-aastane ei saa üldse kasutada &ndash; aga seansid peavad olema lühikesed (15&ndash;20 min) ja vanema järelevalve all.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas VR kahjustab lapse silmi? <span>▾</span></button>
+        <div class="faq-answer">
+          <p>Praegused uuringud ei näita <strong>püsivat kahju</strong> lühiajalisel kasutamisel. Peamised mured on silmade väsimus ja iiveldus &ndash; need on ajutised.</p>
+          <p>Pikaajalisi uuringuid on vähe, seega ettevaatlikkus on mõistlik. Kasuta 20-20-20 reeglit ja lõpeta kohe kui laps kaebab ebamugavust.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Millised VR-prillid sobivad lapsele kõige paremini? <span>▾</span></button>
+        <div class="faq-answer">
+          <p><strong>Meta Quest 3S (~329 €)</strong> on parim valik enamikule lastele vanuses 13+. Juhtmevaba, lihtne seadistada, 500+ mängu ja sisseehitatud parental controls.</p>
+          <p>Ei ole kindel kas VR meeldib? Osta esmalt kasutatud Quest 2 (~150 €) järelturult. Kui meeldib &ndash; müü edasi ja osta Quest 3S.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas VR tekitab sõltuvust? <span>▾</span></button>
+        <div class="faq-answer">
+          <p>VR ise ei ole keemiliselt sõltuvust tekitav &ndash; aga põnevad mängud on kaasahaaravad nagu iga mäng. Selge reeglid ekraaniaja kohta <strong>enne</strong> seadme andmist on parim ennetav meede.</p>
+          <p>Enamik lapsi kasutab VR-i aktiivselt 2&ndash;4 nädalat, seejärel stabiliseerub kasutus. Uudsuse efekt kaob ja VR muutub üheks meelelahutuse vormiks teiste seas.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas Quest 3S-l on parental controls? <span>▾</span></button>
+        <div class="faq-answer">
+          <p>Jah &ndash; Meta on loonud spetsiaalselt <strong>Meta Accounts for Teens</strong> süsteemi. See võimaldab piirata kasutusaega, blokeerida vanusepiiranguga sisu, takistada oste ilma vanema kinnituseta ja näha kasutusaruandeid.</p>
+          <p>Seadista see kohe pärast ostmist enne lapsele andmist.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas epilepsiaga laps saab VR-i kasutada? <span>▾</span></button>
+        <div class="faq-answer">
+          <p><strong>Ei</strong> &ndash; VR ei sobi epilepsiaga lastele. Kiiresti vilkuvad visuaalsed efektid ja immersiivne keskkond võivad esile kutsuda episoode. Konsulteeri kindlasti arstiga enne mis tahes otsuse tegemist.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas laps saab VR-is ka midagi kasulikku teha? <span>▾</span></button>
+        <div class="faq-answer">
+          <p>Absoluutselt! National Geographic Explore VR, Titans of Space, The Body VR ja Mission: ISS on kõik harivad kogemused mida koolid üle maailma kasutavad.</p>
+          <p>Open Brush ja Quill arendavad 3D ruumilist mõtlemist ja loomingulisust. Wander võimaldab avastada maailma geograafiat. VR on <strong>üks võimsamaid haridustööriistu</strong> mis praegu olemas on &ndash; kui seda õigesti kasutada.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<p class="meta-info">
+  <time datetime="2026-03-10">Avaldatud: 10. märts 2026</time> &bull;
+  <span>Lugemisaeg: ~12 min</span> &bull;
+  <a href="#" onclick="openAffiliateModal();return false;" style="color:var(--muted);">Affiliate avalikustus</a>
+</p>
+
+</article></main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">&#x2715;</button>
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">Läbipaistvuse huvides</h3>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding:0 24px 24px;"><button class="btn primary" onclick="closeAffiliateModal(event)" style="width:100%;margin-top:8px;">Olen teadlik</button></div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let score = 0;
+  function toggleCheck(el, val) {
+    el.classList.toggle('checked');
+    score += el.classList.contains('checked') ? val : -val;
+    document.getElementById('scoreNum').textContent = Math.max(0, score);
+    const v = document.getElementById('scoreVerdict');
+    if (score >= 6) { v.textContent = '🟢 Suurepärane — laps on VR-iks valmis!'; v.style.color = '#22c55e'; }
+    else if (score >= 4) { v.textContent = '🟡 Hea — alustage ettevaatlikult ja lühikeste seanssidega'; v.style.color = '#f5c518'; }
+    else if (score >= 2) { v.textContent = '🟠 Kaaluge — mõned tegurid vajavad tähelepanu'; v.style.color = '#fb923c'; }
+    else { v.textContent = '🔴 Oodake veel — laps ei pruugi olla valmis'; v.style.color = '#f87171'; }
+  }
+</script>
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length) {
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); }});
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => ro.observe(el));
+  }
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

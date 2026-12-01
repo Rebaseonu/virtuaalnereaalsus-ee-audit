@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","w1qiihnlv2");
+  </script>
+  <title>OLED vs LCD VR-is – kas erinevus on päriselt oluline? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="OLED vs LCD VR-ekraan – mis vahe on kontrasti, värvide, liikumise selguse ja screen door efekti osas? Vaatame milliseid VR-prille kumba ekraani kasutab." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="OLED vs LCD VR-is – kas erinevus on päriselt oluline?" />
+  <meta property="og:description" content="OLED vs LCD VR-ekraan – kontrast, värvid, liikumise selgus ja screen door efekt. Kumb on parem VR-is?" />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/blog/oled-vs-lcd-vr-ekraan.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/blog/oled-vs-lcd-vr-ekraan.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* Plussid/miinused */
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .pros, .cons { border-radius: 14px; padding: 18px; }
+    .pros { background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); }
+    .cons { background: rgba(96,165,250,0.06); border: 1px solid rgba(96,165,250,0.2); }
+    .pros h3 { color: #22c55e; font-size: 14px; font-weight: 800; margin: 0 0 12px; }
+    .cons h3 { color: #60a5fa; font-size: 14px; font-weight: 800; margin: 0 0 12px; }
+    .pros-list, .cons-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+    .pros-list li { font-size: 13px; color: var(--muted); padding-left: 20px; position: relative; line-height: 1.4; }
+    .pros-list li::before { content: '✓'; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .cons-list li { font-size: 13px; color: var(--muted); padding-left: 20px; position: relative; line-height: 1.4; }
+    .cons-list li::before { content: '–'; position: absolute; left: 0; color: #60a5fa; font-weight: 700; }
+
+    /* Kellele sobib */
+    .for-whom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .for-card { border-radius: 14px; padding: 18px; border: 1px solid; }
+    .for-card.yes { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.2); }
+    .for-card.no  { background: rgba(96,165,250,0.06); border-color: rgba(96,165,250,0.2); }
+    .for-title { font-size: 14px; font-weight: 800; margin: 0 0 10px; }
+    .for-card.yes .for-title { color: #22c55e; }
+    .for-card.no  .for-title { color: #60a5fa; }
+    .for-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .for-list li { font-size: 13px; color: var(--muted); padding-left: 18px; position: relative; line-height: 1.4; }
+    .for-card.yes .for-list li::before { content: '→'; position: absolute; left: 0; color: #22c55e; font-size: 11px; }
+    .for-card.no  .for-list li::before { content: '→'; position: absolute; left: 0; color: #60a5fa; font-size: 11px; }
+
+    /* Info ja hoiatuskastid */
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+
+    /* Spec tabel */
+    .spec-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .spec-table th { padding: 11px 14px; font-size: 13px; font-weight: 700; text-align: left; border-bottom: 2px solid var(--stroke); }
+    .spec-table td { padding: 11px 14px; font-size: 13px; border-bottom: 1px solid var(--stroke); vertical-align: top; color: var(--muted); }
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-table td:first-child { font-weight: 700; color: var(--text); }
+    .spec-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .spec-table .oled { color: #b36bff; font-weight: 600; }
+    .spec-table .lcd { color: #60a5fa; font-weight: 600; }
+    @media (max-width: 640px) {
+      .spec-table { display: block; overflow-x: auto; }
+      .pros-cons { grid-template-columns: 1fr; }
+      .for-whom-grid { grid-template-columns: 1fr; }
+    }
+    </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/blog/oled-vs-lcd-vr-ekraan.html"
+    },
+        "headline": "OLED vs LCD VR-is – kas erinevus on päriselt oluline?",
+    "description": "OLED vs LCD VR-ekraan – kontrast, värvid, liikumise selgus ja screen door efekt. Kumb on parem VR-is?",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-03-05",
+    "url": "https://virtuaalnereaalsus.ee/blog/oled-vs-lcd-vr-ekraan.html"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kas OLED on VR-is alati parem kui LCD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mitte alati. OLED annab parema kontrasti ja mustade toonide sügavuse, kuid uued Fast-LCD ekraanid on liikumise selguses ja heleduses sageli võrdsed või paremad. Valik sõltub sellest, mida sa VR-is enim väärtustad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millistel VR-prillide on OLED ekraan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OLED ekraaniga VR-prillid on näiteks PlayStation VR2 ja Apple Vision Pro (micro-OLED). Meta Quest 3 ja Valve Index kasutavad LCD ekraane."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on screen door efekt VR-is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Screen door efekt on nähtus, kus VR-prillide ekraani pikslivõre on silmale nähtav — nagu vaataksid läbi uksekardinat. Kõrgema resolutsiooniga ekraanid (nii OLED kui LCD) vähendavad seda efekti märgatavalt. Apple Vision Pro micro-OLED-il on see efekt praktiliselt olematu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on micro-OLED ja miks see erineb tavalisest OLED-ist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Micro-OLED on väga väike ja ülitiheda resolutsiooniga OLED paneel — pikslid on nii väikesed, et neid ei erista isegi otse vaadates. Apple Vision Pro kasutab micro-OLED ekraane ja pakub seetõttu erakordset pilditeravust. Hind vastab sellele: ~3990€."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Meta Quest 3 LCD ekraan on hea?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah — Meta Quest 3 kasutab Fast-LCD paneeli resolutsiooniga 2064×2208 px silma kohta ja 120Hz kaadrisagedusega. See on üks parimaid LCD ekraane VR-seadmetes ja teeb pildikvaliteedi konkurentsivõimeliseks ka OLED-seadmetega võrreldes."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Blogi", "item": "https://virtuaalnereaalsus.ee/blog/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "OLED vs LCD VR-is – kas erinevus on päriselt oluline?", "item": "https://virtuaalnereaalsus.ee/blog/oled-vs-lcd-vr-ekraan.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+  <link rel="preload" as="image" href="/assets/img/blog/oled-vs-lcd-vr-ekraan-virtuaalnereaalsus.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "OLED vs LCD VR-is – kas erinevus on päriselt oluline?",
+  "url": "https://virtuaalnereaalsus.ee/blog/oled-vs-lcd-vr-ekraan.html",
+  "description": "OLED vs LCD VR-ekraan – mis vahe on kontrasti, värvide, liikumise selguse ja screen door efekti osas? Vaatame milliseid VR-prille kumba ekraani kasutab.",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#sissejuhatus">📌 OLED vs LCD VR-is – mis asi see on?</a>
+  <a href="#kontrast">📌 1. Kontrast ja mustad toonid</a>
+  <a href="#hdr">📌 2. HDR ja värviulatus</a>
+  <a href="#teravus">📌 3. Subpikslistruktuur ja teravus</a>
+  <a href="#liikumine">📌 4. Liikumise selgus</a>
+  <a href="#vordlus">🖥️ VR-seadmete ekraanide võrdlus</a>
+  <a href="#kumb-valida">📌 Kumb valida?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+      <li>OLED vs LCD VR-is – kas erinevus on päriselt oluline?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">VR ekraanitehnoloogia · 2026</div>
+        <h1><span class="gradient-text">OLED vs LCD VR-is</span> – kas erinevus on päriselt oluline?</h1>
+        <p>
+          Otsustad VR-prillide vahel ja müüja ütleb: "sellel on OLED, sellel LCD"?
+          Enne kui maksad rohkem parema ekraani nimel — loe, mida see VR-is tegelikult tähendab.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="#vordlus">Vaata võrdlustabelit →</a>
+          <a class="btn" href="#kumb-valida">Kumb valida?</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/blog/oled-vs-lcd-vr-ekraan-virtuaalnereaalsus.webp" alt="OLED vs LCD VR ekraan – võrdlus virtuaalreaalsuses. Mis vahe on LED ja OLED ekraanidel?" loading="eager" / onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>OLED vs LCD VR-is – see valik mõjutab seda kuidas mängud ja filmid välja näevad rohkem kui resolutsioon.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#kontrast" class="quick-link">🌑 Kontrast</a>
+    <a href="#hdr" class="quick-link">🌈 HDR ja värvid</a>
+    <a href="#teravus" class="quick-link">🔍 Teravus</a>
+    <a href="#liikumine" class="quick-link">⚡ Liikumise selgus</a>
+    <a href="#vordlus" class="quick-link">📊 Seadmete võrdlus</a>
+    <a href="#kumb-valida" class="quick-link">🎯 Kumb valida?</a>
+    <a href="#kkk" class="quick-link">❓ KKK</a>
+  </div>
+
+  <!-- SISSEJUHATUS -->
+  <section class="card" id="sissejuhatus">
+    <div class="pad">
+      <div class="kicker">Kiire ülevaade</div>
+      <h2><span class="gradient-text">OLED vs LCD VR-is</span> – mis asi see on?</h2>
+      <p>
+        Kui otsid parimat VR-ekraani, oled ilmselt kuulnud, et OLED ja LCD VR-seadmetel on erinevad omadused.
+        Aga mida see tegelikult sinu virtuaalreaalsuse kogemuse jaoks tähendab?
+      </p>
+      <p>
+        Lühidalt: <strong>OLED</strong> annab sügavamad mustad toonid ja parema kontrasti.
+        <strong>LCD</strong> on sageli heledam ja odavam toota — ning uued Fast-LCD paneelid on liikumise selguses OLEDiga praktiliselt võrdsed.
+        Kumb on sinu jaoks parem, sõltub sellest, mida sa VR-is enim teed.
+      </p>
+      <div class="info-box">
+        <strong>💡 Mis on micro-OLED?</strong>
+        <span style="color: var(--muted);"> Apple Vision Pro kasutab micro-OLED ekraane — väga väikesed, ülitihedad OLED paneelid mis on otse silma ees. Tulemus: hämmastavalt terav pilt, aga ka hind ~3990€.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTRAST -->
+  <section class="card" id="kontrast">
+    <div class="pad">
+      <div class="kicker">Suurim erinevus</div>
+      <h2>1. <span class="gradient-text">Kontrast ja mustad toonid</span></h2>
+      <p>
+        Üks suurimaid erinevusi OLED ja LCD vahel on kontrast. <strong>OLED-ekraanid valgustavad iga piksli individuaalselt</strong> — kui piksel peaks olema must, lülitub see lihtsalt välja. Must on tõeliselt must.
+      </p>
+      <p>
+        LCD-ekraanid kasutavad taustvalgustust, mille tõttu mustad toonid kipuvad olema hallikad — valgus "lekib" läbi paneeli ka siis, kui piksel peaks olema täiesti must.
+      </p>
+      <p>
+        VR-is tähendab see praktikas sügavamat ruumilisust ja realistlikumaid varjusid. Õudus- ja kosmosemängudes kus taust on pime — OLED annab märgatava eelise.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h3>OLED kontrast</h3>
+          <ul class="pros-list">
+            <li>Tõeliselt mustad toonid</li>
+            <li>Lõpmatu kontrastitase</li>
+            <li>Sügavam ruumitunne</li>
+            <li>Realistlikumad varjud</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h3>LCD kontrast</h3>
+          <ul class="cons-list">
+            <li>Mustad on hallikad (backlight leak)</li>
+            <li>Piiratud kontrastitase</li>
+            <li>Vähem sügavust tumedates stseenides</li>
+            <li>Local dimming aitab aga ei lahenda täielikult</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HDR JA VÄRVID -->
+  <section class="card" id="hdr">
+    <div class="pad">
+      <div class="kicker">Visuaalne kogemus</div>
+      <h2>2. <span class="gradient-text">HDR ja värviulatus</span></h2>
+      <p>
+        OLED-ekraanid toetavad tihti paremat HDR-i, kuna suudavad eristada väga heledaid ja väga tumedaid alasid <strong>üheaegselt</strong>. LCD VR-seadmetel on HDR piiratum ja kontrast ulatub harva OLED-i tasemele.
+      </p>
+      <p>
+        See on oluline mängudes ja filmides, kus valguse ja varju nüansid loovad meeleolu ja sügavuse tunde — näiteks päikeseloojang virtuaalmaailmas või tulekuma pimedas koobastes.
+      </p>
+      <div class="warn-box">
+        <strong>⚠️ LCD-i trump:</strong>
+        <span style="color: var(--muted);"> LCD-ekraanid on sageli <strong style="color: var(--text);">märgatavalt heledamad</strong> kui OLED. Päevavalguses kasutamisel või heledate stseenide puhul võib LCD olla eelistatum — pilt on säravamf ja selgem.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERAVUS -->
+  <section class="card" id="teravus">
+    <div class="pad">
+      <div class="kicker">Screen door efekt</div>
+      <h2>3. <span class="gradient-text">Subpikslistruktuur ja teravus</span></h2>
+      <p>
+        OLED-ekraanidel on sageli tihedam subpikslistruktuur, mis vähendab nn <strong>"screen door effect'i"</strong> — nähtavat pikslivõrgustiku efekti, kus pilt näeb välja nagu vaataksid läbi uksekardinat.
+      </p>
+      <p>
+        LCD-ekraanidel võib see efekt olla veidi rohkem märgatav, kuigi uued LCD paneelid (näiteks Fast-LCD) on selles osas märgatavalt paranenud. Meta Quest 3 kõrge resolutsioon (2064×2208 px silma kohta) vähendab screen door efekti praktiliselt olematuks.
+      </p>
+      <div class="info-box">
+        <strong>💡 micro-OLED erand:</strong>
+        <span style="color: var(--muted);"> Apple Vision Pro micro-OLED ekraanidel on screen door efekt täielikult olematu — pikslid on nii väikesed, et inimsilm ei erista neid isegi otse ekraani vaadates.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIIKUMISE SELGUS -->
+  <section class="card" id="liikumine">
+    <div class="pad">
+      <div class="kicker">Kiired mängud</div>
+      <h2>4. <span class="gradient-text">Liikumise selgus</span></h2>
+      <p>
+        Liikuva pildi puhul on OLED tihti selgem tänu <strong>kiiremale piksli reageerimisajale</strong>. LCD VR võib aeg-ajalt jätta "ghosting"-i mulje — eriti kiirelt liikuvate objektide juures näed hägust jälge.
+      </p>
+      <p>
+        Seega, kui mängid kiiresti reageerimist nõudvaid VR-mänge nagu Beat Saber või Superhot VR, pakub OLED sujuvamat kogemust — eriti madalamatel kaadrisagedustel.
+      </p>
+      <div class="good-box">
+        <strong>✅ Fast-LCD murrab selle reegli:</strong>
+        <span style="color: var(--muted);"> Meta Quest 3 kasutab Fast-LCD paneeli 120 Hz kaadrisagedusega. Sellel kiirusel on ghosting praktiliselt olematu — liikumise selgus on OLED-iga võrreldav.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VÕRDLUSTABEL -->
+  <section class="card" id="vordlus">
+    <div class="pad">
+      <div class="kicker">2 OLED vs 2 LCD</div>
+      <h2><span class="gradient-text">VR-seadmete ekraanide võrdlus</span></h2>
+      <p>Vaatame kuidas need erinevused avalduvad konkreetsetes seadmetes:</p>
+
+      <div style="overflow-x: auto;">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Omadus</th>
+              <th><span class="lcd">Meta Quest 3<br><small style="font-weight:400; color:var(--muted);">LCD (Fast-LCD)</small></span></th>
+              <th><span class="lcd">Valve Index<br><small style="font-weight:400; color:var(--muted);">LCD</small></span></th>
+              <th><span class="oled">PlayStation VR2<br><small style="font-weight:400; color:var(--muted);">OLED</small></span></th>
+              <th><span class="oled">Apple Vision Pro<br><small style="font-weight:400; color:var(--muted);">micro-OLED</small></span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ekraanitüüp</td>
+              <td>Fast-LCD</td>
+              <td>LCD</td>
+              <td class="oled">OLED</td>
+              <td class="oled">micro-OLED</td>
+            </tr>
+            <tr>
+              <td>Resolutsioon (silm)</td>
+              <td>2064×2208</td>
+              <td>1440×1600</td>
+              <td>2000×2040</td>
+              <td class="oled">3660×3200</td>
+            </tr>
+            <tr>
+              <td>Kaadrisagedus</td>
+              <td>120 Hz</td>
+              <td>80–144 Hz</td>
+              <td>90–120 Hz</td>
+              <td>100 Hz</td>
+            </tr>
+            <tr>
+              <td>Kontrast</td>
+              <td>Hea</td>
+              <td>Keskmine</td>
+              <td class="oled">Suurepärane</td>
+              <td class="oled">Erakordselt hea</td>
+            </tr>
+            <tr>
+              <td>Mustad toonid</td>
+              <td>Hallikad</td>
+              <td>Hallikad</td>
+              <td class="oled">Tõeliselt mustad</td>
+              <td class="oled">Tõeliselt mustad</td>
+            </tr>
+            <tr>
+              <td>Heledus</td>
+              <td>Hea</td>
+              <td>Hea</td>
+              <td>Keskmine</td>
+              <td>Hea</td>
+            </tr>
+            <tr>
+              <td>Screen door efekt</td>
+              <td>Minimaalne</td>
+              <td>Märgatav</td>
+              <td>Minimaalne</td>
+              <td class="oled">Olematu</td>
+            </tr>
+            <tr>
+              <td>Liikumise selgus</td>
+              <td>Väga hea (120Hz)</td>
+              <td>Suurepärane (144Hz)</td>
+              <td>Väga hea</td>
+              <td>Hea</td>
+            </tr>
+            <tr>
+              <td>Vajab arvutit?</td>
+              <td>Ei</td>
+              <td>Jah</td>
+              <td>Jah (PS5)</td>
+              <td>Ei</td>
+            </tr>
+            <tr>
+              <td>Hind (2026)</td>
+              <td>~549€</td>
+              <td>~999€</td>
+              <td>~599€</td>
+              <td>~3990€</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size: 13px; color: var(--muted); margin-top: 12px;">
+        <span class="oled">■ OLED</span> &nbsp;|&nbsp; <span class="lcd">■ LCD</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- KUMB VALIDA -->
+  <section class="card" id="kumb-valida">
+    <div class="pad">
+      <div class="kicker">Lõplik vastus</div>
+      <h2><span class="gradient-text">Kumb valida?</span></h2>
+
+      <div class="for-whom-grid">
+        <div class="for-card yes">
+          <div class="for-title">🟣 Vali OLED VR kui...</div>
+          <ul class="for-list">
+            <li>Kontrast ja mustad toonid on sinu jaoks olulised</li>
+            <li>Mängid palju tumedaid / õudus / kosmosemänge</li>
+            <li>Soovid parimat HDR-kogemust</li>
+            <li>Eelarve lubab PSVR2 (~599€) või Vision Pro (~3990€)</li>
+            <li>Sul on juba PS5 (PSVR2 jaoks)</li>
+          </ul>
+        </div>
+        <div class="for-card no">
+          <div class="for-title">🔵 Vali LCD VR kui...</div>
+          <ul class="for-list">
+            <li>Eelarve on piiratud — Quest 3 pakub palju ~549€ eest</li>
+            <li>Kasutad VR-i peamiselt mängimiseks (heledus on siin trump)</li>
+            <li>Tahad standalone seadet ilma arvutita</li>
+            <li>Kiired reaktsioonimängud on olulised (120Hz Fast-LCD)</li>
+            <li>Oled VR-is algaja ja ei taha üle maksta</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="good-box" style="margin-top: 16px;">
+        <strong>✅ Meie soovitus:</strong>
+        <span style="color: var(--muted);"> Enamikule kasutajatele on <strong style="color: var(--text);">Meta Quest 3 LCD</strong> täiesti piisav — kõrge resolutsioon, 120Hz ja Fast-LCD teevad pildikvaliteedi konkurentsivõimeliseks. OLED on eelistatud eelkõige siis, kui kontrast ja mustad toonid on sinu jaoks prioriteet number üks.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas OLED on VR-is alati parem kui LCD? <span>▾</span></button>
+          <div class="faq-answer"><p>Mitte alati. OLED annab parema kontrasti ja mustade toonide sügavuse, kuid uued Fast-LCD ekraanid on liikumise selguses ja heleduses sageli võrdsed või paremad. Valik sõltub sellest, mida sa VR-is enim väärtustad.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Millistel VR-prillide on OLED ekraan? <span>▾</span></button>
+          <div class="faq-answer"><p>OLED ekraaniga VR-prillid on näiteks PlayStation VR2 ja Apple Vision Pro (micro-OLED). Meta Quest 3 ja Valve Index kasutavad LCD ekraane.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on screen door efekt VR-is? <span>▾</span></button>
+          <div class="faq-answer"><p>Screen door efekt on nähtus, kus VR-prillide ekraani pikslivõre on silmale nähtav — nagu vaataksid läbi uksekardinat. Kõrgema resolutsiooniga ekraanid (nii OLED kui LCD) vähendavad seda efekti märgatavalt. Apple Vision Pro micro-OLED-il on see efekt praktiliselt olematu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on micro-OLED ja miks see erineb tavalisest OLED-ist? <span>▾</span></button>
+          <div class="faq-answer"><p>Micro-OLED on väga väike ja ülitiheda resolutsiooniga OLED paneel — pikslid on nii väikesed, et neid ei erista isegi otse vaadates. Apple Vision Pro kasutab micro-OLED ekraane ja pakub seetõttu erakordset pilditeravust. Hind vastab sellele: ~3990€.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Meta Quest 3 LCD ekraan on hea? <span>▾</span></button>
+          <div class="faq-answer"><p>Jah — Meta Quest 3 kasutab Fast-LCD paneeli resolutsiooniga 2064×2208 px silma kohta ja 120Hz kaadrisagedusega. See on üks parimaid LCD ekraane VR-seadmetes ja teeb pildikvaliteedi konkurentsivõimeliseks ka OLED-seadmetega võrreldes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Otsustasid seadme kasuks?</div>
+        <h2>Vaata parimaid VR-prille 2026</h2>
+        <p>Põhjalikud ostujuhid kõigi peamiste VR-seadmete kohta — hinnad, tehnilised andmed ja soovitused.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/">Kõik ostujuhid →</a>
+          <a class="btn" href="/vordlused/index.html">VR-prillide võrdlused</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Loe edasi</div>
+        <h2>Muud VR teemad</h2>
+        <p>VR vs AR vs MR, parimad VR-mängud 2026 ja palju muud — kõik meie blogis.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/blog/index.html">Vaata blogi →</a>
+          <a class="btn" href="/mangud/index.html">VR-mängud</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- OSTA CTA -->
+  <section class="card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vaata hindasid ja saadavust</h2>
+      <p>PSVR2 ja Apple Vision Pro kasutavad OLED ekraane. Quest 3 on parim LCD valik terava pildiga.</p>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/sony-psvr2.html">PSVR2 hinnad →</a>
+          <a class="btn good" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+          <a class="btn" href="/osta/apple-vision-pro.html">Apple Vision Pro →</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-03-05">Avaldatud: 5. märts 2026</time>
+    •
+    <span>Lugemisaeg: ~6 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+
+<!-- AFFILIATE MODAL -->
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+
+
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

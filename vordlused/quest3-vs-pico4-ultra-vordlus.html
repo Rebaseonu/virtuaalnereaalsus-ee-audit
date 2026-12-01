@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quest 3 vs Pico 4 Ultra – kumb tegelikult võidab 2026? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Meta Quest 3 vs Pico 4 Ultra võrdlus 2026 – ekraan, mängud, hind, liitreaalsus. Pico on näitajate poolest tugevam, aga kumb tegelikult võidab? Aus vastus." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="Quest 3 vs Pico 4 Ultra – aus võrdlus 2026" />
+  <meta property="og:description" content="Quest 3 vs Pico 4 Ultra – ekraan, mängud, hind, liitreaalsus. Pico on näitajate poolest tugevam, aga kumb tegelikult võidab? Aus vastus." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/vordlused/quest3-vs-pico4-ultra-vordlus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/vordlused/quest3-vs-pico4-ultra-vordlus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* VS hero */
+    .vs-hero {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--stroke);
+      margin-bottom: 18px;
+    }
+    .vs-hero-side {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .vs-hero-side.q3 {
+      background: rgba(34,197,94,0.06);
+      border-right: 1px solid var(--stroke);
+    }
+    .vs-hero-side.pico {
+      background: rgba(251,146,60,0.06);
+      border-left: 1px solid var(--stroke);
+    }
+    .vs-gen { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .vs-hero-side.q3 .vs-gen { color: #22c55e; }
+    .vs-hero-side.pico .vs-gen { color: #fb923c; }
+    .vs-name { font-size: 18px; font-weight: 900; line-height: 1.1; margin: 0; }
+    .vs-price { font-size: 18px; font-weight: 900; line-height: 1; margin-top: 4px; }
+    .vs-hero-side.q3 .vs-price { color: #22c55e; }
+    .vs-hero-side.pico .vs-price { color: #fb923c; }
+    .vs-req { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .vs-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+    .vs-badge-q3 { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 20px; background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); }
+    .vs-badge-pico { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 20px; background: rgba(251,146,60,0.12); color: #fb923c; border: 1px solid rgba(251,146,60,0.25); }
+    .vs-badge-warn { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 20px; background: rgba(245,197,24,0.12); color: #f5c518; border: 1px solid rgba(245,197,24,0.25); }
+    .vs-badge-win { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 20px; background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); }
+
+    /* Keskel VS */
+    .vs-mid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px;
+      gap: 10px;
+      background: rgba(255,255,255,0.02);
+    }
+    .vs-big { font-size: 18px; font-weight: 900; background: linear-gradient(135deg, #22c55e, #fb923c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .vs-verdict {
+      font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px;
+      background: rgba(34,197,94,0.15); color: #22c55e; border: 1px solid rgba(34,197,94,0.3);
+      text-align: center; white-space: nowrap;
+    }
+
+    /* Skoor */
+    .score-strip {
+      display: grid; grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--stroke); border-radius: 14px; overflow: hidden; margin: 20px 0;
+    }
+    .score-col { padding: 20px; text-align: center; }
+    .score-col.q3 { background: rgba(34,197,94,0.05); border-right: 1px solid var(--stroke); }
+    .score-col.pico { background: rgba(251,146,60,0.05); }
+    .score-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px; }
+    .score-num { font-size: 48px; font-weight: 900; line-height: 1; }
+    .score-col.q3 .score-num { color: #22c55e; }
+    .score-col.pico .score-num { color: #fb923c; }
+    .score-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    /* Võrdlustabel */
+    .comp-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .comp-table th { padding: 12px 14px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--stroke); text-align: left; }
+    .comp-table th.q3h { color: #22c55e; }
+    .comp-table th.picoh { color: #fb923c; }
+    .comp-table td { padding: 12px 14px; font-size: 15px; border-bottom: 1px solid var(--stroke); vertical-align: top; }
+    .comp-table tr:last-child td { border-bottom: none; }
+    .comp-table td.spec-label { font-weight: 700; color: var(--text); width: 140px; }
+    .comp-table td.q3-val { color: #86efac; }
+    .comp-table td.pico-val { color: #fdba74; }
+    .comp-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .win-q3 { display: inline-flex; align-items: center; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 10px; background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); margin-left: 6px; vertical-align: middle; }
+    .win-pico { display: inline-flex; align-items: center; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 10px; background: rgba(251,146,60,0.12); color: #fb923c; border: 1px solid rgba(251,146,60,0.25); margin-left: 6px; vertical-align: middle; }
+
+    /* Otsuse kaardid */
+    .decision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .decision-card { border-radius: 14px; padding: 18px; border: 1px solid; }
+    .decision-card.q3 { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.2); }
+    .decision-card.pico { background: rgba(251,146,60,0.06); border-color: rgba(251,146,60,0.2); }
+    .decision-title { font-size: 15px; font-weight: 800; margin: 0 0 10px; }
+    .decision-card.q3 .decision-title { color: #22c55e; }
+    .decision-card.pico .decision-title { color: #fb923c; }
+    .decision-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .decision-list li { font-size: 15px; color: var(--muted); padding-left: 18px; position: relative; }
+    .decision-list li::before { content: '→'; position: absolute; left: 0; color: var(--muted); font-size: 11px; }
+
+    /* Hoiatuskast */
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+
+    @media (max-width: 640px) {
+      .vs-hero { grid-template-columns: 1fr; }
+      .vs-hero-side.q3 { border-right: none; border-bottom: 1px solid var(--stroke); }
+      .vs-hero-side.pico { border-left: none; }
+      .vs-mid { flex-direction: row; padding: 12px; }
+      .score-strip { grid-template-columns: 1fr; }
+      .score-col.q3 { border-right: none; border-bottom: 1px solid var(--stroke); }
+      .decision-grid { grid-template-columns: 1fr; }
+    }
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  details[open] summary span { transform: rotate(90deg); }
+  details summary { user-select: none; }
+  main.wrap > section, main.wrap > div { margin-bottom: 20px; }
+  
+    /* Loe ka blokk */
+    .related-links-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .related-link-card { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: rgba(255,255,255,0.04); border: 1px solid var(--stroke); border-radius: 12px; text-decoration: none; color: inherit; transition: background 0.2s, border-color 0.2s; }
+    .related-link-card:hover { background: rgba(255,255,255,0.08); border-color: var(--cta); }
+    .related-badge { font-size: 10px; font-weight: 700; color: var(--cta); text-transform: uppercase; letter-spacing: 0.06em; }
+    .related-title { font-size: 14px; font-weight: 700; color: var(--text); }
+    .related-desc { font-size: 12px; color: var(--muted); line-height: 1.4; }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"
+    },{
+      "@type": "ListItem", "position": 2, "name": "Võrdlused", "item": "https://virtuaalnereaalsus.ee/vordlused/"
+    },{
+      "@type": "ListItem", "position": 3, "name": "Quest 3 vs Pico 4 Ultra", "item": "https://virtuaalnereaalsus.ee/vordlused/quest3-vs-pico4-ultra-vordlus.html"
+    }]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "name": "Quest 3 vs Pico 4 Ultra – aus võrdlus 2026",
+  "headline": "Quest 3 vs Pico 4 Ultra – aus võrdlus 2026",
+  "description": "Meta Quest 3 vs Pico 4 Ultra põhjalik võrdlus – ekraan, läätsed, liitreaalsus, mängukataloog, hind ja kättesaadavus Eestis.",
+  "reviewBody": "Pico 4 Ultra on spetsifikatsioonides Quest 3-st parem – rohkem RAM-i, paremad kaamerad, WiFi 7. Aga praktikas võidab Quest 3 mängukataloogiga (500+ vs ~100 mängu), täpsema liitreaalsusega ja parema ökosüsteemiga. Hinnavahe 50 € ei kompenseeri mängukataloogis mahajäämist.",
+  "reviewRating": {
+    "@type": "Rating",
+    "ratingValue": "8.5",
+    "bestRating": "10",
+    "worstRating": "1"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Virtuaalnereaalsus.ee",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  },
+  "itemReviewed": {
+    "@type": "Product",
+    "name": "Meta Quest 3 vs Pico 4 Ultra"
+  },
+  "datePublished": "2026-02-23",
+  "dateModified": "2026-02-28",
+  "url": "https://virtuaalnereaalsus.ee/vordlused/quest3-vs-pico4-ultra-vordlus.html",
+  "image": "https://virtuaalnereaalsus.ee/assets/og/quest3-vs-pico4-ultra.png",
+  "inLanguage": "et"
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kas Pico 4 Ultra on parem kui Quest 3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Spetsifikatsioonides jah – rohkem RAM-i, paremad kaamerad, WiFi 7. Aga praktikas võidab Quest 3 mängukataloogiga, parema tarkvaraga ja täpsema mixed reality'ga. Pico 4 Ultra on suurepärane PC VR kasutajale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Pico 4 Ultra on saadaval Eestis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Otseselt Eesti kauplustest harva. Tuleb tellida Euroopa e-poodidest – Amazon DE/UK, Alternate.de jne. Garantii kehtib Euroopas. USA-s Pico 4 Ultra ei müüda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kumb on odavam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quest 3 128GB on ~549 €, Pico 4 Ultra 256GB on ~599 €. Hinnavahe on ~50 € – Pico annab rohkem RAM-i ja rohkem salvestusruumi, aga vähem mänge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Pico töötab PC-ga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – ja see on Pico 4 Ultra tugevaim argument. WiFi 7 ühendus on kiire ja stabiilne. Half-Life: Alyx ja teised Steam VR mängud jooksevad suurepäraselt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kumb sobib paremini algajale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 3 on algajale parem valik. Meta Quest Store on lihtsamini kasutatav, mängukataloog on küpsem ja eestikeelne tugi on parem. Pico 4 Ultra nõuab rohkem tehnilist seadistamist ja sobib eelkõige neile, kellel on juba VR-kogemus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on Pico 4 Ultra Motion Tracker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lisavarustus – väikesed \"puck\" andurid mis kinnituvad pahkluude külge. Annavad täieliku keha jälgimise VR-is – jalad on nähtavad. Meta Quest 3-l sellist võimalust ei ole. Sobib eriti VRChat ja sotsiaalse VR jaoks."
+      }
+    }
+  ]
+}
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/vordlused/pico4-ultra-vs-oculus-quest3-vordlus-analuus.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Meta Quest 3",
+  "image": "https://virtuaalnereaalsus.ee/assets/img/ostujuhid/meta-quest-3-vr-prillid-virtuaalnereaalsus.webp",
+  "brand": {
+    "@type": "Brand",
+    "name": "Meta"
+  },
+  "sku": "899-00583-01",
+  "gtin13": "0815820024095",
+  "offers": {
+    "@type": "Offer",
+    "price": "549",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://virtuaalnereaalsus.ee/osta/meta-quest-3.html"
+  },
+  "description": "Meta Quest 3 on 2026. aasta juhtiv standalone VR-peakomplekt – pancake läätsed, värvilis liitreaalsus, üle 500 mängu ja rakenduse."
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Pico 4 Ultra",
+  "image": "https://virtuaalnereaalsus.ee/assets/img/ostujuhid/pico-4-ultra-vr-prillide-arvustus-virtuaalnereaalsus.webp",
+  "brand": {
+    "@type": "Brand",
+    "name": "Pico"
+  },
+  "sku": "A8140",
+  "gtin13": "6970214573932",
+  "offers": {
+    "@type": "Offer",
+    "price": "599",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://virtuaalnereaalsus.ee/osta/pico-4-ultra.html"
+  },
+  "description": "Pico 4 Ultra on kõrge riistvaraga standalone VR-seade – WiFi 7, 12 GB RAM, 32MP kaamerad ja tugev PC VR tugi."
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Quest 3 vs Pico 4 Ultra – kumb tegelikult võidab 2026?",
+    "url": "https://virtuaalnereaalsus.ee/vordlused/quest3-vs-pico4-ultra-vordlus.html",
+    "description": "Meta Quest 3 vs Pico 4 Ultra võrdlus 2026 – ekraan, mängud, hind, liitreaalsus. Pico on näitajate poolest tugevam, aga kumb tegelikult võidab?",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#specs">📊 Spetsifikatsioonid</a>
+  <a href="#ekraan">🖥️ Ekraan – Pico on teravam, Quest suj…</a>
+  <a href="#passthrough">🌍 Liitreaalsus – Pico kaamerad vs. Qu…</a>
+  <a href="#mangud">🎮 Mängud ja ecosystem – Quest 3 võida…</a>
+  <a href="#eestis">🇪🇪 Kättesaadavus Eestis</a>
+  <a href="#otsus">✅ Kumba valida?</a>
+  <a href="#kkk">❓ KKK – Quest 3 vs Pico 4 Ultra</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/vordlused/index.html">Võrdlused</a></li>
+      <li>Quest 3 vs Pico 4 Ultra – aus võrdlus 2026</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Võrdlus 2026 · Juhtmevabad standalone seadmed</div>
+        <h1><span class="gradient-text">Quest 3 vs Pico 4 Ultra</span> – aus võrdlus 2026</h1>
+        <p>
+          Pico 4 Ultra on näitajate poolest tugevam: rohkem mälu, parem riistvara, WiFi 7 tugi ja paremad ekraanid.
+          Aga VR-is ei loe ainult tehnilised näitajad — Quest 3 võidab seal, kus see päriselt oluline on: mängud, tarkvara ja kasutuskogemus.
+        </p>
+        <p>
+          Vaata, kas Pico 4 Ultra põhjendab oma lisahinda või on Quest 3 targem ost.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/vordlused/pico4-ultra-vs-oculus-quest3-vordlus-analuus.webp"
+             alt="Quest 3 vs Pico 4 Ultra võrdlus 2026 - kumba eelistada, kas mõlemad head virtuaalprillid?" style="object-fit: cover; object-position: center calc(50% - 170px);" loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Pico 4 Ultra on tõsine konkurent Quest 3-le – eriti neile kes hindavad PCVR tuge ja kergemat kaalu.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#specs" class="quick-link">📊 Spetsifikatsioonid</a>
+    <a href="#ekraan" class="quick-link">🖥️ Ekraan</a>
+    <a href="#passthrough" class="quick-link">👁️ Liitreaalsus</a>
+    <a href="#mangud" class="quick-link">🎮 Mängud</a>
+    <a href="#eestis" class="quick-link">🇪🇪 Eestis</a>
+    <a href="#otsus" class="quick-link">✅ Otsus</a>
+  </div>
+
+  <!-- VS KAART -->
+  <div class="vs-hero" style="margin-top: 18px;">
+    <div class="vs-hero-side q3">
+      <span class="vs-gen">Meta · 2023</span>
+      <h2 class="vs-name">Meta Quest 3</h2>
+      <div class="vs-price">~549 €</div>
+      <div class="vs-req">128GB · 8GB RAM · Snapdragon XR2 Gen 2</div>
+      <div class="vs-badges">
+        <span class="vs-badge-q3">500+ mängu</span>
+        <span class="vs-badge-q3">Parim ecosystem</span>
+        <span class="vs-badge-warn">4MP kaamerad</span>
+      </div>
+    </div>
+    <div class="vs-mid">
+      <span class="vs-big">VS</span>
+      <span class="vs-verdict">Quest 3<br>võidab</span>
+    </div>
+    <div class="vs-hero-side pico">
+      <span class="vs-gen">Pico · ByteDance · 2024</span>
+      <h2 class="vs-name">Pico 4 Ultra</h2>
+      <div class="vs-price">~599 €</div>
+      <div class="vs-req">256GB · 12GB RAM · Snapdragon XR2 Gen 2</div>
+      <div class="vs-badges">
+        <span class="vs-badge-pico">32MP kaamerad</span>
+        <span class="vs-badge-pico">WiFi 7</span>
+        <span class="vs-badge-pico">Jala jälgimine</span>
+        <span class="vs-badge-warn">~100 mängu</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKOORID -->
+  <div class="score-strip">
+    <div class="score-col q3">
+      <div class="score-label">Meta Quest 3</div>
+      <div class="score-num">9.0</div>
+      <div class="score-sub">Parim standalone VR –<br>ecosystem ja mängud löövad specs-i</div>
+    </div>
+    <div class="score-col pico">
+      <div class="score-label">Pico 4 Ultra</div>
+      <div class="score-num">7.5</div>
+      <div class="score-sub">Suurepärane riistvara –<br>aga software jääb maha</div>
+    </div>
+  </div>
+
+  <!-- SPECS -->
+  <section class="card reveal" id="specs">
+    <div class="pad">
+      <div class="kicker">Numbrid kõrvuti</div>
+      <h2><span class="gradient-text">Spetsifikatsioonid</span></h2>
+
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Omadus</th>
+            <th class="q3h">Meta Quest 3</th>
+            <th class="picoh">Pico 4 Ultra</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="spec-label">Hind</td>
+            <td class="q3-val">~549 € (128GB)</td>
+            <td class="pico-val">~599 € (256GB) <span class="win-pico">+rohkem ruumi</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Protsessor</td>
+            <td class="q3-val">Snapdragon XR2 Gen 2</td>
+            <td class="pico-val">Snapdragon XR2 Gen 2</td>
+          </tr>
+          <tr>
+            <td class="spec-label">RAM</td>
+            <td class="q3-val">8GB</td>
+            <td class="pico-val">12GB <span class="win-pico">+50%</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Salvestusruum</td>
+            <td class="q3-val">128GB / 512GB</td>
+            <td class="pico-val">256GB <span class="win-pico">kesktase</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Ekraan</td>
+            <td class="q3-val">LCD, 2064×2208/silm</td>
+            <td class="pico-val">LCD, 2160×2160/silm <span class="win-pico">kõrgem res</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Vaateväli</td>
+            <td class="q3-val">110° horisontaalne <span class="win-q3">laiem</span></td>
+            <td class="pico-val">105° horisontaalne</td>
+          </tr>
+          <tr>
+            <td class="spec-label">Värskendussagedus</td>
+            <td class="q3-val">72 / 90 / 120Hz <span class="win-q3">paindlikum</span></td>
+            <td class="pico-val">90Hz</td>
+          </tr>
+          <tr>
+            <td class="spec-label">Passthrough kaamerad</td>
+            <td class="q3-val">4MP RGB</td>
+            <td class="pico-val">32MP RGB <span class="win-pico">palju teravamad</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">WiFi</td>
+            <td class="q3-val">WiFi 6E</td>
+            <td class="pico-val">WiFi 7 <span class="win-pico">kiirem</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Kaal</td>
+            <td class="q3-val">515g (esiosa raskem)</td>
+            <td class="pico-val">580g (tasakaalustatud) <span class="win-pico">mugavam kandmine</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">Aku kestus</td>
+            <td class="q3-val">~2–3 tundi</td>
+            <td class="pico-val">~3–4 tundi <span class="win-pico">pikem</span></td>
+          </tr>
+          <tr>
+            <td class="spec-label">PC ühendus</td>
+            <td class="q3-val">Air Link / USB-C</td>
+            <td class="pico-val">Streaming / USB-C / WiFi 7</td>
+          </tr>
+          <tr>
+            <td class="spec-label">Jala jälgimine</td>
+            <td class="q3-val">Puudub</td>
+            <td class="pico-val">Motion Tracker lisavarustus <span class="win-pico">ainulaadne</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="info-box">
+        <strong>📊 Specs-i kokkuvõte:</strong>
+        <span style="color: var(--muted);"> Pico 4 Ultra võidab numbrites – rohkem RAM-i, paremad kaamerad, WiFi 7, pikem aku.
+        Quest 3 võidab värskendussageduse paindlikkuses ja vaateväljas.
+        <strong style="color: var(--text);">Aga specs ei ole kogu lugu.</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EKRAAN -->
+  <section class="card reveal" id="ekraan">
+    <div class="pad">
+      <div class="kicker">Mida silmad näevad</div>
+      <h2><span class="gradient-text">Ekraan – Pico on teravam, Quest sujuvam</span></h2>
+      <p>
+        Mõlemad kasutavad LCD paneele ja pancake läätsesid –
+        see on sama põlvkond. Pico 4 Ultra resolutsioon on veidi kõrgem,
+        mis tähendab teravamaid detaile eriti staatilistes stseenides ja teksti lugemisel.
+      </p>
+      <p>
+        <strong>Quest 3 eeliseks on 120Hz tugi</strong> –
+        kiired mängud ja peapöörded on sujuvamad.
+        Pico 4 Ultra piirdub 90Hz-ga, mis on samuti hea aga mitte Quest 3 tase.
+        Vaateväli on Quest 3-l veidi laiem (110° vs 105°) –
+        see on väike aga märgatav erinevus immersioonitundes.
+      </p>
+      <p>
+        Praktikas on ekraanide kvaliteet väga sarnane –
+        <strong>enamik kasutajaid ei suuda neid pimesi eristada.</strong>
+        Pico on paberi peal parem, Quest on liikumises sujuvam.
+      </p>
+    </div>
+  </section>
+
+  <!-- PASSTHROUGH -->
+  <section class="card reveal" id="passthrough">
+    <div class="pad">
+      <div class="kicker">Segareaalsus</div>
+      <h2><span class="gradient-text">Liitreaalsus – Pico kaamerad vs. Quest sügavus</span></h2>
+      <p>
+        Siin on kõige huvitavam erinevus.
+        <strong>Pico 4 Ultra 32MP kaamerad on tehniliselt palju paremad</strong>
+        kui Quest 3 4MP kaamerad – pilt on teravamalt selgem,
+        teksti saab lugeda, detailid on nähtavad.
+      </p>
+      <p>
+        Aga Quest 3 kasutab per-frame sügavuskaarti –
+        see tähendab, et digitaalne sisu asetub reaalse maailma peale
+        <em>täpselt õigesti</em>. Pico 4 Ultra teeb sügavuskorrektust vähem täpselt –
+        <strong>pöördes näeb maailm veidi moonutunult,</strong>
+        põrand ei tundu täiesti kindel ja digitaalne sisu ei sobi
+        reaalse ruumiga nii täpselt kokku.
+      </p>
+      <div class="warn-box">
+        <strong>⚠️ Tähelepanu:</strong>
+        <span style="color: var(--muted);"> Kui liitreaalsus on sinu jaoks oluline –
+        Quest 3 sügavuskorrektus on parem kogemus vaatamata madalamale kaameraresolutsioonile.
+        Pico 4 Ultra kaamerad näevad teravamalt, aga maailm "kõigub".</span>
+      </div>
+    </div>
+    <div class="card-images">
+      <img src="/assets/img/vordlused/pico4-ultra-liitreaalsus-kaamerad.jpg"
+           alt="Pico 4 Ultra liitreaalsus – 32MP kaamerad"
+           loading="lazy"
+           style="box-shadow: 0 8px 24px rgba(251,146,60,0.2);">
+      <img src="/assets/img/vordlused/quest3-liitreaalsus-sugavuskaart.jpg"
+           alt="Quest 3 liitreaalsus – sügavuskaardi täpsus"
+           loading="lazy"
+           style="box-shadow: 0 8px 24px rgba(34,197,94,0.2);">
+    </div>
+  </section>
+
+  <!-- MÄNGUD -->
+  <section class="card reveal" id="mangud">
+    <div class="pad">
+      <div class="kicker">Kõige olulisem faktor</div>
+      <h2><span class="gradient-text">Mängud ja ecosystem – Quest 3 võidab selgelt</span></h2>
+      <p>
+        <strong>See on kõige suurem erinevus ja Quest 3 kõige tugevam argument.</strong>
+        Meta Horizon Store'is on 500+ mängu ja rakendust –
+        aastatepikkune arendustöö, eksklusiivsed tiitlid, suured stuudiod.
+        Pico App Store'is on ~100 mängu, paljud populaarsemad Quest eksklusiivsed
+        tiitlid puuduvad täielikult.
+      </p>
+      <p>
+        Beat Saber, Asgard's Wrath 2, Resident Evil 4 VR,
+        Among Us VR, Superhot VR – need on Quest eksklusiivsed
+        või tulevad Quest'ile kuu aega varem.
+        <strong>Pico saab küll PC VR-i kaudu Steam kataloogi –
+        aga see nõuab võimsat arvutit.</strong>
+      </p>
+      <div class="info-box">
+        <strong>💡 PC VR kasutajale:</strong>
+        <span style="color: var(--muted);"> Pico 4 Ultra töötab WiFi 7 kaudu PC-ga suurepäraselt –
+        Half-Life: Alyx ja teised Steam VR mängud jooksevad väga hästi.
+        Kui sul on võimas arvuti ja tahad PC VR + standalone kombinatsiooni –
+        Pico 4 Ultra on kaalumisväärt valik.</span>
+      </div>
+      <div style="margin-top: 16px;">
+        <a href="https://www.meta.com/meta-horizon-plus/" target="_blank" rel="noopener noreferrer" aria-label="Ava Meta Horizon Plus koduleht uuel vahelehel">
+          <img src="/assets/img/vordlused/meta-quest-3-parimad-vr-mangud-eestis-tasuta-2026.webp"
+             alt="Meta Quest 3 mängukataloog – 500+ mängu Meta Horizon Store'is"
+             loading="lazy"
+             style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(34,197,94,0.15);">
+            </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EESTIS -->
+  <section class="card reveal" id="eestis">
+    <div class="pad">
+      <div class="kicker">Praktiline info</div>
+      <h2><span class="gradient-text">Kättesaadavus Eestis</span></h2>
+      <p>
+        <strong>Meta Quest 3</strong> on saadaval kõigist suurematest
+        elektroonikakettidest Eestis – Euronics, Klick, Elkjøp –
+        ning tellitav Amazoni Euroopa laost. Garantii ja tugi on kohapeal.
+      </p>
+      <p>
+        <strong>Pico 4 Ultra</strong> on Euroopas ametlikult saadaval
+        aga Eesti kauplustes harva kohal. Tuleb tellida Saksamaalt,
+        Soomest või UK-st – garantii kehtib Euroopas aga
+        probleemide korral on tagastamine keerulisem.
+        <strong>USA-s Pico 4 Ultra üldse ei müüda.</strong>
+      </p>
+      <div class="warn-box">
+        <strong>⚠️ Eesti ostjale:</strong>
+        <span style="color: var(--muted);"> Quest 3 on lihtsam osta, lihtsam garantii kasutada
+        ja lihtsam müüa järelturul kui ei meeldi.
+        Pico puhul tuleb arvestada rahvusvahelise tellimusega.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- OTSUS -->
+  <section class="card reveal" id="otsus" style="background: rgba(34,197,94,0.04); border-color: rgba(34,197,94,0.2);">
+    <div class="pad">
+      <div class="kicker">Lõplik vastus</div>
+      <h2><span class="gradient-text">Kumba valida?</span></h2>
+
+      <div class="decision-grid">
+        <div class="decision-card q3">
+          <div class="decision-title">🥽 Vali Quest 3 kui...</div>
+          <ul class="decision-list">
+            <li>Mängud on sinu jaoks prioriteet nr 1</li>
+            <li>Tahad parima standalone VR ekosüsteemi</li>
+            <li>Mixed reality täpsus on tähtis</li>
+            <li>Tahad osta Eestis kohapeal</li>
+            <li>Hind on otsustav faktor</li>
+            <li>Tahad 120Hz sujuvust</li>
+          </ul>
+        </div>
+        <div class="decision-card pico">
+          <div class="decision-title">🟠 Vali Pico 4 Ultra kui...</div>
+          <ul class="decision-list">
+            <li>Sul on võimas arvuti ja tahad PC VR + standalone</li>
+            <li>Passthrough pildikvaliteet (teravus) on tähtis</li>
+            <li>Tahad jala jälgimist (Motion Tracker)</li>
+            <li>256GB salvestusruum on vajalik</li>
+            <li>WiFi 7 router on olemas</li>
+            <li>Tahad proovida midagi erinevat</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.25); border-radius: 14px; padding: 18px; margin-top: 14px;">
+        <strong style="color: #22c55e; font-size: 16px;">Meie soovitus:</strong>
+        <p style="margin: 8px 0 0; color: var(--text);">
+          <strong>Quest 3 on enamikule õige valik.</strong>
+          Pico 4 Ultra on suurepärane riistvara aga software ja mängukataloog
+          jäävad selgelt maha. Hinnavahe 50 € ei kompenseeri
+          seda et suur osa parimaid VR-mänge on Quest eksklusiivsed.
+          Erandiks on PC VR kasutajad kellel on võimas arvuti –
+          seal on Pico 4 Ultra WiFi 7 ühendusega tõsine kandidaat.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Otsustasid Quest 3 kasuks?</div>
+        <h2>Quest 3 täielik ülevaade</h2>
+        <p>Kõik mida pead teadma – hind, seadistus, parimad mängud, kust osta Eestis.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/meta-quest-3-arvustus.html">Quest 3 ülevaade →</a>
+          <a class="btn" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta Eestis</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Rohkem võrdlusi</div>
+        <h2>Quest 3 vs PSVR2 vs Valve Index</h2>
+        <p>Kas standalone on ikka õige valik või võidab PSVR2 või Valve Index?</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html">Suur kolmene võrdlus →</a>
+          <a class="btn" href="/vordlused/index.html">Kõik võrdlused</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card reveal" id="kkk">
+    <div class="pad">
+      <div class="kicker">Sagedased küsimused</div>
+      <h2><span class="gradient-text">KKK – Quest 3 vs Pico 4 Ultra</span></h2>
+      <div class="faq-accordion">
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Pico 4 Ultra on parem kui Quest 3? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Spetsifikatsioonides jah – rohkem RAM-i, paremad kaamerad, WiFi 7. <strong>Aga praktikas võidab Quest 3</strong> mängukataloogiga, parema tarkvaraga ja täpsema mixed reality'ga. Pico 4 Ultra on suurepärane PC VR kasutajale.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Pico 4 Ultra on saadaval Eestis? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Otseselt Eesti kauplustest harva. Tuleb tellida Euroopa e-poodidest – Amazon DE/UK, Alternate.de jne. Garantii kehtib Euroopas. <strong>USA-s Pico 4 Ultra ei müüda.</strong></p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kumb on odavam? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Quest 3 128GB on ~549 €, Pico 4 Ultra 256GB on ~599 €. <strong>Hinnavahe on ~50 €</strong> – Pico annab rohkem RAM-i ja rohkem salvestusruumi, aga vähem mänge.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Pico töötab PC-ga? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>Jah – ja see on Pico 4 Ultra tugevaim argument.</strong> WiFi 7 ühendus on kiire ja stabiilne. Half-Life: Alyx ja teised Steam VR mängud jooksevad suurepäraselt.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kumb sobib paremini algajale? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>Meta Quest 3 on algajale parem valik.</strong> Meta Quest Store on lihtsamini kasutatav, mängukataloog on küpsem ja eestikeelne tugi on parem. Pico 4 Ultra nõuab rohkem tehnilist seadistamist ja sobib eelkõige neile, kellel on juba VR-kogemus.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Mis on Pico 4 Ultra Motion Tracker? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Lisavarustus – väikesed "puck" andurid mis kinnituvad pahkluude külge. Annavad täieliku keha jälgimise VR-is – jalad on nähtavad. <strong>Meta Quest 3-l sellist võimalust ei ole.</strong> Sobib eriti VRChat ja sotsiaalse VR jaoks.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-23">Avaldatud: 23. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~8 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  
+  <!-- LOE KA -->
+  <section class="related-articles" style="margin: 32px 0;">
+    <h3 style="font-size:15px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:16px;">📖 Loe ka</h3>
+    <div class="related-links-grid">
+      <a href="/ostujuhid/pico-4-ultra-ulevaade.html" class="related-link-card">
+        <span class="related-badge">Ülevaade</span>
+        <span class="related-title">Pico 4 Ultra ülevaade</span>
+        <span class="related-desc">Kõik mida pead teadma Pico 4 Ultra kohta</span>
+      </a>
+    </div>
+  </section>
+
+
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vali endale sobiv seade</h2>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/meta-quest-3.html" rel="nofollow noopener">Meta Quest 3 hinnad (alates 555€) →</a>
+          <a class="btn good" href="/osta/pico-4-ultra.html" rel="nofollow noopener">Pico 4 Ultra hinnad (alates 441€) →</a>
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length) {
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); }});
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => ro.observe(el));
+  }
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Superhot VR arvustus – parim VR-kogemus algajale? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Superhot VR arvustus eesti keeles 2026. Aeg liigub ainult siis, kui sina liigud. OpenCritic 82, 82% soovitab. Hind, platvormid ja aus hinnang." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Superhot VR arvustus – parim VR-kogemus algajale?" />
+  <meta property="og:description" content="Aeg liigub ainult siis, kui sina liigud. OpenCritic 82. Aus arvustus eesti keeles — kellele sobib, kellele mitte." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/superhot-vr-arvustus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/superhot-vr-arvustus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    .score-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(245,197,24,0.12); border: 1px solid rgba(245,197,24,0.35); border-radius: 12px; padding: 8px 16px; }
+    .score-num { font-size: 28px; font-weight: 800; color: #f5c518; line-height: 1; }
+    .score-label { font-size: 12px; color: var(--muted); line-height: 1.3; }
+    .score-source { font-weight: 700; color: var(--text); }
+
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+    @media (max-width: 640px) { .pros-cons { grid-template-columns: 1fr; } }
+    .pros-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.25); border-radius: 14px; padding: 20px; }
+    .cons-box { background: rgba(239,68,68,0.07); border: 1px solid rgba(239,68,68,0.25); border-radius: 14px; padding: 20px; }
+    .pros-box h3 { color: #22c55e; margin: 0 0 12px; font-size: 16px; }
+    .cons-box h3 { color: #ef4444; margin: 0 0 12px; font-size: 16px; }
+    .pros-box li, .cons-box li { font-size: 14px; line-height: 1.6; color: var(--text); margin-bottom: 6px; }
+
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+    .feature-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-align: center; transition: transform 0.2s; }
+    .feature-card:hover { transform: translateY(-3px); }
+    .feature-icon { font-size: 36px; margin-bottom: 10px; display: block; }
+    .feature-title { font-size: 15px; font-weight: 700; color: var(--text); margin: 0 0 6px; }
+    .feature-desc { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    .verdict-box { background: linear-gradient(135deg, rgba(124,92,255,0.12), rgba(34,211,238,0.08)); border: 1px solid rgba(124,92,255,0.3); border-radius: 18px; padding: 28px; margin: 32px 0; }
+    .verdict-score { font-size: 72px; font-weight: 900; color: #f5c518; line-height: 1; text-align: center; text-shadow: 0 0 30px rgba(245,197,24,0.3); }
+    .verdict-title { font-size: 22px; font-weight: 800; text-align: center; margin: 8px 0; }
+    .verdict-text { font-size: 15px; line-height: 1.7; color: var(--muted); text-align: center; margin: 0; }
+
+    .compare-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 14px; }
+    .compare-table th { background: rgba(124,92,255,.15); color: var(--purple); padding: 14px 12px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 12px; border-bottom: 1px solid var(--stroke); vertical-align: middle; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table .winner { color: #22c55e; font-weight: 700; }
+    .compare-table .highlight-row { background: rgba(245,197,24,0.05); }
+
+    .critic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+    .critic-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-align: center; }
+    .critic-score { font-size: 36px; font-weight: 900; color: #f5c518; line-height: 1; margin-bottom: 4px; }
+    .critic-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .critic-quote { font-size: 12px; color: var(--muted); line-height: 1.5; font-style: italic; }
+
+    .buy-box { background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(124,92,255,0.08)); border: 1px solid rgba(34,197,94,0.3); border-radius: 18px; padding: 28px; margin: 32px 0; }
+    .buy-price { font-size: 42px; font-weight: 900; color: #22c55e; line-height: 1; }
+    .buy-platform { font-size: 13px; color: var(--muted); margin: 4px 0 16px; }
+    .buy-note { font-size: 13px; color: var(--muted); margin-top: 12px; line-height: 1.5; }
+
+    .faq-accordion .faq-item { border-bottom: 1px solid var(--stroke); }
+    .faq-accordion .faq-item:last-child { border-bottom: none; }
+    .faq-question { width: 100%; background: none; border: none; color: var(--text); font-size: 15px; font-weight: 600; padding: 18px 0; cursor: pointer; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .faq-question span { color: var(--muted); font-size: 18px; transition: transform 0.2s; flex-shrink: 0; }
+    .faq-item.open .faq-question span { transform: rotate(180deg); }
+    .faq-answer { display: none; padding: 0 0 18px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .faq-item.open .faq-answer { display: block; }
+
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+    .related-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-decoration: none; color: var(--text); transition: transform 0.2s, border-color 0.2s; display: block; }
+    .related-card:hover { transform: translateY(-3px); border-color: rgba(124,92,255,0.4); }
+    .related-card-icon { font-size: 28px; margin-bottom: 8px; display: block; }
+    .related-card-title { font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--text); }
+    .related-card-desc { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    .tip-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.25); border-radius: 12px; padding: 16px 20px; margin: 16px 0; font-size: 14px; color: var(--text); line-height: 1.6; }
+    .tip-box strong { color: #22c55e; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Superhot VR arvustus – parim VR-kogemus algajale?",
+    "url": "https://virtuaalnereaalsus.ee/mangud/superhot-vr-arvustus.html",
+    "description": "Superhot VR arvustus eesti keeles 2026. Aeg liigub ainult siis, kui sina liigud. OpenCritic 82, 82% soovitab.",
+    "inLanguage": "et",
+    "datePublished": "2026-06-04",
+    "dateModified": "2026-06-04",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud & Rakendused", "item": "https://virtuaalnereaalsus.ee/mangud/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Superhot VR arvustus", "item": "https://virtuaalnereaalsus.ee/mangud/superhot-vr-arvustus.html"}
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Superhot VR arvustus – parim VR-kogemus algajale?",
+    "description": "Superhot VR põhjalik arvustus eesti keeles. Aeg liigub ainult siis, kui sina liigud — kas see kontseptsioon töötab VR-is?",
+    "url": "https://virtuaalnereaalsus.ee/mangud/superhot-vr-arvustus.html",
+    "datePublished": "2026-06-04",
+    "dateModified": "2026-06-04",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Mis platvormidel Superhot VR töötab?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Superhot VR töötab Meta Quest 2, Quest 3 ja Quest 3S peakomplektidel, PlayStation VR2-l ning PCVR-peakomplektidel (Valve Index, HTC Vive). Parim kogemus on Quest 3-l ja PCVR-il."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kui pikk on Superhot VR?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Põhilugu on lühike — umbes 2–4 tundi. Kuid pärast loo läbimist avaneb Endless mode, kus saab iga taset lõputult uuesti mängida kiiremini ja täpsemalt. Korduvmängitavus on kõrge, kui sulle meeldib tulemusi parandada."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Superhot VR sobib VR-algajale?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Jah, Superhot VR on üks parimaid mänge VR-algajale. Aeg liigub ainult siis, kui sina liigud — see tähendab, et saad rahulikult mõelda ja planeerida. Puudub VR-iivelduse risk, kuna liikumine on minimaalne."}
+      },
+      {
+        "@type": "Question",
+        "name": "Mis on Superhot VR hind?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Superhot VR hind Meta Quest poes on umbes 25€. Mäng on regulaarselt allahindlusel olnud kuni ~15€-ni. Arvestades lühikest mänguaega, tasub osta allahindlusel."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Superhot VR on sama mis Superhot PC-l?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ei — Superhot VR on VR jaoks nullist ümber tehtud, eraldi mäng. Tasemed, mehaanika ja kogemus on täiesti erinevad. PC-versiooni mängimine pole eelduseks, kuid kontseptsioon on sama: aeg liigub ainult siis, kui sina liigud."}
+      }
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","w1qiihnlv2");
+  </script>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span> <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kokkuvote">⚡ Kiirkokkuvõte</a>
+  <a href="#mis-teeb-eriliseks">✨ Miks see erineb</a>
+  <a href="#ulevaade">🎮 Ülevaade</a>
+  <a href="#hind">💰 Hind ja ostmine</a>
+  <a href="#vordlus">📊 Võrdlus</a>
+  <a href="#kriitikud">⭐ Kriitikud</a>
+  <a href="#kkk">❓ KKK</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Superhot VR arvustus</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="hero-kicker">🎮 VR-mängu arvustus · Quest 3 · PSVR2 · PCVR</div>
+        <h1><span class="gradient-text">Superhot VR — aeg liigub ainult siis, kui sina liigud</span></h1>
+        <p>See on VR-i üks lihtsamaid kontseptsioone — ja üks nutikamaid. Ei mingit kiiret tegevust, ei mingit iiveldust. Lihtsalt sina, aeglane aeg ja vaenlased, keda tuleb lüüa. Sobib ideaalselt VR-algajale.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; align-items:center;">
+          <div class="score-badge">
+            <div>
+              <div class="score-num">82</div>
+              <div class="score-label"><span class="score-source">OpenCritic</span><br>Strong</div>
+            </div>
+          </div>
+          <div class="score-badge">
+            <div>
+              <div class="score-num">82%</div>
+              <div class="score-label"><span class="score-source">Kriitikud</span><br>soovitavad</div>
+            </div>
+          </div>
+          <div class="score-badge">
+            <div>
+              <div class="score-num">~25€</div>
+              <div class="score-label"><span class="score-source">Meta Quest</span><br>hind</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img src="/assets/img/mangud/superhot-vr-arvustus-meta-quest.webp"
+             alt="Superhot VR mäng Meta Quest 3-l — aeglustatud aeg ja vaenlased"
+             loading="eager" width="600" height="400"
+             onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRKOKKUVÕTE -->
+  <section class="card reveal" id="kokkuvote" style="margin-top:24px;">
+    <div class="pad">
+      <h2>⚡ Kiirkokkuvõte — kellele sobib, kellele mitte</h2>
+      <div class="pros-cons">
+        <div class="pros-box">
+          <h3>✅ Sobib sulle, kui...</h3>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li>✔ Oled VR-algaja — ideaalne esimene mäng</li>
+            <li>✔ Kardad VR-iiveldust — seda siin ei teki</li>
+            <li>✔ Tahad midagi lühikest ja intensiivset</li>
+            <li>✔ Naudid strateegilist mõtlemist</li>
+            <li>✔ Tahad sõpradele VR-i tutvustada</li>
+            <li>✔ Eelarve on piiratud (~25€)</li>
+          </ul>
+        </div>
+        <div class="cons-box">
+          <h3>❌ Ei sobi, kui...</h3>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li>✖ Tahad pikka mängu — lugu on vaid 2–4 tundi</li>
+            <li>✖ Eelistad realistlikku graafikat</li>
+            <li>✖ Tahad lugu ja tegelasi</li>
+            <li>✖ Otsid multiplayer-kogemust</li>
+            <li>✖ Soovid Quest 3 graafilist maksimumi näha</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS TEEB ERILISEKS -->
+  <section class="card reveal" id="mis-teeb-eriliseks" style="margin-top:24px;">
+    <div class="pad">
+      <h2>✨ Miks Superhot VR on nii erinev?</h2>
+      <p>Enamik VR-mänge proovib olla "normaalne mäng VR-is". Superhot VR teeb midagi muud — ta ehitab kogu kogemuse ümber ühe reegli: <strong>aeg liigub ainult siis, kui sina liigud.</strong></p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <span class="feature-icon">⏱️</span>
+          <div class="feature-title">Aeg seiskub</div>
+          <p class="feature-desc">Seisad paigal — maailm tardub. Liigud — aeg taastub. See üks reegel muudab kõik. Saad rahulikult planeerida iga liigutuse.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🧩</span>
+          <div class="feature-title">Puzzle + action</div>
+          <p class="feature-desc">Iga tase on nagu liikuv mõistatus. Kuidas lüüa kolme vaenlast korraga, kui sul on ainult üks kuul? Lahendus on alati olemas.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🤢</span>
+          <div class="feature-title">Null iiveldust</div>
+          <p class="feature-desc">Kuna sa ise liigud füüsiliselt ja mängus liigud samaaegselt, puudub VR-iivelduse risk täielikult. Parim mäng neile, kes kardavad iiveldust.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">💪</span>
+          <div class="feature-title">Füüsiline kogemus</div>
+          <p class="feature-desc">Kummardad kuulide eest, viskad relvi, löö käega. Pärast tundi Superhot VR-i tunned, et oled päriselt treeninud.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">👋</span>
+          <div class="feature-title">WOW-efekt külalistele</div>
+          <p class="feature-desc">Ei ole ühtegi teist mängu, mida saaks VR-i esimest korda proovinud inimesele panna — ja garanteeritult "wow" saada.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🔄</span>
+          <div class="feature-title">Endless mode</div>
+          <p class="feature-desc">Pärast loo läbimist avaneb lõputu režiim. Iga taset saab mängida uuesti, kiiremini, täiuslikumalt. Korduvmängitavus on kõrge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PÕHJALIK ÜLEVAADE -->
+  <section class="card reveal" id="ulevaade" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🎮 Põhjalik ülevaade</h2>
+
+      <h3 style="color:var(--cta);margin-top:24px;">Mänguviis ja kontseptsioon</h3>
+      <div class="hero-flex" style="margin-bottom:24px;">
+        <div class="hero-text">
+          <p>Superhot VR on lihtsaim VR-mäng, mida on raske seletada ilma proovimata. Seisad ruumis. Vaenlased liiguvad sinu poole. Aga niipea kui sa paigale jääd — kõik tardub. Saad vaadata ringi, planeerida, otsustada. Siis liigud — ja kõik käivitub.</p>
+          <p>Tulemus on midagi, mis tundub nagu Matrix-i stseenide läbimine. Kummardad kuulide eest sõna otseses mõttes — ja need mööduvad sinu peast sentimeetrite kauguselt. Viskad relva vaenlasele, haarad lennult tema relva ja lased järgmist. Kõik aeglaselt, kontrollitult, eepiliselt.</p>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/mangud/superhot-vr-manguviis-aeg-aeglustub.webp"
+               alt="Superhot VR mänguviis — aeg aeglustub kui seisad paigal"
+               loading="lazy" width="600" height="400"
+               onerror="this.closest('.hero-image').style.display='none'">
+        </figure>
+      </div>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Graafika ja stiil</h3>
+      <div class="hero-flex" style="margin-bottom:24px;">
+        <div class="hero-text">
+          <p>Superhot VR graafika on tahtlikult minimalistlik — valge, must ja punane. Vaenlased on läbipaistvad punased kristallkujud, kuulid on punased jooned, maailm on valge abstraktsioon. Realismi nullilähedal.</p>
+          <p>See on teadlik disainiotsus. Minimalistlik graafika tähendab, et mäng töötab sujuvalt kõigil platvormidel ilma jõudlusprobleemideta. Ja tegelikult loob see stiil tugeva identiteedi — Superhot VR on kohe ära tuntav.</p>
+          <p>Kui ootad fotorealistlikku graafikat nagu Asgard's Wrath 2-s, siis seda siin pole. Aga graafika pole see, miks seda mängu mängitakse.</p>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/mangud/superhot-vr-graafika-minimalistlik-stiil.webp"
+               alt="Superhot VR minimalistlik graafika — valge must punane stiil"
+               loading="lazy" width="600" height="400"
+               onerror="this.closest('.hero-image').style.display='none'">
+        </figure>
+      </div>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Pikkus ja korduvmängitavus</h3>
+      <div class="hero-flex" style="margin-bottom:24px;">
+        <div class="hero-text">
+          <p>Põhilugu on lühike — umbes 2–4 tundi. See on Superhot VR suurim nõrkus võrreldes teiste VR-tiitlitega. Hinnaga ~25€ on see natuke vähe, kui võrrelda näiteks Asgard's Wrath 2 100+ tunniga.</p>
+          <p>Kuid pärast loo läbimist avaneb Endless mode — lõputu režiim, kus saab iga taset uuesti mängida kiiremini, täiuslikumalt, kõrgemate skooridega. Neile, kellele meeldib ennast parandada, on korduvmängitavus praktiliselt lõputu.</p>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/mangud/superhot-vr-endless-mode-korduvmangitavus.webp"
+               alt="Superhot VR Endless mode — lõputu korduvmängitavus"
+               loading="lazy" width="600" height="400"
+               onerror="this.closest('.hero-image').style.display='none'">
+        </figure>
+      </div>
+
+      <div class="tip-box">
+        <strong>💡 Nõuanne:</strong> Superhot VR on parim mäng, millega VR-prille sõpradele ja perele tutvustada. Kontseptsioon on koheselt arusaadav, iiveldust pole, ja WOW-reaktsioon on garanteeritud. Hoia see mäng alati installituna.
+      </div>
+    </div>
+  </section>
+
+  <!-- HIND JA OSTMINE -->
+  <section class="card reveal" id="hind" style="margin-top:24px;">
+    <div class="pad">
+      <h2>💰 Hind ja ostmine</h2>
+      <div class="buy-box">
+        <div style="display:flex; flex-wrap:wrap; gap:32px; align-items:center; justify-content:space-between;">
+          <div>
+            <div class="buy-price">~25€</div>
+            <div class="buy-platform">Meta Quest Store · Quest 2, Quest 3, Quest 3S</div>
+            <p class="buy-note">💡 Mäng on regulaarselt allahindlusel kuni ~15€-ni. Arvestades lühikest mänguaega, soovitame osta allahindlusel.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <a href="#" class="btn good" rel="nofollow noopener" target="_blank">🛒 Vaata Meta Quest poes</a>
+            <a href="/ostujuhid/meta-quest-3-arvustus.html" class="btn">📖 Meta Quest 3 ülevaade</a>
+          </div>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);">Saadaval ka PlayStation VR2-l (~25€) ja PCVR-il Steam'is (~25€). Ost ei kandu üle platvormide vahel — iga platvormi jaoks tuleb osta eraldi.</p>
+    </div>
+  </section>
+
+  <!-- VÕRDLUS -->
+  <section class="card reveal" id="vordlus" style="margin-top:24px;">
+    <div class="pad">
+      <h2>📊 Superhot VR vs teised populaarsed VR-mängud</h2>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Mäng</th>
+              <th>Pikkus</th>
+              <th>Žanr</th>
+              <th>Hind</th>
+              <th>Algajale</th>
+              <th>Skoor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td><strong>Superhot VR</strong> ⭐</td>
+              <td>2–4 h + Endless</td>
+              <td>Puzzle / Action</td>
+              <td class="winner">~25€</td>
+              <td class="winner">✅ Ideaalne</td>
+              <td>82/100</td>
+            </tr>
+            <tr>
+              <td>Asgard's Wrath 2</td>
+              <td class="winner">80–100+ h</td>
+              <td>RPG / Action</td>
+              <td>~55€</td>
+              <td>⚠️ Keerukas</td>
+              <td>87/100</td>
+            </tr>
+            <tr>
+              <td>Beat Saber</td>
+              <td>Lõputu</td>
+              <td>Rütmimäng</td>
+              <td>~30€</td>
+              <td>✅ Sobib</td>
+              <td>90/100</td>
+            </tr>
+            <tr>
+              <td>Half-Life: Alyx</td>
+              <td>15–20 h</td>
+              <td>FPS / Horror</td>
+              <td>~60€</td>
+              <td>❌ PCVR nõutav</td>
+              <td>93/100</td>
+            </tr>
+            <tr>
+              <td>Walkabout Mini Golf</td>
+              <td>Lõputu</td>
+              <td>Sport / Sotsiaal</td>
+              <td class="winner">~15€</td>
+              <td>✅ Ideaalne</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin-top:8px;">Algajale on Superhot VR ja Beat Saber kaks parimat valikut. Superhot on unikaalsem kogemus, Beat Saber pakub rohkem pikaajalisi mängutunde.</p>
+    </div>
+  </section>
+
+  <!-- KRIITIKUTE HINNANGUD -->
+  <section class="card reveal" id="kriitikud" style="margin-top:24px;">
+    <div class="pad">
+      <h2>⭐ Mida kriitikud ütlesid?</h2>
+      <div class="critic-grid">
+        <div class="critic-card">
+          <div class="critic-score">82</div>
+          <div class="critic-name">OpenCritic</div>
+          <p class="critic-quote">82% kriitikutest soovitab. "Strong" hinnang — üks tugevamaid VR-eksklusiive.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">Top 14%</div>
+          <div class="critic-name">Kõigi mängude seas</div>
+          <p class="critic-quote">OpenCritic'u andmetel asub Superhot VR kõigi aegade mängude parima 14% hulgas.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">★★★★★</div>
+          <div class="critic-name">Polygon</div>
+          <p class="critic-quote">Polygon kirjeldas mängu kui mõjuvat ja kordumatut kogemust VR-is.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">7.7</div>
+          <div class="critic-name">Metacritic kasutajad</div>
+          <p class="critic-quote">Kasutajate hinnang on üldiselt positiivne, kuigi mõned kritiseerivad lühikest mänguaega.</p>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);margin-top:16px;">Peamine kriitika on ühtne: mäng on lühike. Kuid kontseptsiooni originaalsust ja VR-kogemuse kvaliteeti kiidavad kõik.</p>
+    </div>
+  </section>
+
+  <!-- MEIE VERDICT -->
+  <section class="reveal" style="margin-top:24px;">
+    <div class="verdict-box">
+      <div class="verdict-score">8/10</div>
+      <div class="verdict-title">Virtuaalnereaalsus.ee hinnang</div>
+      <p class="verdict-text">Superhot VR on kohustuslik mäng igale VR-prillide omanikule — eriti algajale. Kontseptsioon on geniaalne, iiveldust pole, ja WOW-efekt on garanteeritud. Miinus kaks punkti lühikese mänguaja eest. Osta allahindlusel ja sa ei kahetse.</p>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card reveal" id="kkk" style="margin-top:24px;">
+    <div class="pad">
+      <h2>❓ Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Mis platvormidel Superhot VR töötab? <span>▾</span></button>
+          <div class="faq-answer"><p>Superhot VR töötab Meta Quest 2, Quest 3 ja Quest 3S peakomplektidel, PlayStation VR2-l ning PCVR-peakomplektidel (Valve Index, HTC Vive). Parim kogemus on Quest 3-l ja PCVR-il. Ost ei kandu üle platvormide vahel.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kui pikk on Superhot VR? <span>▾</span></button>
+          <div class="faq-answer"><p>Põhilugu on umbes 2–4 tundi. See on mängu peamine nõrkus. Kuid pärast loo läbimist avaneb Endless mode, kus saab iga taset lõputult kiiremini ja täpsemalt uuesti mängida. Korduvmängitavus on kõrge, kui sulle meeldib tulemusi parandada.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Superhot VR sobib VR-algajale? <span>▾</span></button>
+          <div class="faq-answer"><p>Jah — see on üks parimaid mänge VR-algajale. Aeg liigub ainult siis, kui sina liigud, mis tähendab, et saad rahulikult mõelda ja planeerida. VR-iivelduse risk on minimaalne, kontseptsioon on koheselt arusaadav.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on Superhot VR hind ja kust osta? <span>▾</span></button>
+          <div class="faq-answer"><p>Superhot VR hind Meta Quest poes on umbes 25€. Mäng on regulaarselt allahindlusel kuni ~15€-ni. Soovitame osta allahindlusel, arvestades lühikest mänguaega. Saadaval ka PSVR2-l ja Steam'is sarnase hinnaga.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Superhot VR on sama mis Superhot PC-l? <span>▾</span></button>
+          <div class="faq-answer"><p>Ei — Superhot VR on VR jaoks nullist ümber tehtud eraldi mäng. Tasemed, mehaanika ja kogemus on täiesti erinevad. PC-versiooni mängimine pole eelduseks, kuid põhikontseptsioon on sama: aeg liigub ainult siis, kui sina liigud.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEOTUD LEHED -->
+  <section class="card reveal" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🔗 Vaata ka</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/mangud/parimad-vr-mangud-2026.html">
+          <span class="related-card-icon">🏆</span>
+          <div class="related-card-title">Parimad VR-mängud 2026</div>
+          <p class="related-card-desc">Toimetuse valik — parimad mängud žanrite kaupa kõigile tasemetele.</p>
+        </a>
+        <a class="related-card" href="/mangud/beat-saber-hind-ostmine-quest3-psvr2.html">
+          <span class="related-card-icon">🎵</span>
+          <div class="related-card-title">Beat Saber ostujuhend</div>
+          <p class="related-card-desc">Teine suurepärane valik algajale — rütmimäng, mis sobib kõigile.</p>
+        </a>
+        <a class="related-card" href="/mangud/asgards-wrath-2-arvustus.html">
+          <span class="related-card-icon">⚔️</span>
+          <div class="related-card-title">Asgard's Wrath 2 arvustus</div>
+          <p class="related-card-desc">Kui Superhot VR on läbitud — järgmine samm on see eepiline RPG.</p>
+        </a>
+        <a class="related-card" href="/ostujuhid/meta-quest-3-arvustus.html">
+          <span class="related-card-icon">🥽</span>
+          <div class="related-card-title">Meta Quest 3 ülevaade</div>
+          <p class="related-card-desc">Parim platvorm Superhot VR mängimiseks — loe miks.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SARNASED MÄNGUD -->
+  <section class="card reveal" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🎮 Kui sulle meeldis Superhot VR, proovi ka neid</h2>
+      <div class="feature-grid" style="margin-top:16px;">
+        <div class="feature-card">
+          <span class="feature-icon">🎵</span>
+          <div class="feature-title">Beat Saber</div>
+          <p class="feature-desc">Rütmimäng, mis on sama intuitiivne ja sõpradele näitamiseks ideaalne. Täiesti erinev žanr, aga sama WOW-efekt.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🏹</span>
+          <div class="feature-title">In Death: Unchained</div>
+          <p class="feature-desc">Vibu-põhine roguelike samuti lihtsate kontrollidega. Rohkem väljakutset ja korduvmängitavust kui Superhot VR-il.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">⚔️</span>
+          <div class="feature-title">Blade & Sorcery: Nomad</div>
+          <p class="feature-desc">Füüsikapõhine mõõgavõitlus — sarnane füüsiline kogemus, aga rohkem vabadust ja kaost.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🌊</span>
+          <div class="feature-title">Walkabout Mini Golf</div>
+          <p class="feature-desc">Lõõgastav vastand — rahulik, sotsiaalne, sobib perega. Suurepärane puhkepaus pärast intensiivset Superhot VR seanssi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UUDISKIRI -->
+  <section class="card reveal" style="margin-top:24px; background:linear-gradient(135deg,rgba(124,92,255,0.08),rgba(34,211,238,0.05)); border-color:rgba(124,92,255,0.25);">
+    <div class="pad" style="text-align:center;">
+      <div class="kicker">Ära maga maha</div>
+      <h2 style="font-size:1.5rem;margin:8px 0 12px;"><span class="gradient-text">Teavita mind VR-mängude allahindlustest</span></h2>
+      <p style="color:var(--muted);font-size:15px;max-width:500px;margin:0 auto 20px;">Superhot VR on olnud kuni 40% allahindlusel. Liitu uudiskirjaga — saad teada kui VR-mängud odavamaks lähevad.</p>
+      <a href="/blog/index.html#uudiskiri" class="btn good">📧 Liitu uudiskirjaga</a>
+      <p style="font-size:12px;color:var(--muted);margin-top:12px;">Rämpsposti pole. Ainult parimad VR-pakkumised ja uudised.</p>
+    </div>
+  </section>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding:0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width:100%;margin-top:8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+function closeAffiliateModal(event) {
+  const modal = document.getElementById('affiliateModal');
+  if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      if (window.scrollY > 400 && (articleRight - tocLeft) < 20) { toc.classList.add('active'); } else { toc.classList.remove('active'); }
+      let current = '';
+      sections.forEach(sec => { if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id; });
+      tocLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === current); });
+    });
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  })
+"></script>
+
+</body>
+</html>

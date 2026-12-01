@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+  </script>
+  <title>XREAL AURA – Android XR prillide ülevaade | Virtuaalnereaalsus.ee</title>
+  <meta name="description" content="XREAL AURA ülevaade: Android XR, Gemini, 70° FOV, compute puck, esimesed hands-on muljed, miinused ja hind alates $1279.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/xreal-aura-ulevaade.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="XREAL AURA – mida need uued Android XR prillid tegelikult pakuvad?">
+  <meta property="og:description" content="Mida XREAL AURA päriselt teha lubab, mida esimesed hands-on-testid näitavad ja mis kompromissidega tuleb arvestada.">
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/xreal-aura-ulevaade.html">
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/img/ostujuhid/xreal-aura-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="XREAL AURA – mida need uued Android XR prillid tegelikult pakuvad?" />
+  <meta name="twitter:description" content="Mida XREAL AURA päriselt teha lubab, mida esimesed hands-on-testid näitavad ja mis kompromissidega tuleb arvestada." />
+  <meta name="twitter:image" content="https://virtuaalnereaalsus.ee/assets/img/ostujuhid/xreal-aura-og.jpg" />
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+  <script src="/pagefind/pagefind-ui.js" defer onload="new PagefindUI({ element: '#pagefind-container', showSubResults: true, translations: { placeholder: 'Otsi VR-seadet või teemat...', zero_results: 'Tulemusi ei leitud otsingule [SEARCH_TERM]', many_results: '[COUNT] tulemust otsingule [SEARCH_TERM]', one_result: '[COUNT] tulemus otsingule [SEARCH_TERM]' } })"></script>
+  <style>
+    /* AURA-lehe spetsiifilised stiilid – ülejäänud kujundus pärineb sitewide style.css-ist. */
+    .section {
+      background: rgba(16,24,38,.72);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.25);
+    }
+
+    .section + .section { margin-top: 24px; }
+
+    .table-wrap { overflow-x: auto; margin: 16px 0; }
+    .table-wrap table { width: 100%; min-width: 640px; }
+
+    .aura-spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr 0.8fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .aura-spec-table {
+      grid-column: 1 / 3;
+      margin: 16px 0;
+      min-width: 0;
+    }
+    .aura-spec-table table {
+      min-width: 0;
+    }
+    .aura-spec-images {
+      grid-column: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      align-items: center;
+    }
+    .aura-spec-images .figure {
+      width: 100%;
+      max-width: 340px;
+      margin: 0;
+    }
+
+    .aura-spec-images .figure:first-child {
+      margin-top: 90px;
+    }
+    #puck .aura-spec-images {
+      grid-column: auto;
+    }
+    #puck .aura-spec-images .figure:first-child {
+      margin-top: 0;
+    }
+    #hind .hind-top {
+      display: flex;
+      gap: 18px;
+      align-items: stretch;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    #hinnang .hinnang-row {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    #hinnang .hinnang-row > div:first-child {
+      flex: 1 1 320px;
+      min-width: 0;
+    }
+    #hinnang .hinnang-row .figure {
+      flex: 0 0 300px;
+      margin: 0;
+    }
+    #hinnang .hinnang-row .figure img {
+      width: 300px;
+      max-width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+    #hind .hind-top .price-box {
+      flex: 1 1 320px;
+      margin: 0;
+    }
+    #hind .hind-top .figure {
+      flex: 1 1 320px;
+      margin: 0;
+    }
+    #hind .hind-top .figure img {
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+    .aura-spec-images .figure img {
+      width: 100%;
+      max-height: none;
+      object-fit: contain;
+    }
+
+    .figure { margin: 18px 0; }
+    .figure img {
+      display: block;
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--stroke);
+      box-shadow: 0 18px 45px rgba(0,0,0,.35);
+    }
+    .figure figcaption {
+      font-size: 11px;
+      color: var(--muted);
+      padding-top: 7px;
+      text-align: center;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .score-grid .card { border-top: 3px solid rgba(34,197,94,.5); }
+    .score-grid .card.bad { border-top-color: rgba(239,68,68,.5); }
+    .score-grid ul { margin: 0; }
+    .score-grid li { margin: 6px 0; }
+
+    .cta-band {
+      background: linear-gradient(135deg,rgba(124,92,255,.18),rgba(34,197,94,.08));
+      border: 1px solid rgba(124,92,255,.35);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    #tootamine .grid3, #filmid .grid3, #android-xr .grid3 {
+      margin-bottom: 20px;
+    }
+
+    .aura-four-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .aura-four-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* AURA uus cinematic hero – pilt jääb ka mobiilis kogu hero taustaks. */
+    .hero-flex {
+      position: relative;
+      min-height: 480px;
+      border: 1px solid var(--stroke);
+      background: rgba(16,24,38,.72);
+      box-shadow: 0 20px 60px rgba(0,0,0,.4);
+      overflow: hidden;
+    }
+
+    .hero-flex .hero-text {
+      position: relative;
+      z-index: 3;
+      max-width: 760px;
+      padding: 34px;
+      text-shadow: 0 2px 18px rgba(0,0,0,.55);
+    }
+
+    .hero-flex .hero-image {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-flex .hero-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(11,15,20,.78) 0%, rgba(11,15,20,.5) 42%, rgba(11,15,20,.2) 75%, rgba(11,15,20,.12) 100%);
+    }
+
+    .hero-flex .hero-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(.55);
+    }
+
+    /* Sitewide CSS muudab mobiilis hero-image'i vaikimisi eraldi plokiks.
+       AURA kasutab uut sitewide hero-standardit: pilt jääb taustaks. */
+    @media (max-width: 768px) {
+      .hero-flex {
+        min-height: 540px;
+      }
+
+      .hero-flex .hero-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+      }
+
+      .hero-flex .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(.38);
+        object-position: center;
+      }
+
+      .hero-flex .hero-text {
+        position: relative;
+        z-index: 2;
+        padding: 24px 20px;
+      }
+
+      .split,
+      .score-grid,
+      .aura-spec-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .aura-spec-table,
+      .aura-spec-images {
+        grid-column: auto;
+      }
+
+      .aura-spec-images .figure {
+        max-width: 340px;
+        margin-top: 0;
+      }
+
+      .figure img { max-height: 320px; }
+      .cta-band { align-items: flex-start; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "XREAL AURA – mida need uued Android XR prillid tegelikult pakuvad?",
+    "description": "Mida XREAL AURA päriselt teha lubab, mida esimesed hands-on-testid näitavad ja millised kompromissid tuleb arvestada.",
+    "image": "https://virtuaalnereaalsus.ee/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/ostujuhid/xreal-aura-ulevaade.html"
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-09-13",
+    "dateModified": "2026-10-21"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Avaleht",
+        "item": "https://virtuaalnereaalsus.ee/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Ostujuhid",
+        "item": "https://virtuaalnereaalsus.ee/ostujuhid/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "XREAL AURA",
+        "item": "https://virtuaalnereaalsus.ee/ostujuhid/xreal-aura-ulevaade.html"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "XREAL AURA – Android XR prillide ülevaade | Virtuaalnereaalsus.ee",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/xreal-aura-ulevaade.html",
+    "description": "XREAL AURA ülevaade: Android XR, Gemini, 70° FOV, compute puck, esimesed hands-on muljed, miinused ja hind alates $1279.",
+    "datePublished": "2026-09-13",
+    "dateModified": "2026-10-21"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kas XREAL AURA on VR-prillid?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AURA on pigem Android XR-i ruumiline arvuti prillivormis. See suudab kuvada immersiivset sisu, kuid selle põhierinevus klassikalisest VR-peakomplektist on optiline läbivaade ja prillivorm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas AURA vajab telefoni või arvutit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AURA ei vaja telefoni ega arvutit, kuid AURA prillid vajavad alati juhtmega ühendust AURA compute puck'iga. Puck ongi seadme põhiline arvutiosa – seal töötavad Android XR, rakendused ja Gemini ning asub kogu aku. Arvuti saab lisaks soovi korral ühendada DisplayPorti kaudu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas AURA-l saab kasutada tavalisi Androidi rakendusi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jah. XREAL lubab Google Play kaudu miljonite Androidi rakenduste kasutamist ning ruumilises tööruumis saab kasutada ka tavapäraseid 2D-rakendusi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas AURA-l on ChatGPT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AURA kasutab Android XR-i ja Google Play rakenduste ökosüsteemi, mistõttu peaks Androidi rakenduste tugi hõlmama ka ChatGPT äppi. See ei tähenda eraldi native Android XR-rakendust."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas AURA toetab häälvestlust?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AURA-l on mikrofonisüsteem ja kõlarid, mis peaksid toetama häälvestlust Androidi rakenduste (nt ChatGPT Voice) kaudu – täpne toimimine sõltub konkreetsest rakendusest, mitte ainult AURA riistvarast."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas AURA on parem kui Galaxy XR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mitte üldiselt. Galaxy XR on kõrgema resolutsiooni ja väga rikkaliku sensoripargiga Android XR peakomplekt. AURA peamine eelis on kergem prillivorm ja optiline läbivaade."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Palju AURA maksab?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "XREAL avaldas 7. oktoobril 2026 USA hinnad: 12 GB / 256 GB versioon maksab 1279 dollarit ja 16 GB / 512 GB versioon 1499 dollarit, enne makse. Eurohinda ei ole avaldatud."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Millal AURA Eestis müügile tuleb?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Kindlat kuupäeva ei ole. Esimene tarne on kavas enne pühi USA-s, Kanadas, Jaapanis ja Lõuna-Koreas, teised turud tulevad XREALi sõnul 2027. aastal. Eesti kohta ametlikku kinnitust ei ole."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas AURA-l on silmajälgimine?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ei. AURA tehnilistes andmetes pole silmajälgimist nimetatud. Seade toetab käejälgimist, kuid silmajälgimise puudumine tähendab, et pilgu järgi sihtimist ei saa eeldada. Seetõttu võib mõne kasutajaliidese juhtimine olla vähem mugav kui silmajälgimist toetaval seadmel. Täpne kasutuskogemus sõltub Android XR-i ja konkreetse rakenduse sisendmeetoditest."
+        }
+      }
+    ]
+  }
+  </script>
+
+</head>
+<body>
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span id="hamburgerIcon" aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+          <ul id="nav-menu">
+            <li><a href="/">Avaleht</a></li>
+            <li><a href="/ostujuhid/" aria-current="page">Ostujuhid</a></li>
+            <li><a href="/vordlused/">Võrdlused</a></li>
+            <li><a href="/mangud/">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/">Tarvikud</a></li>
+            <li><a href="/vr-eestis/">VR Eestis</a></li>
+            <li><a href="/blog/">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="stickyToc" class="sticky-toc" aria-label="Artikli sisukord">
+  <h3>Selles loos</h3>
+  <a href="#mis-on">Mis on AURA?</a>
+  <a href="#paberil">Põhinäitajad</a>
+  <a href="#kellele">Kellele?</a>
+  <a href="#vs-quest">AURA vs Quest 3</a>
+  <a href="#vs-xreal">AURA vs One Pro</a>
+  <a href="#android-xr">Android XR + Gemini</a>
+  <a href="#fov">70° FOV</a>
+  <a href="#tootamine">Töö</a>
+  <a href="#filmid">Filmid</a>
+  <a href="#mangimine">Mängud</a>
+  <a href="#puck">Compute puck</a>
+  <a href="#retsept">Retseptiläätsed</a>
+  <a href="#hands-on">Esimesed testid</a>
+  <a href="#tootearuanne">Mida enne ostu teada?</a>
+  <a href="#hind">Hind</a>
+  <a href="#hinnang">Minu hinnang</a>
+  <a href="#kkk">❓ KKK</a>
+</div>
+
+<main class="wrap" data-pagefind-body>
+  <ul class="breadcrumb">
+    <li><a href="https://virtuaalnereaalsus.ee/">Avaleht</a></li>
+    <li><a href="https://virtuaalnereaalsus.ee/ostujuhid/">Ostujuhid</a></li>
+    <li>XREAL AURA</li>
+  </ul>
+
+  <article>
+    <section class="hero-flex reveal">
+      <figure class="hero-image">
+        <img src="/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp" alt="XREAL AURA ruumiline töö- ja meelelahutusvaade">
+      </figure>
+      <div class="hero-text">
+        <div class="kicker">Ostujuhend · Android XR · 2026</div>
+        <h1><span class="gradient-text">XREAL AURA – mida need uued Android XR prillid tegelikult pakuvad?</span></h1>
+        <p><strong>AURA ei ole lihtsalt uued ekraanprillid.</strong> XREAL proovib teha Android XR-i ruumilise arvuti, mille kasutajaliides on sinu ümber – kuid seekord palju prillilikumas vormis kui Galaxy XR või Apple Vision Pro.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="#hind">🛒 Vaata hinda ja saadavust</a>
+          <a class="btn good" href="#hands-on">🔎 Vaata esimesi päris teste</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="paberil" class="section reveal">
+      <h2>⚡ AURA ühe pilguga</h2>
+      <div class="stat-strip">
+        <div class="stat-strip-item"><div class="stat-strip-num">70°</div><div class="stat-strip-label">diagonaalne FOV</div></div>
+        <div class="stat-strip-item"><div class="stat-strip-num">120 Hz</div><div class="stat-strip-label">kuni</div></div>
+        <div class="stat-strip-item"><div class="stat-strip-num">6DoF</div><div class="stat-strip-label">ruumiline tracking</div></div>
+        <div class="stat-strip-item"><div class="stat-strip-num">1920×1200</div><div class="stat-strip-label">pikslit / silm</div></div>
+      </div>
+      <div class="quick-links">
+        <a class="quick-link" href="#android-xr">Android XR</a>
+        <a class="quick-link" href="#tootamine">Töö</a>
+        <a class="quick-link" href="#filmid">Filmide vaatamine</a>
+        <a class="quick-link" href="#puck">Compute puck</a>
+        <a class="quick-link" href="#hands-on">Plussid ja miinused</a>
+      </div>
+      <div class="aura-spec-grid">
+        <div class="table-wrap aura-spec-table">
+          <table>
+            <colgroup><col style="width:42%"><col style="width:58%"></colgroup>
+            <thead><tr><th>Näitaja</th><th>XREAL AURA</th></tr></thead>
+            <tbody>
+              <tr><td>Platvorm</td><td>Android XR</td></tr>
+              <tr><td>Optika / FOV</td><td>X Prism · 70° diagonaalis</td></tr>
+              <tr><td>Ekraan</td><td>Sony Micro-OLED · 1920 × 1200 / silm · 32 PPD · kuni 1050 nitti · 100% sRGB</td></tr>
+              <tr><td>Värskendussagedus</td><td>kuni 120 Hz</td></tr>
+              <tr><td>Latentsus (motion-to-photon)</td><td>3 ms</td></tr>
+              <tr><td>Hämardus</td><td>elektrokroomne · 5 taset · blokeerib kuni 99,9% välisvalgust</td></tr>
+              <tr><td>Ruumitaju</td><td>6DoF · käejälgimine</td></tr>
+              <tr><td>Arvutus</td><td>Snapdragon Reality Elite + XREAL X1S</td></tr>
+              <tr><td>Mälu / salvestus</td><td>12 GB / 256 GB või 16 GB / 512 GB</td></tr>
+              <tr><td>Aku</td><td>4455 mAh · 34,84 Wh</td></tr>
+              <tr><td>Prillide kaal</td><td>95 g</td></tr>
+              <tr><td>Ühendus</td><td>USB-C · DisplayPort-in arvutile/konsoolile</td></tr>
+              <tr><td>Juhtmevaba ühendus</td><td>Wi-Fi 6/6E · Bluetooth 5.3 · GPS</td></tr>
+              <tr><td>Suurused (IPD)</td><td>M: 60–66 mm · L: 66–72 mm</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="aura-spec-images">
+          <figure class="figure"><img src="/assets/img/ostujuhid/xreal-aura-ruumiline-tooruum-xr-arvuti.webp" alt="XREAL AURA ruumiline XR-arvuti ja tööruum"><figcaption>XREAL AURA ruumiline arvuti.</figcaption></figure>
+          <figure class="figure"><img src="/assets/img/ostujuhid/xreal-aura-gemini-ai-xr-prillid-virtuaalnereaalsus.webp" alt="XREAL AURA Gemini AI ja XR-prillide kasutus"><figcaption>AURA koos Gemini AI-ga.</figcaption></figure>
+        </div>
+      </div>
+      <p class="small">XREALi ametlike näitajate järgi. Lõplik jaemüügikonfiguratsioon ja kasutuskogemus võivad veel muutuda.</p>
+    </section>
+
+    <section id="mis-on" class="section reveal">
+      <h2>1. Mis on XREAL AURA?</h2>
+      <div class="split">
+        <div>
+          <p><strong>XREAL AURA on Android XR-il põhinev ruumiline arvuti prillivormis.</strong> See ei ole lihtsalt ekraanprill ega klassikaline VR-peakomplekt. Eesmärk on tuua virtuaalsed aknad, ruumilised rakendused ja Gemini sinu vaatevälja nii, et pärismaailm jääb optilise läbivaate kaudu otseselt nähtavaks.</p>
+          <p>Prillides töötavad XREAL X1S, ekraanid, optika ja sensorid. Põhivõimsus, Android XR, mälu, salvestusruum ja aku asuvad eraldi compute puck'is.</p>
+        </div>
+        <figure class="figure"><img src="/assets/img/ostujuhid/android-xr-prillid-xreal-aura-tooruum.webp" alt="XREAL AURA Android XR käivitusvaade ruumis"><figcaption>AURA Android XR-i rakenduste ja süsteemi vaade. Foto: XREAL.</figcaption></figure>
+      </div>
+      <div class="callout"><strong>Oluline vahe tavapäraste XREAL One'i tüüpi prillidega:</strong> One ja One Pro on eelkõige väga suured isiklikud virtuaalekraanid. AURA proovib olla nende kõrval juba päriselt <strong>ruumiline Android-arvuti</strong>.</div>
+      <p>AURA on üks esimesi täisväärtuslikke spatial-computing prille ehk ruumiline arvutikogemus kergemas prillivormis. Konkurente on arendamisel, kuid paljud lähiaja kandidaadid liiguvad kas väikese infoekraani ja AI-prillide või kaamerapõhise mixed reality suunas.</p>
+    </section>
+
+    <section id="kellele" class="section reveal">
+      <h2>2. Kellele AURA on mõeldud?</h2>
+      <div class="use-card-grid">
+        <div class="use-card"><span class="use-card-icon">🖥️</span><p class="use-card-title">Töö ja produktiivsus</p><p class="use-card-desc">Virtuaalsed aknad, dokumentide vaatamine, kõned ja arvutiga ühendatud suur tööruum.</p><span class="use-examples">Chrome · Docs · arvuti · klaviatuur · hiir</span></div>
+        <div class="use-card"><span class="use-card-icon">🎬</span><p class="use-card-title">Film ja video</p><p class="use-card-desc">Suur privaatne virtuaalekraan, mida saab kasutada bussis, laevas, lennukis või kodus.</p><span class="use-examples">YouTube · 2D · 3D · 180° / 360°</span></div>
+        <div class="use-card"><span class="use-card-icon">🤖</span><p class="use-card-title">Gemini ja AI</p><p class="use-card-desc">AI-assistent, mis saab kasutaja loal mõista nähtavat maailma, ekraani ja konteksti.</p><span class="use-examples">hääl · kaamera · kontekst · rakendused</span></div>
+        <div class="use-card"><span class="use-card-icon">🗺️</span><p class="use-card-title">Kaardid ja avastamine</p><p class="use-card-desc">Android XR-i ruumilised Mapsi kogemused ja digitaalne sisu pärismaailma peale.</p><span class="use-examples">Google Maps · ruumilised vaated</span></div>
+        <div class="use-card"><span class="use-card-icon">🎮</span><p class="use-card-title">Mängimine</p><p class="use-card-desc">XR-mängud, Androidi mängud ja DisplayPorti kaudu tulev mängupilt arvutist või käsikonsoolist.</p><span class="use-examples">Bluetooth-kontroller · PC · handheld</span></div>
+        <div class="use-card"><span class="use-card-icon">🚢</span><p class="use-card-title">Reisimine</p><p class="use-card-desc">Suur digitaalne töö- ja meelelahutusruum ilma klassikalise VR-peakomplektita.</p><span class="use-examples">buss · praam · lennuk · kohvik</span></div>
+      </div>
+      <p>AURA ei ole seega kõige loogilisem ost inimesele, kes tahab ainult VR-mänge. Selle tugevus on hoopis võimalus kanda endaga kaasas <strong>suurt privaatset ekraani ja ruumilist Android-arvutit</strong>.</p>
+    </section>
+
+    <section id="vs-quest" class="section reveal">
+      <h2>3. AURA vs Meta Quest 3</h2>
+      <p>AURA ja <a href="/ostujuhid/meta-quest-3-arvustus.html">Meta Quest 3</a> kattuvad kasutuskohtades, kuid nende loogika on erinev. Quest 3 on iseseisev VR/MR-peakomplekt; AURA on Android XR-i kasutav optilise läbivaatega prillivorm.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th></th><th>XREAL AURA</th><th>Meta Quest 3</th></tr></thead>
+        <tbody>
+          <tr><td>Vorm</td><td>Prillid + compute puck</td><td>Iseseisev peakomplekt</td></tr>
+          <tr><td>Maailma vaatamine</td><td>Optical see-through</td><td>Kaamerapõhine passthrough</td></tr>
+          <tr><td>Ruumitaju</td><td>6DoF</td><td>6DoF</td></tr>
+          <tr><td>Põhirõhk</td><td>Ruumiline töö, Android XR, suur ekraan, AI</td><td>VR/MR, mängud, immersioon</td></tr>
+          <tr><td>Juhtimine</td><td>Käed, hääl, nupud, puck'i touchpad, BT-lisaseadmed</td><td>Käed + kontrollerid</td></tr>
+        </tbody>
+      </table></div>
+      <div class="callout green"><strong>Minu jaoks ei ole need päris „võistlejad”.</strong> Quest 3 on väga loogiline valik, kui mängimine on oluline. AURA muutub huvitavamaks siis, kui tahad prillidega töötada, filme vaadata ja pärismaailma samal ajal alles jätta.</div>
+    </section>
+
+    <section id="vs-xreal" class="section reveal">
+      <h2>4. AURA vs XREAL One ja One Pro</h2>
+      <p>Siin on kontseptuaalne erinevus eriti selge: <strong>One/One Pro = suur privaatne virtuaalekraan</strong>; <strong>AURA = ruumiline Android-arvuti</strong>.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th></th><th>XREAL One</th><th>XREAL One Pro</th><th>XREAL AURA</th></tr></thead>
+        <tbody>
+          <tr><td>FOV</td><td>50°</td><td>57°</td><td>70° diagonaalis</td></tr>
+          <tr><td>Resolutsioon</td><td>1920 × 1080</td><td>1920 × 1080</td><td>1920 × 1200 / silm</td></tr>
+          <tr><td>Ruumiline vabadus</td><td>3DoF (6DoF lisaseadmega XREAL Eye)</td><td>3DoF (6DoF lisaseadmega XREAL Eye)</td><td>6DoF sisseehitatult</td></tr>
+          <tr><td>Kiip</td><td>XREAL X1</td><td>XREAL X1</td><td>X1S + Snapdragon Reality Elite</td></tr>
+          <tr><td>Põhiidee</td><td>Privaatne suur ekraan</td><td>Privaatne suur ekraan</td><td>Ruumiline Android XR</td></tr>
+        </tbody>
+      </table></div>
+      <p>AURA ei ole lihtsalt „parem One Pro”. Need on eri klassi lahendused – valmis ja lihtsam XREAL One Pro versus oluliselt ambitsioonikam, kuid veel uus AURA platvorm.</p>
+    </section>
+
+    <section id="android-xr" class="section reveal">
+      <h2>5. Android XR ja Gemini</h2>
+      <div class="grid3">
+        <div class="card"><div class="pad"><h3>📱 Miljonid Androidi äpid</h3><p>XREAL ütleb, et AURA-l on turuletulekul Google Play kaudu ligipääs miljonitele Androidi rakendustele. Lisaks on olemas üle 100 spetsiaalselt XR-i jaoks loodud rakenduse.</p></div></div>
+        <div class="card"><div class="pad"><h3>🪟 Äpp võib olla ruumiline aken</h3><p>Kõik rakendused ei pea olema eraldi XR-äpid. Tavaline Androidi rakendus saab töötada ruumilise paneelina, samal ajal kui spetsiaalsed XR-äpid kasutavad sügavamat ruumilist kasutajaliidest.</p></div></div>
+        <div class="card"><div class="pad"><h3>🤖 Gemini näeb konteksti</h3><p>Kasutaja loal saab Gemini aru sellest, mida näed, mida ekraanil teed ja mis sinu ümber toimub. Kaameral on <strong>privaatsuse indikaator-LED</strong>, mis annab märku, kui visuaalset sisendit kasutatakse. See on üks AURA kõige erilisemaid kasutusvõimalusi.</p></div></div>
+      </div>
+      <p>Google'i ja XREALi demodes on näidatud Google Mapsi ruumilisi vaateid, YouTube'i 180°/360° ja 2D/3D-sisu, WebXR-i, sülearvuti DisplayPorti pilti ning Gemini abiga multimodaalset suhtlust.</p>
+      <p>Kui tahad mõista, kuidas Android XR platvorm tervikuna töötab ja millised seadmeklassid sinna kuuluvad, loe artiklit <a href="/blog/android-xr.html" style="color:var(--cta);text-decoration:underline;text-underline-offset:3px">Mis on Android XR? →</a></p>
+      <blockquote style="margin:20px 0 0;padding:16px 18px;border-left:3px solid var(--cta2);background:rgba(34,197,94,.06);border-radius:8px;font-style:italic;color:#e9eef6">Näiteks peaks AURA Android XR + Google Play ökosüsteem võimaldama ChatGPT Androidi äpi kasutamist ruumilises aknas. See ei tähenda eraldi „ChatGPT for Android XR” rakendust – lihtsalt tavalist Androidi äppi, mida saab XR-i tööruumis kasutada.</blockquote>
+    </section>
+
+    <section id="fov" class="section reveal">
+      <h2>6. 70° FOV – mida see päriselt tähendab?</h2>
+      <p><strong>70° diagonaalne FOV on AURA üks tugevamaid numbreid</strong> – võrreldes XREAL One'i 50° ja One Pro 57°-ga annab see ruumilisele sisule märksa avarama vaate.</p>
+      <div class="split">
+        <div>
+          <div class="card"><div class="pad"><h3>📐 Miks see on kasulik?</h3><p>Suurema FOV-i sisse mahuvad paremini mitu akent, suur filmiekraan ja ruumilised objektid. See aitab AURA-l tunduda rohkem ruumilise tööpinna kui väikese „vaateakna” moodi.</p></div></div>
+          <div class="card" style="margin-top:12px"><div class="pad"><h3>⚠️ Aga 70° ei ole kogu lugu</h3><p>Esimestes sõltumatutes testides peeti AURA suurimaks optiliseks puuduseks just <strong>vertikaalselt piiratud vaatevälja</strong>. Horisontaalselt on tunne avar, vertikaalselt kitsam.</p></div></div>
+        </div>
+        <figure class="figure"><img src="/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp" alt="XREAL AURA näitab suurt ruumilist ekraani ja pärismaailma korraga"><figcaption>70° FOV mõte on anda ruumilisele sisule rohkem horisontaalset ruumi. Foto: XREAL.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="tootamine" class="section reveal">
+      <h2>7. Kas sellega saab töötada?</h2>
+      <p><strong>Jah – töö on üks AURA kõige loogilisemaid kasutusi.</strong> Virtuaalseid aknaid saab ruumis paigutada, tavalisi Androidi rakendusi saab kasutada eraldi paneelidena ning arvuti saab ühendada DisplayPorti kaudu.</p>
+      <div class="grid3">
+        <div class="card"><div class="pad"><h3>📝 Tekstitöö</h3><p>Esimeses hands-on-testis oli Google Docsis võimalik teksti lugeda ja redigeerida. Väga väikese teksti puhul jääb resolutsioon siiski kompromissiks.</p></div></div>
+        <div class="card"><div class="pad"><h3>⌨️ Päris klaviatuur</h3><p>Bluetooth-klaviatuur ja hiir võivad olla töö põhisisendiks. Kõike ei pea juhtima käežestidega.</p></div></div>
+        <div class="card"><div class="pad"><h3>💻 Arvuti pilt</h3><p>AURA puck'il on DP-in, nii et arvuti või käsikonsooli pildi saab tuua AURA ekraanile.</p></div></div>
+      </div>
+      <blockquote style="margin:0;padding:16px 18px;border-left:3px solid #f59e0b;background:rgba(245,158,11,.08);border-radius:8px;font-style:italic;color:#e9eef6"><strong>Me ei nimetaks seda veel füüsilise 4K-monitori asendajaks.</strong> AURA tugevus on kaasaskantav suur tööruum, mitte maksimaalne pikslitihedus.</blockquote>
+    </section>
+
+    <section id="filmid" class="section reveal">
+      <h2>8. Kas sellega saab vaadata filme ja YouTube'i?</h2>
+      <p><strong>Jah – ja siin võib AURA päriselt väga mugav olla.</strong> Prillidega saab teha enda ette väga suure privaatse ekraani, kuid optilise läbivaatena ei kao pärismaailm täielikult ära.</p>
+      <div class="grid3">
+        <div class="card"><div class="pad"><h3>🎬 Film</h3><p>Suur virtuaalne kinoekraan sobib eriti hästi reisile.</p></div></div>
+        <div class="card"><div class="pad"><h3>▶️ YouTube</h3><p>Tavaline YouTube Androidi äpp on osa Google Play ökosüsteemist; esimestes testides esines selle eraldiseisva äpiga ka crash.</p></div></div>
+        <div class="card"><div class="pad"><h3>🥽 3D / 180° / 360°</h3><p>Google ja XREAL on näidanud kõiki neid sisutüüpe, kuid vertikaalselt kitsam FOV võib 360° puhul rohkem tunda anda.</p></div></div>
+      </div>
+      <p>Kui mõte on näiteks istuda kaks tundi praamil kohvikus ja vaadata filmi suurel ekraanil ilma suure peakomplektita, on see AURA väga tugev kasutusjuht.</p>
+    </section>
+
+    <section id="mangimine" class="section reveal">
+      <h2>9. Kas sellega saab mängida?</h2>
+      <p><strong>Jah – kuid mängimine ei ole AURA põhjus osta.</strong> Android XR annab ligipääsu XR-mängudele ja Androidi sisule ning DisplayPort võimaldab tuua mängupildi arvutist või käsikonsoolist.</p>
+      <div class="callout"><strong>Quest 3 eelis:</strong> väga küps standalone VR-mängude ökosüsteem ja kontrollerid. AURA eelis on pigem see, et mängimine on ainult üks osa laiemast ruumilise arvuti kasutuskogemusest.</div>
+    </section>
+
+    <section id="puck" class="section reveal">
+      <h2>10. Compute puck, juhtmed ja juhtimine</h2>
+      <div class="split">
+        <div>
+          <p>AURA compute puck ei ole lihtsalt akupank. Seal asuvad <strong>Android XR, Snapdragon Reality Elite, mälu, salvestusruum, aku, Wi-Fi, Bluetooth ja USB-C ühendused</strong>.</p>
+          <p>Prillide küljes on füüsiline nupp, millega saab menüü avada; pika vajutusega käivitub Gemini. Käed on põhiline ruumiline sisend, kuid puck'il on ka <strong>touchpad</strong>. Toetatud on Bluetooth-klaviatuurid, hiired ja mängukontrollerid.</p>
+          <p><strong>Kuidas käed AURA-l töötavad.</strong> AURA-l ei ole silmajälgimist, nii et sihtimine käib käega: suunad virtuaalse osuti (laserkiire moodi) akna või nupu poole ja teed seal valiku. Road to VR-i hands-on’i autori sõnul oli see kohmakam kui Galaxy XR-i vaata-ja-näpista-sisend, kus sihid pilguga ja näpistad. Meta VR Glasses kasutab seevastu silmajälgimist: vaatad sihtmärki ja teed näppudega näpistuse. Käejälgimine põhineb kaameratel, nii et käsi peab olema kaamerate vaateväljas. Pikemaks tööks sobib seetõttu paremini Bluetooth-hiir ja -klaviatuur või puck'i touchpad.</p>
+          <p>Seega ei pea puck'i iga väikse asja pärast taskust välja otsima. Põhijuhtimine toimub prillide ja kätega; puck'i touchpad, hiir ja klaviatuur on alternatiiv, kui käesisend väsitab või vajad täpsust.</p>
+          <p>Arvuti või käsikonsooli saab AURA-ga ühendada nii: <strong>arvuti → DisplayPort → AURA puck → USB-C → prillid</strong>. Puck sisaldab eraldi USB-C porti prillidele ja teist laadimiseks / DP-in jaoks.</p>
+          <p>Puck'il on ka <strong>Fingerprint Button</strong> – sõrmejäljetuvastusega nupp seadme sisse- ja väljalülitamiseks ning süsteemi lukustamiseks.</p>
+        </div>
+        <div class="aura-spec-images">
+          <figure class="figure"><img src="/assets/img/ostujuhid/xreal-aura-puck-usbc-touchpad-fingerprint-android-xr.webp" alt="XREAL AURA compute puck USB-C pesad ja kinnitusklamber"><figcaption>AURA compute puck – pesad ja kinnitusklamber.</figcaption></figure>
+          <figure class="figure"><img src="/assets/img/ostujuhid/xreal-aura-compute-puck-xr-prillid.webp" alt="XREAL AURA compute puck Fingerprint Button lähivaade"><figcaption>Fingerprint Button – sisse/välja ja lukustus.</figcaption></figure>
+        </div>
+      </div>
+      <div class="callout warn"><strong>Juhtme kompromiss:</strong> kogu süsteem ei ole juhtmevaba. Prillid on puck'iga füüsiliselt ühendatud ja ei tööta ilma selleta – puck ei ole lihtsalt lisavarustus, vaid AURA toimimiseks kohustuslik komponent. Samas aitab eraldi puck viia suurema arvutusvõimsuse, aku ja soojuse peast eemale.</div>
+      <p class="small"><strong>Aku kestvus:</strong> XREAL ei ole veel avaldanud lõplikku ametlikku tööaega. Teada on aku maht 4455 mAh / 34,84 Wh.</p>
+    </section>
+
+    <section id="retsept" class="section reveal">
+      <h2>11. Prillid + retseptiläätsed</h2>
+      <p>AURA toetab <strong>retseptiläätsede</strong> kasutamist: komplektis on Optical Insert Frame ja XREAL müüb AURA jaoks eraldi kohandatud retseptiläätsi. Tavaprillide kandmise kohta AURA all ma ametlikku infot ei leidnud, ametlik lahendus on läätsed.</p>
+      <p>Läätsed tellitakse XREALi USA poe kaudu. Valida saab SPH, CYL ja telje (viimane ainult astigmatismi korral) mõlema silma jaoks ning IPD, lisaks lääts-indeksi 1.60 või 1.67 ning tavalise või sinise valguse filtriga läätse. Läätsed valmivad tellimuse peale 1–4 tööpäevaga ja tulevad Hiinast, kohaletoimetamine võtab umbes 10 tööpäeva. Kohandatud läätsed on tagastamatud (v.a kvaliteediprobleem).</p>
+      <p>Enne ostu tasub siiski kontrollida lõpliku tootemudeli retseptiläätsede lahendust, hinda ja Eesti saadavust. Eesti kohta ametlikku infot ei ole.</p>
+    </section>
+
+    <section id="hands-on" class="section reveal">
+      <h2>12. Esimesed päris testid – mis AURA juures meeldib ja mis vajab veel parandamist?</h2>
+      <p>Siin muutub AURA huvitavamaks: nüüd ei pea me toetuma ainult XREALi turundusmaterjalidele. Esimesed hands-on-testid on olemas.</p>
+      <div class="score-grid">
+        <div class="card"><div class="pad"><h3>✅ Mis töötab hästi</h3><ul><li>Android XR-i põhikogemus toimib.</li><li>Ruumilised aknad ja multitasking töötavad.</li><li>Google Maps ja Google Docs olid kasutatavad.</li><li>Käejälgimine on üldiselt täpne ja loomulik.</li><li>70° horisontaalne vaade jätab avara mulje.</li><li>1920 × 1200 ei muutnud teksti automaatselt loetamatuks.</li></ul></div></div>
+        <div class="card bad"><div class="pad"><h3>⚠️ Mis vajab veel lihvimist</h3><ul><li>6DoF tracking kaotas testis mõnel korral hetkeks jälje.</li><li>Käežestides on väike märgatav viivitus.</li><li>Pea liigutamisel täheldati kerget pildi warping'ut.</li><li>Vertikaalne FOV on 70° kõrval nõrgem.</li><li>Ühel testijal jooksis standalone YouTube'i äpp kokku.</li><li>95 g kaaluvad prillid võivad pikemal kandmisel nina ja kõrvade juures tunda anda.</li><li>Külgvaates on prillid üsna paksud ja silmadest kaugel.</li><li>Silmajälgimist ei ole, sisend käib osutina, mis on kohmakam kui Galaxy XR-il kasutatav vaata-ja-näpista-sisend.</li></ul></div></div>
+      </div>
+      <div class="callout green"><strong>Oluline järeldus:</strong> seniste testide põhjal paistavad suuremad kompromissid olevat seotud pigem varajase tarkvara, tracking'u, optika ja pika kandmise mugavusega kui fundamentaalsete riistvaraprobleemidega.</div>
+      <p class="sources">Põhjalikumad allikad: <a href="https://skarredghost.com/2026/08/27/xreal-aura-hands-on-impressions/" target="_blank" rel="noopener">Skarredghost – XREAL AURA hands-on</a> · <a href="https://www.androidauthority.com/xreal-aura-hands-on-experience-impressions-3708053/" target="_blank" rel="noopener">Android Authority – XREAL AURA hands-on</a> · <a href="https://roadtovr.com/xreal-aura-ar-glasses-android-xr-hands-on-preview/" target="_blank" rel="noopener">Road to VR – XREAL AURA hands-on</a>.</p>
+    </section>
+
+    <section id="tootearuanne" class="section reveal">
+      <h2>13. Mida AURA juures tasub enne ostu teada?</h2>
+      <div class="aura-four-grid">
+          <div class="card"><div class="pad"><h3>👓 See näeb välja nagu prillid…</h3><p>Eest vaadates üsna hästi. Küljelt on konstruktsioon märksa paksem kui tavalistel prillidel ja esiosa jääb silmadest suhteliselt kaugele.</p></div></div>
+          <div class="card"><div class="pad"><h3>🔋 Puck on taskus</h3><p>Prillide kergus tuleb sellest, et suurim aku ja arvutusvõimsus ei ole raamis. Kogu süsteem ei ole siiski nii kerge.</p></div></div>
+          <div class="card"><div class="pad"><h3>🔊 Heli on prillides</h3><p>AURA-l on Bose EQ-häälestusega kõlarid ja nelja mikrofoniga süsteem. Täpset helilekke taset XREAL praegu ei avalda.</p></div></div>
+          <div class="card"><div class="pad"><h3>🌗 Läbipaistvust saab reguleerida</h3><p>AURA elektrokroomne hämardus pakub <strong>5 taset</strong>, nii et saad valida, kui tugevalt virtuaalne sisu pärismaailmast eristub.</p></div></div>
+      </div>
+    </section>
+
+    <section id="hind" class="section reveal">
+      <h2>14. Hind ja Eesti saadavus</h2>
+      <div class="hind-top">
+        <div class="price-box"><div><div class="price-main">alates $1279</div><div class="price-sub">12 GB / 256 GB · USA hind enne makse. 16 GB / 512 GB: $1499. Eurohinda ei ole avaldatud.</div></div></div>
+        <figure class="figure"><img src="/assets/img/ostujuhid/xreal-aura-project-android-xr-glasses.webp" alt="XREAL AURA Android XR prillid"><figcaption>XREAL AURA Android XR prillid.</figcaption></figure>
+      </div>
+      <p>XREAL avaldas AURA hinnad 7. oktoobril 2026: baasversioon (12 GB RAM, 256 GB) maksab <strong>1279 USA dollarit</strong> ja suurem versioon (16 GB RAM, 512 GB) <strong>1499 dollarit</strong>, enne makse. Eeltellimus käib tagastatava 199-dollarise Priority Depositi kaudu ja avati esmalt neile, kes olid juba broneeringu teinud. Eurohinda XREAL pole avaldanud.</p>
+      <p>Esimene tarne on kavas <strong>enne pühi</strong> USA-s, Kanadas, Jaapanis ja Lõuna-Koreas. Teised turud tulevad XREALi sõnul 2027. aastal. Eesti ja ülejäänud Euroopa ei kuulu esimesse lainesse, nii et AURA ei ole Eestis lähiajal ostetav ja siinne hind pole teada.</p>
+      <p><strong>Komplektis:</strong> prillid, compute puck, prillikaabel, laadimiskaabel, kandekott, vööklamber, ninapadjad (S/M/L, 3 paari), Optical Insert Frame, puhastuslapp ning ohutus- ja garantiidokumendid. Rihm on komplektis ainult 16 GB mudelil.</p>
+    </section>
+
+    <section id="hinnang" class="section reveal">
+      <h2>15. Minu hinnang – kas AURA tasub ära oodata?</h2>
+      <div class="cta-band">
+        <div><h3 style="font-size:22px;margin-bottom:6px">Jah – minu jaoks tasub vist küll.</h3><p style="margin:0">Mitte sellepärast, et AURA oleks lihtsalt parem Quest 3, vaid sest see proovib lahendada teistsugust probleemi.</p></div>
+        <a class="btn primary" href="#hind">🛒 Vaata hinda ja saadavust</a>
+      </div>
+      <div class="hinnang-row">
+        <div>
+          <p>AURA on huvitav just kombinatsioonina: prillivorm, 70° ruumiline vaade, Android XR, Gemini, virtuaalsed tööaknad, arvutiühendus ja eraldi compute puck. Esimesed päris testid näitavad, et põhikontseptsioon ei ole pelgalt esitlusdemo – Android XR-i ruumiaknad, Maps, Docs, käejälgimine ja Gemini kasutus on päriselt läbi proovitud.</p>
+          <p>Samas on AURA-l reaalsed kompromissid: 1920 × 1200 pikslit silma kohta, piiratum vertikaalne FOV, varajased tracking'u ja äppide vead ning küsimus, kui mugav on 95 g kaaluvate prillidega mitu tundi järjest töötada.</p>
+        </div>
+        <figure class="figure"><img src="/assets/img/ostujuhid/xreal-project-aura-glasses-android-xr.webp" alt="XREAL Project Aura Android XR prillid"><figcaption>XREAL Project Aura – Android XR prillid.</figcaption></figure>
+      </div>
+      <div class="callout green"><strong>Minu hinnang:</strong> kui XREAL suudab enne müügile jõudmist suuremad tarkvarakonarused ära siluda, võib AURA olla üks huvitavamaid uusi ruumilise arvutamise seadmeid 2026. aasta lõpus.</div>
+    </section>
+
+    <figure class="figure reveal"><img src="/assets/img/ostujuhid/xreal-aura-spatial-computing-glasses-android-xr.webp" alt="XREAL AURA spatial computing Android XR prillid"><figcaption>XREAL AURA – ruumiline arvutamine prillivormis.</figcaption></figure>
+
+    <section class="section reveal">
+      <h2>Kas AURA näitab ruumilise arvutamise järgmist sammu?</h2>
+      <blockquote style="margin:0 0 14px;padding:16px 18px;border-left:3px solid var(--cta);background:rgba(124,92,255,.08);border-radius:8px;font-style:italic;color:#e9eef6">Apple Vision Pro ja Samsung Galaxy XR näitavad, mida suudab tänapäevane ruumiline arvuti peakomplekti vormis. XREAL AURA läheneb samale ideele teisest suunast – tuues Android XR-i, ruumilise kasutajaliidese ja AI-võimalused oluliselt prillilikumasse ja kaasaskantavasse vormi.</blockquote>
+      <blockquote style="margin:0;padding:16px 18px;border-left:3px solid var(--cta2);background:rgba(34,197,94,.06);border-radius:8px;font-style:italic;color:#e9eef6">See ei tähenda, et AURA oleks Vision Pro või Galaxy XR väiksem koopia. Pigem võib seda vaadata kui võimalikku järgmist sammu: <strong>sama idee, kuid vähem peakomplekti ja rohkem päris prille.</strong></blockquote>
+      <p style="margin:14px 0 0">AURA-ga sarnase arhitektuuriga – kerge prill pluss eraldi taskusse mahtuv compute puck – tutvustas 23. septembril 2026 ka Meta: <a href="/blog/meta-puffin-2026-ulevaade.html">Meta VR Glasses (koodnimi Phoenix)</a> kaalub peakomplektina umbes 100 g ning arvutus ja aku on umbes 300-grammises puck'is, mis ühendub peakomplektiga optilise kaabliga. Erinevalt AURA-st kasutab Meta seade kaamerapõhist passthrough'd, mitte läbipaistvaid optilisi klaase, ja töötab Meta Questi platvormil, mitte Android XR-il. Meta hind on 1299,99 $ ja müük algab 2027. aasta kevadel, XREAL aga alustab AURA tarnet USA-s, Kanadas, Jaapanis ja Lõuna-Koreas juba enne 2026. aasta pühi. Seega ei ole prillivorm + eraldi puck enam ainult XREAL-i tee.</p>
+    </section>
+
+    <section id="kkk" class="section faq reveal">
+      <h2>❓ Korduma kippuvad küsimused</h2>
+      <div class="faq-item"><button class="faq-question" type="button">Kas XREAL AURA on VR-prillid?</button><div class="faq-answer"><p>AURA on pigem Android XR-i ruumiline arvuti prillivormis. See suudab kuvada immersiivset sisu, kuid selle põhierinevus klassikalisest VR-peakomplektist on optiline läbivaade ja prillivorm. <a href="/blog/android-xr.html">Loe pikemalt, mis on Android XR platvorm →</a></p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Kas AURA vajab telefoni või arvutit?</button><div class="faq-answer"><p>AURA ei vaja telefoni ega arvutit, kuid AURA prillid vajavad alati juhtmega ühendust AURA compute puck'iga. Puck ongi seadme põhiline arvutiosa – seal töötavad Android XR, rakendused ja Gemini ning asub kogu aku. Arvuti saab lisaks soovi korral ühendada DisplayPorti kaudu.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Kas AURA-l saab kasutada tavalisi Androidi rakendusi?</button><div class="faq-answer"><p>Jah. XREAL lubab Google Play kaudu miljonite Androidi rakenduste kasutamist ning ruumilises tööruumis saab kasutada ka tavapäraseid 2D-rakendusi.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Kas AURA-l on ChatGPT?</button><div class="faq-answer"><p>AURA kasutab Android XR-i ja Google Play rakenduste ökosüsteemi, mistõttu peaks Androidi rakenduste tugi hõlmama ka ChatGPT äppi. See ei tähenda eraldi native Android XR-rakendust.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Kas AURA toetab häälvestlust?</button><div class="faq-answer"><p>AURA-l on mikrofonisüsteem ja kõlarid, mis peaksid toetama häälvestlust Androidi rakenduste (nt ChatGPT Voice) kaudu – täpne toimimine sõltub konkreetsest rakendusest, mitte ainult AURA riistvarast.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Kas AURA on parem kui Galaxy XR?</button><div class="faq-answer"><p>Mitte üldiselt. Galaxy XR on kõrgema resolutsiooni ja väga rikkaliku sensoripargiga Android XR peakomplekt. AURA peamine eelis on kergem prillivorm ja optiline läbivaade.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Palju AURA maksab?</button><div class="faq-answer"><p>XREAL avaldas 7. oktoobril 2026 USA hinnad: 12 GB / 256 GB versioon maksab 1279 dollarit ja 16 GB / 512 GB versioon 1499 dollarit, enne makse. Eurohinda ei ole avaldatud.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Millal AURA Eestis müügile tuleb?</button><div class="faq-answer"><p>Kindlat kuupäeva ei ole. Esimene tarne on kavas enne pühi USA-s, Kanadas, Jaapanis ja Lõuna-Koreas, teised turud tulevad XREALi sõnul 2027. aastal. Eesti kohta ametlikku kinnitust ei ole.</p></div></div>
+      <div class="faq-item"><button class="faq-question" type="button">Kas AURA-l on silmajälgimine?</button><div class="faq-answer"><p>Ei. AURA tehnilistes andmetes pole silmajälgimist nimetatud. Seade toetab käejälgimist, kuid silmajälgimise puudumine tähendab, et pilgu järgi sihtimist ei saa eeldada. Seetõttu võib mõne kasutajaliidese juhtimine olla vähem mugav kui silmajälgimist toetaval seadmel. Täpne kasutuskogemus sõltub Android XR-i ja konkreetse rakenduse sisendmeetoditest.</p></div></div>
+    </section>
+
+
+    <p class="meta-info">Avaldatud: <time datetime="2026-09-13">13. september 2026</time> · Uuendatud: <time datetime="2026-10-21">21. oktoober 2026</time> · Lugemisaeg: ~12 min</p>
+  </article>
+</main>
+
+<button id="scrollTopBtn" type="button" aria-label="Tagasi üles">↑</button>
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/">Avaleht</a>
+      <a href="/ostujuhid/">Ostujuhid</a>
+      <a href="/vordlused/">Võrdlused</a>
+      <a href="/mangud/">Mängud &amp; Rakendused</a>
+      <a href="/blog/">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">Virtuaalne reaalsus Eestis – virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<!-- Affiliate Modal -->
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">&#x2715;</button>
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding:0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width:100%;margin-top:8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function openAffiliateModal(){document.getElementById("affiliateModal").classList.add("show");document.body.style.overflow="hidden";}
+function closeAffiliateModal(e){const m=document.getElementById("affiliateModal");if(e.target===m||e.target.classList.contains("modal-close")||e.target.classList.contains("btn")){m.classList.remove("show");document.body.style.overflow="";}}
+document.addEventListener("keydown",(e)=>{if(e.key==="Escape"){const m=document.getElementById("affiliateModal");if(m.classList.contains("show")){m.classList.remove("show");document.body.style.overflow="";}}});
+</script>
+
+<script>
+// Progress bar
+window.addEventListener('scroll',()=>{const s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-document.documentElement.clientHeight;const p=document.getElementById('progress-bar');if(p)p.style.width=(h? s/h*100:0)+'%';},{passive:true});
+// Back to top
+const scrollBtn=document.getElementById('scrollTopBtn');if(scrollBtn){window.addEventListener('scroll',()=>scrollBtn.classList.toggle('show',window.scrollY>500),{passive:true});scrollBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}
+// Hamburger
+const hamburger=document.getElementById('hamburger'),navMenu=document.getElementById('nav-menu'),hamburgerIcon=document.getElementById('hamburgerIcon');if(hamburger&&navMenu){hamburger.addEventListener('click',()=>{const open=navMenu.classList.toggle('nav-open');hamburger.setAttribute('aria-expanded',open);if(hamburgerIcon)hamburgerIcon.textContent=open?'✕':'☰';});navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navMenu.classList.remove('nav-open');hamburger.setAttribute('aria-expanded','false');if(hamburgerIcon)hamburgerIcon.textContent='☰';}));document.addEventListener('click',e=>{if(!hamburger.contains(e.target)&&!navMenu.contains(e.target)){navMenu.classList.remove('nav-open');hamburger.setAttribute('aria-expanded','false');if(hamburgerIcon)hamburgerIcon.textContent='☰';}});}
+// FAQ
+for(const item of document.querySelectorAll('.faq-item')){const b=item.querySelector('.faq-question');if(b)b.addEventListener('click',()=>{const active=item.classList.contains('active');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('active'));if(!active)item.classList.add('active');});}
+// Sticky TOC
+(function(){const toc=document.getElementById('stickyToc');if(!toc)return;const links=[...toc.querySelectorAll('a[href^="#"]')];const headings=links.map(link=>({link,el:document.getElementById(link.getAttribute('href').slice(1))})).filter(x=>x.el);let locked=false,timer;function update(){if(locked)return;const threshold=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-height'))||160)+40;let current=null;for(const x of headings){if(x.el.getBoundingClientRect().top<=threshold)current=x.link;}links.forEach(l=>l.classList.remove('active'));if(current)current.classList.add('active');}links.forEach(link=>link.addEventListener('click',()=>{locked=true;links.forEach(l=>l.classList.remove('active'));link.classList.add('active');clearTimeout(timer);timer=setTimeout(()=>{locked=false;update();},1200);}));window.addEventListener('scroll',()=>{toc.classList.toggle('active',window.scrollY>200);update();},{passive:true});toc.classList.toggle('active',window.scrollY>200);update();})();
+// Reveal
+(function(){const els=document.querySelectorAll('.reveal');if(!els.length)return;const ob=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target);}}),{threshold:.08});els.forEach(e=>ob.observe(e));})();
+</script>
+</body>
+</html>

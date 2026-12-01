@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR prillid Eestis – hinnad, võrdlus ja parimad mudelid 2026–2027</title>
+
+  <meta name="description" content="Võrdle VR prillide hindu ja mudeleid Eestis. Meta Quest, Samsung Galaxy XR ja teised mudelid – vaata, millised VR prillid sobivad sulle ja kust neid soodsalt osta." />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="EioK2zIbeDbd4XjNjfSm-eXd8zEqNt5Me3sw1AXLVEU" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VR prillid Eestis – hinnad, võrdlus ja parimad mudelid 2026–2027" />
+  <meta property="og:description" content="Võrdle VR prillide hindu ja mudeleid Eestis. Meta Quest, Samsung Galaxy XR ja teised mudelid – vaata, millised VR prillid sobivad sulle ja kust neid soodsalt osta." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Virtuaalnereaalsus.ee",
+    "url": "https://virtuaalnereaalsus.ee/",
+    "description": "Eestikeelsed VR prillide ostujuhid, võrdlused ja mängusoovitused",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://virtuaalnereaalsus.ee/search?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.svg"
+      }
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee/",
+    "email": "info@virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.svg"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Andres Liiv"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* ── Seadmekaardid ── */
+    .device-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .device-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      padding: 20px;
+      transition: border-color 0.2s, background 0.2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .device-card:hover { border-color: rgba(124,92,255,0.4); background: rgba(124,92,255,0.05); }
+    .device-card.featured { border-color: rgba(34,197,94,0.35); background: rgba(34,197,94,0.04); }
+    .device-badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; margin-bottom: 10px; text-transform: uppercase; }
+    .badge-best  { background: rgba(34,197,94,0.15);  color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .badge-value { background: rgba(124,92,255,0.15); color: #a78bfa; border: 1px solid rgba(124,92,255,0.3); }
+    .badge-pro   { background: rgba(96,165,250,0.15); color: #60a5fa; border: 1px solid rgba(96,165,250,0.3); }
+    .badge-console { background: rgba(251,146,60,0.15); color: #fb923c; border: 1px solid rgba(251,146,60,0.3); }
+    .device-name  { font-size: 18px; font-weight: 900; color: var(--text); margin: 0 0 4px; }
+    .device-price { font-size: 22px; font-weight: 900; color: #22c55e; margin: 0 0 8px; }
+    .device-desc  { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0 0 12px; }
+    .device-tags  { display: flex; flex-wrap: wrap; gap: 6px; }
+    .device-tag   { font-size: 11px; color: var(--muted); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; padding: 2px 8px; }
+    @media (max-width: 768px) { .device-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .device-grid { grid-template-columns: 1fr; } }
+
+    /* ── Statistika ── */
+    .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0; }
+    .stat-box  { background: rgba(124,92,255,0.06); border: 1px solid rgba(124,92,255,0.2); border-radius: 16px; padding: 18px 14px; text-align: center; }
+    .stat-num  { font-size: 32px; font-weight: 900; line-height: 1; background: linear-gradient(135deg,#7df9ff,#b36bff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: block; }
+    .stat-label { font-size: 13px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+    @media (max-width: 640px) { .stat-row { grid-template-columns: repeat(2,1fr); } }
+
+    /* ── Kasutusalad — CSS tõstetud globaalsesse style.css faili (sept 2026) ── */
+
+    /* ── XR Tallinn banner ── */
+    .xr-banner { background: linear-gradient(135deg, rgba(124,92,255,0.12) 0%, rgba(34,197,94,0.08) 100%); border: 1px solid rgba(124,92,255,0.3); border-radius: 20px; overflow: hidden; }
+    .xr-banner-inner { display: grid; grid-template-columns: 1fr 540px; align-items: stretch; }
+    .xr-banner-text { padding: 28px; }
+    .xr-banner-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .xr-live-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(34,197,94,0.15); border: 1px solid rgba(34,197,94,0.4); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; color: #22c55e; margin-bottom: 12px; }
+    @media (max-width: 768px) { .xr-banner-inner { grid-template-columns: 1fr; } }
+
+    /* ── Sõnastik kaart ── */
+    .sonastik-card { background: linear-gradient(135deg,rgba(96,165,250,0.08),rgba(124,92,255,0.06)); border: 1px solid rgba(96,165,250,0.25); border-radius: 16px; padding: 20px 24px; display: flex; align-items: center; gap: 20px; text-decoration: none; color: inherit; transition: border-color 0.2s, background 0.2s; }
+    .sonastik-card:hover { border-color: rgba(96,165,250,0.5); }
+    .sonastik-emoji { font-size: 40px; flex-shrink: 0; }
+    .sonastik-content { flex: 1; }
+    .sonastik-title { font-size: 17px; font-weight: 900; color: var(--text); margin: 0 0 4px; }
+    .sonastik-desc  { font-size: 14px; color: var(--muted); margin: 0 0 8px; line-height: 1.5; }
+    .sonastik-tags  { display: flex; flex-wrap: wrap; gap: 6px; }
+    .sonastik-tag   { font-size: 11px; color: #60a5fa; background: rgba(96,165,250,0.1); border: 1px solid rgba(96,165,250,0.2); border-radius: 999px; padding: 2px 8px; }
+
+    /* ── Reveal ── */
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+  </style>
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/vr-prillid-virtuaalne-reaalsus-3D-ar-AI.webp" fetchpriority="high">
+</head>
+
+<body>
+
+  <div id="progress-bar"></div>
+
+  <header>
+    <div class="wrap">
+      <div class="headgrid">
+        <div class="row1">
+          <a href="/" class="logo">
+            <img src="/assets/logo/logo.webp"
+                 alt="Virtuaalnereaalsus.ee - VR-prillid, virtuaalreaalsuse ostujuhid ja VR-mängud"
+                 class="site-logo" loading="eager" width="388" height="227">
+          </a>
+          <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu">☰</button>
+          <nav aria-label="Peamenüü">
+                      <ul id="nav-menu">
+            <li><a href="/">Avaleht</a></li>
+            <li><a href="/ostujuhid/">Ostujuhid</a></li>
+            <li><a href="/vordlused/">Võrdlused</a></li>
+            <li><a href="/mangud/">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/">Tarvikud</a></li>
+            <li><a href="/vr-eestis/">VR Eestis</a></li>
+            <li><a href="/blog/">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+          </nav>
+          <div class="lang">
+            <span aria-current="page">ET</span>
+            <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+          
+          <!-- Pagefind otsing -->
+          <div id="pagefind-container"></div>
+        </div>  <!-- row2 suletud -->
+      </div>
+    </div>
+  </header>
+
+<main class="wrap" data-pagefind-body>
+<article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Uus VR maailmas?</div>
+        <h2><span class="gradient-text">Virtuaalne reaalsus (VR) algajale</span></h2>
+        <p>
+          Kas oled VR maailmas täiesti uus? <br>Siis vaata, mis see virtuaalne reaalsus üldse on :&ensp;<br><br>
+          <a class="btn primary" href="/ostujuhid/mis-on-virtuaalne-reaalsus.html">
+            <span class="gradient-text"><strong>Mis on VR –<br>virtuaalne reaalsus?</strong></span>
+          </a>
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/vr-prillid-virtuaalne-reaalsus-3D-ar-AI.webp" alt="Futuristlik VR maailm" onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+  <!-- TEEJUHT + KIIRVALIK -->
+  <section class="hero">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Start siit</div>
+        <h1><span class="gradient-text">Virtuaalreaalsuse, VR-prillide ja VR-mängude lihtne teejuht Eestis</span></h1>
+        <p>Selged võrdlused, lühikesed soovitused ja "mida osta / mida vältida" loogika. Fookus on Meta Questil ja kõige praktilisematel valikutel kodukasutajale.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/">Vaata VR-prille</a>
+          <a class="btn good" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta Eestis</a>
+          <a class="btn" href="/mangud/">Parimad VR-mängud</a>
+        </div>
+        <p class="meta" style="margin-top:24px">Märkus: leht võib sisaldada affiliate-linke. Ostu hind sinu jaoks ei muutu.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Kiirvalik</div>
+        <h2>Kui tahad 30 sekundiga otsustada</h2>
+        <ul class="list">
+          <li><strong>Algajale:</strong> Quest 3S – parim hind-kvaliteet, juhtmevaba, ~€329.</li>
+          <li><strong>Parim "üks ja ainus":</strong> Quest 3 – Pancake läätsed, värviline passthrough, €595–800.</li>
+          <li><strong>PlayStation mängijale:</strong> PSVR2 – eksklusiivsed mängud, vajab PS5.</li>
+        </ul>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/leia-sobivad-vr-prillid.html">Leia sobivad VR-prillid</a>
+          <a class="btn" href="/ostujuhid/meta-quest-3-arvustus.html">Quest 3 ülevaade</a>
+          <a class="btn" href="/vordlused/quest-2-vs-quest-3-vordlus.html">Quest 2 vs 3</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VR ARVUDES -->
+  <section class="card reveal">
+    <div class="pad">
+      <div class="kicker">VR maailmas 2024–2026</div>
+      <h2><span class="gradient-text">VR arvudes</span></h2>
+      <div class="stat-row">
+        <div class="stat-box">
+          <span class="stat-num">9,6M</span>
+          <div class="stat-label">VR-seadet müüdud maailmas 2024</div>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">73%</span>
+          <div class="stat-label">Meta Quest'i turuosa – selge liider</div>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">500+</span>
+          <div class="stat-label">mängu ja rakendust Meta poes</div>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">€329</span>
+          <div class="stat-label">alates – Meta Quest 3S, parim algus</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEADMEKAARDID -->
+  <section class="card reveal">
+    <div class="pad">
+      <div class="kicker">2026. aasta parimad valikud</div>
+      <h2><span class="gradient-text">Millised VR-prillid valida?</span></h2>
+      <p>Kõik olulised mudelid ühes kohas – hind, tugevused ja kellele sobib.</p>
+      <div class="device-grid">
+        <a class="device-card featured" href="/ostujuhid/meta-quest-3s-ulevaade.html">
+          <span class="device-badge badge-best">✅ Parim algajale</span>
+          <div class="device-name">Meta Quest 3S</div>
+          <div class="device-price">~€329</div>
+          <div class="device-desc">Juhtmevaba, ei vaja arvutit. Snapdragon XR2 Gen 2, värviline passthrough, 120 Hz. Parim hinna-kvaliteedi suhe.</div>
+          <div class="device-tags">
+            <span class="device-tag">Juhtmevaba</span>
+            <span class="device-tag">Standalone</span>
+            <span class="device-tag">120 Hz</span>
+          </div>
+        </a>
+        <a class="device-card" href="/ostujuhid/meta-quest-3-arvustus.html">
+          <span class="device-badge badge-value">⭐ Parim üldine</span>
+          <div class="device-name">Meta Quest 3</div>
+          <div class="device-price">€595–800</div>
+          <div class="device-desc">Pancake läätsed, parim passthrough, õhem ja kergem. Sobib ka mixed reality kasutuseks.</div>
+          <div class="device-tags">
+            <span class="device-tag">Pancake läätsed</span>
+            <span class="device-tag">Mixed Reality</span>
+            <span class="device-tag">120 Hz</span>
+          </div>
+        </a>
+        <a class="device-card" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">
+          <span class="device-badge badge-console">🎮 PlayStation</span>
+          <div class="device-name">PlayStation VR2</div>
+          <div class="device-price">~€549 + PS5</div>
+          <div class="device-desc">OLED ekraan, silmajälgimine, haptilised kontrollerid. Eksklusiivsed mängud. Vajab PS5.</div>
+          <div class="device-tags">
+            <span class="device-tag">OLED</span>
+            <span class="device-tag">Eye tracking</span>
+            <span class="device-tag">PS5 ainult</span>
+          </div>
+        </a>
+        <a class="device-card" href="/ostujuhid/valve-steam-frame-ulevaade.html">
+          <span class="device-badge badge-pro">🥽 Standalone + PCVR</span>
+          <div class="device-name">Valve Steam Frame</div>
+          <div class="device-price">alates €1049</div>
+          <div class="device-desc">Valve'i uus juhtmevaba peakomplekt — töötab nii standalone kui koos arvutiga. Eye tracking, 144 Hz, ligipääs kogu Steam VR-kataloogile.</div>
+          <div class="device-tags">
+            <span class="device-tag">Juhtmevaba PCVR</span>
+            <span class="device-tag">Eye tracking</span>
+            <span class="device-tag">144 Hz</span>
+          </div>
+        </a>
+        <a class="device-card" href="/ostujuhid/htc-vive-xr-elite-ulevaade.html">
+          <span class="device-badge badge-pro">🏢 Äri/Pro</span>
+          <div class="device-name">HTC Vive XR Elite</div>
+          <div class="device-price">~€1099</div>
+          <div class="device-desc">Standalone ja PC VR ühes. Kergeim premium VR, dioptriakorrektsiooni tugi.</div>
+          <div class="device-tags">
+            <span class="device-tag">Standalone + PC</span>
+            <span class="device-tag">Dioptria</span>
+            <span class="device-tag">Kerge</span>
+          </div>
+        </a>
+        <a class="device-card" href="/ostujuhid/apple-vision-pro-ulevaade.html">
+          <span class="device-badge badge-pro">🍎 Premium</span>
+          <div class="device-name">Apple Vision Pro</div>
+          <div class="device-price">~€3499</div>
+          <div class="device-desc">Parim ekraan, silmade/käte juhtimine. Spatiaalne arvutus. Mängud pole fookus.</div>
+          <div class="device-tags">
+            <span class="device-tag">Micro-OLED</span>
+            <span class="device-tag">Eye + hand</span>
+            <span class="device-tag">visionOS</span>
+          </div>
+        </a>
+      </div>
+      <div class="btnrow">
+        <a class="btn good" href="/ostujuhid/parimad-vr-prillid-2026.html">Kõik VR-prillid võrdluses →</a>
+        <a class="btn" href="/ostujuhid/kuidas-valida-vr-prille.html">Kuidas valida?</a>
+        <a class="btn" href="/ostujuhid/leia-sobivad-vr-prillid.html">Leia oma vajadustele sobivad VR-prillid</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- XR TALLINN 2026 -->
+  <section class="card reveal">
+    <div class="xr-banner">
+      <div class="xr-banner-inner">
+        <div class="xr-banner-text">
+          <div class="xr-live-badge">
+            Toimus · 17.–19. juuni 2026
+          </div>
+          <h2><span class="gradient-text">XR Tallinn 2026</span> tõi maailma VR-tipu Eestisse</h2>
+          <p>
+            Juunis 2026 toimus Tallinnas <br>11. rahvusvaheline XR-Metaverse konverents.<br>
+            Teadlased, arendajad ja tööstuse juhid üle maailma kogunesid Nordic Hotel Forumisse. See oli suurepärane võimalus näha uusi VR-seadmeid ja tutvuda tulevikutehnoloogiatega.<br>
+            <strong>Eesti oli XR-maailmakaardil!</strong>
+          </p>
+          <div class="btnrow">
+            <a href="/blog/xr-tallinn-2026-konverents-eestis.html" class="btn primary">📸 Vaata kokkuvõtet</a>
+            <a href="https://www.xrm2026.com" target="_blank" rel="noopener" class="btn">🎟️ Ametlik leht</a>
+          </div>
+        </div>
+        <div class="xr-banner-img">
+          <img src="/assets/img/blog/xr-tallinn-2026-konverents-conference.webp"
+               alt="XR Tallinn 2026 konverents Tallinnas" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PÕHITEEMAD -->
+  <section class="grid3" aria-label="Põhiteemad">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">VR-prillid</div>
+        <h2>Ostujuhid ja võrdlused</h2>
+        <p>Mis on päriselt oluline: optika, mugavus, jõudlus, ekosüsteem, hind.</p>
+        <a class="btn good" href="/ostujuhid/">VR ostujuhid</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">VR-mängud</div>
+        <h2>Soovitused ja "must-play"</h2>
+        <p>Algajale sobivad VR-mängud ja perele sobivad ning ka need, mis näitavad VR-i võlu lummavalt.</p>
+        <a class="btn good" href="/mangud/">VR mängud</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Ostmine</div>
+        <h2>Kust osta ja mida vältida?</h2>
+        <p>Eesti poed vs Euroopa e-poed, garantii, tarne, tagastus. Mida peab teadma enne tellimist.</p>
+        <a class="btn good" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Ostujuhend</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MILLEKS VR -->
+  <section class="card reveal">
+    <div class="pad">
+      <div class="kicker">VR kasutusalad</div>
+      <h2><span class="gradient-text">Milleks VR-i kasutatakse?</span></h2>
+      <p>VR pole ainult mängud – kuigi need on suurepärased.</p>
+      <div class="use-item-grid">
+        <div class="use-item">
+          <span class="use-item-icon">🎮</span>
+          <div>
+            <div class="use-item-title">Mängud ja seiklused</div>
+            <div class="use-item-desc">Beat Saber, Half-Life: Alyx, Asgard's Wrath 2 – ole mängus päriselt sees.</div>
+          </div>
+        </div>
+        <div class="use-item">
+          <span class="use-item-icon">🏋️</span>
+          <div>
+            <div class="use-item-title">Fitness ja treening</div>
+            <div class="use-item-desc">Supernatural, FitXR – ca 400–600 kalorit tunnis ilma, et märkad treenimist.</div>
+          </div>
+        </div>
+        <div class="use-item">
+          <span class="use-item-icon">🌍</span>
+          <div>
+            <div class="use-item-title">Reisimine</div>
+            <div class="use-item-desc">Google Earth VR, Wander – Everestist ookeani põhja, 5 minutiga.</div>
+          </div>
+        </div>
+        <div class="use-item">
+          <span class="use-item-icon">👨‍👩‍👧</span>
+          <div>
+            <div class="use-item-title">Pere ja lapsed</div>
+            <div class="use-item-desc">Moss, Vacation Simulator – mängud mis on lõbusad kogu perele.</div>
+          </div>
+        </div>
+        <div class="use-item">
+          <span class="use-item-icon">🎨</span>
+          <div>
+            <div class="use-item-title">Loovus ja disain</div>
+            <div class="use-item-desc">Tilt Brush, Gravity Sketch – joonista ja disaini 3D-ruumis.</div>
+          </div>
+        </div>
+        <div class="use-item">
+          <span class="use-item-icon">🏥</span>
+          <div>
+            <div class="use-item-title">Haridus ja töö</div>
+            <div class="use-item-desc">Meditsiiniline koolitus, arhitektuurimudelid – VR muudab õppimise reaalseks.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SÕNASTIK -->
+  <a class="sonastik-card reveal" href="/ostujuhid/vr-moistete-terminite-selgitav-sonastik.html">
+    <span class="sonastik-emoji">📖</span>
+    <div class="sonastik-content">
+      <div class="sonastik-title">VR mõistete sõnastik – kõik terminid lahti seletatud</div>
+      <div class="sonastik-desc">6DoF, FOV, IPD, Pancake, PCVR, passthrough… Mis need tähendavad ja miks on need olulised enne ostmist? Loe enne kui ostad.</div>
+      <div class="sonastik-tags">
+        <span class="sonastik-tag">6DoF</span>
+        <span class="sonastik-tag">FOV</span>
+        <span class="sonastik-tag">IPD</span>
+        <span class="sonastik-tag">Pancake</span>
+        <span class="sonastik-tag">Fresnel</span>
+        <span class="sonastik-tag">PCVR</span>
+        <span class="sonastik-tag">Passthrough</span>
+      </div>
+    </div>
+    <div style="flex-shrink:0; display:flex; align-items:center;">
+      <span style="font-size:20px; color:var(--muted);">→</span>
+    </div>
+  </a>
+
+  <!-- VALITUD ARTIKLID -->
+  <section class="card reveal" aria-label="Uusimad lood">
+    <div class="pad">
+      <div class="kicker">Valitud artiklid</div>
+      <h2><span class="gradient-text">Loe ja õpi VR kohta</span></h2>
+      <div class="postgrid">
+        <article class="card post">
+          <a class="pad" href="/ostujuhid/meta-quest-3-arvustus.html">
+            <div class="meta">ÜLEVAADE</div>
+            <h3>Meta Quest 3 ülevaade – kas tasub Eestis osta?</h3>
+            <p>Plussid, miinused ja kellele see tegelikult sobib.</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/blog/fresnel-vs-pancake-vr-laatsed.html">
+            <div class="meta">TEHNIKA</div>
+            <h3>Fresnel vs Pancake läätsed – mis vahe on?</h3>
+            <p>Miks uued VR-prillid on õhemad ja teravama pildiga.</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/blog/oled-vs-lcd-vr-ekraan.html">
+            <div class="meta">VÕRDLUS</div>
+            <h3>OLED vs LCD VR-ekraan – kumb on parem?</h3>
+            <p>Must must, värv, kontrast ja hind – kumb võidab?</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/vordlused/quest-2-vs-quest-3-vordlus.html">
+            <div class="meta">VÕRDLUS</div>
+            <h3>Meta Quest 2 vs Quest 3 – mida valida 2026?</h3>
+            <p>Lihtne otsuspuu: hind, kasutus, kompromissid.</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/blog/kas-vr-saab-kasutada-korteris.html">
+            <div class="meta">PRAKTILINE</div>
+            <h3>Kas VR töötab tavalises korteris?</h3>
+            <p>Kui palju ruumi on vaja ja mis teeb kogemuse turvaliseks.</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/blog/vr-iiveldus-kuidas-valtida.html">
+            <div class="meta">TERVIS</div>
+            <h3>VR iiveldus – kuidas vältida ja millal kaob?</h3>
+            <p>Enamik harjub 1–2 nädalaga. Siin on kuidas kiiremini.</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/blog/android-xr.html">
+            <div class="meta">SELGITUS</div>
+            <h3>Mis on Android XR? Platvorm selgelt lahti seletatud</h3>
+            <p>Google, Samsung ja Qualcommi ühine platvorm — mis vahe on peakomplektidel, display- ja audio-prillidel?</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/ostujuhid/xreal-aura-ulevaade.html">
+            <div class="meta">ÜLEVAADE</div>
+            <h3>XREAL AURA – Android XR prillide ülevaade</h3>
+            <p>Ruumiline arvuti prillivormis – 70° FOV, Gemini AI ja eraldi compute puck.</p>
+          </a>
+        </article>
+        <article class="card post">
+          <a class="pad" href="/ostujuhid/samsung-galaxy-xr-ulevaade.html">
+            <div class="meta">ÜLEVAADE</div>
+            <h3>Samsung Galaxy XR ülevaade – Android XR ja Google koostöö</h3>
+            <p>Micro-OLED ekraan, Gemini AI ja Qualcomm — Samsungi esimene spatial computing seade.</p>
+          </a>
+        </article>
+      </div>
+      <div class="btnrow" style="margin-top:14px; justify-content:center;">
+        <a class="btn" href="/blog/">Kõik artiklid →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- UUDISKIRI -->
+<section class="newsletter-card card reveal" aria-label="Uudiskiri">
+  <div class="newsletter-form">
+    <script async src="https://eomail5.com/form/1d36bb98-c1bc-11f1-be7b-c789928ca60f.js" data-form="1d36bb98-c1bc-11f1-be7b-c789928ca60f"></script>
+  </div>
+
+  <div class="newsletter-visual" aria-hidden="true">
+    <img src="/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp"
+         alt=""
+         loading="lazy">
+    <div class="newsletter-visual-text">
+      Saa teada, millal uued mudelid müügile tulevad!
+    </div>
+  </div>
+</section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Järgmine samm</div>
+        <h2>Vali 1: "Osta kindlalt" teejuht</h2>
+        <p>Kui sa tahad VR-i lähinädalatel osta, alusta siit. See juhend aitab sul valida õiged prillid.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Ava ostujuhid</a>
+          <a class="btn" href="/ostujuhid/kuidas-valida-vr-prille.html">Kuidas valida?</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Järgmine samm</div>
+        <h2>Vali 2: "Mis mängudega alustada"</h2>
+        <p>3–5 mängu, mis teevad VR-i kohe arusaadavaks ja nauditavaks.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/mangud/">Vaata soovitusi</a>
+          <a class="btn" href="/blog/">Loe blogi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SISEMISED LINGID – SEO -->
+  <section class="card reveal">
+    <div class="pad">
+      <div class="kicker">Tutvu lähemalt</div>
+      <h2><span class="gradient-text">Kõik VR teemad ühes kohas</span></h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-top:16px;">
+        <div>
+          <div class="internal-links-grid">🥽 VR-prillid</div>
+          <ul class="list" style="font-size:14px;">
+            <li><a href="/ostujuhid/parimad-vr-prillid-2026.html">Parimad VR-prillid 2026</a></li>
+            <li><a href="/ostujuhid/kuidas-valida-vr-prille.html">Kuidas valida VR-prille?</a></li>
+            <li><a href="/ostujuhid/meta-quest-3-arvustus.html">Meta Quest 3 ülevaade</a></li>
+            <li><a href="/ostujuhid/meta-quest-3s-ulevaade.html">Meta Quest 3S ülevaade</a></li>
+            <li><a href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PlayStation VR2 ülevaade</a></li>
+            <li><a href="/ostujuhid/apple-vision-pro-ulevaade.html">Apple Vision Pro ülevaade</a></li>
+            <li><a href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta VR-prille Eestis?</a></li>
+            <li><a href="/ostujuhid/vr-varjatud-kulud.html">VR varjatud kulud</a></li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-size:12px; font-weight:700; color:#22c55e; text-transform:uppercase; margin-bottom:8px;">🎮 VR-mängud</div>
+          <ul class="list" style="font-size:14px;">
+            <li><a href="/mangud/parimad-vr-mangud-2026.html">Parimad VR-mängud 2026</a></li>
+            <li><a href="/mangud/beat-saber-hind-ostmine-quest3-psvr2.html">Beat Saber – ostujuhend</a></li>
+            <li><a href="/mangud/half-life-alyx-arvustus.html">Half-Life: Alyx arvustus</a></li>
+            <li><a href="/mangud/vr-sport-fitness-mangud-2026.html">VR fitness mängud</a></li>
+            <li><a href="/mangud/vr-peremangud-lastele-2026.html">VR peremängud lastele</a></li>
+            <li><a href="/mangud/vr-oudusmangud-2026.html">VR õudusmängud</a></li>
+            <li><a href="/mangud/parimad-psvr2-mangud-2026.html">Parimad PSVR2 mängud</a></li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-size:12px; font-weight:700; color:#60a5fa; text-transform:uppercase; margin-bottom:8px;">📖 Õpi ja võrdle</div>
+          <ul class="list" style="font-size:14px;">
+            <li><a href="/ostujuhid/mis-on-virtuaalne-reaalsus.html">Mis on virtuaalne reaalsus?</a></li>
+            <li><a href="/ostujuhid/vr-moistete-terminite-selgitav-sonastik.html">VR mõistete sõnastik</a></li>
+            <li><a href="/vordlused/quest-2-vs-quest-3-vordlus.html">Quest 2 vs Quest 3</a></li>
+            <li><a href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs Quest 3S</a></li>
+            <li><a href="/vordlused/samsung-galaxy-xr-vs-pico-4-ultra-vordlus.html">Samsung Galaxy XR vs Pico 4 Ultra</a></li>
+            <li><a href="/ostujuhid/vr-prillid-lastele-ostujuhend-2026.html">VR-prillid lastele – ostujuhend</a></li>
+            <li><a href="/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html">Quest 3 vs PSVR2 vs Valve Index</a></li>
+            <li><a href="/blog/vr-iiveldus-kuidas-valtida.html">VR iiveldus – kuidas vältida?</a></li>
+            <li><a href="/blog/xr-tallinn-2026-konverents-eestis.html">XR Tallinn 2026 konverents</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/">Avaleht</a>
+      <a href="/ostujuhid/">Ostujuhid</a>
+      <a href="/vordlused/">Võrdlused</a>
+      <a href="/mangud/">Mängud &amp; Rakendused</a>
+      <a href="/blog/">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => revealObserver.observe(r));
+</script>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) {
+      modal.classList.remove('show'); document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; } }
+  });
+</script>
+
+<script src="/assets/js/main.js" defer></script>
+
+<!--SAIDISISENE OTSING-->
+<script src="/pagefind/pagefind-ui.js" onload="new PagefindUI({ element: '#pagefind-container', showImages: false, translations: { placeholder: 'Otsi VR-seadet või teemat…', zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;', load_more: 'Lae rohkem tulemusi', searching: 'Otsin…', clear_search: 'Tühjenda', search_label: 'Otsi sellelt saidilt', filters_label: 'Filtrid' } })"></script>
+
+</body>
+</html>

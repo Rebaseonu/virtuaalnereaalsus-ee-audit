@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTC Vive Focus Vision ülevaade 2026 – aus hinnang äri- ja PCVR kasutajale | Virtuaalnereaalsus.ee</title>
+  <meta name="description" content="HTC Vive Focus Vision ülevaade 2026: 5K resolutsioon, eye tracking, DisplayPort PCVR. Meie hinne 7.2/10. Suurepärane ärikasutuseks, kallis tarbijale." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="HTC Vive Focus Vision ülevaade 2026 – 7.2/10" />
+  <meta property="og:description" content="5K resolutsioon, eye tracking, DisplayPort PCVR – aga €999 hind ja vananenud kiip. Kellele see sobib?" />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/htc-vive-focus-vision-ulevaade.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/htc-vive-focus-vision-ulevaade.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* FV tsüaan värv */
+    :root { --fv: #22d3ee; --fv-bg: rgba(34,211,238,0.08); --fv-border: rgba(34,211,238,0.25); }
+
+    /* Tärnid */
+    .stars { display: inline-flex; gap: 2px; font-size: 22px; }
+    .star { color: #f5c518; text-shadow: 0 0 8px rgba(245,197,24,0.6); }
+    .star.half { color: #f5c518; opacity: 0.4; }
+
+    /* Hero hinne */
+    .hero-score {
+     display: flex; flex-direction: column; align-items: center; justify-content: center;
+     background: transparent; border: 2px solid var(--fv-border);
+     border-radius: 20px; padding: 20px 28px; min-width: 140px; text-align: center;
+     flex-shrink: 0;
+    }
+    .hero-score-num { font-size: 72px; font-weight: 900; line-height: 1; }
+    .hero-score-max { font-size: 18px; color: var(--muted); margin-top: -4px; }
+    .hero-score-label { font-size: 11px; font-weight: 700; color: var(--fv); margin-top: 6px; text-transform: uppercase; letter-spacing: 0.1em; }
+    
+    /* Verdict box */
+    .verdict-box {
+      display: grid; grid-template-columns: auto 1fr;
+      gap: 24px; align-items: center;
+      background: var(--fv-bg); border: 1px solid var(--fv-border);
+      border-radius: 18px; padding: 24px; margin: 20px 0;
+    }
+    .verdict-score { text-align: center; }
+    .verdict-num {
+      font-size: 64px; font-weight: 900; line-height: 1;
+      background: linear-gradient(135deg, #22d3ee, #7df9ff);
+      -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent; color: transparent;
+    }
+    .verdict-max { font-size: 18px; color: var(--muted); }
+    .verdict-label { font-size: 13px; font-weight: 700; color: var(--fv); margin-top: 4px; }
+    .verdict-text h3 { font-size: 18px; font-weight: 800; margin: 0 0 8px; color: var(--text); }
+    .verdict-text p { font-size: 14px; color: var(--muted); margin: 0 0 8px; line-height: 1.6; }
+
+    /* Hindamisribad */
+    .rating-bars { display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+    .rating-row { display: flex; align-items: center; gap: 12px; }
+    .rating-label { font-size: 13px; font-weight: 600; color: var(--muted); width: 120px; flex-shrink: 0; }
+    .rating-track { flex: 1; height: 8px; background: rgba(255,255,255,0.08); border-radius: 10px; overflow: hidden; }
+    .rating-fill { height: 100%; border-radius: 10px; background: linear-gradient(90deg, #22d3ee, #7df9ff); }
+    .rating-val { font-size: 13px; font-weight: 800; color: var(--fv); width: 32px; text-align: right; flex-shrink: 0; }
+
+    /* Plussid/miinused */
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .pros { background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); border-radius: 14px; padding: 18px; }
+    .cons { background: rgba(239,68,68,0.06); border: 1px solid rgba(239,68,68,0.2); border-radius: 14px; padding: 18px; }
+    .pros h3 { color: #22c55e; font-size: 14px; margin: 0 0 12px; }
+    .cons h3 { color: #f87171; font-size: 14px; margin: 0 0 12px; }
+    .pros ul, .cons ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+    .pros li, .cons li { font-size: 13px; color: var(--muted); padding-left: 18px; position: relative; line-height: 1.4; }
+    .pros li::before { content: '✓'; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .cons li::before { content: '✗'; position: absolute; left: 0; color: #f87171; font-weight: 700; }
+
+    /* Kellele sobib */
+    .for-whom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .for-card { border-radius: 14px; padding: 18px; border: 1px solid; }
+    .for-card.yes { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.2); }
+    .for-card.no { background: rgba(239,68,68,0.06); border-color: rgba(239,68,68,0.2); }
+    .for-title { font-size: 14px; font-weight: 800; margin: 0 0 10px; }
+    .for-card.yes .for-title { color: #22c55e; }
+    .for-card.no .for-title { color: #f87171; }
+    .for-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .for-list li { font-size: 13px; color: var(--muted); padding-left: 18px; position: relative; line-height: 1.4; }
+    .for-card.yes .for-list li::before { content: '→'; position: absolute; left: 0; color: #22c55e; }
+    .for-card.no .for-list li::before { content: '→'; position: absolute; left: 0; color: #f87171; }
+
+    /* Spec tabel */
+    .spec-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .spec-table td { padding: 11px 14px; font-size: 13px; border-bottom: 1px solid var(--stroke); vertical-align: top; }
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-table td:first-child { font-weight: 700; color: var(--text); width: 160px; }
+    .spec-table td:last-child { color: var(--muted); }
+    .spec-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+    /* Võrdlustabel */
+    .compare-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .compare-table th { padding: 12px 14px; font-size: 13px; font-weight: 700; border-bottom: 2px solid var(--stroke); text-align: left; }
+    .compare-table th.fv { color: var(--fv); }
+    .compare-table th.xre { color: #a78bfa; }
+    .compare-table th.q3 { color: #22c55e; }
+    .compare-table td { padding: 11px 14px; font-size: 13px; border-bottom: 1px solid var(--stroke); color: var(--muted); }
+    .compare-table td:first-child { font-weight: 700; color: var(--text); }
+    .compare-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .compare-table .winner { font-weight: 700; }
+    .compare-table .winner.fv { color: var(--fv); }
+    .compare-table .winner.q3 { color: #22c55e; }
+    .compare-table .winner.xre { color: #a78bfa; }
+
+    /* Verdict badge */
+    .verdict-badge { display: inline-block; font-size: 13px; font-weight: 800; padding: 6px 16px; border-radius: 999px; margin-bottom: 14px; background: var(--fv-bg); color: var(--fv); border: 1px solid var(--fv-border); }
+
+    /* Info kastid */
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(34,211,238,0.07); border: 1px solid rgba(34,211,238,0.2); border-left: 3px solid #22d3ee; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #22d3ee; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+    .bad-box { background: rgba(239,68,68,0.07); border: 1px solid rgba(239,68,68,0.2); border-left: 3px solid #ef4444; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .bad-box strong { color: #f87171; }
+
+    @media (max-width: 640px) {
+      .pros-cons, .for-whom-grid { grid-template-columns: 1fr; }
+      .verdict-box { grid-template-columns: 1fr; text-align: center; }
+      .hero-score { min-width: auto; }
+      .compare-table { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "HTC Vive Focus Vision",
+  "description": "HTC Vive Focus Vision on ärikasutusele suunatud standalone VR-seade 5K resolutsiooni, eye tracking ja DisplayPort PCVR toega.",
+  "brand": {
+    "@type": "Brand",
+    "name": "HTC"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "999",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition"
+  },
+  "image": "https://virtuaalnereaalsus.ee/assets/img/ostujuhid/htc-vive-focus-vision-vr-prillid-virtuaalnereaalsus-xr.webp"
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "HTC Vive Focus Vision ülevaade", "item": "https://virtuaalnereaalsus.ee/ostujuhid/htc-vive-focus-vision-ulevaade.html"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kas HTC Vive Focus Vision sobib mängimiseks?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Piiratud kujul — Viveport kataloog on väike. PCVR kaudu saad SteamVR mängud, aga Quest 3 on mängimiseks palju parem valik poole hinnaga." }
+      },
+      {
+        "@type": "Question",
+        "name": "Mis vahe on Focus Vision ja XR Elite vahel?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Focus Vision on kõrgema resolutsiooniga (5K vs 4K), eye trackinguga ja DisplayPort PCVR toega. XR Elite on kergem ja odavam (~€799 vs ~€999)." }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Focus Vision töötab ilma arvutita?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Jah — Focus Vision on standalone seade Snapdragon XR2 Gen1 kiibiga. PCVR on lisavõimalus, mitte kohustus." }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Focus Vision on ärikasutuseks hea?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Jah — eye tracking, hand tracking, face tracking ja hot-swappable aku teevad selle suurepäraseks äri-, koolitus- ja meditsiinirakendusteks." }
+      },
+      {
+        "@type": "Question",
+        "name": "Kust saab Focus Vision Eestis osta?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Focus Vision on saadaval HTC ametlikust EU poest. Hind ~€999." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "HTC Vive Focus Vision ülevaade 2026 – aus hinnang äri- ja PCVR kasutajale",
+    "description": "HTC Vive Focus Vision ülevaade 2026: 5K resolutsioon, eye tracking, DisplayPort PCVR. Meie hinne 7.2/10.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": { "@type": "Organization", "name": "virtuaalnereaalsus.ee" },
+    "inLanguage": "et",
+    "datePublished": "2026-03-20",
+    "dateModified": "2026-03-20",
+    "mainEntityOfPage": "https://virtuaalnereaalsus.ee/ostujuhid/htc-vive-focus-vision-ulevaade.html"
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/htc-vive-focus-vision-vr-prillid-virtuaalnereaalsus-xr.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "HTC Vive Focus Vision ülevaade 2026 – aus hinnang äri- ja PCVR kasutajale",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/htc-vive-focus-vision-ulevaade.html",
+    "description": "HTC Vive Focus Vision ülevaade 2026: 5K resolutsioon, eye tracking, DisplayPort PCVR. Meie hinne 7.2/10. Suurepärane ärikasutuseks, kallis tarbijale."
+  }
+  </script>
+</head>
+
+<body>
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#ulevaade">🥽 Ülevaade</a>
+  <a href="#specs">📊 Spetsifikatsioonid</a>
+  <a href="#ekraan">🖥️ Ekraan ja optika</a>
+  <a href="#pcvr">💻 PCVR</a>
+  <a href="#ari">🏢 Ärikasutus</a>
+  <a href="#vordlus">⚖️ Võrdlus</a>
+  <a href="#kellele">👤 Kellele sobib?</a>
+  <a href="#verdict">🏆 Meie hinnang</a>
+  <a href="#arvustused">💬 Arvustused</a>
+  <a href="#kkk">❓ KKK</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+      <li>HTC Vive Focus Vision ülevaade</li>
+    </ol>
+  </nav>
+
+  <article>
+
+    <!-- HERO -->
+    <section class="card hero-card" id="ulevaade">
+      <div class="pad hero-flex">
+        <div class="hero-text">
+          <div class="kicker">HTC · Standalone + PCVR · 2024</div>
+          <h1><span class="gradient-text">HTC Vive Focus Vision</span> – aus ülevaade 2026</h1>
+          <p>
+            <strong>5K resolutsioon, eye tracking ja DisplayPort PCVR</strong> — Focus Vision on tehniliselt imponeeriv.
+            Aga €999 hind, vananenud kiip ja nõrk mängukataloog teevad sellest
+            <strong>pigem äritööriista kui tarbijaseadme.</strong>
+          </p>
+          <div style="display:flex; align-items:center; gap:16px; margin:16px 0; flex-wrap:wrap;">
+            <div class="hero-score">
+              <div class="hero-score-num gradient-text">7.2</div>
+              <div class="hero-score-max">/10</div>
+              <div class="hero-score-label">Meie hinne</div>
+            </div>
+            <div>
+              <div class="stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                <span class="star">★</span><span class="star half">★</span>
+              </div>
+              <div style="font-size:13px;color:var(--muted);margin-top:4px;">3.6/5 · Ärikasutajale suurepärane</div>
+              <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+                <span class="tag" style="background:var(--fv-bg);color:var(--fv);border-color:var(--fv-border);">5K resolutsioon</span>
+                <span class="tag" style="background:var(--fv-bg);color:var(--fv);border-color:var(--fv-border);">Eye tracking</span>
+                <span class="tag" style="background:var(--fv-bg);color:var(--fv);border-color:var(--fv-border);">DisplayPort PCVR</span>
+              </div>
+            </div>
+          </div>
+          <div class="btnrow">
+            <a href="#verdict" class="btn primary">Meie hinnang →</a>
+            <a href="#vordlus" class="btn good">Võrdlus teistega</a>
+          </div>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+            <img src="/assets/img/ostujuhid/htc-vive-focus-vision-vr-prillid-virtuaalnereaalsus-xr.webp" 
+                 style="object-position: center -90px;" 
+                 alt="HTC Vive Focus Vision VR-prillid – ärikasutuse standalone VR 5K resolutsiooniga"
+                 width="1920" height="1080"
+                 loading="eager" fetchpriority="high" decoding="async"
+                 onerror="this.closest('.hero-image').style.display='none'">
+            <figcaption>HTC Vive Focus Vision — ärikasutusele suunatud standalone VR 5K resolutsiooni ja eye trackinguga.</figcaption>
+          </figure>
+      </div>
+    </section>
+
+    <!-- STAT STRIP -->
+    <div class="stat-strip">
+      <div class="stat-strip-item">
+        <div class="stat-strip-num gradient-text">5K</div>
+        <div class="stat-strip-label">Resolutsioon</div>
+      </div>
+      <div class="stat-strip-item">
+        <div class="stat-strip-num gradient-text">120°</div>
+        <div class="stat-strip-label">Vaateväli</div>
+      </div>
+      <div class="stat-strip-item">
+        <div class="stat-strip-num gradient-text">785g</div>
+        <div class="stat-strip-label">Kaal</div>
+      </div>
+      <div class="stat-strip-item">
+        <div class="stat-strip-num gradient-text">~€999</div>
+        <div class="stat-strip-label">Hind Eestis</div>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="quick-links">
+      <a href="#specs" class="quick-link">📊 Spetsid</a>
+      <a href="#ekraan" class="quick-link">🖥️ Ekraan</a>
+      <a href="#pcvr" class="quick-link">💻 PCVR</a>
+      <a href="#ari" class="quick-link">🏢 Ärikasutus</a>
+      <a href="#vordlus" class="quick-link">⚖️ Võrdlus</a>
+      <a href="#verdict" class="quick-link">🏆 Hinnang</a>
+      <a href="#kkk" class="quick-link">❓ KKK</a>
+    </div>
+
+    <!-- PLUSSID / MIINUSED -->
+    <section class="card">
+      <div class="pad">
+        <div class="kicker">Kiire ülevaade</div>
+        <h2><span class="gradient-text">Plussid ja miinused</span></h2>
+        <div class="pros-cons">
+          <div class="pros">
+            <h3>✅ Plussid</h3>
+            <ul>
+              <li>5K resolutsioon — teravam pilt kui XR Elite</li>
+              <li>120° vaateväli — avaram kui enamik konkurente</li>
+              <li>Eye tracking sisseehitatud</li>
+              <li>Hand tracking + face tracking</li>
+              <li>DisplayPort lossless PCVR ühendus</li>
+              <li>Hot-swappable aku — vaheta liikvel</li>
+              <li>Suurepärane äri- ja koolituskasutuseks</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <h3>❌ Miinused</h3>
+            <ul>
+              <li>Snapdragon XR2 Gen1 — sama mis XR Elite-l!</li>
+              <li>Fresnel läätsed — god-rays efekt</li>
+              <li>785g — raske kandmiseks</li>
+              <li>€999 — väga kallis</li>
+              <li>Viveport kataloog on nõrk</li>
+              <li>PCVR vajab eraldi Wired Streaming Kit (+€149)</li>
+              <li>Ei sobi tarbijale hinna-kvaliteedi suhtelt</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPETSIFIKATSIOONID -->
+    <section class="card" id="specs">
+      <div class="pad">
+        <div class="kicker">Tehnilised andmed</div>
+        <h2><span class="gradient-text">Spetsifikatsioonid</span></h2>
+        <table class="spec-table">
+          <tbody>
+            <tr><td>Resolutsioon</td><td>2448×2448 pikselit silma kohta (~5K kokku)</td></tr>
+            <tr><td>Vaateväli</td><td>120° (lubatud) · praktikas ~114° horisontaalselt</td></tr>
+            <tr><td>Kaadrisagedus</td><td>90Hz (standalone) · 120Hz (DisplayPort režiimis)</td></tr>
+            <tr><td>Läätsed</td><td>Fresnel läätsed</td></tr>
+            <tr><td>Kiip</td><td>Snapdragon XR2 Gen1</td></tr>
+            <tr><td>RAM</td><td>12GB</td></tr>
+            <tr><td>Salvestus</td><td>128GB sisemälu + microSD kuni 2TB</td></tr>
+            <tr><td>Aku</td><td>Hot-swappable, ~2h kasutust</td></tr>
+            <tr><td>Kaal</td><td>785g (ilma kontrolleriteta)</td></tr>
+            <tr><td>Tracking</td><td>Inside-out, eye tracking, hand tracking, face tracking</td></tr>
+            <tr><td>PCVR</td><td>DisplayPort (Wired Streaming Kit, +€149)</td></tr>
+            <tr><td>Ühenduvus</td><td>WiFi 6E, Bluetooth 5.2, USB-C</td></tr>
+            <tr><td>Passthrough</td><td>Stereoskoopiline värviline passthrough</td></tr>
+            <tr><td>Hind</td><td>~€999 (EU poest)</td></tr>
+          </tbody>
+        </table>
+
+        <div class="warn-box">
+          <strong>⚠️ Kiibivalik pettumust valmistav:</strong> Snapdragon XR2 Gen1 on sama kiip mis XR Elite-l ja Focus 3-l. HTC selgitas et kuna Focus Vision on peamiselt PCVR-seade, pole uuema kiibi vajadus sama suur — aga €999 hinnaga võiks oodata Gen2 kiipi nagu Quest 3-l.
+        </div>
+      </div>
+    </section>
+
+    <!-- EKRAAN JA OPTIKA -->
+    <section class="card" id="ekraan">
+      <div class="pad">
+        <div class="kicker">Visuaalne kogemus</div>
+        <h2><span class="gradient-text">Ekraan ja optika</span></h2>
+
+        <div class="card-flex">
+          <div class="card-text" style="flex:1;">
+            <p>Focus Vision'i <strong>5K resolutsioon ja 120° vaateväli</strong> on selle seadme suurimad tugevused. Pilt on teravam kui XR Elite-l ja vaateväli laiem kui Quest 3-l.</p>
+
+            <div class="rating-bars">
+              <div class="rating-row">
+                <span class="rating-label">Resolutsioon</span>
+                <div class="rating-track"><div class="rating-fill" style="width:88%"></div></div>
+                <span class="rating-val">8.8</span>
+              </div>
+              <div class="rating-row">
+                <span class="rating-label">Vaateväli</span>
+                <div class="rating-track"><div class="rating-fill" style="width:85%"></div></div>
+                <span class="rating-val">8.5</span>
+              </div>
+              <div class="rating-row">
+                <span class="rating-label">Läätsekvaliteet</span>
+                <div class="rating-track"><div class="rating-fill" style="width:60%"></div></div>
+                <span class="rating-val">6.0</span>
+              </div>
+              <div class="rating-row">
+                <span class="rating-label">Passthrough</span>
+                <div class="rating-track"><div class="rating-fill" style="width:82%"></div></div>
+                <span class="rating-val">8.2</span>
+              </div>
+            </div>
+
+            <div class="info-box">
+              <strong>💡 120° vaateväli praktikas:</strong> HTC lubab 120° diagonaalset vaatevälja — mõõtmised näitavad ~114° horisontaalselt. Näopadja kaugus läätsedest vähendab tegelikku vaatevälja. Siiski laiem kui Quest 3 (110°).
+            </div>
+            <div class="warn-box">
+              <strong>⚠️ Fresnel läätsed:</strong> Vaatamata kõrgele resolutsioonile kannatab pilt god-rays efekti all — eredad objektid loovad läikivaid kiirjaid. Quest 3 pancake läätsed on selles osas paremad.
+            </div>
+          </div>
+          <div class="compare-images" style="overflow:hidden; max-width:400px;">
+            <img src="/assets/img/ostujuhid/htc-vive-focus-vision-god-rays-effect.webp"
+                 alt="HTC Vive Focus Vision ekraanil virtuaalprillides Fresnel läätsedega on näha God Rays-efektid. "
+                 style="width:100%;border-radius:12px;" loading="lazy">
+                 <div class="video-box" style="width:100%;">
+                  <video autoplay loop muted playsinline controls
+                    aria-label="Fresnel läätsede god-rays efekt VR-prillides">
+                    <source src="/assets/img/blog/fresnel-god-rays-vr.mp4" type="video/mp4">
+                    Sinu brauser ei toeta videot.
+                  </video>
+                  <div class="video-caption">God-rays efekt Fresnel läätsedega VR-is.</div>
+                </div>
+              </div>
+
+
+          </div>  
+        
+
+      </div>
+    </section>
+
+    <!-- PCVR -->
+    <section class="card" id="pcvr">
+      <div class="pad">
+        <div class="kicker">Arvutiga ühendamine</div>
+        <h2><span class="gradient-text">DisplayPort PCVR — ainulaadne funktsioon</span></h2>
+
+        <p>Focus Vision'i suurim eristusjoon on <strong>lossless DisplayPort PCVR ühendus</strong> — see on ainulaadne funktsioon mida ükski teine standalone VR-seade ei paku. WiFi või USB-C asemel saad puhta, komprimeerimata signaali otse arvutist.</p>
+
+        <div class="info-box">
+          <strong>💡 Mida see tähendab praktikas:</strong> Quest 3 Air Link kompresseerib pilti WiFi kaudu edastamisel — nähtav kvaliteedikaotus. Focus Vision DisplayPort annab sama kvaliteedi mis oleks pilt otse monitoril. Graafika disaineritele ja arhitektidele on see oluline erinevus.
+        </div>
+
+        <div class="warn-box">
+          <strong>⚠️ Wired Streaming Kit on eraldi ost:</strong> Täielikuks PCVR kasutuseks on vaja Wired Streaming Kit lisaseadet (+€149). See tuleb hinna sisse arvestada — tegelik PCVR hind on ~€1148.
+        </div>
+
+        <div class="rating-bars" style="margin-top:16px;">
+          <div class="rating-row">
+            <span class="rating-label">PCVR kvaliteet</span>
+            <div class="rating-track"><div class="rating-fill" style="width:90%"></div></div>
+            <span class="rating-val">9.0</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Seadistamise lihtsus</span>
+            <div class="rating-track"><div class="rating-fill" style="width:65%"></div></div>
+            <span class="rating-val">6.5</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Hind/kvaliteet</span>
+            <div class="rating-track"><div class="rating-fill" style="width:55%"></div></div>
+            <span class="rating-val">5.5</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÄRIKASUTUS -->
+    <section class="card" id="ari" style="background:var(--fv-bg);border-color:var(--fv-border);">
+      <div class="pad">
+        <div class="kicker">Kus see seade tõeliselt särab</div>
+        <h2><span class="gradient-text">Ärikasutus — Focus Vision'i tugevus</span></h2>
+
+        <div class="card-flex">
+          <div class="card-text">
+            <p>Focus Vision on disainitud <strong>ettevõtetele, mitte tarbijatele</strong>. Eye tracking, hand tracking ja face tracking koos hot-swappable akuga teevad selle ideaalseks:</p>
+
+            <ul class="list" style="margin:16px 0;">
+              <li><strong>Koolitus ja simulatsioonid</strong> — meditsiinilised protseduurid, tehase väljaõpe, ohutuskoolitused</li>
+              <li><strong>Arhitektuur ja disain</strong> — 3D mudelite vaatamine PCVR kaudu lossless kvaliteediga</li>
+              <li><strong>Virtuaalsed koosolekud</strong> — face tracking võimaldab näoilmete edastamist avatarile</li>
+              <li><strong>Meditsiinirakendused</strong> — kirurgilised simulatsioonid, anatoomia õppimine</li>
+            </ul>
+
+            <div class="good-box">
+              <strong>✅ Hot-swappable aku</strong> — saad akut vahetada ilma seadet välja lülitamata. Pika tööpäeva vältel ei pea muretsema laadimise pärast — lihtsalt vaheta aku!
+            </div>
+          </div>
+          <div class="card-image">
+            <img src="/assets/img/ostujuhid/htc-vive-focus-vision-virtuaalprillid-kontoris.webp"
+                 alt="HTC Vive Focus Vision ärikasutus — VR koolitus kontori ettevõttes virtuaalselt."
+                 style="width:100%;border-radius:12px;" loading="lazy"><br>
+            <img src="/assets/img/ostujuhid/htc-vive-focus-vision-professionaalses-arikasutuses.webp"
+                 alt="HTC Vive Focus Vision profi-kasutus — VR auto pidurisüsteemi disain ja testimine virtuaalselt ettevõttes."
+                 style="width:100%;border-radius:12px;" loading="lazy"><br>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERII -->
+    <section class="card">
+      <div class="pad">
+        <div class="kicker">Galerii</div>
+        <h2><span class="gradient-text">HTC Vive Focus Vision</span> – kuidas see välja näeb</h2>
+        <p class="meta-info">Kliki pildil, et vaadata suuremalt.</p>
+        <div class="gallery-grid">
+          <img src="/assets/img/ostujuhid/htc-vive-focus-vision-5K-vr-prillid-eestis.webp"
+               alt="HTC Vive Focus Vision eestvaade – 5K VR-prillid lähivaates. Virtuaalprillid Eestist."
+               loading="lazy" onclick="openLightbox(this.src, this.alt)">
+          <img src="/assets/img/ostujuhid/htc-vive-focus-vision-liitreaalsus-virtuaalprillidega.webp"
+               alt="HTC Vive Focus Vision VR-prillid kasutuses – inimene VR-prillid peas multiplayer mängu mängimas arcades."
+               loading="lazy" onclick="openLightbox(this.src, this.alt)">
+          <img src="/assets/img/ostujuhid/HTC-VIve-Focus-Vision-kontrolleritega-eestvaade-purple.webp"
+               alt="HTC Vive Focus Vision kontrollerid ja VR-prillid - komplekt. Virtuaalprillid VR-reaalsuse nautimiseks."
+               loading="lazy" onclick="openLightbox(this.src, this.alt)">
+        </div>
+      </div>
+    </section>
+
+    <!-- VÕRDLUS -->
+    <section class="card" id="vordlus">
+      <div class="pad">
+        <div class="kicker">Kolmene võrdlus</div>
+        <h2><span class="gradient-text">Focus Vision vs XR Elite vs Quest 3</span></h2>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Roheline = võitja selles kategoorias</p>
+
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Kategooria</th>
+              <th class="fv">Focus Vision</th>
+              <th class="xre">XR Elite</th>
+              <th class="q3">Quest 3</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hind</td>
+              <td>~€999</td>
+              <td>~€799</td>
+              <td class="winner q3">~€549 ✓</td>
+            </tr>
+            <tr>
+              <td>Resolutsioon/silm</td>
+              <td class="winner fv">2448×2448 ✓</td>
+              <td>1920×1920</td>
+              <td>2064×2208</td>
+            </tr>
+            <tr>
+              <td>Läätsed</td>
+              <td>Fresnel</td>
+              <td>Pancake</td>
+              <td class="winner q3">Pancake ✓</td>
+            </tr>
+            <tr>
+              <td>Vaateväli</td>
+              <td class="winner fv">120° ✓</td>
+              <td>110°</td>
+              <td>110°</td>
+            </tr>
+            <tr>
+              <td>Kiip</td>
+              <td>XR2 Gen1 ⚠️</td>
+              <td>XR2 Gen1 ⚠️</td>
+              <td class="winner q3">XR2 Gen2 ✓</td>
+            </tr>
+            <tr>
+              <td>Kaal</td>
+              <td>785g ⚠️</td>
+              <td>614g</td>
+              <td class="winner q3">515g ✓</td>
+            </tr>
+            <tr>
+              <td>Eye tracking</td>
+              <td class="winner fv">✅ Jah ✓</td>
+              <td>❌ Ei</td>
+              <td>❌ Ei</td>
+            </tr>
+            <tr>
+              <td>PCVR</td>
+              <td class="winner fv">DisplayPort ✓</td>
+              <td>WiFi/USB</td>
+              <td>WiFi/USB</td>
+            </tr>
+            <tr>
+              <td>Mängukataloog</td>
+              <td>Viveport ⚠️</td>
+              <td>Viveport ⚠️</td>
+              <td class="winner q3">Meta Store ✓</td>
+            </tr>
+            <tr>
+              <td>Hot-swap aku</td>
+              <td class="winner fv">✅ Jah ✓</td>
+              <td>❌ Ei</td>
+              <td>❌ Ei</td>
+            </tr>
+            <tr>
+              <td>Ärikasutus</td>
+              <td class="winner fv">⭐⭐⭐⭐⭐ ✓</td>
+              <td>⭐⭐⭐⭐</td>
+              <td>⭐⭐⭐</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="info-box">
+          <strong>💡 Võrdluse järeldus:</strong> Focus Vision võidab resolutsiooni, vaatevälja, eye trackingu ja PCVR kvaliteedi osas. Quest 3 võidab hinna, kiibivaliku, kaalu ja mängukataloogi osas. XR Elite jääb mõlema vahele ilma selge tugevuseta.
+        </div>
+      </div>
+    </section>
+
+    <!-- KELLELE SOBIB -->
+    <section class="card" id="kellele">
+      <div class="pad">
+        <div class="kicker">Sinu jaoks?</div>
+        <h2><span class="gradient-text">Kellele Focus Vision sobib — ja kellele mitte</span></h2>
+        <div class="for-whom-grid">
+          <div class="for-card yes">
+            <div class="for-title">✅ Suurepärane valik kui...</div>
+            <ul class="for-list">
+              <li>Oled ettevõte — koolitus, meditsiin, arhitektuur</li>
+              <li>Vajad lossless DisplayPort PCVR ühendust</li>
+              <li>Eye tracking on sinu rakendusele vajalik</li>
+              <li>Hot-swappable aku on oluline (pikad sessioonid)</li>
+              <li>Hind pole peamine tegur</li>
+            </ul>
+          </div>
+          <div class="for-card no">
+            <div class="for-title">❌ Ära osta kui...</div>
+            <ul class="for-list">
+              <li>Tahad mängida — Quest 3 on parem poole hinnaga</li>
+              <li>Hind on oluline — €999 on palju</li>
+              <li>Tahad kerget seadet — 785g on raske</li>
+              <li>Vajad suurt mängukataloogi — Viveport on nõrk</li>
+              <li>Oled esimest VR-seadet ostmas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LÕPLIK HINNANG -->
+    <section class="card" id="verdict" style="background:var(--fv-bg);border-color:var(--fv-border);">
+      <div class="pad">
+        <div class="kicker">Lõplik hinnang</div>
+        <span class="verdict-badge">🏢 Parim äri-VR seade</span>
+        <h2><span class="gradient-text">Meie otsus: tugev äritööriist, nõrk tarbijaseade</span></h2>
+
+        <div class="verdict-box">
+          <div class="verdict-score">
+            <div class="verdict-num">7.2</div>
+            <div class="verdict-max">/10</div>
+            <div class="stars" style="margin-top:8px;">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              <span class="star">★</span><span class="star half">★</span>
+            </div>
+            <div class="verdict-label">Ärikasutajale</div>
+          </div>
+          <div class="verdict-text">
+            <h3>HTC Vive Focus Vision — aus kokkuvõte</h3>
+            <p>Focus Vision on <strong>tehnilistelt näitajatelt imponeeriv</strong> — 5K resolutsioon, 120° vaateväli, eye tracking ja ainulaadne DisplayPort PCVR ühendus on tõelised tugevused ärikasutajale.</p>
+            <p>Aga <strong>€999 hinna juures on kompromissid liiga suured tarbijale</strong> — Snapdragon XR2 Gen1 on vananenud kiip, Fresnel läätsed tekitavad god-rays efekti ja 785g kaal on ebamugav pikemaks kandmiseks.</p>
+            <p>Quest 3 pakub paremaid läätseid, kiiremat kiipi ja tohutut mängukataloogi — poole hinnaga.</p>
+          </div>
+        </div>
+
+        <div class="rating-bars">
+          <div class="rating-row">
+            <span class="rating-label">Ekraan</span>
+            <div class="rating-track"><div class="rating-fill" style="width:85%"></div></div>
+            <span class="rating-val">8.5</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Jõudlus</span>
+            <div class="rating-track"><div class="rating-fill" style="width:55%"></div></div>
+            <span class="rating-val">5.5</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Mugavus</span>
+            <div class="rating-track"><div class="rating-fill" style="width:60%"></div></div>
+            <span class="rating-val">6.0</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Mängukataloog</span>
+            <div class="rating-track"><div class="rating-fill" style="width:45%"></div></div>
+            <span class="rating-val">4.5</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Ärikasutus</span>
+            <div class="rating-track"><div class="rating-fill" style="width:92%"></div></div>
+            <span class="rating-val">9.2</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">Hind/kvaliteet</span>
+            <div class="rating-track"><div class="rating-fill" style="width:58%"></div></div>
+            <span class="rating-val">5.8</span>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:20px;align-items:flex-start;margin-top:20px;flex-wrap:wrap;">
+          <div style="flex:1;min-width:250px;">
+            <div class="good-box">
+              <strong>✅ Vali Focus Vision kui</strong> oled ettevõte kes vajab eye trackingi, DisplayPort PCVR-i ja hot-swappable akut. Ärikasutusele on see parim standalone VR turul.
+            </div>
+            <div class="bad-box">
+              <strong>❌ Vali Quest 3 kui</strong> oled tarbija — saad parema kiibiga, kergemad pancake läätsed, tohutu mängukataloogi ja säästid €450.
+            </div>
+          </div>
+          <div style="flex-shrink:0;width:min(400px,100%);">
+            <img src="/assets/img/ostujuhid/htc-vive-focus-vision-liitreaalsus-multiverse-aris.webp" 
+            alt="HTC Vive Focus Vision lõplik võrdluse hinnang – äri-VR seade töös kontoris, ettevõttes või firmas." 
+                 style="width:100%; border-radius:12px; margin-top:20px;" loading="lazy">
+          </div>
+        </div>
+
+        <div class="btnrow" style="margin-top:20px;">
+          <a href="/ostujuhid/htc-vive-xr-elite-ulevaade.html" class="btn primary">XR Elite ülevaade →</a>
+          <a href="/ostujuhid/meta-quest-3-arvustus.html" class="btn good">Quest 3 ülevaade →</a>
+          <a href="/vordlused/index.html" class="btn">Kõik võrdlused</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KASUTAJATE ARVUSTUSED -->
+    <section class="card" id="arvustused">
+      <div class="pad">
+        <div class="kicker">Päris kasutajad · Eesti</div>
+        <h2><span class="gradient-text">Mida ütlevad kasutajad?</span></h2>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:20px;">Kogutud arvustused HTC Vive Focus Vision kasutajatelt Eestis.</p>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div style="background:rgba(34,211,238,0.04);border:1px solid rgba(34,211,238,0.15);border-radius:14px;padding:20px;">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+              <span style="font-size:20px;">⭐⭐⭐⭐⭐</span>
+              <strong style="color:var(--text);">Aivar M.</strong>
+              <span style="font-size:12px;color:var(--muted);">· Tallinn · kasutab 5 kuud · ettevõte</span>
+            </div>
+            <p style="margin:0;font-size:14px;line-height:1.7;color:var(--text);">"Kasutame Focus Vision-it meie ettevõttes koolitusmaterjalide jaoks. Eye tracking töötab suurepäraselt — avatari silmad liiguvad õigesti virtuaalkoosolekutel. Hot-swappable aku on äkipäine — saame terve päeva kasutada ilma laadimispausita. Ärikasutajale suurepärane investeering."</p>
+          </div>
+
+          <div style="background:rgba(124,92,255,0.04);border:1px solid rgba(124,92,255,0.15);border-radius:14px;padding:20px;">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+              <span style="font-size:20px;">⭐⭐⭐⭐☆</span>
+              <strong style="color:var(--text);">Kristjan T.</strong>
+              <span style="font-size:12px;color:var(--muted);">· Tartu · kasutab 3 kuud · PCVR entusiast</span>
+            </div>
+            <p style="margin:0;font-size:14px;line-height:1.7;color:var(--text);">"DisplayPort PCVR ühendus on tõeliselt muljetavaldav — pilt on palju selgem kui Quest Air Link kaudu. Arhitektuuriprojektide vaatamiseks ideaalne. Miinus on hind ja see, et Wired Streaming Kit on eraldi ost. Kogukulu tuli üle €1100 aga PCVR kasutajatele on see täiuslik."</p>
+          </div>
+
+          <div style="background:rgba(245,197,24,0.04);border:1px solid rgba(245,197,24,0.15);border-radius:14px;padding:20px;">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+              <span style="font-size:20px;">⭐⭐⭐⭐☆</span>
+              <strong style="color:var(--text);">Liisa V.</strong>
+              <span style="font-size:12px;color:var(--muted);">· Viljandi · kasutab 2 kuud</span>
+            </div>
+            <p style="margin:0;font-size:14px;line-height:1.7;color:var(--text);">"Ostsin mängimiseks ja kahetsen natuke — Viveport kataloog on Quest Store-iga võrreldes tühi. Pilt on terav ja vaateväli suur, aga 785g tundub kaela peal tunni pärast raske. Ärikasutajale annan 5 tähte, tarbijale soovitaksin pigem Quest 3."</p>
+          </div>
+
+        </div>
+
+        <div style="margin-top:16px;padding:14px;background:rgba(255,255,255,0.03);border-radius:10px;display:flex;align-items:center;gap:12px;">
+          <span style="font-size:32px;font-weight:900;color:#22d3ee;">4.3</span>
+          <div>
+            <div style="font-size:18px;">⭐⭐⭐⭐☆</div>
+            <div style="font-size:12px;color:var(--muted);">Põhineb 3 arvustusel · Eesti kasutajad</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KKK -->
+    <section class="card" id="kkk">
+      <div class="pad">
+        <div class="kicker">Sagedased küsimused</div>
+        <h2><span class="gradient-text">KKK – HTC Vive Focus Vision</span></h2>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-question">Kas Focus Vision sobib mängimiseks? <span>▾</span></button>
+            <div class="faq-answer"><p>Piiratud kujul — Viveport kataloog on väike. PCVR kaudu saad SteamVR mängud aga Quest 3 on mängimiseks palju parem valik poole hinnaga.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Mis vahe on Focus Vision ja XR Elite vahel? <span>▾</span></button>
+            <div class="faq-answer"><p>Focus Vision on kõrgema resolutsiooniga (5K vs 4K), eye trackinguga, DisplayPort PCVR toega ja hot-swappable akuga. XR Elite on kergem (614g vs 785g) ja odavam (~€799 vs ~€999).</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kas Focus Vision töötab ilma arvutita? <span>▾</span></button>
+            <div class="faq-answer"><p>Jah — Focus Vision on standalone seade Snapdragon XR2 Gen1 kiibiga. PCVR on lisavõimalus mitte kohustus. Standalone kasutus on piiratud kiibi vanuse tõttu.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kas Focus Vision on ärikasutuseks hea? <span>▾</span></button>
+            <div class="faq-answer"><p>Jah — eye tracking, hand tracking, face tracking ja hot-swappable aku teevad selle suurepäraseks äri-, koolitus- ja meditsiinirakendusteks. See on Focus Vision'i selge tugevus.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kust saab Focus Vision Eestis osta? <span>▾</span></button>
+            <div class="faq-answer"><p>Focus Vision on saadaval HTC ametlikust EU poest. Hind ~€999. PCVR kasutuseks vajalik Wired Streaming Kit on eraldi ~€149.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  <!-- OSTA CTA -->
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Valmis ostma?</div>
+        <h2>HTC Vive Focus Vision — äriklass</h2>
+        <p>Alates 979€ · Toimetuse soovitus 7.2/10</p>
+        <div class="btnrow">
+        <a class="btn good" href="/osta/htc-vive-focus-vision.html">Vaata hindasid →</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" width="600" height="400" src="/assets/img/ostujuhid/htc-vive-focus-vision-vr-prillid-virtuaalnereaalsus-xr.webp" alt="HTC Vive Focus Vision VR-prillid" onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+    <p class="meta-info">
+      <time datetime="2026-03-20">Avaldatud: 20. märts 2026</time>
+      • <span>Lugemisaeg: ~7 min</span> •
+      <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+    </p>
+
+  </article>
+</main>
+
+<div id="lightbox" class="lightbox" aria-hidden="true" onclick="closeLightbox(event)">
+  <button class="lightbox-close" aria-label="Sulge pilt">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+
+  function openLightbox(src, alt) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox-img').alt = alt;
+    lb.classList.add('show');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(event) {
+    const lb = document.getElementById('lightbox');
+    if (event.target === lb || event.target.classList.contains('lightbox-close')) {
+      lb.classList.remove('show');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+  }
+
+  // TOC
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      if (window.scrollY > 400 && (articleRight - tocLeft) < 20) {
+        toc.classList.add('active');
+      } else { toc.classList.remove('active'); }
+      if (!isScrollingByClick) {
+        let current = '';
+        sections.forEach(sec => { if (sec.getBoundingClientRect().top <= 120) current = '#' + sec.id; });
+        tocLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === current); });
+      }
+    });
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+
+</body>
+</html>

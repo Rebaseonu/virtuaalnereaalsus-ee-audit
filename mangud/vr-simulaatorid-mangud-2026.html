@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Parimad VR-simulaatorid 2026 – lend, autosõit, rong ja rohkem | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Parimad VR-simulaatorid 2026 – Microsoft Flight Simulator, Gran Turismo 7, iRacing, DCS World. Milline seade sobib, mida vajad ja kust alustada?" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Parimad VR-simulaatorid 2026 – lend, autosõit, rong ja rohkem" />
+  <meta property="og:description" content="VR-simulaatorid on VR-i kõige muljetavaldavam kasutusala. Lennusimulaator, autosõit, rongid – parimad mängud ja seadmed 2026." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/vr-simulaatorid-mangud-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/vr-simulaatorid-mangud-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    .stars { display: inline-flex; gap: 2px; font-size: 18px; line-height: 1; }
+    .stars .star { color: #f5c518; text-shadow: 0 0 6px rgba(245,197,24,0.5); }
+    .stars .star-empty { color: rgba(255,255,255,0.2); }
+
+    .game-card {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      margin-bottom: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .game-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124,92,255,0.15); }
+    .game-card-img { width: 200px; height: 100%; min-height: 160px; object-fit: cover; }
+    .game-card-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+    .game-card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .game-card-title { font-size: 20px; font-weight: 700; margin: 0; color: var(--text); }
+    .game-card-meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .platform-badge { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 20px; background: rgba(124,92,255,0.15); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); white-space: nowrap; }
+    .platform-badge.pcvr { background: rgba(34,197,94,0.1); color: #22c55e; border-color: rgba(34,197,94,0.3); }
+    .platform-badge.psvr { background: rgba(59,130,246,0.1); color: #60a5fa; border-color: rgba(59,130,246,0.3); }
+    .game-card-desc { font-size: 14px; line-height: 1.7; color: var(--muted); margin: 0; }
+    .game-card-footer { display: flex; align-items: center; gap: 16px; margin-top: 4px; flex-wrap: wrap; }
+    .game-price { font-size: 13px; font-weight: 600; color: var(--text); }
+    .game-verdict { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; }
+    .verdict-must { background: rgba(245,197,24,0.15); color: #f5c518; border: 1px solid rgba(245,197,24,0.3); }
+    .verdict-great { background: rgba(34,197,94,0.1); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .verdict-good { background: rgba(124,92,255,0.1); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); }
+
+    .category-header { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke); }
+    .category-icon { font-size: 24px; }
+    .category-title { font-size: 22px; font-weight: 700; margin: 0; }
+    .category-count { font-size: 13px; color: var(--muted); margin-left: auto; }
+
+    /* Kompaktne nimekiri ülejäänud mängudele */
+    .sim-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .sim-list-item { display: flex; gap: 16px; align-items: flex-start; padding: 14px 16px; background: rgba(255,255,255,0.03); border: 1px solid var(--stroke); border-radius: 12px; }
+    .sim-list-num { font-size: 22px; font-weight: 900; color: rgba(124,92,255,0.3); min-width: 32px; line-height: 1.2; }
+    .sim-list-content { flex: 1; }
+    .sim-list-title { font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+    .sim-list-desc { font-size: 13px; color: var(--muted); margin: 0 0 6px; line-height: 1.6; }
+    .sim-list-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    /* Varustuse tabel */
+    .gear-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
+    .gear-box { background: rgba(255,255,255,0.03); border: 1px solid var(--stroke); border-radius: 12px; padding: 16px; }
+    .gear-box h3 { font-size: 15px; margin: 0 0 8px; }
+    .gear-box p { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.6; }
+
+    @media (max-width: 600px) {
+      .game-card { grid-template-columns: 1fr; }
+      .game-card-img { width: 100%; height: 180px; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/vr-simulaatorid-mangud-2026.html"
+    },
+        "headline": "Parimad VR-simulaatorid 2026 – lend, autosõit, rong ja rohkem",
+    "description": "VR-simulaatorid on VR-i kõige muljetavaldavam kasutusala. Lennusimulaator, autosõit, rongid – parimad mängud ja seadmed.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-21",
+    "dateModified": "2026-02-21"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "VR-simulaatorid 2026 – lend, autosõit, rong ja meri", "item": "https://virtuaalnereaalsus.ee/mangud/vr-simulaatorid-mangud-2026.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/vr-lennuki-simulaator-immersive-kokpit.webp" fetchpriority="high">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Kas Quest 3 sobib lennusimulaatoriks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Standalone-ina mitte — Quest 3 Snapdragon kiip ei tule lennusimulaatoritega hästi toime. PCVR režiimis Link kaabliga toimib hästi." }
+    },{
+      "@type": "Question",
+      "name": "Kas simracing vajab roolit?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ei vaja alustamiseks — VR-kontrolleritega saab mängida. Rool annab oluliselt parema kogemuse, aga pole kohustuslik." }
+    },{
+      "@type": "Question",
+      "name": "Milline on parim VR-seade lennusimulaatoriks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Valve Index on paljude lennusimulaatorimängijate lemmik tänu kõrgele vaateväljale ja heale pildi kvaliteedile PCVR-is." }
+    },{
+      "@type": "Question",
+      "name": "Kas Gran Turismo 7 VR töötab ainult PSVR2-ga?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah — Gran Turismo 7 VR on PSVR2 eksklusiiv." }
+    },{
+      "@type": "Question",
+      "name": "Milline arvuti on vaja MSFS VR jaoks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Microsoft Flight Simulator on üks nõudlikumaid mänge üldse. Soovitatav on vähemalt RTX 3080 + i7/Ryzen 7 + 32GB RAM." }
+    }]
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#miks-vr">📌 Miks VR muudab simulaatorid täiesti…</a>
+  <a href="#lennusimulaator">📌 Lennusimulaatorid</a>
+  <a href="#autosoit">📌 Autosõit ja simracing</a>
+  <a href="#rong">📌 Rongisimulaatorid</a>
+  <a href="#meri">📌 Mere- ja kosmosesimulaatorid</a>
+  <a href="#varustus">📌 Vajalik varustus simulaatoriteks</a>
+  <a href="#seadmed">👤 Milline VR-seade sobib simulaatorit…</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>VR-simulaatorid 2026 – lend, autosõit, rong ja meri</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">VR-simulaatorid</div>
+        <h1><span class="gradient-text">VR-simulaatorid 2026 – lend, autosõit, rong ja meri</span></h1>
+        <p>
+          VR-simulaatorid on midagi erilist.
+          Mängud on lõbusad – aga <strong>simulaator tekitab pettekujutluse,
+          et oled päriselt seal.</strong> Istud lennuki kokpitis
+          ja näed Tallinna tulesid all. Sõidad Nürburgringi
+          rajal ja tunned iga kurvi. See ei ole ekraan –
+          see on kogemus.
+        </p>
+        <p>
+          Simulaatorid on valdkond, kus VR on
+          <strong>fundamentaalselt parem</strong> kui tavaline ekraan –
+          sügavustaju, pea pööramine, ümbritseva maailma tunnetamine.
+          Need ei ole VR-i lisad, need on VR-i tugevaim argument.
+        </p>
+        <p style="background: rgba(124,92,255,.08); padding: 12px; border-radius: 8px; border-left: 3px solid var(--cta); margin-bottom: 0;">
+          <strong>Oluline teada:</strong> Enamik simulaatoreid vajab
+          PCVR-i (arvutit) – standalone Quest 3 ei tule
+          raskemate simulaatoritega toime. Gran Turismo 7 VR
+          on erand – see töötab PSVR2-ga.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/mangud/vr-lennuki-simulaator-immersive-kokpit.webp" 
+        alt="VR lennusimulaator cockpit. Parimad VR-simulaatorid 2026 on nii realistlikud et tekitavad päris adrenaliinitõusu.
+        Parimad VR-mängud 2026 - virtuaalnereaalsus.ee" loading="eager" onerror="this.style.display='none'" style="position:absolute; top:0px;">
+        <figcaption>Parimad VR-simulaatorid 2026 on nii realistlikud et tekitavad päris adrenaliinitõusu.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="quick-links">
+    <a href="#miks-vr" class="quick-link">Miks VR simulaatoritele?</a>
+    <a href="#lennusimulaator" class="quick-link">Lennusimulaatorid</a>
+    <a href="#autosoit" class="quick-link">Autosõit ja simracing</a>
+    <a href="#rong" class="quick-link">Rongisimulaatorid</a>
+    <a href="#meri" class="quick-link">Mere- ja kosmosesimulaatorid</a>
+    <a href="#varustus" class="quick-link">Vajalik varustus</a>
+    <a href="#seadmed" class="quick-link">Milline seade sobib?</a>
+    <a href="#kkk" class="quick-link">KKK</a>
+  </div>
+
+  <!-- MIKS VR -->
+  <section class="card" id="miks-vr" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Simulaatori argument</div>
+      <h2><span class="gradient-text">Miks VR muudab simulaatorid täiesti teiseks kogemuseks?</span></h2>
+
+      <p>
+        Lennusimulaatoreid on mängitud aastakümneid –
+        kolm monitori, rool, pedalid. Hea seadistusega saab
+        väga hea kogemuse. <strong>Aga VR lisab midagi,
+        mida monitorid ei suuda anda: sügavustaju ja
+        pea loomulikku pöörlemist.</strong>
+      </p>
+
+      <p>
+        Monitoril vaatad maandumisraja otsas alla –
+        näed lihtsalt pilti. VR-is kaldad pea alla
+        ja tunned kõhus, et oled kõrgel. Pöörled
+        lennukiga vasakule – vaatad üle õla ja näed maad
+        all. See ei ole visuaalne trikk, see on erinev
+        aju-keha kogemus.
+      </p>
+
+      <div class="quote-box">
+        Simulaatorikogukonnas on levinud ütlus:
+        <strong>"Kui oled korra VR-is lennanud,
+        on raske tagasi monitori juurde minna."</strong>
+        See ei ole liialdus – see on enamiku
+        simraceri ja lennusimulaatori fänni kogemus.
+      </div>
+
+      <h3>Kolm peamist eelist simulaatoritele</h3>
+      <div class="gear-grid">
+        <div class="gear-box">
+          <h3>🎯 Sügavustaju</h3>
+          <p>Näed maandumisrada kolmemõõtmelisena –
+          distants on päriselt tajutav.
+          Autosõidus näed kurvi sügavust ja
+          vastassuunalist liiklust reaalselt.</p>
+        </div>
+        <div class="gear-box">
+          <h3>👀 Pea loomulik pöörlemine</h3>
+          <p>Vaatad üle õla pimedas nurgas,
+          kaldad pead maandumisradade kontrollimiseks –
+          kõik loomulikult, ilma nuppudeta.</p>
+        </div>
+        <div class="gear-box">
+          <h3>🌍 Täielik immersioon</h3>
+          <p>Kõik ümberringi on maailm.
+          Ei ole raami, ei ole monitori servi –
+          ainult kokpit ja taevas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LENNUSIMULAATORID -->
+  <section class="card" id="lennusimulaator">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">✈️</span>
+        <h2 class="category-title" style="margin:0;">Lennusimulaatorid</h2>
+      </div>
+
+      <!-- MSFS top kaart -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/msfs-2026-vr-simulaator-lennuki-kokpit.webp" alt="Microsoft Flight Simulator 2026 VR cockpit - parim lennusimulaator" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Microsoft Flight Simulator 2024 VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Maailma parim lennusimulaator täielikus VR-is.
+            Fotorealistlik terve planeet – lenda Tallinnast
+            Helsingisse ja vaata alla, näed täpset kaardiinfot.
+            <strong>Iga lennuk on täielikult interaktiivne kokpit</strong> –
+            lülitid, hoovad, ekraanid, kõik käega puudutatav.
+            Ilmastikusüsteem, lennuteenindus, lennujuhtimine – kõik simuleeritud.
+            Eestlasele eriline kogemus: lenda üle Tallinna
+            linnasilueti VR-is.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€70 / Game Pass</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DCS kaart -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/dcs-world-vr-mangud-virtuaal-prillidega.png" alt="DCS World VR hävitajapiloot" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">DCS World VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            <strong>Maailma täpseim sõjaväelennuki simulaator.</strong>
+            F-16, F/A-18, Su-27 – kõik simuleeritud täieliku
+            täpsusega. VR-is istud hävitaja kokpitis,
+            näed vaenlast kauguses, teed manöövreid.
+            Tasuta baasversioon, moodulid ostetakse eraldi.
+            <strong>Kõrge õppimiskõver – aga reward on ületamatu.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta (moodulid alates ~€40)</span>
+            <span class="game-verdict verdict-must">Entusiastidele</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised lennusimulaatorid</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">X-Plane 12 VR</p>
+            <p class="sim-list-desc">Professionaalne lennusimulaator, mida kasutavad ka päris piloodid treeninguks. MSFS-ist tehniliselt täpsem füüsika, aga visuaalselt tagasihoidlikum. VR-tugi täielik.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€60</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">IL-2 Sturmovik VR</p>
+            <p class="sim-list-desc">Teise maailmasõja lennukite simulaator – propellerilennukite lahingud VR-is. Ajaloohuvilisele põnev alternatiiv kaasaegsete hävitajate kõrval.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€50</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- AUTOSÕIT -->
+  <section class="card" id="autosoit" style="background: linear-gradient(135deg, rgba(124,92,255,0.06) 0%, rgba(34,197,94,0.06) 100%);">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🏎️</span>
+        <h2 class="category-title" style="margin:0;">Autosõit ja simracing</h2>
+      </div>
+
+      <p>
+        Simracing on VR-simulaatorite kõige populaarsem
+        alamžanr – ja põhjusega. VR annab autosõidule
+        sügavustaju, mis muudab kurvide hindamise
+        ja distantside tajumise täiesti loomulikuks.
+        <strong>Professionaalsed võidusõitjad kasutavad
+        VR-simracing-ut päriselus treenimiseks.</strong>
+      </p>
+
+      <!-- Gran Turismo 7 top kaart -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/gran-turismo-7-gt7-ralli-simulaator-vr-prillidega.webp" alt="Gran Turismo 7 VR kokpit PSVR2" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Gran Turismo 7 VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge psvr">Ainult PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            Istud Porsche, Ferrari või Lamborghini kokpitis –
+            näed armatuurlauda täpselt, tunned PSVR2 haptika
+            kaudu rehvide murdumist ja tee vibratsiooni.
+            <strong>Graafika on kaasaegse konsooli tipptase.</strong>
+            Kogu GT7 mänguga – üle 400 auto, kõik rajad –
+            täielikult VR-is mängitav.
+            Parim argumend PSVR2 ostmiseks PS5 omanikule.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€70</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- iRacing top kaart -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/iracing-Assetto-Corsa-ralli-simulatsioon.webp" alt="iRacing VR online simracing" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">iRacing VR</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Maailma suurim online simracing-platvorm –
+            <strong>reaalsed võidusõitjad reaalajas, reaalsed rajad,
+            reaalne reputatsioonisüsteem.</strong>
+            Mõned Vormel 1 sõitjad kasutavad iRacing-ut
+            päriselus treeninguks. VR-is on kogemus
+            ületamatu – näed vastaste autosid enda kõrval,
+            tunned kurvi sügavust. Tellimuspõhine mudel.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€11/kuus + autod/rajad</span>
+            <span class="game-verdict verdict-must">Entusiastidele</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised autosõidusimulaatorid</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Assetto Corsa Competizione VR</p>
+            <p class="sim-list-desc">GT3-klassi võidusõidusimulaator Euroopa populaarseimatelt radadelt. Suurepärane füüsika, aktiivne moddimiskogukond. iRacing-ust odavam alternatiiv.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€30</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Dirt Rally 2.0 VR</p>
+            <p class="sim-list-desc">Ralliautode simulaator metsateedel ja kruusaradadel. VR-is on kitsad metsateed eriti pingelised – näed puuoksi enda kõrval. Üks intensiivsemaid simracing-kogemusi.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€40</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">5</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">BeamNG.drive VR</p>
+            <p class="sim-list-desc">Füüsikapõhine autode sandbox – täiuslik keha deformatsioon, katastaste sõidud, vabad maailmad. VR-is on autode lagunemine eriti mõjuv. Rohkem avatud maailm kui võistlussimulator.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="quote-box" style="margin-top: 24px;">
+        <strong>Varustuse nõuanne simracingiks:</strong>
+        Rool ja pedalid muudavad kogemuse fundamentaalselt –
+        kontrolleritega sõitmine on okei, aga päris simracing
+        algab rooliga. Logitech G29 (~€200) on populaarne
+        algusepakett, Fanatec GT (~€400+) on juba tõsisem valik.
+      </div>
+    </div>
+  </section>
+
+  <!-- RONG -->
+  <section class="card" id="rong">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🚂</span>
+        <h2 class="category-title" style="margin:0;">Rongisimulaatorid</h2>
+      </div>
+
+      <p>
+        Rongisimulaatorid on kitsam nišš –
+        aga kogukond on kirglik ja lojaalne.
+        VR-is muutub rongijuhtimine immersiiveks:
+        <strong>vaatad aknast välja ja näed raudteed
+        laiudes sinu ees, tunned kaarena kulgeva
+        tee sügavust.</strong>
+      </p>
+
+      <!-- Railworks top kaart -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/train-sim-world-5-vr-prillidega.webp" alt="Train Sim World VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Train Sim World 5</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Üks populaarsemaid rongisimulaatoreid –
+            Saksamaa, Suurbritannia, USA ja teiste
+            riikide raudteevõrgud täpselt modelleeritud.
+            VR-is istud juhi kabiinis, vaatad eest ja
+            küljelt – <strong>eriti muljetavaldav
+            läbi linnade ja mägimaastike sõites.</strong>
+            Moodulite süsteem lisab pidevalt uusi liine.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€35 (moodulid lisaks)</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised rongisimulaatorid</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">2</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Derail Valley VR</p>
+            <p class="sim-list-desc">Avatud maailma rongisimulaator koos logistikaelemendiga – vedeled kaupu, teenid raha, avad uusi vedureid. VR-optimeeritud algusest. Kergemini ligipääsetav kui Train Sim World.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="platform-badge">Quest 3</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Railroads Online VR</p>
+            <p class="sim-list-desc">Multiplayer rongisimulaator, kus ehitad koos sõpradega raudteevõrku. Rohkem sandbox kui realistlik simulator, aga VR-toega ja sõbralik algajatele.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MERI JA KOSMOS -->
+  <section class="card" id="meri">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🚀</span>
+        <h2 class="category-title" style="margin:0;">Mere- ja kosmosesimulaatorid</h2>
+      </div>
+
+      <!-- No Man's Sky kaart -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/no-man-sky-vr-mangud-virtuaal-prillidega-pcvr.webp" alt="No Man's Sky VR kosmoses" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">No Man's Sky VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">PCVR</span>
+            <span class="platform-badge psvr">PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            Lenda kosmoses, maandu planeetidel, uuri
+            tsivilisatsioone, ehita baasi –
+            <strong>lõpmatus proceduraalselt genereeritud universumis.</strong>
+            VR-is on mastaabistamine eriti halvastavalt
+            vapustav – planeet kerkib ette,
+            sa lendad sisse atmosfääri, maandud ja
+            astud välja oma kosmoselaevast.
+            Kogu mäng koos kõigi uuendustega VR-toega.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised mere- ja kosmosesimulaatorid</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">2</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Elite: Dangerous VR</p>
+            <p class="sim-list-desc">Realistlik kosmosesimulaator täiskosmose mahus – kauplemist, võitlust, avastamist. VR-is on kosmoselaeva kokpit üks parimaid VR-kogemusi üldse. Kõrge õppimiskõver, aga tohutu sügavus.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Ultrawings 2</p>
+            <p class="sim-list-desc">Kerge lennusimulaator ultrakergete lennukitega – ligipääsetavam kui MSFS, aga ikkagi autentne kogemus. Quest 3-l standalone-ina töötav lennusimulaator neile, kellel PCVR puudub.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Kayak VR: Mirage</p>
+            <p class="sim-list-desc">Kajakisõit vapustavates loodusmaastikel – Antarktikas, troopilistel saartel, jõgedel. Rahulik, immersiivne, visuaalselt tohutu. Hea valik neile, kes tahavad looduskogemust ilma intensiivse simulaatorteta.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="platform-badge psvr">PSVR2</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VARUSTUS -->
+  <section class="card" id="varustus">
+    <div class="pad">
+      <div class="kicker">Lisavarustus</div>
+      <h2><span class="gradient-text">Vajalik varustus simulaatoriteks</span></h2>
+
+      <p>
+        VR-seade on alus – aga tõsine simulaatorikogemus
+        vajab sageli lisakontrollereid. Siin on ülevaade
+        sellest, mida erinevad simulaatoritüübid vajavad.
+      </p>
+
+      <div class="gear-grid">
+        <div class="gear-box">
+          <h3>✈️ Lennusimulaator</h3>
+          <p><strong>HOTAS (Hands On Throttle And Stick)</strong> – lennuki juhthoob ja gaas. Thrustmaster T16000M (~€120) on hea algusepakett. Rudder-pedalid (~€100+) lisavad täpsust. Ilma HOTASita on keyboard/kontrolleritega mängimine tüütu.</p>
+        </div>
+        <div class="gear-box">
+          <h3>🏎️ Simracing</h3>
+          <p><strong>Rool ja pedalid</strong> on hädavajalikud. Logitech G29 (~€200) on populaarne algusepakett. Fanatec GT DD (~€400+) on juba tõsisem valik. Rooli alus / iste (~€100-500) lisab mugavust.</p>
+        </div>
+        <div class="gear-box">
+          <h3>🚂 Rong</h3>
+          <p>Rongisimulaator töötab hästi ka VR-kontrolleritega – eraldi varustust ei vaja alustamiseks. Mõned entusiastid kasutavad päris rongijuhi puldimõõtmise kappe (~€200+).</p>
+        </div>
+        <div class="gear-box">
+          <h3>🖥️ Arvuti nõuded</h3>
+          <p>Simulaatorid on nõudlikud. MSFS VR vajab vähemalt <strong>RTX 4070</strong>, täisjõudluseks RTX 4090. iRacing on optimeeritum – RTX 3080 piisab. Vähem kui RTX 3070 – tulemus on pettumust valmistav.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MILLINE SEADE -->
+  <section class="card" id="seadmed" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Seadme valik</div>
+      <h2><span class="gradient-text">Milline VR-seade sobib simulaatoriteks?</span></h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Simulaatoritüüp</th>
+            <th>Parim seade</th>
+            <th>Miks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Lennusimulaator (MSFS, DCS)</strong></td>
+            <td>PCVR – Valve Index või Quest 3 Air Link</td>
+            <td>Nõuab võimsalt GPU-d, laias FOV-is täpsust</td>
+          </tr>
+          <tr>
+            <td><strong>Autosõit (Gran Turismo 7)</strong></td>
+            <td>PSVR2</td>
+            <td>GT7 VR on PSVR2 eksklusiiv, haptika on oluline</td>
+          </tr>
+          <tr>
+            <td><strong>Autosõit (iRacing, ACC)</strong></td>
+            <td>PCVR – Quest 3 Air Link</td>
+            <td>SteamVR platvorm, paindlik seadistus</td>
+          </tr>
+          <tr>
+            <td><strong>Rongisimulaator</strong></td>
+            <td>PCVR – Quest 3 Air Link</td>
+            <td>Train Sim World ja Derail Valley PCVR-optimeeritud</td>
+          </tr>
+          <tr>
+            <td><strong>Kosmosesimulaator (No Man's Sky)</strong></td>
+            <td>Quest 3 Air Link või PSVR2</td>
+            <td>Mõlemal platvormil saadaval, hea toetus</td>
+          </tr>
+          <tr>
+            <td><strong>Kerge lennusimulaator (Ultrawings)</strong></td>
+            <td>Quest 3 standalone</td>
+            <td>Ainus simulaatoritüüp, mis Quest 3-l hästi töötab</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box" style="margin-top: 20px;">
+        <strong>Kokkuvõte:</strong> Lennusimulaatorid ja simracing nõuavad peaaegu alati
+        PCVR-i – standalone Quest 3 ei tule raskemate simulaatoritega toime.
+        Erand on Gran Turismo 7 VR, mis on PSVR2 eksklusiiv,
+        ja Ultrawings 2, mis töötab Quest 3-l standalone-ina.
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">PCVR vajad?</div>
+        <h2>PCVR ostujuhend</h2>
+        <p>
+          Simulaatorid vajavad PCVR-i. Milline arvuti,
+          kuidas ühendada, mis seadmed sobivad –
+          kõik ühes kohas.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/kuidas-valida-vr-prillid-pc-arvutiga.html">PCVR ostujuhend</a>
+          <a class="btn" href="/ostujuhid/valve-index-ulevaade-arvustus.html">Valve Index ülevaade</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">GT7 huvitab?</div>
+        <h2>PSVR2 ülevaade</h2>
+        <p>
+          Gran Turismo 7 VR on PSVR2 eksklusiiv –
+          vaata meie PSVR2 ülevaadet, kas see on
+          sinu jaoks õige investeering.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PSVR2 ülevaade</a>
+          <a class="btn" href="/mangud/parimad-vr-mangud-2026.html">Kõik parimad VR-mängud</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas Quest 3 sobib lennusimulaatoriks? <span>▾</span></button>
+          <div class="faq-answer"><p>Standalone-ina mitte – Quest 3 Snapdragon kiip ei tule
+        Microsoft Flight Simulator-iga toime.
+        Air Link kaudu PCVR-ina töötab hästi,
+        kui sul on võimas arvuti (RTX 4070+).
+        Ultrawings 2 on erand – see töötab Quest 3-l standalone-ina.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas simracing vajab roolit? <span>▾</span></button>
+          <div class="faq-answer"><p>Ei vaja alustamiseks – VR-kontrolleritega saab mängida.
+        Aga <strong>tõeline simracing-kogemus algab rooliga.</strong>
+        Logitech G29 (~€200) on hea algusepakett.
+        Kontrolleritega sõitmine on pigem mäng, mitte simulator.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Milline on parim VR-seade lennusimulaatoriks? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Valve Index</strong> on paljude lennusimulaatori
+        entusiastide lemmik – laiem FOV (~130°) annab
+        parema ülevaate kokpitist. Quest 3 Air Link on
+        hea alternatiiv, kui sul juba Quest 3 on.
+        Mõlemad vajavad võimsat arvutit.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Gran Turismo 7 VR töötab ainult PSVR2-ga? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah – Gran Turismo 7 VR on PSVR2 eksklusiiv.</strong>
+        Arvutiga ei saa seda mängida. Alternatiiviks on
+        iRacing või Assetto Corsa Competizione PCVR-il.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Milline arvuti on vaja MSFS VR jaoks? <span>▾</span></button>
+          <div class="faq-answer"><p>Microsoft Flight Simulator on üks nõudlikumaid mänge üldse.
+        Minimaalset mõistlikku kogemust annab <strong>RTX 4070</strong>,
+        täisjõudluseks on soovitatav <strong>RTX 4090</strong>.
+        Alla RTX 3080 on kogemus pettumust valmistav.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+  <p></p>
+  <p class="meta-info">
+    <time datetime="2026-02-21">Avaldatud: 21. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~10 min</span>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">
+        See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.
+      </p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) {
+      modal.classList.remove('show'); document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { const modal = document.getElementById('affiliateModal'); if (modal.classList.contains('show')) { modal.classList.remove('show'); document.body.style.overflow = ''; } }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

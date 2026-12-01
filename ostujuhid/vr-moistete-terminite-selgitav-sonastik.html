@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR mõistete sõnastik 2026 – kõik terminid lahti seletatud | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="VR, AR, MR, XR, 6DoF, FOV, IPD, pancake läätsed, liitreaalsus – kõik virtuaalreaalsuse terminid ja mõisted eesti keeles lahti seletatud. Algajast entusiastini." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="VR mõistete sõnastik 2026 – kõik terminid lahti seletatud" />
+  <meta property="og:description" content="VR, AR, MR, XR, 6DoF, FOV, IPD, pancake läätsed – kõik VR terminid eesti keeles lahti seletatud." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/vr-moistete-terminite-selgitav-sonastik.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/vr-moistete-terminite-selgitav-sonastik.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    .term-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 4px;
+    }
+    .term-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .term-card:hover {
+      border-color: rgba(124,92,255,0.35);
+      background: rgba(124,92,255,0.04);
+    }
+    .term-name {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0 0 2px;
+      line-height: 1.2;
+    }
+    .term-et {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--cta);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 0 0 10px;
+    }
+    .term-desc {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.65;
+      margin: 0;
+    }
+    .term-desc strong {
+      color: var(--text);
+    }
+    .term-example {
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: rgba(125,249,255,0.05);
+      border-left: 2px solid rgba(125,249,255,0.3);
+      border-radius: 0 8px 8px 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .term-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+    .term-badge.alus { background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); }
+    .term-badge.kesk { background: rgba(245,197,24,0.12); color: #f5c518; border: 1px solid rgba(245,197,24,0.25); }
+    .term-badge.adv  { background: rgba(124,92,255,0.12); color: #a78bfa; border: 1px solid rgba(124,92,255,0.25); }
+    .cat-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 28px 0 16px;
+    }
+    .cat-divider-line {
+      flex: 1;
+      height: 1px;
+      background: var(--stroke);
+    }
+    .cat-divider-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+    }
+    .reveal { transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    details[open] summary span { transform: rotate(90deg); }
+    details summary { user-select: none; }
+    main.wrap > section, main.wrap > div { margin-bottom: 20px; }
+    /* Tabel kokkupandav */
+    .hidden-row { display: none; }
+    .hidden-row.show { display: table-row; }
+    .tabel-fade {
+      position: relative;
+      margin-top: -40px;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, rgba(16,24,38,0.95));
+      pointer-events: none;
+    }
+    .tabel-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 12px auto 0;
+      padding: 10px 24px;
+      border-radius: 999px;
+      border: 1px solid rgba(124,92,255,0.4);
+      background: rgba(124,92,255,0.08);
+      color: var(--cta);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tabel-toggle:hover {
+      background: rgba(124,92,255,0.16);
+      border-color: rgba(124,92,255,0.7);
+    }
+    .tabel-toggle .arrow { transition: transform 0.3s; }
+    .tabel-toggle.open .arrow { transform: rotate(180deg); }
+
+    @media (max-width: 640px) {
+      .term-grid { grid-template-columns: 1fr; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"
+    },{
+      "@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/"
+    },{
+      "@type": "ListItem", "position": 3, "name": "VR mõistete sõnastik", "item": "https://virtuaalnereaalsus.ee/ostujuhid/vr-moistete-sonastik.html"
+    }]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/ostujuhid/vr-moistete-terminite-selgitav-sonastik.html"
+    },
+        "headline": "VR mõistete sõnastik 2026 – kõik terminid lahti seletatud",
+    "description": "Kõik virtuaalreaalsuse terminid ja mõisted eesti keeles lahti seletatud – VR, AR, MR, XR, 6DoF, FOV, IPD, pancake läätsed ja palju muud.",
+    "author": { "@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html", "affiliation": { "@type": "Organization", "name": "Domus Capital OÜ" } },
+    "publisher": { "@type": "Organization", "name": "Virtuaalnereaalsus.ee", "url": "https://virtuaalnereaalsus.ee", "logo": { "@type": "ImageObject", "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp" } },
+    "datePublished": "2026-03-01",
+    "dateModified": "2026-03-01",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/vr-moistete-sonastik.html",
+    "inLanguage": "et"
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/vr-moistete-sonastik-hero.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "VR mõistete sõnastik 2026 – kõik terminid lahti seletatud",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/vr-moistete-terminite-selgitav-sonastik.html",
+    "description": "VR, AR, MR, XR, 6DoF, FOV, IPD, pancake läätsed, liitreaalsus – kõik virtuaalreaalsuse terminid ja mõisted eesti keeles lahti seletatud. Algajast entusiast"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Mis vahe on VR-il ja liitreaalsustel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VR isoleerib su täielikult pärismaailmast – näed ainult digitaalset keskkonda. Liitreaalsus (MR) ühendab päris- ja virtuaalmaailma – näed ümbritsevat ruumi JA digitaalseid objekte korraga. Quest 3 oskab mõlemat."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Miks on IPD nii oluline?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Kui VR-prillide läätsekaugus ei vasta su silmade vahele, on pilt udune ja silmad väsivad kiiresti. Enne ostmist mõõda oma IPD ja kontrolli et seade seda toetab."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas 6DoF on alati parem kui 3DoF?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mängimiseks – jah, alati. 3DoF sobib ainult passiivseks 360° videote vaatamiseks. Kõik kaasaegsed VR-mängud on loodud 6DoF jaoks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas PCVR on standalone-st parem?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PCVR annab parema graafika kui sul on võimas arvuti. Standalone on mugavam ja kaablita. Parim valik sõltub su vajadustest."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mitu Hz on VR-mängimiseks miinimum?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Minimaalselt 72 Hz, soovitavalt 90 Hz. Alla 72 Hz tekitab paljudel iiveldust. Kaasaegsed seadmed toetavad 90–144 Hz."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#sonastik">📌 Inglise → Eesti VR-sõnastik</a>
+  <a href="#uldmoistet">📌 Üldmõisted – VR, AR, MR, XR</a>
+  <a href="#riistvara">📌 Riistvara terminid</a>
+  <a href="#jalgimine">📌 Jälgimise terminid</a>
+  <a href="#ekraan">🖥️ Ekraani terminid</a>
+  <a href="#kasutus">📌 Kasutuse terminid</a>
+  <a href="#kkk">❓ KKK – VR terminid</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+      <li>VR mõistete sõnastik – kõik terminid lahti seletatud</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Ostujuhid · VR algajale ja entusiastile</div>
+        <h1><span class="gradient-text">VR mõistete sõnastik</span> – kõik terminid lahti seletatud</h1>
+        <p>
+          VR maailmas lendab ringi palju lühendeid ja ingliskeelseid termineid –
+          <strong>6DoF, FOV, IPD, pancake, liitreaalsus, PCVR…</strong>
+          Mis need tähendavad ja miks need olulised on?
+        </p>
+        <p>
+          Siin on kõik olulisemad VR mõisted eesti keeles lahti seletatud –
+          <strong>algajast entusiastini.</strong>
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/ostujuhid/vr-moistete-sonastik-hero.webp"
+             alt="VR mõistete sõnastik – virtuaalreaalsuse terminid eesti keeles"
+             loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>FOV, IPD, 6DoF, latency – need on sõnad mida kohtad iga VR-ostujuhendis ja siin saad teada mida need tähendavad.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- QUICK LINKS -->
+  <div class="quick-links">
+    <a href="#sonastik" class="quick-link">📖 Sõnastik</a>
+    <a href="#uldmoistet" class="quick-link">🌐 Üldmõisted</a>
+    <a href="#riistvara" class="quick-link">🔧 Riistvara</a>
+    <a href="#jalgimine" class="quick-link">🎯 Jälgimine</a>
+    <a href="#ekraan" class="quick-link">🖥️ Ekraan</a>
+    <a href="#kasutus" class="quick-link">🎮 Kasutus</a>
+    <a href="#kkk" class="quick-link">❓ KKK</a>
+  </div>
+
+  <!-- SISSEJUHATUS -->
+  <section class="card reveal">
+    <div class="pad">
+      <div class="kicker">Miks on terminid olulised?</div>
+      <h2><span class="gradient-text">Loe see läbi enne ostmist</span></h2>
+      <p>
+        Kui ostad VR-prille ilma termineid tundmata, võid maksta rohkem kui vaja
+        – või saada seadme, mis ei vasta ootustele.
+        <strong>FOV, IPD ja värskendussagedus mõjutavad otseselt seda, kui hea kogemus on.</strong>
+        6DoF vs 3DoF on erinevus "tõelise VR" ja "360° video" vahel.
+      </p>
+      <p style="background: rgba(167,139,250,0.07); border: 1px solid rgba(167,139,250,0.2); border-left: 3px solid #a78bfa; border-radius: 12px; padding: 14px 18px; font-size: 15px;">
+        💡 <strong>Nõuanne:</strong> Igas kaardis on märgitud tase –
+        <span style="color:#22c55e; font-weight:700;">Algtase</span> (kõik peavad teadma),
+        <span style="color:#f5c518; font-weight:700;">Kesktase</span> (kasulik teada) ja
+        <span style="color:#a78bfa; font-weight:700;">Edasijõudnu</span> (entusiastile).
+      </p>
+    </div>
+  </section>
+
+  <!-- TRANSLATE KAART -->
+  <section class="card reveal" id="sonastik">
+    <div class="pad">
+      <div class="kicker">Kiire viide</div>
+      <h2><span class="gradient-text">Inglise → Eesti VR-sõnastik</span></h2>
+      <p style="font-size: 15px; color: var(--muted); margin-bottom: 16px;">Kõik olulisemad VR terminid ühes kohas – inglise keelest eesti keelde.</p>
+      <div class="table-wrap">
+        <table class="tabel tabel-collapsible" id="vr-sonastik-tabel">
+          <thead>
+            <tr>
+              <th>Lühend</th>
+              <th>Inglise keeles</th>
+              <th>Eesti keeles</th>
+              <th>Ühe lausega</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>VR</strong></td><td>Virtual Reality</td><td>Virtuaalreaalsus</td><td>Prillid loovad täielikult digitaalse maailma, mis isoleerib sind pärismaailmast.</td></tr>
+            <tr><td><strong>AR</strong></td><td>Augmented Reality</td><td>Liitreaalsus</td><td>Digitaalsed objektid kuvatakse pärismaailma peale, näiteks nutitelefoni kaamera kaudu.</td></tr>
+            <tr><td><strong>MR</strong></td><td>Mixed Reality</td><td>Segareaalsus</td><td>Virtuaalsed objektid reageerivad pärismaailmale – virtuaalne kast "seisab" pärisel laual.</td></tr>
+            <tr><td><strong>XR</strong></td><td>Extended Reality</td><td>Laiendatud reaalsus</td><td>Katustermin mis hõlmab kõiki VR, AR ja MR tehnoloogiaid korraga.</td></tr>
+            <tr><td><strong>FOV</strong></td><td>Field of View</td><td>Vaateväli</td><td>Nurk kraadides kui palju sa korraga näed – suurem number tähendab laiemat pilti.</td></tr>
+            <tr class="hidden-row"><td><strong>IPD</strong></td><td>Inter-Pupillary Distance</td><td>Silmadevahe</td><td>Kaugus su kahe pupilli vahel – vale IPD teeb pildi uduseks ja silmad väsivad.</td></tr>
+            <tr class="hidden-row"><td><strong>Hz</strong></td><td>Refresh Rate</td><td>Värskendussagedus</td><td>Mitu korda sekundis pilt uueneb – 90Hz on mugav miinimum, 120Hz+ on sujuv.</td></tr>
+            <tr class="hidden-row"><td><strong>PPD</strong></td><td>Pixels Per Degree</td><td>Piksleid kraadi kohta</td><td>Näitab pildi teravust VR-s – kõrgem number tähendab teravamat ja selgemat pilti.</td></tr>
+            <tr class="hidden-row"><td><strong>PCVR</strong></td><td>PC Virtual Reality</td><td>Arvuti-VR</td><td>VR-prillid ühendatakse võimsa arvutiga – parem graafika, aga vajab ~1000 €+ arvutit.</td></tr>
+            <tr class="hidden-row"><td><strong>SDE</strong></td><td>Screen Door Effect</td><td>Võrguefekt</td><td>Madala resolutsiooniga prillides nähtavad pikslitevahelised mustad jooned nagu võrk.</td></tr>
+            <tr class="hidden-row"><td><strong>MTP</strong></td><td>Motion-to-Photon Latency</td><td>Liikumise viivitus</td><td>Aeg pea liigutuse ja ekraani reageerimise vahel – üle 20ms tekitab iiveldust.</td></tr>
+            <tr class="hidden-row"><td><strong>LCD</strong></td><td>Liquid Crystal Display</td><td>Vedelkristallekraan</td><td>Heledamad värvid ja odavam toota – kasutusel Quest 3-l ja Valve Indexil.</td></tr>
+            <tr class="hidden-row"><td><strong>OLED</strong></td><td>Organic Light-Emitting Diode</td><td>Orgaaniline valgusdiood</td><td>Must on päriselt must, värvid elavamad – OLED: PSVR2 · Micro-OLED: Apple Vision Pro.</td></tr>
+            <tr class="hidden-row"><td><strong>HMD</strong></td><td>Head-Mounted Display</td><td>Peakomplekt</td><td>VR-prillide ametlik tehniline nimetus – kõik mis pähe pannakse ja ekraani sisaldab.</td></tr>
+            <tr class="hidden-row"><td><strong>RR</strong></td><td>Refresh Rate</td><td>Värskendussagedus</td><td>Mitu korda sekundis ekraan uueneb – 90Hz on mugav miinimum, 120Hz+ on sujuv.</td></tr>
+            <tr class="hidden-row"><td><strong>PT</strong></td><td>Passthrough</td><td>Liitreaalsus / läbivaade</td><td>Kaamerad näitavad pärismaailma prillide ekraanil reaalajas – Quest 3-l täisvärvline.</td></tr>
+            <tr class="hidden-row"><td><strong>IO</strong></td><td>Inside-Out Tracking</td><td>Sisemine jälgimine</td><td>Prillide enda kaamerad jälgivad ruumi – ei vaja väliseid baasjaamu.</td></tr>
+            <tr class="hidden-row"><td><strong>OI</strong></td><td>Outside-In Tracking</td><td>Väline jälgimine</td><td>Välised baasjaamad (Lighthouses) jälgivad prille – täpseim aga nõuab eelseadistust.</td></tr>
+            <tr class="hidden-row"><td><strong>ET</strong></td><td>Eye Tracking</td><td>Silmajälgimine</td><td>Prillid teavad täpselt kuhu su silmad vaatavad – kasutusel PSVR2-l ja Vision Pro-l.</td></tr>
+            <tr class="hidden-row"><td><strong>HT</strong></td><td>Hand Tracking</td><td>Käejälgimine</td><td>Käed toimivad kontrolleritena ilma lisaseadmeteta – Quest 3-l olemas.</td></tr>
+            <tr class="hidden-row"><td><strong>MS</strong></td><td>Motion Sickness</td><td>Liikumisiiveldus</td><td>VR-s tekkiv iiveldus kui pilt liigub aga keha seisab – madal Hz ja kõrge latentsus põhjustavad.</td></tr>
+            <tr class="hidden-row"><td><strong>GS</strong></td><td>Guardian System</td><td>Turvapiir</td><td>Kasutaja joonistab põrandale virtuaalse piiri – Quest hoiatab kui lähenete seinale või mööblile.</td></tr>
+            <tr class="hidden-row"><td><strong>6DoF</strong></td><td>Six Degrees of Freedom</td><td>Kuus vabadusastet</td><td>Prillid jälgivad su liikumist kõigis suundades – sa saad päriselt ruumis ringi liikuda.</td></tr>
+            <tr class="hidden-row"><td><strong>3DoF</strong></td><td>Three Degrees of Freedom</td><td>Kolm vabadusastet</td><td>Jälgib ainult pea pöördeid – füüsilist liikumist ei jälgita, sobib vaid videote vaatamiseks.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tabel-fade" id="sonastik-fade"></div>
+      <button class="tabel-toggle" id="sonastik-toggle" onclick="toggleSonastik()">
+        <span id="sonastik-toggle-text">Näita kõiki 24 terminit</span>
+        <span class="arrow">▼</span>
+      </button>
+    </div>
+  </section>
+
+    <!-- ÜLDMÕISTED -->
+  <section class="card reveal" id="uldmoistet">
+    <div class="pad">
+      <div class="kicker">Kõige olulisemad</div>
+      <h2><span class="gradient-text">Üldmõisted – VR, AR, MR, XR</span></h2>
+      <p style="font-size: 15px; color: var(--muted);">Need neli lühendit ajavad paljud segadusse – siin on selge vahe.</p>
+
+      <div class="term-grid">
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">VR – Virtual Reality</p>
+          <p class="term-et">Virtuaalreaalsus</p>
+          <p class="term-desc">
+            <strong>Täielikult arvutiga loodud keskkond</strong>, mis isoleerib su välismaailmast.
+            Paned prillid pähe ja oled täiesti teises maailmas – ümbritsev ruum kaob,
+            asendub digitaalse keskkonnaga.
+          </p>
+          <div class="term-example">📌 Näide: Mängid Beat Saberi – oled neoonsinisel laval, pärismaailma pole näha.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">AR – Augmented Reality</p>
+          <p class="term-et">Liitreaalsus (kitsas tähendus)</p>
+          <p class="term-desc">
+            <strong>Digitaalsed objektid kuvatakse pärismaailma peale</strong> – sa näed ümbritsevat ruumi,
+            aga selles on ka virtuaalseid elemente. Klassikaline AR on nutitelefonis,
+            arenenud AR on nutiprillidega.
+          </p>
+          <div class="term-example">📌 Näide: Pokémon GO telefonis – pokémonid ilmuvad päris tänavale.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">MR – Mixed Reality</p>
+          <p class="term-et">Segareaalsus</p>
+          <p class="term-desc">
+            Virtuaalsed objektid ei ole lihtsalt pildi peal –
+            <strong>need "saavad aru" pärismaailmast ja reageerivad sellele.</strong>
+            Virtuaalne kast "seisab" pärisel laual, mitte ei hõlju selle kohal.
+            Quest 3 liitreaalsus on tegelikult MR, mitte AR.
+          </p>
+          <div class="term-example">📌 Näide: Quest 3-s asetad virtuaalse ekraani pärisele seinale – see jääb sinna kinni.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">XR – Extended Reality</p>
+          <p class="term-et">Laiendatud reaalsus</p>
+          <p class="term-desc">
+            <strong>Katustermin kõigi eelnimetatud tehnoloogiate jaoks</strong> –
+            VR + AR + MR = XR. Kasutatakse peamiselt tööstuses ja tehnoloogiamaailmas
+            kui räägitakse kõigist kolmest korraga.
+          </p>
+          <div class="term-example">📌 Näide: "XR seadmed" tähendab kõiki VR-, AR- ja MR-prille korraga.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RIISTVARA TERMINID -->
+  <section class="card reveal" id="riistvara">
+    <div class="pad">
+      <div class="kicker">Prillide spetsifikatsioonid</div>
+      <h2><span class="gradient-text">Riistvara terminid</span></h2>
+      <p style="font-size: 15px; color: var(--muted);">Need numbrid määravad ära kui hea ja mugav kogemus on.</p>
+
+      <div class="term-grid">
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">FOV – Field of View</p>
+          <p class="term-et">Vaateväli</p>
+          <p class="term-desc">
+            <strong>Nurk kraadides, kui palju sa ühel hetkel näed.</strong>
+            Inimese loomulik vaateväli on ~200°. VR-prillid on tavaliselt 90°–130°.
+            Kitsas FOV tekitab "tunneli efekti" – tunne nagu vaataksid läbi torupilu.
+          </p>
+          <div class="term-example">📌 Quest 3: ~110° · Valve Index: ~130° · Suurem = parem immersiivsus.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">IPD – Inter-Pupillary Distance</p>
+          <p class="term-et">Silmade vaheline kaugus</p>
+          <p class="term-desc">
+            <strong>Kaugus su kahe pupilli vahel millimeetrites.</strong>
+            Kui VR-prillide läätsevahe ei vasta su IPD-le, on pilt udune ja silmad väsivad kiiresti.
+            Enamiku täiskasvanute IPD on 58–72mm.
+          </p>
+          <div class="term-example">📌 Quest 3: reguleeritav 58–71mm · Quest 3S: 3 fikseeritud astet (58/63/68mm).</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">Värskendussagedus</p>
+          <p class="term-et">Refresh Rate (Hz)</p>
+          <p class="term-desc">
+            <strong>Mitu korda sekundis uueneb pilt.</strong>
+            Madal Hz (60-72) tekitab iiveldust. 90Hz on mugav miinimum.
+            120Hz+ on sujuv ja loomulik. Mängimiseks soovitame vähemalt 90Hz.
+          </p>
+          <div class="term-example">📌 Quest 3: kuni 120Hz · PSVR2: kuni 120Hz · Valve Index: kuni 144Hz.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Pancake läätsed</p>
+          <p class="term-et">Pancake (pannkook) läätsed</p>
+          <p class="term-desc">
+            <strong>Uuem läätsetüüp mis voltib valguse mitu korda</strong>, võimaldades
+            palju õhemat ja kergemat seadet. Annab teravam ja ühtlasem pilt
+            kui vanemad Fresnel läätsed, aga vajab kirkaemat ekraani.
+          </p>
+          <div class="term-example">📌 Quest 3 ja Quest 3S kasutavad pancake läätsi – seepärast on nad nii õhukesed.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Fresnel läätsed</p>
+          <p class="term-et">Fresnel läätsed</p>
+          <p class="term-desc">
+            <strong>Vanem läätsetüüp kontsentriiliste rõngastega.</strong>
+            Odavamad toota, aga tekitavad "God rays" efekti –
+            heledate objektide ümber on säravad kiired.
+            Kasutusel enamikus vanema põlvkonna VR-prillides.
+          </p>
+          <div class="term-example">📌 Quest 2 ja PSVR2 kasutavad Fresnel läätsi.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Standalone vs PCVR</p>
+          <p class="term-et">Iseseisev vs arvutiga ühendatud</p>
+          <p class="term-desc">
+            <strong>Standalone</strong> – prillides on oma protsessor, töötab ilma arvutita.
+            <strong>PCVR</strong> – ühendatakse võimsa arvutiga kaabli või WiFi kaudu,
+            arvuti teeb töö ära. PCVR annab parema graafika aga vajab ~1000 €+ arvutit.
+          </p>
+          <div class="term-example">📌 Quest 3 on standalone aga töötab ka PCVR-ina · Valve Index on ainult PCVR.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- JÄLGIMINE -->
+  <section class="card reveal" id="jalgimine">
+    <div class="pad">
+      <div class="kicker">Liikumise jälgimine</div>
+      <h2><span class="gradient-text">Jälgimise terminid</span></h2>
+      <p style="font-size: 15px; color: var(--muted);">Kuidas VR-prillid teavad kus sa ruumis oled ja kuhu vaatad.</p>
+
+      <div class="term-grid">
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">6DoF – Six Degrees of Freedom</p>
+          <p class="term-et">Kuus vabadusastet</p>
+          <p class="term-desc">
+            <strong>Prillid jälgivad su liikumist kõigis kuues suunas</strong> –
+            edasi-tahapoole, küljele, üles-alla JA pöörlemine igas teljel.
+            Sa saad füüsiliselt ruumis liikuda ja VR maailm reageerib sellele.
+            See on "päris VR" kogemus.
+          </p>
+          <div class="term-example">📌 Kõik kaasaegsed VR-prillid (Quest 3, PSVR2, Valve Index) on 6DoF.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">3DoF – Three Degrees of Freedom</p>
+          <p class="term-et">Kolm vabadusastet</p>
+          <p class="term-desc">
+            <strong>Jälgib ainult pea pöördeid</strong> – vasakule-paremale, üles-alla, kallutamist.
+            Sa ei saa füüsiliselt liikuda. Sobib 360° videote vaatamiseks
+            aga mängimiseks on see liiga piiratud.
+          </p>
+          <div class="term-example">📌 Vanemad odavad prillid (nt Google Cardboard) olid 3DoF.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Inside-out jälgimine</p>
+          <p class="term-et">Seesmised kaamerad</p>
+          <p class="term-desc">
+            <strong>Prillide enda kaamerad jälgivad ruumi ja pea asukohta</strong> –
+            väliseid seadmeid pole vaja. Lihtne seadistada, saab kasutada igal pool.
+            Kaasaegsete standalone prillide standard.
+          </p>
+          <div class="term-example">📌 Quest 3, PSVR2 – plug and play, ei vaja baasjaamu.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge adv">Edasijõudnu</div>
+          <p class="term-name">Lighthouse jälgimine</p>
+          <p class="term-et">Välised baasjaamad</p>
+          <p class="term-desc">
+            <strong>Ruumi nurkadesse paigaldatakse baasjaamad</strong> mis kiirgavad lasereid –
+            prillid ja kontrollerid tunnevad end nende abil täpselt ära.
+            Kõrgeim täpsus, aga nõuab eelseadistust ja fikseeritud ruumi.
+          </p>
+          <div class="term-example">📌 Valve Index kasutab Lighthouse 2.0 – täpseim tracking süsteem turul.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge adv">Edasijõudnu</div>
+          <p class="term-name">Eye Tracking</p>
+          <p class="term-et">Silmajälgimine</p>
+          <p class="term-desc">
+            <strong>Prillid jälgivad kus täpselt su silmad vaatavad.</strong>
+            Võimaldab "foveated rendering" – renderdatakse teravalt ainult see osa
+            kuhu vaatad, muu on madalamal kvaliteedil. Säästab protsessori ressurssi.
+          </p>
+          <div class="term-example">📌 PSVR2 ja Pico 4 Ultra on eye trackinguga · Quest 3-l puudub.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Roomscale VR</p>
+          <p class="term-et">Ruumimõõtmeline VR</p>
+          <p class="term-desc">
+            <strong>Sa saad füüsiliselt oma ruumis ringi kõndida</strong> ja VR maailm
+            vastab sellele liikumisele. Vastupidiselt "seisupaikne VR" kus
+            istud toolil või seisad paigal.
+          </p>
+          <div class="term-example">📌 Soovituslik ruum: vähemalt 2×2 meetrit · Ideaalne 3×3 meetrit.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Hand Tracking – HT</p>
+          <p class="term-et">Käejälgimine</p>
+          <p class="term-desc">
+            <strong>Käed töötavad kontrolleritena ilma lisaseadmeteta.</strong>
+            Prillide kaamerad näevad su käsi ja sõrmi reaalajas –
+            saad menüüsid juhtida, objekte haarata ja rakendusi kasutada
+            ainult kätega. Mugav igapäevaseks kasutuseks.
+          </p>
+          <div class="term-example">📌 Quest 3 toetab hand trackingi · Kõige arenenum: Apple Vision Pro.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EKRAAN JA VISUAAL -->
+  <section class="card reveal" id="ekraan">
+    <div class="pad">
+      <div class="kicker">Pildi kvaliteet</div>
+      <h2><span class="gradient-text">Ekraani terminid</span></h2>
+      <p style="font-size: 15px; color: var(--muted);">Mis mõjutab seda kui terav ja ilus pilt on.</p>
+
+      <div class="term-grid">
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">Resolutsioon (PPD)</p>
+          <p class="term-et">Piksleid kraadi kohta</p>
+          <p class="term-desc">
+            <strong>PPD (Pixels Per Degree) näitab kui tihedalt pikslid paistavad.</strong>
+            Kõrgem PPD = teravam pilt, vähem "võrguefekti" (screen door effect).
+            Kogu resolutsioon on eksitav – oluline on PPD, mitte megapikslid.
+          </p>
+          <div class="term-example">📌 Quest 3: ~25 PPD · Inimsilm näeb täiuslikult ~60 PPD juures.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">LCD vs OLED</p>
+          <p class="term-et">Ekraani tüüp</p>
+          <p class="term-desc">
+            <strong>LCD</strong> – heledamad värvid, parem värvitäpsus, odavam toota.
+            <strong>OLED</strong> – must on päriselt must (lülitab piksli välja),
+            parem kontrast, elavamad värvid, aga kallim.
+            Mängude jaoks on OLED visuaalselt rikkalikum.
+          </p>
+          <div class="term-example">📌 Quest 3: LCD · PSVR2: OLED · Valve Index: LCD.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Liitreaalsus (passthrough)</p>
+          <p class="term-et">Läbivaade kaameratega</p>
+          <p class="term-desc">
+            <strong>Prillide kaamerad filmivad pärismaailma reaalajas</strong> ja
+            kuvavad seda ekraanil – saad VR-s olles näha ümbritsevat ruumi.
+            Võimaldab virtuaalseid objekte pärismaailmaga segada (MR kogemus).
+          </p>
+          <div class="term-example">📌 Quest 3: täisvärvline · Quest 2: must-valge · PSVR2: must-valge.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge adv">Edasijõudnu</div>
+          <p class="term-name">Screen Door Effect</p>
+          <p class="term-et">Võrguefekt</p>
+          <p class="term-desc">
+            <strong>Madala resolutsiooni puhul näed pikslite vahelisi musti jooni</strong> –
+            nagu vaataksid läbi ukse võrguga. Kaasaegsetes prillides on see
+            minimaalne aga täielikult ei kao enne kui PPD ületab ~60.
+          </p>
+          <div class="term-example">📌 Quest 3-l on praktiliselt olematu · Quest 1-l oli hästi nähtav.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge adv">Edasijõudnu</div>
+          <p class="term-name">Eye Tracking – ET</p>
+          <p class="term-et">Silmajälgimine</p>
+          <p class="term-desc">
+            <strong>Prillid jälgivad täpselt kuhu su silmad vaatavad.</strong>
+            See võimaldab <em>foveated rendering</em> tehnikat –
+            renderdatakse teravalt ainult see ala kuhu vaatad,
+            ülejäänud on madalamal kvaliteedil.
+            Tulemus: protsessor säästab ressurssi ja saab teha paremat graafikat seal kus loeb.
+          </p>
+          <div class="term-example">📌 PSVR2 ja Apple Vision Pro on eye trackinguga · Quest 3-l puudub.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge adv">Edasijõudnu</div>
+          <p class="term-name">Foveated Rendering – FR</p>
+          <p class="term-et">Foveatsiooniga renderdamine</p>
+          <p class="term-desc">
+            <strong>Renderdamistehnika mis kasutab eye trackingi andmeid.</strong>
+            Inimsilm näeb teravalt ainult väikest keskpunkti (fovea) –
+            muu on loomulikus udus. Foveated rendering jäljendab seda:
+            <strong>täisresolutsioon keskel, madalam perifeerias.</strong>
+            Säästab kuni 50% GPU ressursist.
+          </p>
+          <div class="term-example">📌 Töötab ainult eye trackinguga prillides – PSVR2, Vision Pro.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KASUTUS -->
+  <section class="card reveal" id="kasutus">
+    <div class="pad">
+      <div class="kicker">Kasutamine ja ökosüsteem</div>
+      <h2><span class="gradient-text">Kasutuse terminid</span></h2>
+
+      <div class="term-grid">
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">Ökosüsteem</p>
+          <p class="term-et">Ecosystem</p>
+          <p class="term-desc">
+            <strong>Kõik mis seadme ümber on</strong> – mängupood, rakendused, arendajate tugi,
+            kasutajate kogukond, tarvikud. Quest 3 ökosüsteem on 500+ mänguga
+            tugevaim standalone VR platvorm.
+          </p>
+          <div class="term-example">📌 Suurem ökosüsteem = rohkem mänge, rohkem uuendusi, pikem toetus.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Sideloading</p>
+          <p class="term-et">Külglaadimine</p>
+          <p class="term-desc">
+            <strong>Rakenduste installimine väljaspool ametlikku poodi</strong> –
+            Quest-il on see lubatud (App Lab ja APK failid).
+            Võimaldab katsetada indie mänge ja beetaversioone
+            mida poes pole.
+          </p>
+          <div class="term-example">📌 Quest 3-l saab sideloadida · PSVR2-l ei saa.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge kesk">Kesktase</div>
+          <p class="term-name">Air Link / Virtual Desktop</p>
+          <p class="term-et">Juhtmevaba PCVR</p>
+          <p class="term-desc">
+            <strong>Quest-i ühendamine arvutiga WiFi kaudu</strong> ilma kaablita.
+            Air Link on Meta ametlik lahendus, Virtual Desktop on kolmanda osapoole
+            rakendus (parem jõudlus). Vajab WiFi 6 ruuterit.
+          </p>
+          <div class="term-example">📌 WiFi 6 ruuter + Quest 3 = juhtmevaba PCVR kogemus.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge adv">Edasijõudnu</div>
+          <p class="term-name">Latentsus (Latency)</p>
+          <p class="term-et">Viivitus</p>
+          <p class="term-desc">
+            <strong>Aeg milli sekundites pea liigutuse ja pildi uuenduse vahel.</strong>
+            Üle 20ms latentsus tekitab iiveldust. Juhtmevaba PCVR lisab latentsust –
+            Air Link on ~30ms, juhtmega ~7ms.
+          </p>
+          <div class="term-example">📌 Standalone VR on madalaim latentsus · Juhtmevaba PCVR lisab 15-25ms.</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">Guardian System – GS</p>
+          <p class="term-et">Turvapiir</p>
+          <p class="term-desc">
+            <strong>Kasutaja joonistab ise virtuaalse turvapiiri oma ruumi põrandale.</strong>
+            Kui lähenete piirile, ilmub nähtamatu sein nähtavaks –
+            see hoiab ära kokkupõrked seinte, mööbli ja teiste inimestega.
+            Iga Quest kasutaja seadistab selle esmakasutamisel.
+          </p>
+          <div class="term-example">📌 Meta Questil nimetatakse "Guardian" · PSVR2-l "Play Area".</div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-badge alus">Algtase</div>
+          <p class="term-name">Motion Sickness – MS</p>
+          <p class="term-et">Liikumisiiveldus</p>
+          <p class="term-desc">
+            <strong>Iiveldus mis tekib kui silmad näevad liikumist aga keha ei tunne seda.</strong>
+            VR-s on see tavaline algajatel. Peamised põhjused:
+            madal värskendussagedus, kõrge latentsus ja sujuv liikumine mängus.
+            <strong>Enamik harjub 1–2 nädalaga.</strong>
+          </p>
+          <div class="term-example">📌 Vihje: alusta lühikeste seanssidega (15 min) ja vali teleportliikumine.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card reveal" id="kkk">
+    <div class="pad">
+      <div class="kicker">Sagedased küsimused</div>
+      <h2><span class="gradient-text">KKK – VR terminid</span></h2>
+      <div class="faq-accordion">
+
+        <div class="faq-item">
+          <button class="faq-question">Mis vahe on VR-il ja liitreaalsustel? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">VR isoleerib su täielikult pärismaailmast – näed ainult digitaalset keskkonda. Liitreaalsus (MR) ühendab päris- ja virtuaalmaailma – näed ümbritsevat ruumi JA digitaalseid objekte korraga. Quest 3 oskab mõlemat.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Miks on IPD nii oluline? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Kui VR-prillide läätsekaugus ei vasta su silmade vahele, on pilt udune ja silmad väsivad kiiresti. See on nagu prillid vale tugevusega – füüsiliselt ebamugav. Enne ostmist mõõda oma IPD (optikul tasuta) ja kontrolli et seade seda toetab.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas 6DoF on alati parem kui 3DoF? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Mängimiseks – jah, alati. 3DoF sobib ainult passiivseks 360° videote vaatamiseks. Kõik kaasaegsed VR-mängud on loodud 6DoF jaoks. Kui tahad mängida, vajad 6DoF seadet.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas PCVR on standalone-st parem? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">PCVR annab parema graafika ja rohkem mänge (Steam kataloog) – aga vajab 1000 €+ arvutit. Standalone (nt Quest 3) on lihtne, juhtmevaba ja töötab igal pool. Enamiku kasutajate jaoks on standalone piisav ja palju mugavam.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Mitu Hz on VR-mängimiseks miinimum? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>90Hz on mugav miinimum</strong> – alla selle tekib paljudel iiveldus. 72Hz on okei rahulikel mängudel. 120Hz+ on märgatavalt sujuvam ja soovituslik aktiivsetel mängudel (Beat Saber, Superhot). 144Hz on praegu ainult Valve Indexil.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Valmis ostma?</div>
+        <h2>Vali õige VR-seade</h2>
+        <p>Nüüd kui terminid on selged – vaata meie ostujuhendit ja leia endale sobiv VR-prillid.</p>
+        <div class="btnrow">
+          <a href="/ostujuhid/parimad-vr-prillid-2026.html" class="btn primary">🥽 Algaja ostujuhend</a>
+          <a href="/vordlused/index.html" class="btn good">📊 Võrdlused</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim valik 2026</div>
+        <h2>Meta Quest 3 ülevaade</h2>
+        <p>Parim standalone VR-seade – 6DoF, pancake läätsed, liitreaalsus, 500+ mängu.</p>
+        <div class="btnrow">
+          <a href="/ostujuhid/meta-quest-3-arvustus.html" class="btn primary">Loe ülevaadet →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OSTA CTA -->
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Valmis ostma?</div>
+        <h2>Valmis VR-i ostma?</h2>
+        <p>Quest 3S on parim alguspunkt VR-maailma sisenemiseks.</p>
+        <div class="btnrow">
+        <a class="btn good" href="/osta/meta-quest-3s.html">Quest 3S hinnad →</a>
+        <a class="btn" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" width="600" height="400" src="/assets/img/ostujuhid/vr-moistete-sonastik-hero.webp" alt="VR mõistete sõnastik" onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+
+  <p class="meta-info">
+    <time datetime="2026-03-01">Avaldatud: 1. märts 2026</time>
+    •
+    <span>Lugemisaeg: ~8 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Lehe algusesse">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad">
+      <h3 style="margin-top:0; color:#7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p>Virtuaalnereaalsus.ee sisaldab affiliate linke. Kui ostad meie lingi kaudu, saame väikese vahendustasu – sinu hind ei muutu.</p>
+      <p>Kõik soovitused põhinevad ausatel arvamustel. Tootjad ei mõjuta meie hinnanguid.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); }
+  function closeAffiliateModal(e) {
+    if (e.target === document.getElementById('affiliateModal') || e.target.classList.contains('modal-close')) {
+      document.getElementById('affiliateModal').classList.remove('show');
+    }
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('affiliateModal').classList.remove('show'); });
+</script>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length) {
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); }});
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => ro.observe(el));
+  }
+</script>
+
+<script>
+  function toggleSonastik() {
+    const rows = document.querySelectorAll('#vr-sonastik-tabel .hidden-row');
+    const btn = document.getElementById('sonastik-toggle');
+    const fade = document.getElementById('sonastik-fade');
+    rows.forEach(r => r.classList.add('show'));
+    fade.style.display = 'none';
+    btn.style.display = 'none';
+  }
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

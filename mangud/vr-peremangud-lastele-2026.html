@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Parimad VR peremängud 2026 – koos on lõbusam | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Parimad VR peremängud 2026 – Walkabout Mini Golf, Moss, Job Simulator, Beat Saber. Mängud mis sobivad kõigile vanustele ja teevad VR-ist ühise kogemuse." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Parimad VR peremängud 2026 – koos on lõbusam" />
+  <meta property="og:description" content="Walkabout Mini Golf, Moss, Job Simulator, Beat Saber – parimad VR mängud perele ja lastele 2026." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/vr-peremangud-lastele-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/vr-peremangud-lastele-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* Mängukaart */
+    .game-card {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      overflow: hidden;
+      margin: 14px 0;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .game-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124,92,255,0.12); }
+    .game-card-img { width: 160px; height: 100%; min-height: 140px; object-fit: cover; background: rgba(255,255,255,0.04); display: flex; align-items: center; justify-content: center; font-size: 48px; }
+    .game-card-body { padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+    .game-title { font-size: 18px; font-weight: 800; margin: 0; color: var(--text); }
+    .game-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+    .game-desc { font-size: 13px; color: var(--muted); line-height: 1.6; margin: 0; }
+    .game-footer { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+    .game-price { font-size: 13px; font-weight: 700; color: var(--text); }
+
+    /* Badged */
+    .badge { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px; border: 1px solid; white-space: nowrap; }
+    .badge-quest  { background: rgba(124,92,255,0.1); color: #a78bfa; border-color: rgba(124,92,255,0.25); }
+    .badge-psvr   { background: rgba(59,130,246,0.1); color: #60a5fa; border-color: rgba(59,130,246,0.25); }
+    .badge-pcvr   { background: rgba(34,197,94,0.1); color: #22c55e; border-color: rgba(34,197,94,0.25); }
+    .badge-free   { background: rgba(34,197,94,0.1); color: #22c55e; border-color: rgba(34,197,94,0.25); }
+    .badge-top    { background: rgba(245,197,24,0.1); color: #f5c518; border-color: rgba(245,197,24,0.25); }
+    .badge-age    { background: rgba(96,165,250,0.1); color: #60a5fa; border-color: rgba(96,165,250,0.25); }
+
+    /* Skoor */
+    .game-score { font-size: 22px; font-weight: 900; color: #f5c518; min-width: 44px; text-align: center; }
+
+    /* Kategooria päis */
+    .cat-header { display: flex; align-items: center; gap: 12px; margin: 28px 0 4px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke); }
+    .cat-icon { font-size: 26px; }
+    .cat-title { font-size: 20px; font-weight: 800; margin: 0; }
+
+    /* Sobivuse skaala */
+    .age-strip { display: flex; gap: 8px; margin: 16px 0; }
+    .age-chip { flex: 1; text-align: center; padding: 10px 6px; border-radius: 10px; border: 1px solid; }
+    .age-chip.red    { background: rgba(239,68,68,0.08); border-color: rgba(239,68,68,0.2); }
+    .age-chip.yellow { background: rgba(245,197,24,0.08); border-color: rgba(245,197,24,0.2); }
+    .age-chip.green  { background: rgba(34,197,94,0.08); border-color: rgba(34,197,94,0.2); }
+    .age-chip-label { font-size: 15px; font-weight: 900; display: block; }
+    .age-chip.red    .age-chip-label { color: #ef4444; }
+    .age-chip.yellow .age-chip-label { color: #f5c518; }
+    .age-chip.green  .age-chip-label { color: #22c55e; }
+    .age-chip-sub { font-size: 10px; color: var(--muted); display: block; margin-top: 2px; }
+
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+
+    /* Nimekiri kompaktne */
+    .compact-list { display: flex; flex-direction: column; gap: 10px; margin: 14px 0; }
+    .compact-item { display: flex; gap: 14px; padding: 14px; border: 1px solid var(--stroke); border-radius: 12px; align-items: flex-start; }
+    .compact-num { font-size: 20px; font-weight: 900; color: rgba(124,92,255,0.4); min-width: 28px; }
+    .compact-title { font-size: 14px; font-weight: 700; margin: 0 0 3px; }
+    .compact-desc { font-size: 13px; color: var(--muted); margin: 0 0 6px; line-height: 1.5; }
+
+    @media (max-width: 600px) {
+      .game-card { grid-template-columns: 1fr; }
+      .game-card-img { width: 100%; height: 160px; }
+      .age-strip { flex-wrap: wrap; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/vr-peremangud-lastele-2026.html"
+    },
+        "headline": "Parimad VR peremängud 2026 – koos on lõbusam",
+    "description": "Parimad VR mängud perele ja lastele 2026 – Walkabout Mini Golf, Moss, Job Simulator, Beat Saber ja teised.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": { "@type": "Organization", "name": "virtuaalnereaalsus.ee" },
+    "inLanguage": "et",
+    "datePublished": "2026-02-23",
+    "dateModified": "2026-02-23"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mis on parim VR peremäng 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Walkabout Mini Golf on absoluutne number üks – kuni 4 mängijat korraga, sobib kõigile vanustele, täiesti vägivallata, lihtsad kontrollid. Moss on parim väiksematele lastele tutvustamiseks. Job Simulator on parim külalistele ja esmakordseks VR-kogemuseks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis vanuses laps võib VR peremänge mängida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta soovitab VR-i ametlikult alates 13. eluaastast. 6–12-aastastele sobivad lühikesed sessioonid (5–15 min) koos vanemaga sobiva sisuga nagu Moss ja Job Simulator. Alla 6-aastastele VR ei sobi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR peremängud on kallid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mitte tingimata. Rec Room on täiesti tasuta. Walkabout Mini Golf ~€15, Moss ~€25, Job Simulator ~€20, Beat Saber ~€30. Hea perekondliku mänguvaliiku saab ~€60–90 eest – ja tasuta mängud lisaks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas saab mitu inimest korraga mängida ühe seadmega?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ühe seadmega mängib korraga üks inimene – aga teised vaatavad TV-lt (Chromecast peegeldus) ja ootavad korda. Acron: Attack of the Squirrels on erand – üks mängib VR-is, teised telefonidel samaaegselt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Milline on parim VR-seade perele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 3S (~€329) on selgelt parim perele – juhtmevabadus, Family Center vanemakontroll, suurim peremängude valik ja mõistlik hind. Quest 3 (~€549) annab parema ekraaniga kogemuse kui eelarve lubab."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Parimad VR peremängud 2026", "item": "https://virtuaalnereaalsus.ee/mangud/vr-peremangud-lastele-2026.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/vr-mangud-perega-lastele-2026.webp" fetchpriority="high">
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STICKY TOC -->
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#snippet">📌 Mis on parim VR peremäng 2026?</a>
+  <a href="#number-ykks">📌 Walkabout Mini Golf – parim peremän…</a>
+  <a href="#lastele">📌 Meie soovitatud perekomplekt</a>
+  <a href="#seade">📌 Milline VR-seade perele 2026?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Parimad VR peremängud 2026</li>
+    </ol>
+  </nav>
+  
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Peremängud · 2026 · Kõigile vanustele</div>
+        <h1><span class="gradient-text">Parimad VR peremängud 2026</span></h1>
+        <p>
+          VR-i parim kasutus peres ei ole see et laps mängib üksi toas.
+          <strong>Parim on see kui kogu pere on kaasatud</strong> –
+          keegi mängib, teised vaatavad ja naeravad kaasa,
+          siis vahetatakse. Üks seade, terve pere lõbu.
+        </p>
+        <p>
+          Siin on mängud mis töötavad päriselt –
+          lihtsad kontrollid, vägivallata, sobivad
+          nii 8-aastasele kui 80-aastasele vanaisale.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/mangud/vr-mangud-perega-lastele-2026.webp"
+             alt="Perekond mängib VR-mänge koos 2026" loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>VR peremängud on lõbusad kõigile vanusegruppidele – ühine kogemus mis ühendab perekonda.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#snippet" class="quick-link">✅ Kiirvastus</a>
+    <a href="#number-ykks" class="quick-link">🏆 Nr 1 – Walkabout</a>
+    <a href="#lastele" class="quick-link">🐭 Lastele – Moss</a>
+    <a href="#naeruks" class="quick-link">😂 Naeramiseks</a>
+    <a href="#aktiivsed" class="quick-link">💪 Aktiivsed</a>
+    <a href="#tasuta" class="quick-link">🆓 Tasuta</a>
+    <a href="#teismelistele" class="quick-link">🎮 Teismelistele</a>
+    <a href="#seade" class="quick-link">🎮 Seadme soovitus</a>
+    <a href="#kokkuvote" class="quick-link">📋 Kokkuvõte</a>
+  </div>
+
+  <!-- FEATURED SNIPPET BLOKK -->
+  <section class="card" id="snippet" style="border-color: rgba(124,92,255,0.3); background: rgba(124,92,255,0.04);">
+    <div class="pad">
+      <h2>Mis on parim VR peremäng 2026?</h2>
+      <p style="font-size: 15px; line-height: 1.7;">
+        <strong>Parim VR peremäng 2026 on Walkabout Mini Golf.</strong>
+        See toetab kuni nelja mängijat korraga, sobib kõigile vanustele, ei sisalda vägivalda ning maksab umbes 15 eurot.
+        Töötab Quest 3, PSVR2 ja PCVR platvormidel ning on lihtsate kontrollidega ka esmakordsele mängijale.
+        Teiseks soovitame Moss – parim mäng lastele VR-iga tutvustamiseks.
+      </p>
+      <div style="background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 14px 16px; margin-top: 14px;">
+        <strong style="color: #f5c518;">🏠 Ruuminõue:</strong>
+        <span style="color: var(--muted);"> Aktiivsete mängude jaoks (Beat Saber, Thrill of the Fight) on soovitatav vähemalt <strong style="color: var(--text);">2×2 meetrit</strong> vaba pinda. Istumisega mängud (Walkabout Mini Golf, Moss) sobivad ka väiksemas ruumis – piisab toolist ja ~1m liikumisruumist.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANUSE INFO -->
+  <section class="card">
+    <div class="pad">
+      <div class="kicker">Enne mängimist</div>
+      <h2><span class="gradient-text">Mis vanus sobib VR peremängudeks?</span></h2>
+      <p>Meta soovitab VR-i ametlikult alates 13. eluaastast – aga lühikesed sessioonid koos vanemaga sobivad ka noorematele.</p>
+
+      <div class="age-strip">
+        <div class="age-chip red">
+          <span class="age-chip-label">Alla 6</span>
+          <span class="age-chip-sub">Ei soovita</span>
+        </div>
+        <div class="age-chip yellow">
+          <span class="age-chip-label">6–12</span>
+          <span class="age-chip-sub">5–15 min koos vanemaga</span>
+        </div>
+        <div class="age-chip green">
+          <span class="age-chip-label">13–15</span>
+          <span class="age-chip-sub">30–45 min sessioonid</span>
+        </div>
+        <div class="age-chip green">
+          <span class="age-chip-label">16+</span>
+          <span class="age-chip-sub">Täielik kasutus</span>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <strong>💡 Perenipp:</strong>
+        <span style="color: var(--muted);"> Peegelta Quest 3 ekraan TV-le – <strong style="color: var(--text);">Chromecast või Apple AirPlay</strong> kaudu näeb kogu pere mida mängija näeb. See muudab VR-i vaatajaspordiks ja tõstab meeleolu kogu toas.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBER ÜKS -->
+  <section class="card" id="number-ykks" style="background: rgba(245,197,24,0.04); border-color: rgba(245,197,24,0.2);">
+    <div class="pad">
+      <div class="kicker">🏆 Absoluutne number üks</div>
+      <h2><span class="gradient-text">Walkabout Mini Golf – parim peremäng perioodil</span></h2>
+
+      <div class="game-card" style="border-color: rgba(245,197,24,0.3);">
+        <div class="game-card-img">⛳</div>
+        <div class="game-card-body">
+          <div class="game-title">Walkabout Mini Golf</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-psvr">PSVR2</span>
+            <span class="badge badge-pcvr">PCVR</span>
+            <span class="badge badge-top">⭐ Must-play perele</span>
+          </div>
+          <p class="game-desc">
+            Kuni <strong>4 mängijat korraga</strong> – ka üle interneti
+            sugulastega teises linnas.
+            Fantastilised rajad: džungel, loss, vulkaan,
+            lumemaastik, veealune maailm.
+            Lihtsad kontrollid – haara kepp, löö.
+            Täiesti vägivallata, sobib kõigile vanustele.
+            <strong>Mäng mis paneb vanaisa ja lapselapse
+            sama lauda taha – ja mõlemad naeravad.</strong>
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.8</span>
+            <span class="game-price">~€15</span>
+            <span class="badge badge-age">Kõigile vanustele</span>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        Walkabout Mini Golf on erakordne mäng mitmel põhjusel.
+        Esiteks – <strong>multiplayer töötab sujuvalt</strong>,
+        ka üle interneti. Sõbrad teises linnas,
+        sugulased välismaal – kõik saavad koos mängida.
+        Teiseks – rajad on visuaalselt suurepärased
+        ja iga rada pakub avastamisrõõmu.
+        Kolmandaks – VR-minigolf tundub palju lõbusam
+        kui ekraanil, sest käe liikumine on päris.
+      </p>
+
+      <div class="good-box">
+        <strong>✅ Miks osta esimesena:</strong>
+        <span style="color: var(--muted);"> €15 on odavaim viis osta mäng mis lõbustab tervet peret. DLC rajad (~€5 tk) lisavad pidevalt uut sisu. Ükski teine VR-mäng ei too peret nii hästi kokku.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LASTELE -->
+  <section class="card" id="lastele">
+    <div class="pad">
+      <div class="cat-header">
+        <span class="cat-icon">🐭</span>
+        <span class="cat-title">Parim lastele tutvustamiseks</span>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🐭</div>
+        <div class="game-card-body">
+          <div class="game-title">Moss</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-psvr">PSVR2</span>
+            <span class="badge badge-pcvr">PCVR</span>
+            <span class="badge badge-top">⭐ Parim lastele</span>
+          </div>
+          <p class="game-desc">
+            Juhid väikest hiirt-kangelast Quilli
+            läbi miniatuurse muinasjutumaailma.
+            Sa ei ole mängus sees – oled nagu
+            tohutu sõbralik haldjas kes vaatab
+            ülevalt. <strong>Parim mäng millega
+            last VR-iga tutvustada</strong> –
+            armas, ohutu, ei tekita iiveldust,
+            lugu on liigutav isegi täiskasvanutele.
+            Järg Moss: Book II on veelgi pikem.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.5</span>
+            <span class="game-price">~€25</span>
+            <span class="badge badge-age">Sobib 8+</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🌿</div>
+        <div class="game-card-body">
+          <div class="game-title">Moss: Book II</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-psvr">PSVR2</span>
+          </div>
+          <p class="game-desc">
+            Moss järg on pikem, keerukam ja
+            visuaalselt veelgi ilusam.
+            Kui esimene Moss meeldis –
+            see on kohustuslik järgmine samm.
+            Quilli lugu jätkub uutes maailmades
+            uute vaenlastega.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.3</span>
+            <span class="game-price">~€30</span>
+            <span class="badge badge-age">Sobib 8+</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🌍</div>
+        <div class="game-card-body">
+          <div class="game-title">National Geographic Explore VR</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+          </div>
+          <p class="game-desc">
+            National Geographicu VR-kogemused –
+            Antarktika pingviinid, dinosauruste ajastu,
+            ookean. Hariduslik ja visuaalselt muljetavaldav.
+            <strong>Eriti hea lastele kes on huvitatud
+            loodusest ja teadusest.</strong>
+            Suurepärane alternatiiv kui mäng
+            tundub liiga intensiivne.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">8.5</span>
+            <span class="game-price">~€8</span>
+            <span class="badge badge-age">Sobib 6+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAERAMISEKS -->
+  <section class="card" id="naeruks">
+    <div class="pad">
+      <div class="cat-header">
+        <span class="cat-icon">😂</span>
+        <span class="cat-title">Naeramiseks – külalistele ideaalsed</span>
+      </div>
+      <p>Need mängud on loodud selleks et kogu tuba naerab – ka need kes ei mängi.</p>
+
+      <div class="game-card">
+        <div class="game-card-img">🍳</div>
+        <div class="game-card-body">
+          <div class="game-title">Job Simulator</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-psvr">PSVR2</span>
+            <span class="badge badge-pcvr">PCVR</span>
+            <span class="badge badge-top">⭐ Parim külalistele</span>
+          </div>
+          <p class="game-desc">
+            Robotid on üle võtnud kõik tööd –
+            inimesed käivad muuseumis "töötamist" kogemas.
+            Teed kohvi, parandad autosid, küpsetad –
+            kõik absurdselt valesti.
+            <strong>Garanteeritud naer olenemata
+            mängukogemusest.</strong> Iga külalisega
+            sama lõbus, sest igaüks teeb valesti
+            omal moel. Kõige parem esimene
+            VR-kogemus täiskasvanud külalisele.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.2</span>
+            <span class="game-price">~€20</span>
+            <span class="badge badge-age">Kõigile 10+</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🏖️</div>
+        <div class="game-card-body">
+          <div class="game-title">Vacation Simulator</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-pcvr">PCVR</span>
+          </div>
+          <p class="game-desc">
+            Job Simulator loojate järg – puhkuseteemal.
+            Randa ujuma, mäkke suusatama, metsa matkama –
+            kõik absurdses robotimaailmas.
+            Sama humoorika stiiliga, rohkem sisu.
+            <strong>Ideaalne kui Job Simulator
+            on juba tuttav.</strong>
+          </p>
+          <div class="game-footer">
+            <span class="game-score">8.8</span>
+            <span class="game-price">~€20</span>
+            <span class="badge badge-age">Kõigile 10+</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🎳</div>
+        <div class="game-card-body">
+          <div class="game-title">Acron: Attack of the Squirrels</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-pcvr">PCVR</span>
+          </div>
+          <p class="game-desc">
+            Üks mängija on VR-is puu
+            keda kaitseb – teised 2-5 mängijat
+            on telefonidel oravad kes ründavad.
+            <strong>Parim mäng kus VR-seade
+            on üks aga mängijaid on mitu.</strong>
+            Telefon + VR = kogu pere koos.
+            Tasuta rakendus telefoni.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">8.5</span>
+            <span class="game-price">~€8 (VR) + tasuta (telefon)</span>
+            <span class="badge badge-age">Kõigile 10+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AKTIIVSED -->
+  <section class="card" id="aktiivsed">
+    <div class="pad">
+      <div class="cat-header">
+        <span class="cat-icon">💪</span>
+        <span class="cat-title">Aktiivsed peremängud – liikumine on lõbus</span>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🎵</div>
+        <div class="game-card-body">
+          <div class="game-title">Beat Saber</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-psvr">PSVR2</span>
+            <span class="badge badge-pcvr">PCVR</span>
+          </div>
+          <p class="game-desc">
+            Rütmimäng kus lõikad valgussäbadega
+            muusika taktis lendavaid plokke.
+            Easy tasemel on see lõõgastav ja lõbus,
+            Expert tasemel intensiivne treening.
+            <strong>Perekondlik väljakutse:</strong>
+            kes saab kõrgeima skoori?
+            Vanemad üllatuvad et lapsed on tihti kiiremad.
+            Lai muusikavalik – leidub igale maitsele.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.4</span>
+            <span class="game-price">~€30</span>
+            <span class="badge badge-age">Kõigile 10+</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🏓</div>
+        <div class="game-card-body">
+          <div class="game-title">Eleven Table Tennis</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+            <span class="badge badge-psvr">PSVR2</span>
+          </div>
+          <p class="game-desc">
+            Realistlik lauatennis VR-is –
+            füüsika on nii täpne et professionaalsed
+            mängijad kasutavad seda soojenduseks.
+            <strong>Suurepärane perekondlik võistlus</strong>
+            – kes on kiireim, kes servib täpsemalt.
+            Multiplayer online töötab hästi.
+            Sobib hästi üle 12-aastastele.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.0</span>
+            <span class="game-price">~€20</span>
+            <span class="badge badge-age">Sobib 12+</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-card-img">🥊</div>
+        <div class="game-card-body">
+          <div class="game-title">Thrill of the Fight 2</div>
+          <div class="game-meta">
+            <span class="badge badge-quest">Quest 3 / 3S</span>
+          </div>
+          <p class="game-desc">
+            Realistlik poksimine VR-is –
+            liigud, kõigud, löögid, kaitset.
+            Keha töötab päriselt, higistamine garanteeritud.
+            <strong>Sobib vanematele teismelistele ja täiskasvanutele</strong>
+            kes tahavad päris treeningukogemust.
+            Alla 13-aastastele pigem mitte –
+            intensiivne kehaline koormus.
+          </p>
+          <div class="game-footer">
+            <span class="game-score">9.1</span>
+            <span class="game-price">~€10</span>
+            <span class="badge badge-age">Sobib 15+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASUTA -->
+  <section class="card" id="tasuta">
+    <div class="pad">
+      <div class="cat-header">
+        <span class="cat-icon">🆓</span>
+        <span class="cat-title">Tasuta peremängud – maksab €0</span>
+      </div>
+      <p>Enne ostmist tasub proovida tasuta valikut – need on päriselt head, mitte demo.</p>
+
+      <div class="compact-list">
+        <div class="compact-item">
+          <span class="compact-num">1</span>
+          <div>
+            <p class="compact-title">Rec Room <span class="badge badge-free" style="font-size:10px;">Tasuta</span></p>
+            <p class="compact-desc">Kümneid minigame'e – paintball, dodgeball, golf, disc golf, oma tubade loomine. Sobib 13+ ja vaatamiseks kõigile. Cross-platform – Quest, PC, PS ja isegi telefon saavad koos mängida. Parim tasuta valik perele.</p>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <span class="badge badge-quest">Quest 3</span>
+              <span class="badge badge-psvr">PS</span>
+              <span class="badge badge-pcvr">PC</span>
+            </div>
+          </div>
+        </div>
+        <div class="compact-item">
+          <span class="compact-num">2</span>
+          <div>
+            <p class="compact-title">YouTube VR <span class="badge badge-free" style="font-size:10px;">Tasuta</span></p>
+            <p class="compact-desc">360° videod, kontserdid, looduskaadrid, sport. Eriti hea lastele – vaata dinosaurusi, vaalade all ujumist, kosmosest Maad. Alati uut sisu, täiesti tasuta.</p>
+            <div style="display:flex; gap:6px;">
+              <span class="badge badge-quest">Quest 3</span>
+            </div>
+          </div>
+        </div>
+        <div class="compact-item">
+          <span class="compact-num">3</span>
+          <div>
+            <p class="compact-title">Bigscreen Beta <span class="badge badge-free" style="font-size:10px;">Tasuta</span></p>
+            <p class="compact-desc">Vaata filme virtuaalses kinos koos – ka eri riikides olevad pereliikmeid saavad "koos" vaadata. Oma failid, 3D filmid, valitud keskkond. Tasuta põhiversioon on täiesti piisav.</p>
+            <div style="display:flex; gap:6px;">
+              <span class="badge badge-quest">Quest 3</span>
+            </div>
+          </div>
+        </div>
+        <div class="compact-item">
+          <span class="compact-num">4</span>
+          <div>
+            <p class="compact-title">Meta First Steps <span class="badge badge-free" style="font-size:10px;">Tasuta</span></p>
+            <p class="compact-desc">Meta enda tutvustuskogemus mis tuleb Quest 3-ga kaasa. Parim esimene 10 minutit VR-is – õpib kontrollereid, katsetab võimeid. Ideaalne esimeseks kogemuseks igale pereliikmele.</p>
+            <div style="display:flex; gap:6px;">
+              <span class="badge badge-quest">Quest 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="good-box">
+        <strong>✅ Tasuta starter pakett:</strong>
+        <span style="color: var(--muted);"> Rec Room + YouTube VR + Bigscreen Beta = suurepärane tasuta algus. Kulud €0, väärtus tohutu. Seejärel osta Walkabout Mini Golf (~€15) ja Job Simulator (~€20) – kokku €35 ja pere on õnnelik.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEISMELISTELE -->
+  <section class="card" id="teismelistele">
+    <div class="pad">
+      <div class="cat-header">
+        <span class="cat-icon">🎮</span>
+        <span class="cat-title">Teismelistele (13–16) – põnevam sisu</span>
+      </div>
+      <p>13-16-aastased tahavad midagi põnevamat – need mängud sobivad ja ei sisalda liigset vägivalda.</p>
+
+      <div class="compact-list">
+        <div class="compact-item">
+          <span class="compact-num">1</span>
+          <div>
+            <p class="compact-title">Superhot VR ⭐⭐⭐⭐⭐</p>
+            <p class="compact-desc">Aeg liigub ainult siis kui sina liigud – kaldud kõrvale kuulide eest, viskad esemeid tagasi. Stiliseeritud punane-valge graafika, mitte realistlik vägivald. Originaalseim VR-kogemus mis olemas – ideaalne esimene "tõsine" VR-mäng teismelisele.</p>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:4px;">
+              <span class="badge badge-quest">Quest 3</span>
+              <span class="badge badge-pcvr">PCVR</span>
+              <span style="font-size:13px; font-weight:700;">~€25</span>
+              <span class="badge badge-age">13+</span>
+            </div>
+          </div>
+        </div>
+        <div class="compact-item">
+          <span class="compact-num">2</span>
+          <div>
+            <p class="compact-title">Pistol Whip ⭐⭐⭐⭐⭐</p>
+            <p class="compact-desc">Action-rütmimäng filmilike stseenidega – lased vaenlasi muusika taktis. Stiliseeritud, mitte realistlik. Intensiivne, motiveeriv, hea muusika. Sobib hästi 13+ lastele kes tahavad midagi põnevamat kui Beat Saber.</p>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:4px;">
+              <span class="badge badge-quest">Quest 3</span>
+              <span class="badge badge-psvr">PSVR2</span>
+              <span style="font-size:13px; font-weight:700;">~€25</span>
+              <span class="badge badge-age">13+</span>
+            </div>
+          </div>
+        </div>
+        <div class="compact-item">
+          <span class="compact-num">3</span>
+          <div>
+            <p class="compact-title">Asgard's Wrath 2 ⭐⭐⭐⭐⭐</p>
+            <p class="compact-desc">Tohutu RPG-seiklus Kreeka-Egiptuse mütoloogiast – kuni 100 tundi sisu. Lahingud on olemas aga mitte graafiline vägivald. Parim pikk VR-mäng teismelistele kes armastavad RPG-sid.</p>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:4px;">
+              <span class="badge badge-quest">Quest 3</span>
+              <span style="font-size:13px; font-weight:700;">~€40</span>
+              <span class="badge badge-age">13+</span>
+            </div>
+          </div>
+        </div>
+        <div class="compact-item">
+          <span class="compact-num">4</span>
+          <div>
+            <p class="compact-title">No Man's Sky VR ⭐⭐⭐⭐⭐</p>
+            <p class="compact-desc">Lenda kosmoses, maandu planeetidel, ehita baasi – lõpmatu universum. Vägivald puudub peaaegu täielikult – see on avastamine ja ehitamine. Ideaalne seiklushuvilisele teismelisele kes armastab Minecrafti vabadust.</p>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:4px;">
+              <span class="badge badge-pcvr">PCVR</span>
+              <span class="badge badge-psvr">PSVR2</span>
+              <span style="font-size:13px; font-weight:700;">~€40</span>
+              <span class="badge badge-age">13+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KOKKUVÕTE -->
+  <section class="card" id="kokkuvote">
+    <div class="pad">
+      <div class="kicker">Ostunimekiri</div>
+      <h2><span class="gradient-text">Meie soovitatud perekomplekt</span></h2>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0;">
+        <div style="background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); border-radius: 14px; padding: 18px;">
+          <strong style="color: #22c55e; display: block; margin-bottom: 10px;">🆓 Tasuta – installi kohe</strong>
+          <ul style="list-style:none; padding:0; margin:0; font-size:13px; color:var(--muted); display:flex; flex-direction:column; gap:5px;">
+            <li>→ Rec Room</li>
+            <li>→ YouTube VR</li>
+            <li>→ Bigscreen Beta</li>
+            <li>→ Meta First Steps</li>
+          </ul>
+          <div style="margin-top: 10px; font-size: 14px; font-weight: 700; color: #22c55e;">Kokku: €0</div>
+        </div>
+        <div style="background: rgba(245,197,24,0.06); border: 1px solid rgba(245,197,24,0.2); border-radius: 14px; padding: 18px;">
+          <strong style="color: #f5c518; display: block; margin-bottom: 10px;">⭐ Must-buy starter pakett</strong>
+          <ul style="list-style:none; padding:0; margin:0; font-size:13px; color:var(--muted); display:flex; flex-direction:column; gap:5px;">
+            <li>→ Walkabout Mini Golf ~€15</li>
+            <li>→ Job Simulator ~€20</li>
+            <li>→ Moss ~€25</li>
+            <li>→ Beat Saber ~€30</li>
+          </ul>
+          <div style="margin-top: 10px; font-size: 14px; font-weight: 700; color: #f5c518;">Kokku: ~€90</div>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <strong>💡 Ostunipp:</strong>
+        <span style="color: var(--muted);"> Meta teeb regulaarselt müüke – vahel kuni 50% allahindlust. Jälgi Meta Horizon Store'i müüke enne ostmist. Beat Saber ja Job Simulator on tihti müügil.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEADME SOOVITUS -->
+  <section class="card" id="seade">
+    <div class="pad">
+      <div class="kicker">Ostunõuanne</div>
+      <h2><span class="gradient-text">Milline VR-seade perele 2026?</span></h2>
+      <p>Kõik siin loetud mängud töötavad Quest 3 ja Quest 3S-l. Lühivastus kolmele eelarvele:</p>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0;">
+        <div style="background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); border-radius: 14px; padding: 16px; text-align: center;">
+          <div style="font-size: 13px; font-weight: 800; color: #22c55e; margin-bottom: 6px;">💚 Eelarve valik</div>
+          <div style="font-size: 17px; font-weight: 900; color: var(--text); margin-bottom: 4px;">Quest 3S</div>
+          <div style="font-size: 20px; font-weight: 900; color: #22c55e;">~€329</div>
+          <div style="font-size: 11px; color: var(--muted); margin-top: 6px;">Juhtmevaba, Family Center vanemakontroll, kõik peremängud</div>
+        </div>
+        <div style="background: rgba(124,92,255,0.06); border: 1px solid rgba(124,92,255,0.2); border-radius: 14px; padding: 16px; text-align: center;">
+          <div style="font-size: 13px; font-weight: 800; color: #a78bfa; margin-bottom: 6px;">⭐ Parim tasakaal</div>
+          <div style="font-size: 17px; font-weight: 900; color: var(--text); margin-bottom: 4px;">Quest 3</div>
+          <div style="font-size: 20px; font-weight: 900; color: #a78bfa;">~€549</div>
+          <div style="font-size: 11px; color: var(--muted); margin-top: 6px;">Parem ekraan, mixed reality, kõik Quest 3S plussid</div>
+        </div>
+        <div style="background: rgba(96,165,250,0.06); border: 1px solid rgba(96,165,250,0.2); border-radius: 14px; padding: 16px; text-align: center;">
+          <div style="font-size: 13px; font-weight: 800; color: #60a5fa; margin-bottom: 6px;">🎮 PS5 omanikule</div>
+          <div style="font-size: 17px; font-weight: 900; color: var(--text); margin-bottom: 4px;">PSVR2</div>
+          <div style="font-size: 20px; font-weight: 900; color: #60a5fa;">~€549</div>
+          <div style="font-size: 11px; color: var(--muted); margin-top: 6px;">OLED ekraan, haptika – kui PS5 juba olemas</div>
+        </div>
+      </div>
+      <div style="background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 14px 16px;">
+        <strong style="color: #22c55e;">✅ Meie soovitus perele:</strong>
+        <span style="color: var(--muted);"> <strong style="color: var(--text);">Quest 3S (~€329)</strong> – juhtmevabadus on laste jaoks ohutum, Family Center vanemakontroll on olemas ja hind on mõistlik. Kõik siin loetud mängud töötavad täielikult.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Veel pole Quest 3-t?</div>
+        <h2>Milline seade perele sobib?</h2>
+        <p>Quest 3S on parim pere VR-seade – €329, juhtmevaba, Family Center vanemakontroll. Quest 3 on €220 kallim aga parem ekraan.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs 3S →</a>
+          <a class="btn" href="/blog/vr-lastele-ja-perega.html">VR laste ja perega juhend</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Muud žanrid</div>
+        <h2>Kõik parimad VR mängud 2026</h2>
+        <p>Peremängud on alles algus – vaata kõiki parimaid VR mänge kõigis žanrites.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/mangud/parimad-vr-mangud-2026.html">Kõik parimad mängud →</a>
+          <a class="btn" href="/mangud/vr-sport-fitness-mangud-2026.html">Sport ja fitness</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Mis on parim VR peremäng 2026? <span>▾</span></button>
+          <div class="faq-answer"><p>Walkabout Mini Golf on absoluutne number üks – kuni 4 mängijat korraga, sobib kõigile vanustele, täiesti vägivallata, lihtsad kontrollid. Moss on parim väiksematele lastele tutvustamiseks. Job Simulator on parim külalistele ja esmakordseks VR-kogemuseks.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis vanuses laps võib VR peremänge mängida? <span>▾</span></button>
+          <div class="faq-answer"><p>Meta soovitab VR-i ametlikult alates 13. eluaastast. 6–12-aastastele sobivad lühikesed sessioonid (5–15 min) koos vanemaga sobiva sisuga nagu Moss ja Job Simulator. Alla 6-aastastele VR ei sobi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR peremängud on kallid? <span>▾</span></button>
+          <div class="faq-answer"><p>Mitte tingimata. Rec Room on täiesti tasuta. Walkabout Mini Golf ~€15, Moss ~€25, Job Simulator ~€20, Beat Saber ~€30. Hea perekondliku mänguvaliiku saab ~€60–90 eest – ja tasuta mängud lisaks.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas saab mitu inimest korraga mängida ühe seadmega? <span>▾</span></button>
+          <div class="faq-answer"><p>Ühe seadmega mängib korraga üks inimene – aga teised vaatavad TV-lt (Chromecast peegeldus) ja ootavad korda. Acron: Attack of the Squirrels on erand – üks mängib VR-is, teised telefonidel samaaegselt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Milline on parim VR-seade perele? <span>▾</span></button>
+          <div class="faq-answer"><p>Meta Quest 3S (~€329) on selgelt parim perele – juhtmevabadus, Family Center vanemakontroll, suurim peremängude valik ja mõistlik hind. Quest 3 (~€549) annab parema ekraaniga kogemuse kui eelarve lubab.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-23">Avaldatud: 23. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~9 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR iiveldus – põhjused, ennetamine ja lahendused | Virtuaalnereaalsus.ee</title>
+  <meta name="description" content="Miks VR tekitab iiveldust ja kuidas seda vältida? Põhjused, praktilised nõuanded algajatele ja kogenud kasutajatele. Millised seadmed tekitavad vähem iiveldust?" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="VR iiveldus – põhjused, ennetamine ja lahendused" />
+  <meta property="og:description" content="Miks VR tekitab iiveldust? Praktilised nõuanded, kuidas seda vältida ja millised seadmed on paremad." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/blog/vr-iiveldus-kuidas-valtida.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/blog/vr-iiveldus-kuidas-valtida.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/blog/vr-iiveldus-kuidas-valtida.html"
+    },
+        "headline": "VR iiveldus – põhjused, ennetamine ja lahendused",
+    "description": "Miks VR tekitab iiveldust ja kuidas seda vältida? Põhjused, praktilised nõuanded algajatele ja kogenud kasutajatele.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-20",
+    "dateModified": "2026-02-20"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Miks VR tekitab iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sensoorne konflikt. Silmad näevad liikumist, aga vestibulaaraparaat (sisekõrv) ei tunne seda. Aju saab vastuolulisi signaale ja reageerib iiveldusega – evolutsiooniliselt on selline konflikt seostunud mürgistusega. See on kaitsereaktsioon, mitte nõrkus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas kõik inimesed saavad VR iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. Umbes 25-40% inimestest on VR iiveldusele vastuvõtlikud esimestel kordadel. Ülejäänud ei tunne seda üldse või harjuvad väga kiiresti. Individuaalne varieeruvus on suur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kuidas VR iiveldust vältida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Peamised nõuanded: alusta lühikeste sessioonidega (15-20 min), vali teleportatsioon kunstliku liikumise asemel, kasuta comfort settings, söö kerge eine enne, joo vett ja anna endale harjumiseks 1-2 nädalat aega."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR iiveldusest saab üle harjutades?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enamikul juhtudel jah. Aju on plastne ja kohaneb uue sensoorse kogemusega. Regulaarse kasutamisega (15-20 min päevas) harjub enamik inimesi VR-iga 1-2 nädalaga. Umbes 5-10% inimestest ei harjugi täielikult – neile sobivad staatilised VR-kogemused."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millised VR-seadmed tekitavad vähem iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kõrge kaadrisagedus ja madal latentsus on võtmetähtsusega. Meta Quest 3 (90-120 Hz) ja Apple Vision Pro (90-100 Hz, 12ms latentsus) on praegu parimad. Odavad nutitelefoni VR-prillid (60 Hz, halb tracking) tekitavad kõige rohkem iiveldust – väldi neid algajana."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miks mõned mängud tekitavad rohkem iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kunstlik liikumine on peamine süüdlane. Kui kontrolleriga \"jooksed\" virtuaalses maailmas, aga keha päriselt ei liigu, on konflikt suurim. Rütmimängud (Beat Saber), teleportatsiooniga mängud ja puzzle-mängud on algajatele ohutumad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas IPD seadistus mõjutab iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah, oluliselt. Vale IPD seadistus on üks levinumaid iivelduse põhjuseid, mida inimesed ei märka. Mõõda oma IPD täpselt (optikus või rakendusega) ja seadista see oma seadmel õigesti. Quest 3-l on sujuv IPD reguleerimine – kasuta seda."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Blogi", "item": "https://virtuaalnereaalsus.ee/blog/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "VR iiveldus – põhjused ja lahendused", "item": "https://virtuaalnereaalsus.ee/blog/vr-iiveldus-kuidas-valtida.html"}
+    ]
+  }
+  </script>
+  <style>  </style>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/blog/vr-iiveldus-pohjused-lahendused-enne-parast-2026.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "VR iiveldus – põhjused, ennetamine ja lahendused",
+  "url": "https://virtuaalnereaalsus.ee/blog/vr-iiveldus-kuidas-valtida.html",
+  "description": "Miks VR tekitab iiveldust ja kuidas seda vältida? Põhjused, praktilised nõuanded algajatele ja kogenud kasutajatele. Millised seadmed tekitavad vähem iiveldust?",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee - VR-prillid, virtuaalreaalsuse ostujuhid ja VR-mängud" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#pohjused">📌 Miks VR tekitab iiveldust?</a>
+  <a href="#riskifaktorid">📌 Kes on VR iiveldusele vastuvõtlikum…</a>
+  <a href="#ennetamine">📌 Kuidas VR iiveldust ennetada?</a>
+  <a href="#mangud">🎮 Millised mängud tekitavad vähem iiv…</a>
+  <a href="#seadmed">📌 Millised seadmed tekitavad vähem ii…</a>
+  <a href="#harjumine">📌 2-nädalane harjumise programm</a>
+  <a href="#kui-halb">📌 Millal peaks muretsema?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/blog/index.html" aria-current="page"><span class="gradient-text">Blogi</span></a></li>
+      <li>VR iiveldus – põhjused ja lahendused</li>
+    </ol>
+  </nav>
+  <article>
+
+    <!-- HERO  -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Algaja juhend</div>
+        <h1><span class="gradient-text">VR iiveldus – põhjused ja lahendused</span></h1>
+        <p><strong>Panid VR-prillid pähe, mängisid 20 minutit ja tundsid end halvasti?</strong> Sa ei ole üksi. Umbes 25-40% inimestest kogeb VR iiveldust esimestel kordadel.</p>
+        <p>Hea uudis: see on <strong>täiesti normaalne</strong>, sellest saab üle ja on konkreetsed asjad, mida saad kohe teha. Siin on kõik, mida pead teadma.</p>
+        <a class="btn primary" href="#pohjused">Loe edasi →</a>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/blog/vr-iiveldus-pohjused-lahendused-enne-parast-2026.webp" alt="VR iiveldus enne ja pärast – vasakul ebamugav inimene VR-prillid süles, 
+        paremal sama inimene enesekindlalt VR-prille kandes, iiveldusest ülesaamine." style="object-position: center 30%" loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>VR iiveldus tekib ajul kui silmad näevad liikumist aga keha seda ei tunne – siin on lahendused.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card" style="background: rgba(124,92,255,.08);">
+    <div class="pad">
+      <h2 style="margin-top:0;">Artikli sisukaart</h2>
+      <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:12px;">
+        <a href="#pohjused" style="color: var(--text); text-decoration: none;">→ Miks iiveldus tekib?</a>
+        <a href="#riskifaktorid" style="color: var(--text); text-decoration: none;">→ Kes on vastuvõtlikum?</a>
+        <a href="#ennetamine" style="color: var(--text); text-decoration: none;">→ Kuidas ennetada?</a>
+        <a href="#mangud" style="color: var(--text); text-decoration: none;">→ Millised mängud on ohutumad?</a>
+        <a href="#seadmed" style="color: var(--text); text-decoration: none;">→ Millised seadmed on paremad?</a>
+        <a href="#harjumine" style="color: var(--text); text-decoration: none;">→ Harjumise programm</a>
+        <a href="#kui-halb" style="color: var(--text); text-decoration: none;">→ Millal muretseda?</a>
+        <a href="#kkk" style="color: var(--text); text-decoration: none;">→ KKK</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid3" aria-label="VR iivelduse põhifaktid">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Kui levinud?</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">25-40%</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;"><strong>Inimestest kogeb iiveldust</strong><br>Esimestel kordadel. Ülejäänud ei tunne seda üldse või harjuvad kiiresti.</p>
+        <p style="font-size: 14px; color: var(--muted);">See ei tähenda, et VR pole sulle – see tähendab, et vajad harjumisaega.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Harjumisaeg</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">1-2 nädalat</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;"><strong>Enamik inimesi harjub</strong><br>Regulaarse kasutamisega (15-20 min päevas) kohaneb aju uue sensoorse kogemusega.</p>
+        <p style="font-size: 14px; color: var(--muted);">Aju on plastne – see õpib, kohaneb ja lõpetab paanikareaageerimise.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Peamine lahendus</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">Lühemalt</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;"><strong>15-20 min sessioonid</strong><br>Parim viis harjuda on mängida lühemalt ja tihemini – mitte korraga tundide kaupa.</p>
+        <p style="font-size: 14px; color: var(--muted);">Kannatuse proovilepanek ei kiirendata harjumist. Vastupidi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="pohjused" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Teaduslik selgitus</div>
+      <h2><span class="gradient-text">Miks VR tekitab iiveldust?</span></h2>
+      <p>VR iiveldust (inglise keeles <em>simulator sickness</em> või <em>cybersickness</em>) põhjustab üks asi: <strong>sensoorne konflikt</strong>.</p>
+      <p>Su aju saab korraga kahte vastuolulist signaali:</p>
+      <ul class="list">
+        <li><strong>Silmad ütlevad:</strong> "Me liigume! Näen metsas jooksmist kiiresti!"</li>
+        <li><strong>Vestibulaaraparaat (sisekõrv) ütleb:</strong> "Me ei liigu üldse. Istume toolil."</li>
+      </ul>
+      <p>Aju ei suuda neid signaale ühitada. Evolutsiooniliselt on selline konflikt seostunud <strong>mürgistusega</strong> – kui nägemine ja tasakaal ei klapi, tähendas see esiajal tõenäoliselt, et sõid midagi mürgilist. Aju reaktsioon: iiveldus, et organism puhastaks end.</p>
+      <div class="quote-box">Su aju ei tea, et elad 2026. aastal ja kannad VR-prille. Ta reageerib nii nagu ta on evolutsiooni käigus õppinud reageerima sensoorsele konfliktile – iiveldusega. See on kaitsereaktsioon, mitte nõrkus.</div>
+      <h3>Mis täpselt konflikti tekitab?</h3>
+      <p>Mitte kõik VR-kogemused ei tekita sama palju iiveldust. Peamised tehnilised tegurid:</p>
+      <table style="table-layout: fixed;">
+        <colgroup>
+          <col style="width: 25%;">
+          <col style="width: 45%;">
+          <col style="width: 30%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Tegur</th>
+            <th>Probleem</th>
+            <th>Mõju iiveldusele</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Kõrge latentsus</strong></td>
+            <td>Pea liigub, pilt jõuab hiljem järele</td>
+            <td>Väga suur</td>
+          </tr>
+          <tr>
+            <td><strong>Madal kaadrisagedus</strong></td>
+            <td>Pilt on "tõmblev", mitte sujuv</td>
+            <td>Suur</td>
+          </tr>
+          <tr>
+            <td><strong>Halb tracking</strong></td>
+            <td>Virtuaalne maailm "ujub" või "hüppab"</td>
+            <td>Suur</td>
+          </tr>
+          <tr>
+            <td><strong>Kunstlik liikumine</strong></td>
+            <td>Kontrolleriga "jooksmine" – keha ei liigu</td>
+            <td>Suur</td>
+          </tr>
+          <tr>
+            <td><strong>Vale IPD seadistus</strong></td>
+            <td>Ekraanid pole silmade suhtes õiges kauguses</td>
+            <td>Keskmine</td>
+          </tr>
+          <tr>
+            <td><strong>Madal resolutsioon</strong></td>
+            <td>"Screen door" efekt väsitab silmi</td>
+            <td>Keskmine</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="riskifaktorid">
+    <div class="pad">
+      <div class="kicker">Riskifaktorid</div>
+      <h2><span class="gradient-text">Kes on VR iiveldusele vastuvõtlikum?</span></h2>
+      <p>Iiveldus ei ole "nõrkuse" märk – see on bioloogia. Mõned inimesed on lihtsalt vastuvõtlikumad kui teised, ja sellel on konkreetsed põhjused.</p>
+      <h3>Suurem risk, kui:</h3>
+      <ul class="list">
+        <li><strong>Oled naine:</strong> uuringud näitavad, et naised on keskmiselt veidi vastuvõtlikumad – tõenäoliselt seotud erinevustega perifeerse nägemise ja vestibulaaraparaadi töös</li>
+        <li><strong>Oled alla 25-aastane:</strong> noored on vastuvõtlikumad, kuna nende sensoorsed süsteemid on veel arenemisjärgus</li>
+        <li><strong>Kannad prille:</strong> vale IPD seadistus on prillikandjatel sagedasem probleem</li>
+        <li><strong>Oled väsinud või maganud halvasti:</strong> väsinud aju on stressile tundlikum</li>
+        <li><strong>Oled tühja kõhuga:</strong> veresuhkru langus süvendab iiveldust</li>
+        <li><strong>Kannatad meresõiduhaiguse all:</strong> kui auto, laev või lennuk tekitab iiveldust, on VR iivelduse risk suurem</li>
+      </ul>
+      <h3>Väiksem risk, kui:</h3>
+      <ul class="list">
+        <li>Oled 25-50-aastane mees</li>
+        <li>Mängid palju videomänge (aju on harjunud ekraani ja keha vahelise lahknevusega)</li>
+        <li>Oled kogenud VR-kasutaja</li>
+        <li>Kasutad kvaliteetset seadet hea trackinguga</li>
+      </ul>
+      <p style="margin-top: 16px; padding: 16px; background: rgba(124,92,255,0.08); border-radius: 8px;"><strong>Oluline:</strong> Riskifaktorid ei tähenda, et VR pole sulle. Need tähendavad, et pead harjumisele rohkem aega andma ja alguses ettevaatlikum olema.</p>
+    </div>
+  </section>
+
+  <section class="card card-flex" id="ennetamine">
+    <div class="card-text">
+      <div class="kicker">Praktilised nõuanded</div>
+      <h2><span class="gradient-text">Kuidas VR iiveldust ennetada?</span></h2>
+      <p><strong>Enne sessiooni:</strong></p>
+      <ul class="list">
+        <li><strong>Söö kerge eine 1-2 tundi enne:</strong> tühja kõhuga on iiveldus hullem, aga täis kõhuga ka – kerge söögikord on ideaalne</li>
+        <li><strong>Joo vett:</strong> dehüdratsioon süvendab iiveldust</li>
+        <li><strong>Väldi alkoholi:</strong> tasakaalusüsteem on juba segaduses, VR teeb selle hullemaks</li>
+        <li><strong>Kontrolli IPD seadistust:</strong> leia oma silmade täpne kaugus ja seadista see õigesti</li>
+        <li><strong>Puhka piisavalt:</strong> väsinud peaga ära alusta pikka VR-sessiooni</li>
+      </ul>
+      <p><strong>Sessiooni ajal:</strong></p>
+      <ul class="list">
+        <li><strong>Alusta 15-20 minutiga:</strong> ära proovi kohe tunni kaupa mängida</li>
+        <li><strong>Vali teleportatsioon:</strong> kontrolleriga "jooksmine" on suurim iivelduse tekitaja – vali mängud, kus saad teleporteerida</li>
+        <li><strong>Liiguta päriselt:</strong> füüsiline liikumine (samm küljele, kükitamine) vähendab konflikti</li>
+        <li><strong>Tee pause:</strong> kui hakkad end halvasti tundma, peatu kohe – ära "kannata läbi"</li>
+        <li><strong>Värske õhk aitab:</strong> ava aken, lase jahedamat õhku</li>
+      </ul>
+      <p><strong>Pärast sessiooni:</strong></p>
+      <ul class="list">
+        <li><strong>Istu maha kohe:</strong> ära hüppa VR-ist välja ja mine otse autot juhtima</li>
+        <li><strong>Anna endale 10-15 minutit:</strong> tasakaalusüsteem vajab taastumisaega</li>
+        <li><strong>Vesi ja värske õhk:</strong> aitavad kiiremini taastuda</li>
+      </ul>
+    </div>
+    <div class="compare-images">
+      <img src="/assets/img/ostujuhid/vr-iiveldus-ennetamine.jpg" alt="VR iivelduse ennetamine" loading="lazy">
+      <img src="/assets/img/ostujuhid/vr-paus-varske-ohu.jpg" alt="Paus VR mängimise ajal" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="mangud" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Mängude valik</div>
+      <h2><span class="gradient-text">Millised mängud tekitavad vähem iiveldust?</span></h2>
+      <p>Mängu valik on sama tähtis kui seade ise. Mõned žanrid on algajatele palju sobivamad kui teised.</p>
+      <h3>Algajatele sobivad – vähe iiveldust:</h3>
+      <ul class="list">
+        <li><strong>Rütmimängud</strong> (Beat Saber, Synth Riders) – seisad paigal, liiguvad ainult käed. Üks parimaid algajamänge.</li>
+        <li><strong>Teleportatsiooniga seiklusmängud</strong> (Moss, Lone Echo) – liigud teleporteerides, mitte kontrolleriga jookstes</li>
+        <li><strong>Puzzle-mängud</strong> (I Expect You To Die, Tetris Effect) – rahulik tempo, minimaalne kunstlik liikumine</li>
+        <li><strong>Spordimängud</strong> (Thrill of the Fight, Eleven Table Tennis) – füüsiline liikumine kattub virtuaalse liikumisega</li>
+        <li><strong>VR vaatluskogemused</strong> – täielikult staatilised, suurepärased esimesteks kordadeks</li>
+      </ul>
+      <h3>Ettevaatust algajatena – palju iiveldust:</h3>
+      <ul class="list">
+        <li><strong>Kiired FPS-mängud</strong> (Onward, Contractors) – kiire liikumine kontrolleriga on kõige raskem</li>
+        <li><strong>Racing simulaatorid</strong> – G-jõud virtuaalselt ilma füüsilise kiirenduseta on keeruline kombinatsioon</li>
+        <li><strong>Kõrgustega mängud</strong> – virtuaalne kukkumistunne tekitab tugevaid reaktsioone</li>
+        <li><strong>Lennusimulaatorid</strong> – aeglane, aga pidev liikumine on petlik</li>
+      </ul>
+      <h3>Comfort settings – kasuta neid!</h3>
+      <p>Enamikul mängudel on "comfort" seaded algajatele – kasuta neid, need on olemas põhjusega:</p>
+      <ul class="list">
+        <li><strong>Vignette (tunnel nägemine liikumisel):</strong> piirab perifeerset nägemist liikumise ajal – vähendab konflikti oluliselt</li>
+        <li><strong>Snap turning:</strong> pea pööramine toimub "hüpetena", mitte sujuvalt – palju lihtsam taluda</li>
+        <li><strong>Reduced speed:</strong> liikumiskiirus on madalam</li>
+        <li><strong>Teleportation only:</strong> keela sujuv liikumine täielikult</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="seadmed">
+    <div class="pad">
+      <div class="kicker">Riistvara mõju</div>
+      <h2><span class="gradient-text">Millised seadmed tekitavad vähem iiveldust?</span></h2>
+      <p>Seade mängib iivelduse tekkimisel suurt rolli. <strong>Kaks kõige olulisemat parameetrit on kaadrisagedus ja latentsus.</strong></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Kaadrisagedus</th>
+            <th>Iivelduse risk</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Apple Vision Pro</strong></td>
+            <td>90-100 Hz + R1 kiip (12ms latentsus)</td>
+            <td>Madalaim tarbijaseadetest</td>
+          </tr>
+          <tr>
+            <td><strong>Meta Quest 3</strong></td>
+            <td>90-120 Hz, täpne tracking</td>
+            <td>Madal – üks parimaid</td>
+          </tr>
+          <tr>
+            <td><strong>Meta Quest 2</strong></td>
+            <td>72-90 Hz</td>
+            <td>Keskmine</td>
+          </tr>
+          <tr>
+            <td><strong>PCVR (Valve Index)</strong></td>
+            <td>kuni 144 Hz</td>
+            <td>Madal – kõrgeim kaadrisagedus</td>
+          </tr>
+          <tr>
+            <td><strong>Nutitelefoni VR-prillid</strong></td>
+            <td>60 Hz või vähem, halb tracking</td>
+            <td>Kõrgeim – väldi algajana</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Miks kaadrisagedus nii oluline on?</h3>
+      <p>Inimsilm tajub liikumist sujuvana alates ~90 kaadrist sekundis. Alla selle hakkab pilt "tõmblema" – ja aju registreerib selle kui sensoorse konflikti. <strong>90 Hz on miinimum, 120 Hz on märgatavalt parem.</strong></p>
+      <h3>IPD seadistus – unustatud detail</h3>
+      <p>Vale IPD seadistus on üks levinumaid iivelduse põhjuseid, mida inimesed ei märka. Kui ekraanid ei ole täpselt su silmade kaugusele seadistatud, peavad silmad pidevalt "võitlema" – mis tekitab peavalu ja iiveldust isegi hea seadmega.</p>
+      <ul class="list">
+        <li>Mõõda oma IPD – optikus saab seda täpselt mõõta, või kasuta IPD mõõtmise rakendust</li>
+        <li>Keskmise täiskasvanu IPD on 63-64mm, aga varieeruvus on suur (54-74mm)</li>
+        <li>Quest 3-l on sujuv IPD reguleerimine – kasuta seda kindlasti</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card card-flex" id="harjumine">
+    <div class="card-text">
+      <div class="kicker">Samm-sammuline plaan</div>
+      <h2><span class="gradient-text">2-nädalane harjumise programm</span></h2>
+      <p>Kui oled VR iiveldusele vastuvõtlik, ära anna alla pärast esimest halba kogemust. Siin on struktureeritud plaan, mis töötab.</p>
+      <h3>Nädal 1 – Harjumine</h3>
+      <ul class="list">
+        <li><strong>Päev 1-2:</strong> 10-15 minutit päevas. Ainult staatilised kogemused – VR fotod, vaatlusrakendused, rahulikud puzzle-mängud. Kui hakkad end halvasti tundma, PEATU kohe.</li>
+        <li><strong>Päev 3-4:</strong> 15-20 minutit. Lisa Beat Saber või mõni rütmimäng – seisad paigal, liiguvad käed. Tunne, kuidas keha kohaneb.</li>
+        <li><strong>Päev 5-7:</strong> 20-25 minutit. Proovi teleportatsiooniga seiklusmängu. Kasuta comfort settings täies mahus.</li>
+      </ul>
+      <h3>Nädal 2 – Laiendamine</h3>
+      <ul class="list">
+        <li><strong>Päev 8-10:</strong> 25-30 minutit. Proovi aeglast sujuvat liikumist lühikest aega – näiteks 5 minutit jooksmist, seejärel teleportatsioon.</li>
+        <li><strong>Päev 11-13:</strong> 30-40 minutit. Suurenda sujuva liikumise osakaalu. Märkad tõenäoliselt, et iiveldus on märgatavalt vähenenud.</li>
+        <li><strong>Päev 14:</strong> Proovi oma lemmikžanrit ilma comfort settings-ita. Vaata, kui kaugele oled jõudnud.</li>
+      </ul>
+      <div class="quote-box">Oluline: kui tunned end halvasti, ära "kannata läbi". See ei kiirendata harjumist – vastupidi, halb kogemus võib tekitada negatiivse seose VR-iga ja muuta harjumise raskemaks. Lühemalt ja tihemini on alati parem kui korraga pikalt.</div>
+      <h3>Mis siis, kui 2 nädalaga ei harju?</h3>
+      <p>Umbes 5-10% inimestest ei harjugi kunagi täielikult VR iiveldusega olenemata harjutamisest. See on bioloogiline eripära, mitte läbikukkumine. Sellel juhul sobivad staatilised VR-kogemused – virtuaalsed kontserdid, vaatlusrakendused, puzzle-mängud.</p>
+    </div>
+    <div class="compare-images">
+      <img src="/assets/img/ostujuhid/vr-harjumine-plaan.jpg" alt="VR harjumise programm" loading="lazy">
+      <img src="/assets/img/ostujuhid/beat-saber-algaja.jpg" alt="Beat Saber algajale" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="kui-halb">
+    <div class="pad">
+      <div class="kicker">Ohutus</div>
+      <h2><span class="gradient-text">Millal peaks muretsema?</span></h2>
+      <p>VR iiveldus on ebameeldiv, aga tavaliselt <strong>täiesti ohutu</strong>. Sümptomid kaovad tavaliselt 20-30 minuti jooksul pärast sessiooni lõpetamist.</p>
+      <h3>Normaalsed sümptomid (ei pea muretsema):</h3>
+      <ul class="list">
+        <li>Iiveldus, mis möödub 30 minutiga</li>
+        <li>Pearinglus kohe pärast prillide eemaldamist</li>
+        <li>Silmade väsimus pärast pikka sessiooni</li>
+        <li>Kerge peavalu</li>
+      </ul>
+      <h3>Võta ühendust arstiga, kui:</h3>
+      <ul class="list">
+        <li>Iiveldus kestab üle 4 tunni pärast sessiooni lõppu</li>
+        <li>Tekivad tugevad peavalud, mis ei möödu</li>
+        <li>Nägemishäired, mis püsivad pärast prillide eemaldamist</li>
+        <li>Epilepsia – VR vilkuvad valgused võivad olla ohtlikud</li>
+        <li>Lapsel tekivad sümptomid – lapsed alla 12 ei peaks VR-i kasutama</li>
+      </ul>
+      <h3>Erirühmad, kes peaksid olema ettevaatlikud:</h3>
+      <ul class="list">
+        <li><strong>Rasedad:</strong> väldi VR-i raseduse ajal – uuringuid on vähe, ettevaatus on mõistlik</li>
+        <li><strong>Epileptikud:</strong> konsulteeri arstiga enne VR-i kasutamist</li>
+        <li><strong>Lapsed alla 12:</strong> Meta soovitab VR-i alates 13. eluaastast, Apple Vision Pro samuti</li>
+        <li><strong>Äge sisekõrva põletik:</strong> oota täielikku taastumist</li>
+      </ul>
+      <h3>Füüsiline ohutus mängimise ajal:</h3>
+      <ul class="list">
+        <li><strong>Guardian / Safety Boundary:</strong> sea alati mänguala piir enne mängimist – Quest 3 ja Vision Pro näitavad passthrough automaatselt, kui lähed piirile liiga lähedale</li>
+        <li><strong>Vabasta ruum:</strong> eemalda teravad nurgad, haprad esemed ja komistamisohud mänguala lähedusest</li>
+        <li><strong>Mängi seistes:</strong> kui võimalik – istumine vähendab kukkumisriski, aga piirab liikumist</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Vali õige seade</div>
+        <h2>Quest 3 – parim iivelduse minimeerimiseks</h2>
+        <p>Meta Quest 3 on praegu parim tarbijaseade iivelduse minimeerimiseks – täpne tracking, 120 Hz, sujuv IPD reguleerimine.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/parimad-vr-prillid-2026.html">Parimad VR-prillid</a>
+          <a class="btn" href="/vordlused/quest-2-vs-quest-3-vordlus.html">Quest 2 vs Quest 3</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Loe edasi</div>
+        <h2>Kuidas VR töötab?</h2>
+        <p>Sügavam arusaam VR tööpõhimõtetest aitab mõista, miks iiveldus tekib ja kuidas seadmed seda minimeerivad.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/kuidas-vr-tootab.html">Kuidas VR töötab?</a>
+          <a class="btn" href="/ostujuhid/kuidas-valida-vr-prille.html">Kuidas valida?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Miks VR tekitab iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Sensoorne konflikt.</strong> Silmad näevad liikumist, aga vestibulaaraparaat (sisekõrv) ei tunne seda. Aju saab vastuolulisi signaale ja reageerib iiveldusega – evolutsiooniliselt on selline konflikt seostunud mürgistusega. See on kaitsereaktsioon, mitte nõrkus.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas kõik inimesed saavad VR iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Ei.</strong> Umbes 25-40% inimestest on VR iiveldusele vastuvõtlikud esimestel kordadel. Ülejäänud ei tunne seda üldse või harjuvad väga kiiresti. Individuaalne varieeruvus on suur.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kuidas VR iiveldust vältida? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Peamised nõuanded:</strong> alusta lühikeste sessioonidega (15-20 min), vali teleportatsioon kunstliku liikumise asemel, kasuta comfort settings, söö kerge eine enne, joo vett ja anna endale harjumiseks 1-2 nädalat aega.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR iiveldusest saab üle harjutades? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Enamikul juhtudel jah.</strong> Aju on plastne ja kohaneb uue sensoorse kogemusega. Regulaarse kasutamisega (15-20 min päevas) harjub enamik inimesi VR-iga 1-2 nädalaga. Umbes 5-10% inimestest ei harjugi täielikult – neile sobivad staatilised VR-kogemused.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Millised VR-seadmed tekitavad vähem iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Kõrge kaadrisagedus ja madal latentsus on võtmetähtsusega.</strong> Meta Quest 3 (90-120 Hz) ja Apple Vision Pro (90-100 Hz, 12ms latentsus) on praegu parimad. Odavad nutitelefoni VR-prillid (60 Hz, halb tracking) tekitavad kõige rohkem iiveldust – väldi neid algajana.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Miks mõned mängud tekitavad rohkem iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Kunstlik liikumine on peamine süüdlane.</strong> Kui kontrolleriga "jooksed" virtuaalses maailmas, aga keha päriselt ei liigu, on konflikt suurim. Rütmimängud (Beat Saber), teleportatsiooniga mängud ja puzzle-mängud on algajatele ohutumad.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas IPD seadistus mõjutab iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah, oluliselt.</strong> Vale IPD seadistus on üks levinumaid iivelduse põhjuseid, mida inimesed ei märka. Mõõda oma IPD täpselt (optikus või rakendusega) ja seadista see oma seadmel õigesti. Quest 3-l on sujuv IPD reguleerimine – kasuta seda.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+  <p></p>
+  
+  <!-- OSTA CTA -->
+  <section class="card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vaata hindasid ja saadavust</h2>
+      <p>Quest 3S ja Quest 3 kasutavad pancake läätsi — teravamad, vähem moonutusi, vähem iiveldust.</p>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/meta-quest-3s.html">Quest 3S hinnad →</a>
+          <a class="btn good" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-20">Avaldatud: 20. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~10 min</span>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html" aria-current="page"><span class="gradient-text">Blogi</span></a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() {
+    document.getElementById('affiliateModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('affiliateModal');
+      if (modal.classList.contains('show')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+    }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

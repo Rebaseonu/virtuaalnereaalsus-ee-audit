@@ -1,0 +1,1614 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Parimad VR-mängud 2026 – algajast entusiastini | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Parimad VR-mängud 2026 – Beat Saber, Half-Life: Alyx, Asgard's Wrath 2 ja palju muud. Soovitused algajale, perele, treenijale ja kogenud mängijale. Hinnangud ja platvormide info." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="Parimad VR-mängud 2026 – algajast entusiastini" />
+  <meta property="og:description" content="Milliste mängudega alustada? Parimad VR-mängud 2026 hinnangute, platvormide ja soovitustega." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/parimad-vr-mangud-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/parimad-vr-mangud-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* Tähehinnangud */
+    .stars {
+      display: inline-flex;
+      gap: 2px;
+      font-size: 18px;
+      line-height: 1;
+    }
+    .stars .star {
+      color: #f5c518;
+      text-shadow: 0 0 6px rgba(245, 197, 24, 0.5);
+    }
+    .stars .star-empty {
+      color: rgba(255,255,255,0.2);
+    }
+
+    /* Mängu kaart */
+    .game-card {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      margin-bottom: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .game-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(124,92,255,0.15);
+    }
+    .game-card-img {
+      width: 200px;
+      height: 100%;
+      min-height: 160px;
+      object-fit: cover;
+    }
+    .game-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .game-card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .game-card-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0;
+      color: var(--text);
+    }
+    .game-card-meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .platform-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 20px;
+      background: rgba(124,92,255,0.15);
+      color: var(--cta);
+      border: 1px solid rgba(124,92,255,0.3);
+      white-space: nowrap;
+    }
+    .platform-badge.pcvr {
+      background: rgba(34,197,94,0.1);
+      color: #22c55e;
+      border-color: rgba(34,197,94,0.3);
+    }
+    .platform-badge.psvr {
+      background: rgba(59,130,246,0.1);
+      color: #60a5fa;
+      border-color: rgba(59,130,246,0.3);
+    }
+    .game-card-desc {
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--muted);
+      margin: 0;
+    }
+    .game-card-footer {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 4px;
+      flex-wrap: wrap;
+    }
+    .game-price {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .game-verdict {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .verdict-must { background: rgba(245,197,24,0.15); color: #f5c518; border: 1px solid rgba(245,197,24,0.3); }
+    .verdict-great { background: rgba(34,197,94,0.1); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .verdict-good { background: rgba(124,92,255,0.1); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); }
+    .verdict-free { background: rgba(96,165,250,0.1); color: #60a5fa; border: 1px solid rgba(96,165,250,0.3); }
+
+    /* Filtrinupud */
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .filter-tab {
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--stroke);
+      background: transparent;
+      color: var(--muted);
+      transition: all 0.2s;
+    }
+    .filter-tab:hover,
+    .filter-tab.active {
+      background: rgba(124,92,255,0.15);
+      color: var(--cta);
+      border-color: rgba(124,92,255,0.4);
+    }
+
+    /* Kategooria päis */
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 32px 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--stroke);
+    }
+    .category-icon {
+      font-size: 24px;
+    }
+    .category-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .category-count {
+      font-size: 13px;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    @media (max-width: 600px) {
+      .game-card {
+        grid-template-columns: 1fr;
+      }
+      .game-card-img {
+        width: 100%;
+        height: 180px;
+      }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/" },
+      { "@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/" },
+      { "@type": "ListItem", "position": 3, "name": "Parimad VR-mängud 2026", "item": "https://virtuaalnereaalsus.ee/mangud/parimad-vr-mangud-2026.html" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/parimad-vr-mangud-2026.html"
+    },
+        "headline": "Parimad VR-mängud 2026 – algajast entusiastini",
+    "description": "Parimad VR-mängud 2026 hinnangute, platvormide ja soovitustega algajale, perele, treenijale ja kogenud mängijale.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-21",
+    "dateModified": "2026-02-21"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Millise VR-mänguga alustada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Beat Saber on parim esimene mäng – lihtne, lõbus, ei tekita iiveldust ja näitab koheselt, mida VR suudab. Teine hea valik on Superhot VR, kus aeg liigub ainult siis, kui sina liigud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on parim VR-mäng üldse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Half-Life: Alyx peetakse laialdaselt parimaks VR-mänguks üldse – aga see nõuab PCVR-i. Standalone-seadmetel on Asgard's Wrath 2 kõige rohkem sisu ja kõrgeima hindega."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas on häid tasuta VR-mänge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – Rec Room, VRChat ja Gorilla Tag on kõik tasuta ja väga populaarsed. PCVR-il on ka Valve'i The Lab tasuta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millised VR-mängud sobivad lastele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Walkabout Mini Golf (lõõgastav, kõigile), Moss (armas platformer), Job Simulator (naljakas ja ohutu), Rec Room (sotsiaalne, tasuta). Meta soovitab VR-i alates 13. eluaastast – alla 12-aastastel on silmad veel arengujärgus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mitu mängu peaks korraga ostma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Esimese nädalaga maksimaalselt 2-3 mängu. VR on uus kogemus – vajad aega harjumiseks. Beat Saber + üks žanrimäng on hea alustuspakett. Mänge saab osta järk-järgult."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR-mängud töötavad Eestis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah, täielikult. Meta Horizon Store, PlayStation Store ja Steam on kõik Eestis täielikult kättesaadavad. Mänge saab osta euro eest ilma piiranguteta."
+      }
+    }
+  ]
+}
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/parimad-vr-mangud-2026-hero.webp" fetchpriority="high">
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kuidas-valida">📌 Kuidas valida VR-mängu?</a>
+  <a href="#algajale">🎮 Parimad mängud algajale</a>
+  <a href="#perele">🎮 Peremängud</a>
+  <a href="#treening">💪 Treening ja fitness VR-is</a>
+  <a href="#seiklus">📌 Seiklus ja lugu</a>
+  <a href="#pcvr">💻 PCVR must-play</a>
+  <a href="#simulaatorid">📌 Simulaatorid</a>
+  <a href="#tasuta">🎮 Tasuta vr-mängud – nulleelarvega al…</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Parimad VR-mängud 2026</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Mängude ülevaade</div>
+        <h1><span class="gradient-text">Parimad VR-mängud 2026</span></h1>
+        <p>
+          VR-seade on ostetud – aga mida nüüd mängida?
+          <strong>See nimekiri vastab täpselt sellele küsimusele.</strong>
+          Oleme kogunud parimad mängud igale tasemele ja maitsele –
+          hinnangute, platvormide ja ausate soovitustega.
+        </p>
+        <p>
+          Algajale, perele, treenijale, seiklushimulisele
+          ja kogenud mängijale – igaühele on midagi.
+          <strong>Kokku üle 25 mängu, mida tasub teada.</strong>
+        </p>
+        <p style="background: rgba(124,92,255,.08); padding: 12px; border-radius: 8px; border-left: 3px solid var(--cta); margin-bottom: 0;">
+          <strong>Esimene ost?</strong> Alusta Beat Saber-iga –
+          lihtne, lõbus, ei tekita iiveldust ja näitab koheselt,
+          mida VR suudab.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/mangud/parimad-vr-mangud-2026-hero.webp"
+             alt="Parimad VR-mängud 2026" loading="eager">
+        <figcaption>2026. aasta VR-mängud on jõudnud uuele tasemele – siin on parimad mis igas žanris saada on.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SISUKAART -->
+  <div class="quick-links">
+    <a href="#kuidas-valida" class="quick-link">🎯 Kuidas valida?</a>
+    <a href="#algajale" class="quick-link">🎮 Algajale</a>
+    <a href="#perele" class="quick-link">👨‍👩‍👧‍👦 Perele</a>
+    <a href="#treening" class="quick-link">💪 Treening</a>
+    <a href="#seiklus" class="quick-link">⚔️ Seiklus</a>
+    <a href="#pcvr" class="quick-link">🖥️ PCVR</a>
+    <a href="#simulaatorid" class="quick-link">✈️ Simulaatorid</a>
+    <a href="#tasuta" class="quick-link">🎁 Tasuta</a>
+    <a href="#kkk" class="quick-link">❓ KKK</a>
+  </div>
+
+  <!-- 3 GRID – TOP 3 -->
+  <section class="grid3" aria-label="Top 3 VR-mängu">
+    <a href="/mangud/beat-saber-hind-ostmine-quest3-psvr2.html" style="text-decoration:none;color:inherit;display:block;" class="card">
+      <div class="pad">
+        <div class="kicker">Parim algajale</div>
+        <h2 style="font-size: 1.6rem; margin: 8px 0;"><span class="gradient-text">Beat Saber</span></h2>
+        <div class="stars" aria-label="5 tähte viiest">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">
+          Rütmimäng, mis selgitab VR-i olemust paremini
+          kui ükski sõnaline kirjeldus.
+          Lihtsalt lased mängida ja inimesed mõistavad kohe.
+        </p>
+        <p style="font-size: 13px; color: var(--muted);">Quest, PSVR2, PCVR • ~€30</p>
+      </div>
+    </a>
+    <a href="/mangud/half-life-alyx-arvustus.html" style="text-decoration:none;color:inherit;display:block;" class="card">
+      <div class="pad">
+        <div class="kicker">Parim üldse</div>
+        <h2 style="font-size: 1.6rem; margin: 8px 0;"><span class="gradient-text">Half-Life: Alyx</span></h2>
+        <div class="stars" aria-label="5 tähte viiest">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">
+          Parim VR-mäng, mis kunagi tehtud.
+          Näitab, milleks VR tegelikult võimeline on.
+          Vajab PCVR-i – aga väärt iga senti.
+        </p>
+        <p style="font-size: 13px; color: var(--muted);">Ainult PCVR • ~€40</p>
+      </div>
+    </a>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim standalone</div>
+        <h2 style="font-size: 1.6rem; margin: 8px 0;"><span class="gradient-text">Asgard's Wrath 2</span></h2>
+        <div class="stars" aria-label="5 tähte viiest">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">
+          Kuni 100 tundi sisu, tohutu RPG-maailm.
+          Tõestab, et Quest 3-l saab mängida
+          tõeliselt suuri mänge.
+        </p>
+        <p style="font-size: 13px; color: var(--muted);">Quest • ~€40</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KUIDAS VALIDA -->
+  <section class="card" id="kuidas-valida" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Enne ostmist</div>
+      <h2><span class="gradient-text">Kuidas valida VR-mängu?</span></h2>
+      <p>
+        VR-mängud on intensiivsemad kui tavalised videomängud –
+        oled selle sees. See tähendab, et vale valik esimesel
+        korral võib anda halva mulje kogu VR-ist.
+        <strong>Mõned põhimõtted:</strong>
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Kui sa oled ...</th>
+            <th>... siis alusta sellest siin all</th>
+            <th>ja väldi alguses ...</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>VR algaja</strong></td>
+            <td>Beat Saber, Superhot VR, Moss</td>
+            <td>Kiire liikumisega mängud (smooth locomotion)</td>
+          </tr>
+          <tr>
+            <td><strong>Peremängija</strong></td>
+            <td>Walkabout Mini Golf, Rec Room</td>
+            <td>Vägivaldne sisu, õudusmängud</td>
+          </tr>
+          <tr>
+            <td><strong>Fitnesshuviline</strong></td>
+            <td>Beat Saber, Supernatural</td>
+            <td>Istuv/passiivne sisu</td>
+          </tr>
+          <tr>
+            <td><strong>Kogenud mängija</strong></td>
+            <td>Half-Life: Alyx, Asgard's Wrath 2</td>
+            <td>Pole palju, mida vältida</td>
+          </tr>
+          <tr>
+            <td><strong>Simulaatorifänn</strong></td>
+            <td>Microsoft Flight Simulator, Gran Turismo 7 VR</td>
+            <td>Ilma hea PCVR-i või PSVR2-ta</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box">
+        <strong>Üks nõuanne:</strong> Osta esimese nädalaga maksimaalselt
+        2-3 mängu. VR on uus kogemus ja vajad aega harjumiseks –
+        10 mängu korraga ostes ei jõua neid korralikult läbida.
+        Beat Saber + üks žanrimäng on hea alustuspakett.
+      </div>
+    </div>
+  </section>
+
+  <!-- ALGAJALE -->
+  <section class="card" id="algajale">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🎮</span>
+        <h2 class="category-title" style="margin:0;">Parimad mängud algajale</h2>
+        <span class="category-count">5 mängu</span>
+      </div>
+      <p>
+        Need mängud on valitud ühe kriteeriumi järgi:
+        <strong>nad näitavad VR-i parimaid külgi,
+        ilma et tekitaksid iiveldust.</strong>
+        Kõik on lihtsad õppida – esimesest minutist.
+      </p>
+
+      <!-- Beat Saber -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/beat-saber-vr-mang-eestis-2026.webp" alt="Beat Saber VR mäng. Populaarseim VR-mäng algajatele Eestis 2026" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <a href="/mangud/beat-saber-hind-ostmine-quest3-psvr2.html" style="text-decoration:none;color:inherit;"><h3 class="game-card-title">Beat Saber →</h3></a>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Lõikad muusika taktis kuube laserimõõkadega. Lihtne õppida,
+            sõltuvust tekitav, sportlik. Beat Saber on mäng, mida näitad
+            igale külalisele – ja nad tahavad kohe ise proovida.
+            Suur moodipood lisab pidevalt uut muusikat.
+            <strong>Parim esimene VR-mäng.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€30</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Superhot VR -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/super-hot-vr-mang-superhot-game.webp" alt="Superhot VR mäng Eestis 2026. Parimad VR-mängud virtuaalreaalsuses." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Superhot VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Aeg liigub ainult siis, kui sina liigud. Kõrvaldad
+            vaenlasi aeglustatud liikumises – kaldud kõrvale
+            kuulide eest, viskad relvi tagasi, oled nagu Maatriksi
+            kangelane. <strong>Üks originaalsemaid VR-kogemusi üldse.</strong>
+            Sobib ka iivelduse suhtes tundlikele.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€25</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moss -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/vr-mang-moss-eestis-2026.webp" alt="Moss VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Moss</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span>
+<span class="star">★</span>
+<span class="star">★</span>
+<span class="star">★</span>
+<span class="star" style="background: linear-gradient(90deg, #f5c518 50%, rgba(255,255,255,0.2) 50%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: transparent;">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Juhid väikest hiirt-kangelast Quill läbi muinasjutulise
+            maailma. Sa ei ole mängus sees – sa oled justkui tohutu
+            jumal, kes vaatab miniatuurset maailma ülevalt.
+            Armas, loominguline ja täiesti erinev teistest VR-mängudest.
+            <strong>Parim mäng, millega last VR-i tutvustada.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€30</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job Simulator -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/job-simulator-vr-mang-eestis.webp" alt="Job Simulator VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Job Simulator</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Robotid on üle võtnud kõik tööd ja inimesed käivad
+            muuseumis "töötamist" kogemas. Teed kohvi, parandad
+            autosid, küpsetad toitu – absurdses komöödiastiilis.
+            Suurepärane esimene mäng külalistele – naer on garanteeritud.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€20</span>
+            <span class="game-verdict verdict-good">Hea valik</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pistol Whip -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/pistol-whisp-vr-mang.webp" alt="Pistol Whip VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Pistol Whip</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Beat Saber kohtub action-filmiga – lased vaenlasi
+            muusika taktis, kaldud kõrvale kuulide eest,
+            liigud automaatselt edasi. Filmilik atmosfäär,
+            suurepärane muusika. <strong>Kui Beat Saber
+            meeldis, proovi järgmisena seda.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€25</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PERELE -->
+  <section class="card" id="perele">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">👨‍👩‍👧‍👦</span>
+        <h2 class="category-title" style="margin:0;">Peremängud</h2>
+        <span class="category-count">4 mängu</span>
+      </div>
+      <p>
+        VR on suurepärane perekondlik kogemus –
+        kui valida õiged mängud. Kõik siin on
+        <strong>vägivallata, kõigile vanustele sobivad</strong>
+        ja sellised, mis tekitavad ühiseid mälestusi.
+      </p>
+
+      <!-- Walkabout Mini Golf -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/walkabout-minigolf-vr-mang-virtuaalprillidega.webp" alt="Walkabout Mini Golf VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Walkabout Mini Golf</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Fantastilised minigolfi rajad läbi džunglite,
+            losside ja ulmeplaneetide. Saab mängida kuni 4 mängijaga
+            korraga – ka sõpradega üle interneti.
+            Lõõgastav, lõbus, sobib 6-aastasest kuni vanavanemateni.
+            <strong>Parim perekondlik VR-mäng.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€15</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rec Room -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/rec-room-vr-multiplayer-tasuta-mangud-eestis.webp" alt="Rec Room VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Rec Room</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Tohutu sotsiaalne VR-platvorm kümnete minigame'idega –
+            paintball, dodgeball, golfilaagrid, omaenda tubade loomine.
+            Täiesti tasuta. Suurepärane, kui tahad lastele näidata,
+            et VR-is on ka sotsiaalne aspekt.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta</span>
+            <span class="game-verdict verdict-free">Tasuta</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vacation Simulator -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/vacation-simulator-vr-mangud-virtuaalprillidega.webp" alt="Vacation Simulator VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Vacation Simulator</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Job Simulator loojate järgmine mäng – kord "puhkuse"
+            teemal. Randa ujuma, mäkke suusatama, metsa matkama –
+            kõik absurdses roboti-maailmas. Lõbus ja kerge,
+            sobib kogu perele.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€20</span>
+            <span class="game-verdict verdict-good">Hea valik</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gorilla Tag -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/Gorilla-Tag-VR-game-mangud-2026.webp" alt="Gorilla Tag VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Gorilla Tag</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Mängid gorilli, kes liigub käte liigutusega –
+            hüppad seintele, ronid puudele, mängid peitust.
+            Lihtne, tasuta, kuid tohutu kogukonnaga.
+            Lapsed armastevad seda – ja on füüsiliselt aktiivne.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta</span>
+            <span class="game-verdict verdict-free">Tasuta</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREENING -->
+  <section class="card" id="treening" style="background: linear-gradient(135deg, rgba(34,197,94,0.06) 0%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">💪</span>
+        <h2 class="category-title" style="margin:0;">Treening ja fitness VR-is</h2>
+        <span class="category-count">4 mängu</span>
+      </div>
+      <p>
+        VR on üks parimaid viise treenida ilma, et märkad, et treenid.
+        Uuringud näitavad, et VR-treeningu ajal põletatakse
+        <strong>kalorite arv võrreldav jooksmisega</strong> –
+        aga tunne on hoopis teine.
+      </p>
+
+      <!-- Beat Saber treening -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/beat-saber-vr-mang-eestis-2026.webp" alt="Beat Saber treening" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Beat Saber</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Põhiline treeninguriist VR-is. Kõrgemal raskusel
+            saab intensiivse üla- ja keskkeha treeningu.
+            Suur moodipood lisab pidevalt uut muusikat –
+            treeningud ei muutu rutiinseks.
+            <strong>30 minutit Expert tasemele = ~300-400 kalorit.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€30</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Supernatural -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/supernatural-vr-fitness-virtuaalprillidega.webp" alt="Supernatural VR fitness" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Supernatural</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+          </div>
+          <p class="game-card-desc">
+            Juhendatud treeningrakendus spektaklaarsetes
+            looduskeskkondades – vulkaanid, kõrbed, arktika.
+            Professionaalsed treenerid juhendavad reaalajas.
+            Uued treeningud iga päev. Tellimuspõhine ~€10/kuus,
+            aga motiveerib treenima nagu ükski teine.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€10/kuus</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thrill of the Fight -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/thrill-of-the-fight-2-vr-poksimine-virtuaalprillidega.webp" alt="Thrill of the Fight VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Thrill of the Fight 2</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Kõige realistlikum poksimismäng VR-is – mitte arcade,
+            vaid päris füüsiline treening. Kaitsed, jäljendad
+            päris boksijaama. Intensiivsem kui enamik
+            päris treeninguid. <strong>Ei soovita VR-alastele –
+            aga fitnessihuvilistele absoluutne number 1.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€10</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FitXR -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/fit-xr-vr-treening-fitness-virtuaalprillidega.webp" alt="FitXR VR treening" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">FitXR</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+          </div>
+          <p class="game-card-desc">
+            VR-fitness stuudio poks, tants, HIIT ja squat-klassidega.
+            Grupitreeningud koos teiste kasutajatega.
+            Supernatural-i alternatiiv neile, kellele meeldib
+            mitmekesisem treeninguvalik. Tellimuspõhine.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€8/kuus</span>
+            <span class="game-verdict verdict-good">Hea valik</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEIKLUS JA LUGU -->
+  <section class="card" id="seiklus">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">⚔️</span>
+        <h2 class="category-title" style="margin:0;">Seiklus ja lugu</h2>
+        <span class="category-count">4 mängu</span>
+      </div>
+      <p>
+        Need mängud on VR-i parimad lood –
+        maailmad, kuhu tahad jääda pikemalt,
+        tegelased, keda tahad tundma õppida.
+      </p>
+
+      <!-- Asgard's Wrath 2 -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/asgard's-wrath-2-vr-parim-mang.webp" alt="Asgard's Wrath 2" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Asgard's Wrath 2</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Suurim RPG VR-is – kuni <strong>100 tundi sisu</strong>,
+            Egiptuse-Kreeka mütoloogiast inspireeritud maailm,
+            mitmekesine lahingusüsteem. See mäng tõestab lõplikult,
+            et standalone VR on küps mänguplatvorm.
+            <strong>Parim mäng Quest 3-l standalone-ina.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resident Evil 4 VR -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/resident-evil-4-vr-mang-eestis-gold-edition.webp" alt="Resident Evil 4 VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Resident Evil 4 VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+          </div>
+          <p class="game-card-desc">
+            Klassikaline õudus-action mäng täielikult VR-is ümber tehtud.
+            Mitte lihtsalt port – iga stseen, iga relvakäsitlus
+            on VR jaoks ümber mõeldud. Üks parimaid
+            näiteid sellest, kuidas VR võib klassiku täiesti
+            uueks teha. <strong>Ainult täiskasvanutele – intensiivne.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Into the Radius -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/into-radius-2-vr-tulistamis-mang-parim-2026.webp" alt="Into the Radius VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Into the Radius 2</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            S.T.A.L.K.E.R. stiilis survival-horror VR-is –
+            eksid anomaaliatäis tsoonis, kogud varustust,
+            elad üle. Atmosfäär on tihe ja häiriv.
+            Relvakäsitlus on VR-is üks realistlikumaid –
+            laed iga relva käsitsi.
+            <strong>Kogenud mängijatele.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€35</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lone Echo 2 -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/lone-echo-2-vr-kosmose-mang.webp" alt="Lone Echo 2 VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Lone Echo 2</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+          </div>
+          <p class="game-card-desc">
+            Ulme-seiklusmäng Saturni orbiidil – hõljud kaalutuses,
+            uurid kosmosejaama, lahendad mõistatusi.
+            Graafika on üks parimate seas Quest-platvormil.
+            Loo jutustamine on kino tasemel.
+            <strong>Parim narratiivne VR-kogemus standalone-il.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PCVR MUST-PLAY -->
+  <section class="card" id="pcvr" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🖥️</span>
+        <h2 class="category-title" style="margin:0;">PCVR must-play</h2>
+        <span class="category-count">3 mängu</span>
+      </div>
+      <p>
+        Need mängud nõuavad arvutit – aga pakuvad VR-kogemust,
+        mida standalone seadmel ei saa.
+        <strong>Kui sul on võimas arvuti, on need kolm mängu kohustuslikud.</strong>
+      </p>
+
+      <!-- Half-Life Alyx -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/half-life-alyx-vr-mang-eestis-2026.webp" alt="Half-Life Alyx PCVR. Lihtsalt parim VR-mäng, mis kunagi tehtud - VR-mängude kullastandard. " loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <a href="/mangud/half-life-alyx-arvustus.html" style="text-decoration:none;color:inherit;"><h3 class="game-card-title">Half-Life: Alyx →</h3></a>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Valve lõi sellega VR-mängude kullastandardit.
+            Iga stseen, iga objekt, iga vaenlane on VR-i jaoks
+            täiuslikult disainitud. Interaktiivne maailm –
+            saad iga esemega midagi teha. Graafika on
+            isegi 2026. aastal tipptasemel.
+            <strong>Lihtsalt parim VR-mäng, mis kunagi tehtud.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-must">Legend</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boneworks / Bonelab -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/bonelab-vr-mang-virtuaal-prillidega.webp" alt="Bonelab VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Bonelab</h3>
+            <div class="stars" aria-label="4 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Füüsikapõhine VR-sandbox – lood lagunvad,
+            esemed käituvad füüsikaseaduste järgi,
+            kehad reageerivad löökidele reaalselt.
+            Tohutu moodipood lisab pidevalt uut sisu.
+            PCVR-versioonis on graafika märkimisväärselt parem.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- No Man's Sky VR -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/no-man-sky-vr-mangud-virtuaal-prillidega-pcvr.webp" alt="No Man's Sky VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">No Man's Sky VR</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">PCVR</span>
+            <span class="platform-badge psvr">PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            Lenda kosmoses, maandu planeetidel, uuri
+            tsivilisatsioone, ehita baasi – kõik täielikus VR-is.
+            Terve No Man's Sky mäng koos kõigi uuendustega on VR-is
+            mängitav. Maastaabimine on lausa halvastavalt vapustav
+            esimesel korral.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULAATORID -->
+  <section class="card" id="simulaatorid">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">✈️</span>
+        <h2 class="category-title" style="margin:0;">Simulaatorid</h2>
+        <span class="category-count">3 mängu</span>
+      </div>
+      <p>
+        VR on simulaatorite jaoks loodud –
+        istud päris kokpitis, vaatad ümber,
+        tunned sügavust. <strong>Need mängud ei ole
+        lihtsalt "parem ekraan" – need on
+        fundamentaalselt erinev kogemus.</strong>
+      </p>
+
+      <!-- Flight Simulator -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/vr-lennuki-simulaator-immersive-kokpit.webp" alt="Microsoft Flight Simulator VR. Realistlik lennuki simulaator - fotorealistlikus maailmas." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Microsoft Flight Simulator 2024 VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Lenda Tallinnast Helsingisse fotorealistlikus maailmas,
+            vaata alla ja näe täpset kaardiinfot.
+            Kõik lennukid, kõik lennuväljad, kogu maailm –
+            VR-is. Kokpit on täielikult interaktiivne.
+            <strong>Nõuab väga võimsat GPU-d (RTX 4080+)
+            täisjõudluseks.</strong>
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€70</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gran Turismo 7 -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/gran-turismo-7-psvr-2-virtuaalreaalsuses.webp" alt="Gran Turismo 7 PSVR2. Parim autosõidu VR-kogemus mängu-konsoolidel." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Gran Turismo 7 VR</h3>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge psvr">Ainult PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            Istud Porsche 911 GT3 kokpitis,
+            näed armatuurlauda detailselt,
+            tunned PSVR2 haptika kaudu tee
+            vibratsiooni ja rehvidest murdumist.
+            <strong>Parim autosõidu VR-kogemus konsoolidel –</strong>
+            argument PSVR2 ostmiseks iseenesest.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€70</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- iRacing -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/iracing-Assetto-Corsa-ralli-simulatsioon.webp" alt="iRacing VR simracing. Professionaalsed autosõidusimulaatorid täieliku VR-toega." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">iRacing / Assetto Corsa</h3>
+            <div class="stars" aria-label="4.5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Professionaalsed autosõidusimulaatorid täieliku
+            VR-toega. iRacing on online-simulaator
+            reaalsete võidusõitjatega.
+            Assetto Corsa on moddimisele avatum.
+            Mõlemad nõuavad rooliseadme ostmist
+            täielikuks kogemuseks.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">iRacing alates ~€11/kuus</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASUTA VR-MÄNGUD -->
+  <section class="card" id="tasuta">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🎁</span>
+        <h2 class="category-title" style="margin:0;">Tasuta vr-mängud – nulleelarvega alustamine</h2>
+        <span class="category-count">4 mängu</span>
+      </div>
+      <p>
+        Uus VR-seade käes, aga ei taha kohe mängudele kulutada?
+        <strong>Need neli mängu on tasuta ja tõeliselt head.</strong>
+      </p>
+
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/rec-room-vr-multiplayer-tasuta-mangud-eestis.webp" alt="Rec Room tasuta VR mäng. Parimad VR-mängud mida saab tasuta mängida." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Rec Room</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">Tohutu sotsiaalne platvorm kümnete minigame'idega. Paintball, dodgeball, kus, golfilaagrid – kõik tasuta. Suurepärane viis kohtuda inimestega ja saada esimene sotsiaalne VR-kogemus.</p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta</span>
+            <span class="game-verdict verdict-free">Tasuta</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/vr-chat-game-vrmang-chattimine.webp" alt="VRChat VR-mängud sotsiaalmeediast." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">VRChat</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">Tohutu sotsiaalne VR-universum, kus kasutajad loovad ise maailmu ja avatare. Võid olla kass, robot, animetegelane – ükskõik mis. Miljardid kasutajatekkelud, lõpmatu sisu. Nõuab harjumist, aga kogukond on tohutu.</p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta</span>
+            <span class="game-verdict verdict-free">Tasuta</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/Gorilla-Tag-VR-game-mangud-2026.webp" alt="Gorilla Tag tasuta VR mäng. Naudi tasuta mänge VR õppimiseks." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Gorilla Tag</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">Lihtne mõiste: oled gorill, mängid peitust, liigud käte liigutusega. Tasuta, tohutu kogukonnaga, füüsiliselt aktiivne. Lapsed armastavad seda. Lühike, aga sõltuvust tekitav.</p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta</span>
+            <span class="game-verdict verdict-free">Tasuta</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/the-lab-valve-vr-game-vr-mangud-eestis.webp" alt="The Lab Valve VR game - VR-mäng Valve Index VR-prillidega." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">The Lab (Valve)</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge pcvr">Ainult PCVR</span>
+          </div>
+          <p class="game-card-desc">Valve'i tasuta minigame-kogu, mis tutvustab VR-i võimalusi – vibulaskmine, kosmoseturistid, koerakutsikas, torni kaitsmine. Suurepärane esimene PCVR-kogemus. Lühike aga meeldejääv.</p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta</span>
+            <span class="game-verdict verdict-free">Tasuta</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Pole veel seadet?</div>
+        <h2>Vali õige VR-seade</h2>
+        <p>
+          Mängud on valitud – aga milline seade neid mängib?
+          Quest 3, PSVR2 või Valve Index?
+          Meie ostujuhendid aitavad valida.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/vr-prillid-eestis-kust-osta.html">Kust osta Eestis?</a>
+          <a class="btn" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs Quest 3S</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Uus VR-kasutaja?</div>
+        <h2>Loe enne iivelduse kohta</h2>
+        <p>
+          Esimestel kordadel võib mõni mäng iiveldust tekitada.
+          Meie juhend aitab seda vältida ja harjuda kiiremini.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/blog/vr-iiveldus-kuidas-valtida.html">VR iivelduse juhend</a>
+          <a class="btn" href="/ostujuhid/kuidas-valida-vr-prillid-pc-arvutiga.html">PCVR juhend</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+
+      <div class="faq-accordion">
+      <div class="faq-item">
+          <button class="faq-question">Millise VR-mänguga alustada? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          <strong>Beat Saber</strong> on parim esimene mäng –
+          lihtne, lõbus, ei tekita iiveldust ja näitab
+          koheselt, mida VR suudab. Teine hea valik on
+          Superhot VR, kus aeg liigub ainult siis, kui sina liigud.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Mis on parim VR-mäng üldse? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          <strong>Half-Life: Alyx</strong> peetakse laialdaselt
+          parimaks VR-mänguks üldse – aga see nõuab PCVR-i.
+          Standalone-seadmetel on <strong>Asgard's Wrath 2</strong>
+          kõige rohkem sisu ja kõrgeima hindega.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kas on häid tasuta VR-mänge? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Jah – <strong>Rec Room, VRChat</strong> ja
+          <strong>Gorilla Tag</strong> on kõik tasuta ja
+          väga populaarsed. PCVR-il on ka Valve'i
+          <strong>The Lab</strong> tasuta.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Millised VR-mängud sobivad lastele? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          <strong>Walkabout Mini Golf</strong> (lõõgastav, kõigile),
+          <strong>Moss</strong> (armas platformer),
+          <strong>Job Simulator</strong> (naljakas ja ohutu),
+          <strong>Rec Room</strong> (sotsiaalne, tasuta).
+          Meta soovitab VR-i alates 13. eluaastast – alla 12-aastastel
+          on silmad veel arengujärgus.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Mitu mängu peaks korraga ostma? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Esimese nädalaga <strong>maksimaalselt 2-3 mängu</strong>.
+          VR on uus kogemus – vajad aega harjumiseks.
+          Beat Saber + üks žanrimäng on hea alustuspakett.
+          Mänge saab osta järk-järgult.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kas VR-mängud töötavad Eestis? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Jah, täielikult. Meta Horizon Store, PlayStation Store
+          ja Steam on kõik Eestis täielikult kättesaadavad.
+          Mänge saab osta euro eest ilma piiranguteta.
+        </p></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <p></p>
+  <p class="meta-info">
+    <time datetime="2026-02-21">Avaldatud: 21. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~12 min</span>
+  </p>
+  <p></p>
+  <a href="https://virtuaalnereaalsus.ee/">
+    Virtuaalse reaalsuse mängud ja tehnoloogia
+    </a>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">
+        See leht sisaldab affiliate-linke. Kui ostad meie soovitatud
+        linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.
+      </p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);">
+        <strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong>
+      </p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">
+        Olen teadlik
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() {
+    document.getElementById('affiliateModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('affiliateModal');
+      if (modal.classList.contains('show')) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

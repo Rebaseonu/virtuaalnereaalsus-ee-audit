@@ -1,0 +1,1098 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Half-Life: Alyx arvustus – parim VR-mäng üldse? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Half-Life: Alyx arvustus eesti keeles 2026. Kas see on tõesti parim VR-mäng üldse? Lugu, graafika, mängitavus, hind ja aus hinnang Eesti mängija vaatenurgast." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="Half-Life: Alyx arvustus – parim VR-mäng üldse?" />
+  <meta property="og:description" content="Kas Half-Life: Alyx on tõesti parim VR-mäng üldse? Aus arvustus Eesti mängija vaatenurgast – lugu, graafika, hind ja kellele sobib." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/half-life-alyx-arvustus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/half-life-alyx-arvustus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* Hinnang visuaal */
+    .score-badge {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cta), var(--cta2));
+      color: #fff;
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1;
+      box-shadow: 0 4px 20px rgba(124,92,255,0.4);
+      flex-shrink: 0;
+    }
+    .score-badge span {
+      font-size: 11px;
+      font-weight: 600;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    /* Plussid/miinused */
+    .pro-con-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .pro-box, .con-box {
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .pro-box {
+      background: rgba(34,197,94,0.06);
+      border: 1px solid rgba(34,197,94,0.2);
+    }
+    .con-box {
+      background: rgba(239,68,68,0.06);
+      border: 1px solid rgba(239,68,68,0.2);
+    }
+    .pro-box h3 { color: #22c55e; font-size: 14px; margin: 0 0 10px; }
+    .con-box h3 { color: #f87171; font-size: 14px; margin: 0 0 10px; }
+    .pro-con-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .pro-con-list li { font-size: 13px; color: var(--muted); line-height: 1.5; padding-left: 18px; position: relative; }
+    .pro-box .pro-con-list li::before { content: "✓"; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .con-box .pro-con-list li::before { content: "✗"; position: absolute; left: 0; color: #f87171; font-weight: 700; }
+
+    /* Tähed */
+    .stars { display: inline-flex; gap: 2px; font-size: 20px; }
+    .stars .star { color: #f5c518; text-shadow: 0 0 6px rgba(245,197,24,0.5); }
+
+    /* Spec tabel */
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--stroke);
+      font-size: 14px;
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-label { color: var(--muted); }
+    .spec-value { font-weight: 600; color: var(--text); }
+    .spec-value.good { color: #22c55e; }
+    .spec-value.warn { color: #f5c518; }
+    .spec-value.bad { color: #f87171; }
+
+    /* Stseen kaart */
+    .scene-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 12px;
+    }
+    .scene-card h3 { font-size: 16px; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
+    .scene-card p { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.6; }
+
+    /* Ostunupp ala */
+    .buy-box {
+      background: linear-gradient(135deg, rgba(124,92,255,0.1), rgba(34,197,94,0.06));
+      border: 1px solid rgba(124,92,255,0.3);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .buy-price {
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--text);
+      line-height: 1;
+    }
+    .buy-price small {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 400;
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* Accordion details stiil */
+    details { border-bottom: 1px solid var(--stroke); }
+    details:last-child { border-bottom: none; }
+    details[open] summary span { transform: rotate(90deg); }
+    details summary { user-select: none; }
+
+    @media (max-width: 600px) {
+      .pro-con-grid { grid-template-columns: 1fr; }
+      .buy-box { flex-direction: column; align-items: flex-start; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/" },
+      { "@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/" },
+      { "@type": "ListItem", "position": 3, "name": "Half-Life: Alyx arvustus", "item": "https://virtuaalnereaalsus.ee/mangud/half-life-alyx-arvustus.html" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "itemReviewed": {
+      "@type": "VideoGame",
+      "name": "Half-Life: Alyx",
+      "description": "Valve'i VR-eksklusiivselt mäng, mis on laialt tunnustatud parima VR-mänguna üldse.",
+      "genre": "Action, Adventure",
+      "gamePlatform": "PC VR",
+      "publisher": { "@type": "Organization", "name": "Valve" }
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "9.5",
+      "bestRating": "10",
+      "worstRating": "1"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "datePublished": "2026-03-01"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/half-life-alyx-arvustus.html"
+    },
+        "headline": "Half-Life: Alyx arvustus – parim VR-mäng üldse?",
+    "description": "Kas Half-Life: Alyx on tõesti parim VR-mäng üldse? Aus arvustus Eesti mängija vaatenurgast.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-03-01",
+    "dateModified": "2026-03-01"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kas Half-Life: Alyx töötab Quest 3-ga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – Quest 3-ga saab mängida PC Link-kaabli või Air Link kaudu. Vajad võimast arvutit (RTX 2070 või parem). Juhtmeta mängimine Air Linki kaudu toimib suurepäraselt, aga kaabel annab stabiilsema pildi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kui kaua Half-Life: Alyx läbimiseks kulub?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Põhilugu võtab 8–12 tundi. Kui uurid kõiki nurki ja kuulad kõiki dialooge, võib see venida 15 tunnini. Mitut läbimist pole tavaliselt vaja – mäng on lineaarne."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Half-Life: Alyx tekitab iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mäng on disainitud minimaalse iivelduse jaoks – liigud peamiselt teleportimise teel. Smooth locomotion on võimalik sisse lülitada, aga see tekitab rohkem iiveldust. Algajale soovitame teleportimist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis keeles on Half-Life: Alyx?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mäng on inglise keeles – eestikeelset tõlget ei ole. Subtiitreid saab sisse lülitada mitmes keeles, aga eesti keel puudub. Inglise keel on lihtsustatud ja mäng on täiesti mängitav ka kesktasemel inglise keelega."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas pean Half-Life 1 ja 2 mänginud olema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei – Alyx on täiesti iseseisvalt arusaadav. Eelnevad mängud annavad lisataustainfo, aga pole vajalikud. Lugu, tegelased ja maailm on selgitatud piisavalt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millal on parim aeg osta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Steam suvemüük (juuni) ja talvemüük (detsember) – mäng on siis regulaarselt 75–80% soodsamalt, tihti alla 10 €. Pane Steami wishlist'i ja saad teavituse, kui hind langeb."
+      }
+    }
+  ]
+}
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/half-life-alyx-vr-mang-eestis-2026.webp" fetchpriority="high">
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#mis-see-on">📌 Mis mäng Half-Life: Alyx on?</a>
+  <a href="#lugu">📌 Lugu – City 17 vangistuses</a>
+  <a href="#mangitavus">📌 Mängitavus – käed on su relv</a>
+  <a href="#graafika">🖼️ Graafika – 2026. aastal endiselt ti…</a>
+  <a href="#plussid-miinused">📌 Plussid ja miinused</a>
+  <a href="#quest3">📌 Kas Quest 3-ga saab mängida?</a>
+  <a href="#kellele">👤 Kellele Half-Life: Alyx sobib?</a>
+  <a href="#osta">💰 Hind ja kust osta</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Half-Life: Alyx</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Mänguarvustus • PCVR</div>
+        <h1><span class="gradient-text">Half-Life: Alyx</span></h1>
+        <div style="display:flex; align-items:center; gap:16px; margin: 12px 0;">
+          <div class="score-badge">9.5<span>/ 10</span></div>
+          <div>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <div style="font-size:13px; color:var(--muted); margin-top:4px;">Arendaja: Valve • 2020 • PCVR eksklusiivselt</div>
+          </div>
+        </div>
+        <p>
+          On mänge, mis tulevad ja lähevad.
+          Ja siis on <strong>Half-Life: Alyx</strong> –
+          mäng, mis muutis igaveseks seda,
+          mida inimesed VR-ilt ootavad.
+        </p>
+        <p>
+          Mängisin selle läbi ühe nädalavahetusega.
+          Panin mängu kinni kaks korda,
+          et lihtsalt seista ja vaadata ümber –
+          <strong>lihtsalt sellepärast, et maailm
+          oli nii hämmastav.</strong>
+        </p>
+        <p style="background: rgba(124,92,255,.08); padding: 12px; border-radius: 8px; border-left: 3px solid var(--cta); margin-bottom: 0;">
+          <strong>Lühikokkuvõte:</strong> Kui sul on PCVR-i võimeline arvuti,
+          on see mäng kohustuslik. Punkt.
+          Pole paremat argumenti PCVR-i ostmiseks.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" id="hl-alyx-hero"
+             src="/assets/img/mangud/half-life-alyx-vr-mang-eestis-2026.webp"
+             alt="Half-Life: Alyx VR-mäng – Alyx Vance City 17-s Combine'i vastu 2026"
+             loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Half-Life Alyx on parim VR-mäng mis kunagi tehtud – täielik AAA mäng loodud algusest lõpuni VR-ile.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- QUICK-LINKS -->
+  <div class="quick-links">
+    <a href="#mis-see-on" class="quick-link">🎮 Mis mäng see on?</a>
+    <a href="#lugu" class="quick-link">📖 Lugu</a>
+    <a href="#mangitavus" class="quick-link">🕹️ Mängitavus</a>
+    <a href="#graafika" class="quick-link">🖥️ Graafika</a>
+    <a href="#plussid-miinused" class="quick-link">⚖️ Plussid/miinused</a>
+    <a href="#quest3" class="quick-link">🥽 Quest 3-ga?</a>
+    <a href="#kellele" class="quick-link">👤 Kellele sobib?</a>
+    <a href="#osta" class="quick-link">💶 Hind ja ostmine</a>
+    <a href="#kkk" class="quick-link">❓ KKK</a>
+  </div>
+
+  <!-- 3 GRID – TOP 3 FAKT -->
+  <section class="grid3" aria-label="Half-Life: Alyx põhifaktid">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Läbimisaeg</div>
+        <h2 style="font-size: 1.8rem; margin: 8px 0;"><span class="gradient-text">8–12 tundi</span></h2>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+          Põhilugu on tihe ja hästi tempoga –
+          ei veni ega tundu liiga lühike.
+          Iga tund on sisustatud.
+        </p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Hind Steamis</div>
+        <h2 style="font-size: 1.8rem; margin: 8px 0;"><span class="gradient-text">~40 €</span></h2>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+          Regulaarselt müügis kuni 75% soodsamalt.
+          Alla 15 € eest on see absoluutne
+          hinnaklassi parim ost.
+        </p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Nõuab</div>
+        <h2 style="font-size: 1.8rem; margin: 8px 0;"><span class="gradient-text">PCVR</span></h2>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+          Quest 3 + Link kaabel toimib suurepäraselt.
+          Miinimum GPU: RTX 2070.
+          Soovituslik: RTX 3080 või parem.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS MÄNG SEE ON -->
+   <p> </p>
+  <h2><span class="gradient-text">Half Life: Alyx arvustus 2026 Eestis</span></h2>
+  <section class="card" id="mis-see-on" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Taust</div>
+      <h2><span class="gradient-text">Mis mäng Half-Life: Alyx on?</span></h2>
+      <p>
+        Half-Life: Alyx on <strong>Valve'i poolt 2020. aastal välja antud
+        VR-eksklusiivselt esimese isiku action-seiklusmäng</strong>,
+        mis asetseb Half-Life 2 ja pooleli jäänud Half-Life 2: Episode 2
+        vahel ajaliinis. Mängid Alyx Vance'i rollis – noor naine,
+        kes üritab oma isa Eli Vance'i päästa Combine'i käest.
+      </p>
+      <p>
+        Aga see taustinfo pole tegelikult oluline isegi siis,
+        kui sa pole kunagi Half-Life'i mänginud.
+        <strong>Alyx on täiesti iseseisvalt kogemusena täiuslik</strong> –
+        lugu, maailm ja tegelased on nii hästi kirjutatud,
+        et ei pea eelteadmisi omama.
+      </p>
+
+      <div class="spec-row">
+        <span class="spec-label">Žanr</span>
+        <span class="spec-value">Action-seiklus, õuduse elemendid</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Arendaja</span>
+        <span class="spec-value">Valve Corporation</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Väljaandmise aasta</span>
+        <span class="spec-value">2020</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Platvorm</span>
+        <span class="spec-value warn">Ainult PCVR (Steam)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Hind</span>
+        <span class="spec-value">~40 € (regulaarselt 75% soodsamalt)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Keel</span>
+        <span class="spec-value warn">Inglise (subtiitreid saab)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Mängu pikkus</span>
+        <span class="spec-value good">8–12 tundi</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Iiveldusrisk</span>
+        <span class="spec-value good">Madal (teleport vaikimisi)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LUGU -->
+  <section class="card" id="lugu">
+    <div class="pad">
+      <div class="kicker">Narratiiv</div>
+      <h2><span class="gradient-text">Lugu – City 17 vangistuses</span></h2>
+      <p>
+        City 17 on Combine'i okupeeritud linn –
+        hallid betoonseinad, robotpatrullid tänavatel,
+        inimesed, kes üritavad lihtsalt ellu jääda.
+        Sinna on kinni võetud Eli Vance –
+        teadlane ja vastupanuliikumise "süda".
+        <strong>Sinu ülesanne on ta vabastada.</strong>
+      </p>
+      <p>
+        Aga nagu kõik head lood, pole see lihtsalt päästmisoperatsioon.
+        Teel avastab Alyx midagi palju suuremat –
+        midagi, mis muudab kogu Half-Life'i universumi
+        tuleviku. Lõpp on üks neist hetkedest,
+        mida mäletan veel aastaid hiljem.
+      </p>
+
+      <div class="scene-card">
+        <h3>🏚️ Varjupaigad ja elustiil</h3>
+        <p>Maailm on täis elu – inimesed on loonud varjupaikasid, kraadisid, salapaiku. Iga ruum räägib lugu ilma sõnadeta. Leiad märkmeid, fotosid, pooltäis tassisid. VR-is on see kogemiseks, mitte ainult nägemiseks.</p>
+      </div>
+      <div class="scene-card">
+        <h3>👾 Headcrab'id ja õudus</h3>
+        <p>Headcrab'id on VR-is hoopis teistsugused kui ekraanil. Kui üks hüppab otse su näo poole – see on genuiinselt hirmutav. Mäng teab seda ja kasutab seda targalt. Mitte üleliigne, aga efektiivne.</p>
+      </div>
+      <div class="scene-card">
+        <h3>🤖 Russell – su kõrvaklappides olev sõber</h3>
+        <p>Russell on teadlane, kes juhib sind raadioga läbi kogu mängu. Tema dialoogid on nii hästi kirjutatud ja häälnäitlemine nii suurepärane, et unustatd, et ta on lihtsalt hääl. Üks parimate kõrvalttegelaste seas VR-mängudes.</p>
+      </div>
+
+      <div class="quote-box">
+        <strong>Eesti mängija märkus keele kohta:</strong>
+        Mäng on inglise keeles ja subtiitreid eesti keeles pole.
+        Aga Russell'i dialoogid on lihtsas inglise keeles –
+        kesktasemel keeleoskus on täiesti piisav.
+        Lugu saad kätte isegi ainult visuaalselt jälgides.
+      </div>
+    </div>
+  </section>
+
+  <!-- MÄNGITAVUS -->
+  <section class="card" id="mangitavus" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.06) 100%);">
+    <div class="pad">
+      <div class="kicker">Gameplay</div>
+      <h2><span class="gradient-text">Mängitavus – käed on su relv</span></h2>
+      <p>
+        Half-Life: Alyx on ehitatud VR-i jaoks maapõhjani –
+        mitte pordituna, vaid <strong>iga mänguelement on
+        mõeldud käte jaoks.</strong>
+        Laed relvi käsitsi. Tõmbad granaatidelt tappe.
+        Rebid zombide küljest patarei maha.
+        Kombineerid ravimeid reaalajas.
+      </p>
+
+      <h3 style="margin-top: 20px;">Liikumine</h3>
+      <p>
+        Vaikimisi liigud teleportimise teel –
+        valid koha, kuhu tahad minna, ja oled seal.
+        See on algajasõbralik ja tekitab vähe iiveldust.
+        Soovi korral saab sisse lülitada
+        <strong>smooth locomotion</strong> ehk pideva liikumise,
+        mis on realistlikum aga intensiivsem.
+      </p>
+
+      <h3>Füüsika ja interaktsioon</h3>
+      <p>
+        Iga ese maailmas on käsitletav. Võtad purgid riiulilt,
+        vaatad neid, viskad vaenlase pihta kui muud pole.
+        Lahendad mõistatusi, kus pead <strong>päriselt oma käsi kasutama</strong>
+        – tõmbad juhtmeid, pöörad lüliteid, laed kassette.
+        Pole ühtegi QTE-d ega nupuvajutust – kõik on füüsiline.
+      </p>
+
+      <h3>Relvasüsteem</h3>
+      <p>
+        Kolm relva – püstol, shotgun ja SMG.
+        Kõik laetakse käsitsi realistlikult.
+        <strong>Süstal-upgrade süsteem</strong> lubab relvi täiustada
+        –  leiad üle maailma peidetud ressursse ja otsustad,
+        mida täiustada: salve, täpsust, kahjustust.
+        Lihtne aga rahuldust pakkuv.
+      </p>
+
+      <div class="quote-box">
+        <strong>Parim hetk kogu mängus:</strong> Relvalaadimise mehhanism.
+        Tõmbad tühja salve välja, võtad uue taskust,
+        lükad sisse – kõik käsitsi, reaalaja ajarõhu all,
+        vaenlane tuleb ukse taha.
+        Pole ühtegi teist mängu, kus see nii hästi toimib.
+      </div>
+    </div>
+  </section>
+
+  <!-- GRAAFIKA -->
+  <section class="card" id="graafika">
+    <div class="pad">
+      <div class="kicker">Visuaalne kogemus</div>
+      <h2><span class="gradient-text">Graafika – 2026. aastal endiselt tipptase</span></h2>
+      <p>
+        Half-Life: Alyx ilmus 2020. aastal –
+        ja on <strong>2026. aastal endiselt üks
+        visuaalselt kauneimaid VR-mänge.</strong>
+        Valve'i Source 2 engine koos VR-optimeerimisega
+        annab tulemuse, mida paljud uuemad mängud
+        pole suutnud ületada.
+      </p>
+      <p>
+        Valgustus on erilist mainimist väärt.
+        Taskulambi valgus mängib varjudega reaalselt,
+        igal materjalil on oma tekstuur ja kaal.
+        Vesi peegeldab, tolm hõljub õhus,
+        klaas puruneb loomulikult.
+        <strong>Maailm tundub päris.</strong>
+      </p>
+
+      <div class="spec-row">
+        <span class="spec-label">GPU miinimum</span>
+        <span class="spec-value warn">NVIDIA GTX 1080 / AMD RX 5700</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">GPU soovituslik</span>
+        <span class="spec-value good">NVIDIA RTX 3080 või parem</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">RAM</span>
+        <span class="spec-value">12 GB (soovituslik 16 GB)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">CPU</span>
+        <span class="spec-value">Core i5-7500 / Ryzen 5 1600</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">Kõvaketas</span>
+        <span class="spec-value">50 GB (SSD soovituslik)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLUSSID MIINUSED -->
+  <section class="card" id="plussid-miinused">
+    <div class="pad">
+      <div class="kicker">Aus hinnang</div>
+      <h2><span class="gradient-text">Plussid ja miinused</span></h2>
+
+      <div class="pro-con-grid">
+        <div class="pro-box">
+          <h3>✅ Plussid</h3>
+          <ul class="pro-con-list">
+            <li>Parim lugu VR-mängudes – periood</li>
+            <li>Füüsika ja interaktsioon on revolutsiooniline</li>
+            <li>Graafika on 2026. aastal endiselt tipptase</li>
+            <li>Russell – parim kõrvalttegelane VR-is</li>
+            <li>Iiveldusrisk on hästi hallatud</li>
+            <li>Regulaarselt suurte allahindlustega</li>
+            <li>Lõpp on üks mänguajaloo meeldejäävamaid</li>
+            <li>Töötab Quest 3-ga läbi Link-kaabli</li>
+          </ul>
+        </div>
+        <div class="con-box">
+          <h3>❌ Miinused</h3>
+          <ul class="pro-con-list">
+            <li>Ainult PCVR – Quest standalone ei toeta</li>
+            <li>Vajab võimast arvutit (RTX 2070+)</li>
+            <li>Inglise keel – eestikeelset tõlget pole</li>
+            <li>Üks läbimine – kordusläbimise väärtus madal</li>
+            <li>Mõned headcrab-stseenid võivad olla liiga intensiivsed</li>
+            <li>Lühike võrreldes täismahuga AAA mängudega</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEST 3-GA -->
+  <section class="card" id="quest3" style="background: linear-gradient(135deg, rgba(34,197,94,0.06) 0%, rgba(124,92,255,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Eesti mängija praktiline küsimus</div>
+      <h2><span class="gradient-text">Kas Quest 3-ga saab mängida?</span></h2>
+      <p>
+        Kuna Eestis on Quest 3 kõige populaarsem VR-seade,
+        on see küsimus number üks.
+        <strong>Jah – Half Life: Alyx VR-mängu saab Quest 3-ga mängida,
+        aga vajad PCVR-i seadistust.</strong>
+      </p>
+
+      <h3 style="margin-top: 20px;">Variant 1: Link-kaabel (soovituslik)</h3>
+      <p>
+        Ühendad Quest 3 arvutiga USB-C kaabliga.
+        Quest 3 muutub PCVR-ks.
+        <strong>Tulemus: stabiilne pilt, madal latentsus,
+        täismahus graafika.</strong>
+        Kaabel (~20–30 €) on üks parimaid investeeringuid
+        Quest 3 omanikule.
+      </p>
+
+      <h3>Variant 2: Air Link / Virtual Desktop (juhtmeta)</h3>
+      <p>
+        Ühendus WiFi kaudu – täiesti juhtmevaba.
+        Vajad Wi-Fi 6 ruuterit ja arvuti pead olema
+        ruuteriga kaabliga ühendatud.
+        <strong>Toimib hästi, aga pilt võib kohati
+        komprimeeritud tunduda.</strong>
+        Mugavus kompenseerib selle enamikele.
+      </p>
+
+      <div class="quote-box">
+        <strong>Minu soovitus Quest 3 omanikule:</strong>
+        Osta Link-kaabel (~25 €), laadi Steam alla,
+        osta Half-Life: Alyx järgmisest suurest müügist.
+        Kogukulu alla 50 € – ja sul on kogemus,
+        mida ei unusta.
+      </div>
+    </div>
+  </section>
+
+  <!-- KELLELE SOBIB -->
+  <section class="card" id="kellele">
+    <div class="pad">
+      <div class="kicker">Selge soovitus</div>
+      <h2><span class="gradient-text">Kellele Half-Life: Alyx sobib?</span></h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Mängija tüüp</th>
+            <th>Sobib?</th>
+            <th>Miks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>PCVR omanik</strong></td>
+            <td>⭐⭐⭐⭐⭐ Kohustuslik</td>
+            <td>Lihtsalt parim mäng platvormil. Pole vabandust mitte mängida.</td>
+          </tr>
+          <tr>
+            <td><strong>Quest 3 + võimas arvuti</strong></td>
+            <td>⭐⭐⭐⭐⭐ Kohustuslik</td>
+            <td>Link-kaabliga töötab suurepäraselt. Tee see investeering ära.</td>
+          </tr>
+          <tr>
+            <td><strong>VR algaja</strong></td>
+            <td>⭐⭐⭐⭐ Sobib hästi</td>
+            <td>Iiveldusrisk madal, teleport vaikimisi. Aga kõigepealt proovi Beat Saber.</td>
+          </tr>
+          <tr>
+            <td><strong>Õuduse vihkaja</strong></td>
+            <td>⭐⭐⭐ Ettevaatusega</td>
+            <td>Headcrab-stseenid on VR-is intensiivsed. Mäng pole õudus, aga hirmutavaid hetki on.</td>
+          </tr>
+          <tr>
+            <td><strong>Quest standalone only</strong></td>
+            <td>❌ Ei tööta</td>
+            <td>Pole standalone versiooni. Vajab arvutit. Alternatiiv: Asgard's Wrath 2.</td>
+          </tr>
+          <tr>
+            <td><strong>Lapsed alla 16</strong></td>
+            <td>⚠️ Ei soovita</td>
+            <td>PEGI 16 – vägivald ja hirmutavad elemendid. Täiskasvanute otsustada.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box" style="margin-top: 20px;">
+        <strong>Lõplik hinnang:</strong> Half-Life: Alyx ei ole lihtsalt hea VR-mäng –
+        see on tõestus sellest, milleks VR suudab olla,
+        kui seda teha õigesti. Iga PCVR-i omanik peaks seda mängima.
+        Iga Quest 3 omanik, kellel on võimas arvuti,
+        peaks tegema selle investeeringu.
+        <strong>9.5/10.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIND JA OSTMINE -->
+  <section class="card" id="osta">
+    <div class="pad">
+      <div class="kicker">Praktiline info</div>
+      <h2><span class="gradient-text">Hind ja kust osta</span></h2>
+
+      <div class="buy-box">
+        <div>
+          <div class="buy-price">~40 €
+            <small>Regulaarselt 75% soodsamalt – alla 10 €!</small>
+          </div>
+        </div>
+        <div style="flex:1;">
+          <p style="font-size:14px; color:var(--muted); margin:0 0 12px;">
+            Saadaval ainult <strong>Steam</strong> platvormil.
+            Eesti Steam konto töötab täielikult –
+            maks eurodes, probleeme pole.
+          </p>
+          <div class="btnrow">
+            <a class="btn primary" href="https://store.steampowered.com/app/546560/HalfLife_Alyx/" target="_blank" rel="noopener">Vaata Steamis →</a>
+            <a class="btn" href="/mangud/parimad-vr-mangud-2026.html">Teised parimad mängud</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-box" style="margin-top: 20px;">
+        <strong>Ostunipp:</strong> Steam korraldab kaks suurt müüki aastas –
+        suvemüük (juuni) ja talvemüük (detsember).
+        Half-Life: Alyx on nende ajal regulaarselt 75–80% soodsamalt.
+        Alla 10 € eest on see kõigi aegade parim VR-ost euro kohta.
+        Pane wishlist'i ja oota müüki!
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">PCVR-i seadistus</div>
+        <h2>Kuidas Quest 3 PCVR-ks muuta?</h2>
+        <p>
+          Half-Life: Alyx vajab PCVR-i.
+          Meie juhend selgitab samm-sammult,
+          kuidas Quest 3 arvutiga ühendada
+          ja PCVR-mänge mängida.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/kuidas-valida-vr-prillid-pc-arvutiga.html">PCVR juhend →</a>
+          <a class="btn" href="/mangud/index.html">Kõik mängud</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Pole veel seadet?</div>
+        <h2>Vali õiged VR-prillid</h2>
+        <p>
+          Half-Life: Alyx on parim argument
+          PCVR-i ostmiseks.
+          Vaata, millised seadmed seda toetavad
+          ja mis on parim valik sinu jaoks.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/kuidas-valida-vr-prille.html">Kuidas valida? →</a>
+          <a class="btn" href="/vordlused/index.html">Võrdlused</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- NOVR MOD CTA -->
+  <section class="card" style="background: linear-gradient(135deg, rgba(34,197,94,0.08) 0%, rgba(124,92,255,0.06) 100%); border-color: rgba(34,197,94,0.3);">
+    <div class="pad">
+      <div class="kicker">💡 Proovi enne VR-prillide ostmist</div>
+      <h2><span class="gradient-text">Mängi Alyx TASUTA ilma VR-prillideta!</span></h2>
+      <p>
+        Kas tahad teada, kas Half-Life: Alyx on sinu jaoks — enne kui investeerid VR-prillidesse?
+        <strong>NoVR mod võimaldab mängida kogu 12-tunnise kampaania tavalise PC-ga</strong>
+        — klaviatuur + hiir, täis graafika, null lisavarustust.
+      </p>
+      <p style="color: var(--muted); font-size: 14px;">
+        Mod ise tasuta • Vajab ainult Alyx Steamist (~€22) • 5 minutit install
+      </p>
+      <div class="btnrow">
+        <a class="btn primary" href="/mangud/half-life-alyx-novr-tasuta-eestis.html">NoVR mod juhend →</a>
+        <a class="btn good" href="https://store.steampowered.com/app/546560/HalfLife_Alyx/" target="_blank" rel="noopener">Vaata Steamis</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+
+      <div class="faq-accordion">
+      <div class="faq-item">
+          <button class="faq-question">Kas Half-Life: Alyx töötab Quest 3-ga? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Jah – Quest 3-ga saab mängida PC Link-kaabli või Air Link kaudu.
+          Vajad võimast arvutit (RTX 2070 või parem).
+          Juhtmeta mängimine Air Linki kaudu toimib suurepäraselt,
+          aga kaabel annab stabiilsema pildi.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kui kaua Half-Life: Alyx läbimiseks kulub? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Põhilugu võtab 8–12 tundi. Kui uurid kõiki nurki
+          ja kuulad kõiki dialooge, võib see venida 15 tunnini.
+          Mitut läbimist pole tavaliselt vaja – mäng on lineaarne.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kas Half-Life: Alyx tekitab iiveldust? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Mäng on disainitud minimaalse iivelduse jaoks –
+          liigud peamiselt teleportimise teel.
+          Smooth locomotion on võimalik sisse lülitada,
+          aga see tekitab rohkem iiveldust.
+          Algajale soovitame teleportimist.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Mis keeles on Half-Life: Alyx? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Mäng on inglise keeles – eestikeelset tõlget ei ole.
+          Subtiitreid saab sisse lülitada mitmes keeles,
+          aga eesti keel puudub. Inglise keel on lihtsustatud
+          ja mäng on täiesti mängitav ka kesktasemel inglise keelega.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kas pean Half-Life 1 ja 2 mänginud olema? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Ei – Alyx on täiesti iseseisvalt arusaadav.
+          Eelnevad mängud annavad lisataustainfo,
+          aga pole vajalikud. Lugu, tegelased ja maailm
+          on selgitatud piisavalt.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Millal on parim aeg osta? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Steam suvemüük (juuni) ja talvemüük (detsember) –
+          mäng on siis regulaarselt 75–80% soodsamalt,
+          tihti alla 10 €. Pane Steami wishlist'i
+          ja saad teavituse, kui hind langeb.
+        </p></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-03-01">Avaldatud: 1. märts 2026</time>
+    •
+    <span>Lugemisaeg: ~10 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color:var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">
+        See leht sisaldab affiliate-linke. Kui ostad meie soovitatud
+        linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.
+      </p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);">
+        <strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong>
+      </p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">
+        Olen teadlik
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() {
+    document.getElementById('affiliateModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('affiliateModal');
+      if (modal.classList.contains('show')) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

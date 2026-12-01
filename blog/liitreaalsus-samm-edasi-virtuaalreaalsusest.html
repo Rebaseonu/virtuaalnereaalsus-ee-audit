@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Liitreaalsus (Mixed Reality) – samm edasi virtuaalreaalsusest | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Mis on liitreaalsus (Mixed Reality)? Kuidas MR erineb VR-ist ja AR-ist? Millised seadmed toetavad MR-i ja kuhu see tehnoloogia areneb? Põhjalik ülevaade." />
+  <meta name="robots" content="index, follow" />
+  <link rel="preload" as="image" href="/assets/img/blog/liitreaalsus-eestis-mixed-reality-3d-hologramm.webp" fetchpriority="high">
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Liitreaalsus (Mixed Reality) – samm edasi virtuaalreaalsusest" />
+  <meta property="og:description" content="Mis on liitreaalsus? Kuidas MR erineb VR-ist? Millised seadmed, kasutusjuhud ja tulevik. Põhjalik ülevaade." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html"
+    },
+        "headline": "Liitreaalsus (Mixed Reality) – samm edasi virtuaalreaalsusest",
+    "description": "Mis on liitreaalsus, kuidas see erineb VR-ist ja AR-ist, millised seadmed toetavad MR-i ja kuhu see tehnoloogia areneb.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-20",
+    "dateModified": "2026-02-20"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mis on liitreaalsus (Mixed Reality)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Liitreaalsus (MR) on tehnoloogia, mis sulandab virtuaalsed objektid pärismaailma. Erinevalt VR-ist ei kao sa pärismaailmast – näed oma tuba, aga selles hõljuvad virtuaalsed objektid, mis käituvad nagu pärisesemed. Erinevalt lihtsast AR-ist (nt Pokemon GO) saad MR-is virtuaalsete objektidega päriselt suhelda ja need on ankurdatud pärismaailma."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis vahe on VR, AR ja MR vahel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VR viib sind täielikult virtuaalsesse maailma – pärismaailm kaob. AR lisab digitaalse kihi pärismaailma peale, peamiselt nutitelefoni kaudu – objektid \"ujuvad\" ekraanil. MR on sügavam: virtuaalsed objektid on ankurdatud pärismaailma, reageerivad selle geomeetriale ja käituvad nagu pärisesemed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millised seadmed toetavad liitreaalsust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tarbijatele: Meta Quest 3 (€549) ja Apple Vision Pro (€3499+). Professionaalsele kasutusele: Microsoft HoloLens 2 ja Magic Leap 2. Quest 3 on praegu parim hinna-kvaliteedi suhe MR-kogemuse saamiseks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas liitreaalsus on ainult mängudeks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei – pigem vastupidi. MR-i kõige mõjusamad kasutusjuhud on professionaalsed: meditsiin (operatsioonide planeerimine), arhitektuur (hoonete visualiseerimine pärisplatsil), tootmine (tööjuhised masinatele) ja haridus. Mängud on põnevad, aga MR tõeline potentsiaal on töömaailmas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on passthrough ja kuidas see MR-iga seotud on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Passthrough on VR-prillide kaamerate pilt pärismaailmast, mida näed läbi ekraanide prillide sees. MR ehitab just selle peale – lisab passthrough-pildile virtuaalseid objekte. Quest 3-l on värviline passthrough, Quest 2-l ainult must-valge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millal MR-prillid muutuvad tavalisteks prilliraamideks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "See on tööstuse suurim eesmärk. Prognooside järgi võivad esimesed kompaktsed MR-prillid (tavaliste prillide suuruses) jõuda turule 2027-2028. Meta, Apple, Google ja Samsung töötavad kõik selle suunas. Reaalne massiturul levinud toode on tõenäoliselt 2030. aastatel."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://virtuaalnereaalsus.ee/blog/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Liitreaalsus – samm edasi virtuaalreaalsusest", "item": "https://virtuaalnereaalsus.ee/blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html"}
+    ]
+  }
+  </script>
+  <style>  </style>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Liitreaalsus (Mixed Reality) – samm edasi virtuaalreaalsusest",
+  "url": "https://virtuaalnereaalsus.ee/blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html",
+  "description": "Mis on liitreaalsus (Mixed Reality)? Kuidas MR erineb VR-ist ja AR-ist? Millised seadmed toetavad MR-i ja kuhu see tehnoloogia areneb? Põhjalik ülevaade.",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+
+<body>
+
+<!-- Progress bar -->
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp"
+          alt="Virtuaalnereaalsus.ee - VR-prillid, virtuaalreaalsuse ostujuhid ja VR-mängud" class="site-logo"
+          loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#mis-on-mr">🌍 Mis on liitreaalsus?</a>
+  <a href="#vr-ar-mr">📌 VR vs AR vs MR – mis vahe on?</a>
+  <a href="#kuidas-tootab">📌 Kuidas MR tegelikult töötab?</a>
+  <a href="#seadmed">📌 MR-seadmed 2026</a>
+  <a href="#kasutusjuhud">📌 Milleks MR-i kasutatakse?</a>
+  <a href="#tulevik">🔮 Kuhu MR areneb?</a>
+  <a href="#kellele">👤 Kellele MR täna sobib?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/blog/index.html" aria-current="page"><span class="gradient-text">Blogi</span></a></li>
+      <li>Liitreaalsus – samm edasi virtuaalreaalsusest</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Mixed Reality</div>
+        <h1><span class="gradient-text">Liitreaalsus – samm edasi virtuaalreaalsusest</span></h1>
+        <p>
+          <strong>Kujuta ette:</strong> istud oma köögis, aga su laua peal hõljub 3D mudel 
+          hoonest, mida sa disainid. Saad seda kõigist nurkadest vaadata, suurendada, 
+          muuta – ja siis lihtsalt tõstad pilgu üles ja näed oma kohvitassi.
+        </p>
+        <p>
+          See ei ole VR. See ei ole ka päris AR. See on <strong>Mixed Reality</strong> – 
+          ja see on tõenäoliselt arvutikasutuse järgmine suur hüpe.
+        </p>
+        <a class="btn primary" href="#mis-on-mr">Loe edasi →</a>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" 
+             src="/assets/img/blog/liitreaalsus-eestis-mixed-reality-3d-hologramm.webp"
+             alt="Liitreaalsus – virtuaalsed objektid pärismaailmas ..."
+             loading="eager" 
+             style="width:100%;height:auto;object-fit:cover;object-position: center -160px;"
+             onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Liitreaalsus ühendab pärismaailma ja digitaalse...</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <div class="quick-links">
+    <a href="#mis-on-mr" class="quick-link">Mis on liitreaalsus?</a>
+    <a href="#vr-ar-mr" class="quick-link">VR vs AR vs MR</a>
+    <a href="#kuidas-tootab" class="quick-link">Kuidas MR töötab?</a>
+    <a href="#seadmed" class="quick-link">MR-seadmed</a>
+    <a href="#kasutusjuhud" class="quick-link">Kasutusjuhud</a>
+    <a href="#tulevik" class="quick-link">Tulevik</a>
+    <a href="#kellele" class="quick-link">Kellele MR sobib?</a>
+    <a href="#kkk" class="quick-link">KKK</a>
+  </div>
+
+  <!-- 3 GRID -->
+  <section class="grid3" aria-label="MR põhifaktid">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Definitsioon</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">Liitreaaslus - MR</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;">
+          <strong>Pärismaailm + virtuaalsed objektid koos.</strong><br>
+          MR ei vii sind teise maailma – see asetab digitaalse maailma sinu omasse.
+        </p>
+        <p style="font-size: 14px; color: var(--muted);">
+          Virtuaalsed objektid on ankurdatud pärismaailma ja käituvad nagu pärisesemed.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Seadmed</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">Meta Quest 3</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;">
+          <strong>Parimad VR-seadmed liitreaalsuseks.</strong><br>
+          Meta Quest 3 ja Apple Vision Pro on praegu parimad MR-seadmed.
+        </p>
+        <p style="font-size: 14px; color: var(--muted);">
+          Quest 3 alates €549. Vision Pro alates €3499. Aga Vision Pro on sisuliselt virtuaalne arvuti!
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Kasutus</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">Töö + mäng</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;">
+          <strong>Meditsiin, arhitektuur, haridus.</strong><br>
+          MR - liitreaalsus muudab professionaalset tööd, aga ka mängimist ja meelelahutust.
+        </p>
+        <p style="font-size: 14px; color: var(--muted);">
+          Tööstuslik MR on juba täna miljardite dollarite turg. Autotööstus, disain, arhitektuur ...
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS ON MR -->
+  <section class="card" id="mis-on-mr" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Põhiselgitus</div>
+      <h2><span class="gradient-text">Mis on liitreaalsus?</span></h2>
+  
+      <div class="card-flex">
+        <div class="card-text">
+          <p>
+            <strong>Liitreaalsus (Mixed Reality, MR) on tehnoloogia, mis sulandab virtuaalsed 
+            objektid pärismaailma nii, et need näivad seal tegelikult eksisteerivat.</strong>
+          </p>
+  
+          <p>Aga see definitsioon ei ütle midagi. Proovime teisiti.</p>
+  
+          <p>
+            Kujuta ette, et seisad oma elutoas. Paned pähe MR-prillid. Näed oma tuba täpselt 
+            nagu enne – diivanit, akent, televiisorit. Aga nüüd ilmub su diivanil istuma 
+            virtuaalne kass. Ta liigub. Kui kõnnid ümber diivani, näed kassi teisest küljest. 
+            Kui diivanile istud – kass hüppab maha.
+          </p>
+  
+          <p>
+            See on MR. <strong>Virtuaalne objekt käitub nagu pärisese sinu pärisruumis.</strong>
+          </p>
+        </div>
+  
+        <div class="card-image">
+          <img src="/assets/img/blog/liitreaalsus-mr-mixed-reality-hariduses-meditsiinis-toostuses.webp" 
+          alt="MR illustreeriv näide tööstuses reaalselt kasutamiseks." loading="lazy"><br>
+          <img src="/assets/img/blog/liitreaalsus-mr-virtuaalsed-ekraanid-reaalses-maailmas.webp" 
+          alt="Liitreaalsuses suured virtuaalsed ekraanid sinu elutoas reaalses maailmas." loading="lazy">
+        </div>
+      </div>
+  
+      <div class="quote-box">
+        MR ei ole lihtsalt "pilt silmade ees". See on arvutuslikult keerukas süsteem, 
+        mis peab pidevalt mõistma su ruumi geomeetriat, valgustingimusi ja sinu liikumist 
+        – ning uuendama virtuaalsete objektide positsiooni reaalajas.
+      </div>
+  
+      <p>
+        Seetõttu on MR tehniliselt palju keerulisem kui VR. VR-is on maailm täielikult 
+        virtuaalne – ei pea muretsema, kuidas virtuaalne objekt pärismaailmaga suhtleb. 
+        MR-is peab arvuti pidevalt "mõtlema" – kus on põrand? Kus on laud? 
+        Kas virtuaalne ese peaks varju heitma?
+      </p>
+    </div>
+  </section>
+
+  <!-- VR vs AR vs MR -->
+  <section class="card" id="vr-ar-mr">
+    <div class="pad">
+      <div class="kicker">Tehnoloogiate võrdlus</div>
+      <h2><span class="gradient-text">VR vs AR vs MR – mis vahe on?</span></h2>
+
+      <p>
+        Neid kolme mõistet aetakse sageli segamini. Siin on selge eristus:
+      </p>
+
+      <table style="table-layout: fixed;">
+        <colgroup>
+          <col style="width: 25%;">
+          <col style="width: 25%;">
+          <col style="width: 25%;">
+          <col style="width: 25%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Tehnoloogia</th>
+            <th>Pärismaailm nähtav?</th>
+            <th>Virtuaalsed objektid</th>
+            <th>Interaktsioon</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>VR – Virtuaalreaalsus</strong></td>
+            <td>Ei – oled täielikult virtuaalses maailmas</td>
+            <td>Kõik on virtuaalne</td>
+            <td>Kontrollerid, käed</td>
+          </tr>
+          <tr>
+            <td><strong>AR – Lisatud reaalsus</strong></td>
+            <td>Jah – nutitelefoni ekraani kaudu</td>
+            <td>Kattuvad pärismaailmaga, aga ei suhestu sellega</td>
+            <td>Peamiselt vaatamine</td>
+          </tr>
+          <tr>
+            <td><strong>MR – Liitreaalsus</strong></td>
+            <td>Jah – täisvärviliselt, reaalajas</td>
+            <td>Ankurdatud pärismaailma, käituvad nagu pärisesemed</td>
+            <td>Käed, silmad, hääl</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>Praktiline näide:</strong> Pokemon GO on AR – pokemon ilmub ekraanil, 
+        aga ei "tea" kus su laud on. MR-is teaks pokemon, et laud on seal, ja istuks selle 
+        peale. Kui liigutaksid lauda – pokemon liiguks koos sellega.
+      </p>
+
+      <h3>Kus MR asub "reaalsuse spektril"?</h3>
+      <p>
+        Teadlane Paul Milgram kirjeldas 1994. aastal nn <strong>reaalsuse-virtuaalsuse 
+        pidevust</strong> – spektrit, kus ühes otsas on täielik pärismaailm ja teises 
+        täielik virtuaalmaailm. AR ja MR asuvad kusagil keskel, aga MR on virtuaalsuse 
+        poole kallutatud – ja eelkõige <em>interaktiivsem</em>.
+      </p>
+    </div>
+  </section>
+
+  <!-- KUIDAS MR TÖÖTAB -->
+  <section class="card card-flex" id="kuidas-tootab">
+    <div class="card-text">
+      <div class="kicker">Tehniline pool</div>
+      <h2><span class="gradient-text">Kuidas MR tegelikult töötab?</span></h2>
+
+      <p>
+        MR-seade peab korraga tegema mitu asja, mis kõik peavad toimima 
+        <strong>alla 20 millisekundi</strong> – muidu tekib iiveldus.
+      </p>
+
+      <h3>1. Ruumi kaardistamine (Spatial Mapping)</h3>
+      <p>
+        Kaamerad ja LiDAR-sensorid skaneerivad su ruumi pidevalt. Seade ehitab 
+        3D-mudeli su toast – kus on põrand, seinad, mööbel. Quest 3-l on selleks 
+        neli laianurgalist kaamerat. Vision Pro-l koguni 12 kaamerat ja LiDAR.
+      </p>
+
+      <h3>2. Asukoha määramine (SLAM)</h3>
+      <p>
+        SLAM (Simultaneous Localization and Mapping) algoritmid arvutavad pidevalt, 
+        kus sa ruumis oled ja kuhu vaatad. Tänu sellele "teavad" virtuaalsed objektid, 
+        kus nad pärismaailma suhtes asuvad.
+      </p>
+
+      <h3>3. Objektide ankurdamine (Spatial Anchors)</h3>
+      <p>
+        Virtuaalsed objektid "kinnitatakse" pärismaailma punktidesse. 
+        Kui kõnnid eemale ja tuled tagasi – virtuaalne objekt on täpselt samas kohas.
+      </p>
+
+      <h3>4. Valguse hindamine</h3>
+      <p>
+        Parimad MR-süsteemid hindavad su ruumi valgustingimusi ja kohandavad 
+        virtuaalsete objektide valgustust vastavalt – et need näeksid realistlikumad välja. 
+        Vision Pro teeb seda eriti hästi.
+      </p>
+    </div>
+
+    <div class="compare-images">
+      <img src="/assets/img/blog/mr-ar-vr-spatial-mapping.webp" alt="MR ruumi kaardistamine - spatial mapping." loading="lazy">
+      <img src="/assets/img/blog/liitreaalsus-eestis-mixed-reality-3d-hologramm.webp" alt="Liitreaalsus - virtuaalsed objektid pärisruumis." loading="lazy">
+      <img src="/assets/img/blog/liitreaalsusega-ekraanid-parismaailmas-virtuaalselt.webp" alt="Virtuaalsed ekraanid ja objektid sinu pärisruumis." loading="lazy">
+      <img src="/assets/img/ostujuhid/hand-tracking-kate-jalgimine-vr-prillides.webp" alt="Käte asukoha ja liikumise reaalajas jälgimine." loading="lazy">
+    
+    
+    </div>
+  </section>
+
+  <!-- MR SEADMED -->
+  <section class="card" id="seadmed">
+    <div class="pad">
+      <div class="kicker">Praegune turg</div>
+      <h2><span class="gradient-text">MR-seadmed 2026</span></h2>
+
+      <p>
+        MR-seadmeid on kahte tüüpi: <strong>tarbijaseadmed</strong> (kõigile) ja 
+        <strong>professionaalsed seadmed</strong> (ettevõtetele). Vahe on nii hinnas 
+        kui ka eesmärgis.
+      </p>
+
+      <h3>Tarbijaseadmed</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>MR kvaliteet</th>
+            <th>Hind</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Meta Quest 3</strong></td>
+            <td>Hea – täisvärviline passthrough, MR mängud</td>
+            <td>~ 549 €</td>
+          </tr>
+          <tr>
+            <td><strong>Apple Vision Pro</strong></td>
+            <td>Parim tarbijaseade – üliterav, spatial computing</td>
+            <td>~ 3499 €</td>
+          </tr>
+          <tr>
+            <td><strong>Meta Quest 2</strong></td>
+            <td>Nõrk – ainult must-valge passthrough</td>
+            <td>~ 300 €</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Professionaalsed seadmed</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Eesmärk</th>
+            <th>Hind</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Microsoft HoloLens 2</strong></td>
+            <td>Tootmine, meditsiin, sõjavägi</td>
+            <td>~ 3500 €</td>
+          </tr>
+          <tr>
+            <td><strong>Magic Leap 2</strong></td>
+            <td>Meditsiin, tootmine, disain</td>
+            <td>~ 3300 €</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box">
+        <strong>Oluline märkus:</strong> Meta Quest 3 on praegu parim MR-seade 
+        hinna ja kvaliteedi suhtes tarbijatele. Vision Pro on tehniliselt parem, 
+        aga 6x kallim. HoloLens ja Magic Leap on spetsiifilised tööstustööriistad – 
+        mitte üldkasutatavad seadmed.
+      </div>
+    </div>
+  </section>
+
+  <!-- KASUTUSJUHUD -->
+  <section class="card" id="kasutusjuhud" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Reaalsed näited</div>
+      <h2><span class="gradient-text">Milleks MR-i kasutatakse?</span></h2>
+
+      <p>
+        MR ei ole ainult mängudeks. Tegelikult on MR <strong>professionaalses kasutuses 
+        juba aastaid</strong> olnud – lihtsalt seadmed olid liiga kallid ja rasked 
+        massturule jõudmiseks.
+      </p>
+
+      <h3>Meditsiin – operatsioonid ja koolitus</h3>
+      <p>
+        Johns Hopkinsi haiglas on kasutatud HoloLensi selgroooperatsioonidel – 
+        kirurgid näevad patsiendi 3D-anatoomiat otse operatsiooniväljal kattuvana. 
+        See vähendab vajadust pidevalt monitorile vaadata ja parandab täpsust. 
+        Meditsiiniülikoolides kasutatakse MR-i anatoomia õpetamiseks – 
+        üliõpilased saavad "lahata" virtuaalset keha.
+      </p>
+
+      <h3>Arhitektuur ja ehitus</h3>
+      <p>
+        Hoone digitaalne mudel paigutatakse ehitusplatsile – arhitekt ja klient 
+        kõnnivad läbi maja, mis pole veel ehitatud. Muudatusi tehakse kohapeal: 
+        "Liigutame seda seina meetri võrra" – ja sein liigub. See säästab 
+        tohutult aega ja vähendab kalleid projekteerimisvigu.
+      </p>
+
+      <h3>Tootmine ja tehniline hooldus</h3>
+      <p>
+        Tehnik paneb HoloLensi pähe ja näeb masina ees seistes, 
+        milliseid kruvisid keerata ja millises järjekorras – juhised 
+        ilmuvad otse masina peale. Keeruline remont, mida varem 
+        vajas kogenud spetsialist, muutub juhendatavaks.
+      </p>
+
+      <h3>Haridus</h3>
+      <p>
+        Füüsikatunnis visualiseeritakse aatomeid ja molekule kolmemõõtmeliselt – 
+        õpilased saavad neid "käes hoida" ja pöörata. Ajalootundides saab 
+        kuulsaid lahinguid vaatamiskoha kõrval "uuesti mängida". 
+        Uuringud näitavad, et ruumiline õppimine MR-is parandab mäletamist 
+        kuni 40% võrreldes tavalise ekraanipõhise õppega.
+      </p>
+
+      <h3>Kaugtöö ja koostöö</h3>
+      <p>
+        Kaks inimest erinevates riikides saavad koos töötada ühe 3D-mudeliga – 
+        nähes üksteise avatare ja virtuaalset objekti. Microsoft Mesh ja 
+        Meta Horizon Workrooms on juba täna tööl paljudes ettevõtetes.
+      </p>
+
+      <h3>Mängud ja meelelahutus</h3>
+      <p>
+        Quest 3 MR-mängudes muutub su elutuba mänguväljakuks – zombid tulevad läbi su seinte, 
+        robotid põrkavad su diivani vastu, pusletükid hõljuvad su laua kohal. 
+        Seega liitreaalsus erineb VR-ist kvalitatiivselt – kogemus on palju vähem isoleeritud ja märksa mängulisem.
+      </p>
+    </div>
+  </section>
+
+  <!-- TULEVIK -->
+  <section class="card card-flex" id="tulevik">
+    <div class="card-text">
+      <div class="kicker">Quo vadis?</div>
+      <h2><span class="gradient-text">Kus liitreaalsus (MR) preagu on ja kas areneb veelgi?</span></h2>
+
+      <p>
+        MR on praegu samas kohas, kus nutitelefonid olid 2007. aastal – 
+        tehnoloogia on olemas, aga seadmed on veel kallid, rasked ja ebatäiuslikud. 
+        <strong>Küsimus ei ole "kas" – küsimus on "millal".</strong>
+      </p>
+
+      <h3>Prillid, mis näevad välja nagu prillid</h3>
+      <p>
+        Praegused MR-seadmed on suured ja rasked. Eesmärk on jõuda 
+        tavaliste prillide suuruseni – kus kõik MR-võimekus mahub 
+        peenesse raamistikku. Meta, Apple, Google ja Samsung töötavad 
+        kõik selle suunas. Prognooside järgi võivad esimesed tõeliselt 
+        kompaktsed MR-prillid jõuda turule 2027-2028.
+      </p>
+
+      <h3>Spatial Computing kui uus paradigma</h3>
+      <p>
+        Apple nimetab Vision Pro-d "spatial computing" seadmeks – 
+        mitte VR ega MR. See viitab suuremale visioonile: 
+        arvutamine ei toimu enam ekraanil, vaid su ümber olevas ruumis. 
+        Rakendused hõljuvad seintes, laual, õhus. 
+        Klaviatuur on virtuaalne. Ekraane on nii palju kui tahad.
+      </p>
+
+      <h3>MR ja tehisintellekt koos</h3>
+      <p>
+        Kui MR-prillid saavad piisavalt võimsaks, kombineeritakse neid 
+        AI-ga – seade "mõistab" su ümbrust ja pakub kontekstuaalset infot. 
+        Vaatad restorani – näed koheselt hinnanguid. 
+        Vaatad kellegi nägu – näed tema nime (ja tekivad privaatsusküsimused). 
+        Vaatad masinat – näed hooldusjuhiseid.
+      </p>
+
+      <h3>Väljakutsed, mida lahendada</h3>
+      <ul class="list">
+        <li><strong>Aku kestvus:</strong> 2-3 tundi ei piisa töipäevaks</li>
+        <li><strong>Kaal:</strong> 500-650g on liiga palju pikaks kandmiseks</li>
+        <li><strong>Privaatsus:</strong> Kaamerad, mis pidevalt ruumi skaneerivad, tekitavad õigustatud küsimusi</li>
+        <li><strong>Sotsiaalne aktsepteeritus:</strong> Kas inimesed kannavad prille avalikult? Google Glass õpetas meile midagi.</li>
+        <li><strong>Hind:</strong> €549+ on endiselt kõrge massturule</li>
+      </ul>
+    </div>
+
+    <div class="compare-images">
+      <img src="/assets/img/blog/meta-puffin-ar-prillid-tuleviku-liitreaalsus-kontsept.webp" alt="MR prillide tulevik" loading="lazy">
+      <img src="/assets/img/blog/liitreaalsuse-tulevik-apple-vision-pro-mr-prillidega.webp" alt="Liitreaalsus Apple stiilis. Spatial computing Vision Pro" loading="lazy">
+      <img src="/assets/img/blog/liitreaalsuse-prillid-tulevikus-abistavad-sind-koiges.webp" alt="Liitreaalsus läbi MR-prillide. Info kuvatakse otse prillide ekraanile." loading="lazy">
+      <img src="/assets/img/blog/liitreaalsus-mr-reaalses-maailmas-sind-abistamas.webp" alt="Liitreaalsus (MR) abistab sind igapäevaselt tavaelus." loading="lazy">
+    </div>
+    
+    <style>
+    .compare-images {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 50px; /* 👈 vahe piltide vahel */
+    }
+    
+    .compare-images img {
+      width: 100%;
+      border-radius: 12px; /* valikuline, visuaal */
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    
+    .compare-images img:hover {
+      transform: scale(1.05); /* kerge hover zoom efekt */
+    }
+    </style>
+  </section>
+
+  <!-- KELLELE MR SOBIB -->
+  <section class="card" id="kellele">
+    <div class="pad">
+      <div class="kicker">Praktiline soovitus</div>
+      <h2><span class="gradient-text">Kellele MR täna sobib?</span></h2>
+
+      <h3>✅ MR on sulle praegu, kui sa oled:</h3>
+      <ul class="list">
+        <li><strong>Arhitekt, disainer või insener:</strong> 3D visualiseerimine pärismaailmas on töös reaalne eelis</li>
+        <li><strong>Arendaja:</strong> visionOS või Meta Horizon OS rakenduste arendamine on kasvav turg</li>
+        <li><strong>Hariduses:</strong> interaktiivne 3D-sisu õpetab keerukaid teemasid paremini</li>
+        <li><strong>VR-i entusiast:</strong> Quest 3 MR-mängud on genuiinselt põnevad ja erinevad tavalisest VR-ist</li>
+        <li><strong>Varajane omaks võtja:</strong> tahad olla seal, kus tehnoloogia on 5 aasta pärast</li>
+      </ul>
+
+      <h3>⏳ Oota natuke, kui sa oled:</h3>
+      <ul class="list">
+        <li><strong>Tavakasutaja:</strong> MR on veel nii-öelda "esimese generatsiooni" kogemus – põnev, aga mitte igapäevavajadus</li>
+        <li><strong>Eelarve-teadlik:</strong> Quest 3 on parim hinna-kvaliteedi suhe, aga €549 on endiselt investeering</li>
+        <li><strong>Mängur:</strong> kui tahad peamiselt mängida, Quest 3 VR-mängude valik on tugevam kui MR-mängude oma</li>
+      </ul>
+
+      <p style="margin-top: 24px; padding: 16px; background: rgba(124,92,255,0.08); border-radius: 8px;">
+        <strong>Aus kokkuvõte:</strong> MR on tõeline tehnoloogiline hüpe – mitte hype, vaid päris hüpe. 
+        Aga nagu kõigi revolutsiooniliste tehnoloogiatega, on parim aeg "sisse astuda" siis, 
+        kui seadmed on piisavalt head ja piisavalt taskukohased. 
+        Quest 3-ga oleme sellele lähedal. Vision Pro-ga oleme seal – aga ainult neile, kellel on €3499.
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Alusta MR-iga</div>
+        <h2>Meta Quest 3 – parim MR-seade enamikule</h2>
+        <p>
+          Quest 3 on praegu parim tarbijaseade MR kogemuse saamiseks. 
+          €549 eest saad täisvärvilise passthrough, MR-mängud ja tugeva VR.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/vordlused/apple-vision-pro-vs-meta-quest-3.html">Vision Pro vs Quest 3</a>
+          <a class="btn" href="/ostujuhid/parimad-vr-prillid-2026.html">Parimad VR-prillid</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Loe edasi</div>
+        <h2>Apple Vision Pro – MR lipulaev</h2>
+        <p>
+          Vision Pro on praegu parim MR-seade tehnika poolest. 
+          Spatial computing, micro-OLED ekraan, silmajälgimine. 
+          Kas €3499 on väärt?
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/apple-vision-pro-ulevaade.html">Vision Pro ülevaade</a>
+          <a class="btn" href="/ostujuhid/kuidas-vr-tootab.html">Kuidas VR töötab?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Mis on liitreaalsus (Mixed Reality)? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Liitreaalsus (MR) on tehnoloogia, mis sulandab virtuaalsed objektid 
+        pärismaailma.</strong> Erinevalt VR-ist ei kao sa pärismaailmast – näed oma 
+        tuba, aga selles hõljuvad virtuaalsed objektid, mis käituvad nagu pärisesemed. 
+        Erinevalt lihtsast AR-ist (nt Pokemon GO) saad MR-is virtuaalsete objektidega 
+        päriselt suhelda ja need on ankurdatud pärismaailma.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis vahe on VR, AR ja MR vahel? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>VR</strong> viib sind täielikult virtuaalsesse maailma – pärismaailm kaob. 
+        <strong>AR</strong> lisab digitaalse kihi pärismaailma peale, peamiselt nutitelefoni 
+        kaudu – objektid "ujuvad" ekraanil. <strong>MR</strong> on sügavam: virtuaalsed 
+        objektid on ankurdatud pärismaailma, reageerivad selle geomeetriale ja käituvad 
+        nagu pärisesemed.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Millised seadmed toetavad liitreaalsust? <span>▾</span></button>
+          <div class="faq-answer"><p>Tarbijatele: <strong>Meta Quest 3</strong> (€549) ja <strong>Apple Vision Pro</strong> 
+        (€3499+). Professionaalsele kasutusele: Microsoft HoloLens 2 ja Magic Leap 2. 
+        Quest 3 on praegu parim hinna-kvaliteedi suhe MR-kogemuse saamiseks.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas liitreaalsus on ainult mängudeks? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Ei – pigem vastupidi.</strong> MR-i kõige mõjusamad kasutusjuhud on 
+        professionaalsed: meditsiin (operatsioonide planeerimine), arhitektuur 
+        (hoonete visualiseerimine pärisplatsil), tootmine (tööjuhised masinatele) 
+        ja haridus. Mängud on põnevad, aga MR tõeline potentsiaal on töömaailmas.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on passthrough ja kuidas see MR-iga seotud on? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Passthrough</strong> on VR-prillide kaamerate pilt pärismaailmast, 
+        mida näed läbi ekraanide prillide sees. MR ehitab just selle peale – 
+        lisab passthrough-pildile virtuaalseid objekte. Quest 3-l on värviline 
+        passthrough, Quest 2-l ainult must-valge.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Millal MR-prillid muutuvad tavalisteks prilliraamideks? <span>▾</span></button>
+          <div class="faq-answer"><p>See on tööstuse suurim eesmärk. Prognooside järgi võivad esimesed 
+        kompaktsed MR-prillid (tavaliste prillide suuruses) jõuda turule 
+        <strong>2027-2028</strong>. Meta, Apple, Google ja Samsung töötavad kõik selle suunas. 
+        Reaalne massiturul levinud toode on tõenäoliselt 2030. aastatel.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  
+  <!-- OSTA CTA -->
+  <section class="card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vaata hindasid ja saadavust</h2>
+      <p>Quest 3 on parim MR valik hinna ja kvaliteedi poolest. Apple Vision Pro on tehniline tipp.</p>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+          <a class="btn" href="/osta/apple-vision-pro.html">Apple Vision Pro →</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-20">Avaldatud: 20. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~10 min</span>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html" aria-current="page"><span class="gradient-text">Blogi</span></a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<!-- AFFILIATE MODAL -->
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">
+        💡 Läbipaistvuse huvides
+      </h3>
+
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">
+        See leht sisaldab affiliate-linke. Kui ostad meie soovitatud
+        linkide kaudu, võime teenida väikese komisjonitasu ilma, et
+        sinu hind muutuks.
+      </p>
+
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);">
+        <strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong>
+      </p>
+    </div>
+
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)"
+              style="width: 100%; margin-top: 8px;">
+        Olen teadlik
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() {
+    const modal = document.getElementById('affiliateModal');
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+
+    if (event.target === modal ||
+        event.target.classList.contains('modal-close') ||
+        event.target.classList.contains('btn')) {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('affiliateModal');
+      if (modal.classList.contains('show')) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js"></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kuidas VR töötab? 6DoF, tracking, standalone ja PCVR selgitus | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Kuidas VR töötab? Selgitame, mis on 6DoF, tracking, standalone vs PCVR ja passthrough ehk mixed reality. Lihtne ja tehniline ülevaade enne VR-prillide ostmist." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Kuidas VR töötab? 6DoF, tracking, standalone ja PCVR selgitus" />
+  <meta property="og:description" content="6DoF, tracking, standalone vs PCVR ja mixed reality – selgitame, kuidas virtuaalreaalsus tegelikult töötab. Lihtne ülevaade enne ostmist." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/kuidas-vr-tootab.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/kuidas-vr-tootab.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/ostujuhid/kuidas-vr-tootab.html"
+    },
+        "headline": "Kuidas VR töötab? 6DoF, tracking, standalone ja PCVR selgitus",
+    "description": "Selgitame, mis on 6DoF, tracking, standalone vs PCVR ja passthrough ehk mixed reality.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-20",
+    "dateModified": "2026-02-20"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mis on 6DoF VR-is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "6DoF tähendab kuut liikumisvabaduse telge. Kolm rotatsiooni (pitch, yaw, roll) + kolm liikumissuunda ruumis (X, Y, Z). See võimaldab sul VR-is päriselt liikuda: kummarduda, astuda lähemale ja piiluda nurga taha. Ilma 6DoF-ita saad ainult ringi vaadata."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on VR tracking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tracking on sinu liikumise reaalajas jälgimine. Kaamerad ja sensorid arvutavad, kus sa ruumis oled, ja uuendavad virtuaalset pilti vastavalt. Kaasaegsed seadmed kasutavad inside-out trackingut – kaamerad on peakomplektis endas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis vahe on standalone VR-il ja PCVR-il?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standalone VR (Quest 3, Vision Pro) töötab ilma arvutita – kõik on peakomplektis. Lihtne, mobiilne, juhtmevaba. PCVR ühendatakse võimsa arvutiga – parem graafika, suurem SteamVR mängude valik, aga kaabliga ja kallim."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on passthrough ja mixed reality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Passthrough näitab sulle reaalset maailma läbi peakomplekti kaamerate. Mixed reality lisab sellele virtuaalseid objekte – näiteks virtuaalne monitor sinu laual. Quest 3 ja Vision Pro toetavad mõlemad MR-i."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR on silmadele kahjulik?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tänapäeva seadmed on ohutud mõõduka kasutuse korral. Tee paus iga 30-45 minuti järel. Lapsed alla 12 eluaasta ei peaks VR-i kasutama. Pikaajaline kasutus ilma pausideta võib tekitada silmade väsimust."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR tekitab iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Võib, aga harjutamise ja õige seadmega minimaalselt. Kvaliteetne 6DoF tracking ja 90+ Hz kaadrisagedus vähendavad riski oluliselt. Alusta lühikeste sessioonidega – enamik inimesi harjub 2-3 korraga."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR sobib ainult mängimiseks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. VR-i kasutatakse ka töö jaoks (virtuaalsed ekraanid, koosolekud), hariduses, koolituses (meditsiiniline koolitus, lennusimulaatorid), 3D disainis ja arhitektuuris. Vision Pro on disainitud just töökasutusse."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Kuidas VR töötab?", "item": "https://virtuaalnereaalsus.ee/ostujuhid/kuidas-vr-tootab.html"}
+    ]
+  }
+  </script>
+  <style>  </style>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/kuidas-vr-tootab-6dof-tracking-visual.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "Kuidas VR töötab? 6DoF, tracking, standalone ja PCVR selgitus",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/kuidas-vr-tootab.html",
+    "description": "Kuidas VR töötab? Selgitame, mis on 6DoF, tracking, standalone vs PCVR ja passthrough ehk mixed reality. Lihtne ja tehniline ülevaade enne VR-prillide ostm"
+  }
+  </script>
+</head>
+
+<body>
+
+<!-- Progress bar -->
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp"
+          alt="Virtuaalnereaalsus.ee - VR-prillid, virtuaalreaalsuse ostujuhid ja VR-mängud" class="site-logo"
+          loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#6dof">📌 Kuidas VR-peakomplekt töötab?</a>
+  <a href="#vordlus-pilt">📡 Kuidas tracking töötab?</a>
+  <a href="#standalone-pcvr">💻 Standalone VR vs PCVR – mis vahe on…</a>
+  <a href="#passthrough">📌 Passthrough ja Mixed Reality</a>
+  <a href="#iiveldus">⚠️ VR iiveldus ja ohutus</a>
+  <a href="#iiveldus">⚠️ VR iiveldus ja ohutus</a>
+  <a href="#iiveldus">⚠️ VR iiveldus ja ohutus</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+      <li>Kuidas VR töötab?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">VR algajale</div>
+        <h1><span class="gradient-text">Kuidas VR töötab?</span></h1>
+        <p>
+          <strong>VR ei ole lihtsalt ekraan silmade ees.</strong> See on süsteem, mis veenab 
+          sinu aju, et sa viibid teises ruumis. Aga kuidas täpselt?
+        </p>
+        <p>
+          Selgitame lihtsalt ja ausalt: mis on <strong>6DoF</strong>, kuidas <strong>tracking</strong> 
+          töötab, mis vahe on <strong>standalone</strong> ja <strong>PCVR</strong> vahel ja 
+          mis on <strong>mixed reality</strong>.
+        </p>
+        <a class="btn primary" href="#6dof">Alusta lugemist →</a>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/ostujuhid/kuidas-vr-tootab-6dof-tracking-visual.webp"
+             alt="Inimene elutoas VR-prillidega, käes kontrollerid, ümber tema ruumi kaardistavad punktid ja gridid, osa elutoast muutub virtuaalseks maailmaks, visualiseerides 6DoF liikumist ja VR-trackingut."
+             loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>VR-prillid loovad illusiooni sügavusest kahe eraldi ekraaniga – üks kummagi silma jaoks, aju ühendab need 3D-kogemuseks.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <div class="quick-links">
+    <a href="#6dof" class="quick-link">Mis on 6DoF?</a>
+    <a href="#tracking" class="quick-link">Kuidas tracking töötab?</a>
+    <a href="#standalone-pcvr" class="quick-link">Standalone vs PCVR</a>
+    <a href="#passthrough" class="quick-link">Passthrough ja Mixed Reality</a>
+    <a href="#iiveldus" class="quick-link">VR iiveldus ja ohutus</a>
+    <a href="#kkk" class="quick-link">KKK</a>
+  </div>
+
+  <!-- 3 GRID - Kiired faktid -->
+  <section class="grid3" aria-label="VR põhimõisted">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Liikumine</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">6DoF</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;">
+          <strong>Kuus liikumistelge</strong><br>
+          Rotatsiooni 3 telge + liikumist 3 suunas. Täielik ruumiline vabadus.
+        </p>
+        <p style="font-size: 14px; color: var(--muted);">
+          Ilma 6DoF-ita saad ainult ringi vaadata – mitte liikuda.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Jälgimine</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">Tracking</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;">
+          <strong>Inside-out vs outside-in</strong><br>
+          Kaamerad jälgivad sinu liikumist reaalajas. Kaasaegsed seadmed kasutavad inside-out trackingut.
+        </p>
+        <p style="font-size: 14px; color: var(--muted);">
+          Hea tracking = mugav VR. Halb tracking = iiveldus.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Seadme tüüp</div>
+        <h2 style="font-size: 2rem; margin: 8px 0;"><span class="gradient-text">Standalone</span></h2>
+        <p style="font-size: 14px; line-height: 1.6;">
+          <strong>Ei vaja arvutit</strong><br>
+          Quest 3, Vision Pro – kõik töötab peakomplektis. PCVR vajab võimsat arvutit.
+        </p>
+        <p style="font-size: 14px; color: var(--muted);">
+          95% kasutajatest sobib standalone. PCVR on hardcore gamereile.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KUIDAS VR TÖÖTAB - PÕHISELGITUS -->
+  <section class="card" id="6dof" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Põhiselgitus</div>
+      <h2><span class="gradient-text">Kuidas VR-peakomplekt töötab?</span></h2>
+
+      <p>
+        <strong>VR-peakomplekt teeb korraga kolme asja:</strong> näitab kummalegi silmale 
+        eraldi pilti, jälgib sinu pea liikumist ja renderdab uue vaate reaalajas.
+      </p>
+      <p>
+        Iga silm näeb veidi erinevat pilti – see loob sügavustaju, täpselt nagu päriselus. 
+        Kui pöörad pead, muutub vaade millisekunditega. Seetõttu on kriitilised kõrge kaadrisagedus 
+        (90–120 Hz), madal latentsus ja täpne tracking.
+      </p>
+
+      <h3>Mis on 6DoF?</h3>
+      <p>
+        <strong>6DoF (six degrees of freedom)</strong> tähendab kuut liikumisvabaduse telge. 
+        See on põhjus, miks kaasaegses VR-is saad päriselt ruumis liikuda – mitte ainult ringi vaadata.
+      </p>
+
+      <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+        <thead>
+          <tr style="background: rgba(124,92,255,0.1);">
+            <th style="padding: 12px; text-align: left; border: 1px solid var(--stroke);">Telg</th>
+            <th style="padding: 12px; text-align: left; border: 1px solid var(--stroke);">Liikumine</th>
+            <th style="padding: 12px; text-align: left; border: 1px solid var(--stroke);">Näide</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding: 12px; border: 1px solid var(--stroke);"><strong>Pitch</strong></td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Pea üles-alla kallutamine</td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Noogutamine</td>
+          </tr>
+          <tr style="background: rgba(124,92,255,0.05);">
+            <td style="padding: 12px; border: 1px solid var(--stroke);"><strong>Yaw</strong></td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Pea vasak-parem pööramine</td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Ringi vaatamine</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; border: 1px solid var(--stroke);"><strong>Roll</strong></td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Pea küljele kallutamine</td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Kõrva kallutus õla poole</td>
+          </tr>
+          <tr style="background: rgba(124,92,255,0.05);">
+            <td style="padding: 12px; border: 1px solid var(--stroke);"><strong>X-telg</strong></td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Liikumine vasakule-paremale</td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Samm küljele</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; border: 1px solid var(--stroke);"><strong>Y-telg</strong></td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Liikumine üles-alla</td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Kükitamine</td>
+          </tr>
+          <tr style="background: rgba(124,92,255,0.05);">
+            <td style="padding: 12px; border: 1px solid var(--stroke);"><strong>Z-telg</strong></td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Liikumine edasi-tagasi</td>
+            <td style="padding: 12px; border: 1px solid var(--stroke);">Samm edasi või tagasi</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>Praktiline tähendus:</strong> 6DoF-iga saad kummarduda virtuaalse eseme juurde, 
+        piiluda nurga taha ja astuda lähemale. Vana 3DoF-iga (nt odavad nutitelefoni VR-prillid) 
+        said ainult ringi vaadata – nagu vaataksid 360° videot.
+      </p>
+      mis-on-6dof-virtuaalreaalsuses-kuidas-see-töötab.webp
+    </div>
+  </section>
+
+  <!-- Pancake läätsed -->
+<section class="card" id="vordlus-pilt">
+  <img src="/assets/img/ostujuhid/mis-on-6dof-virtuaalreaalsuses-kuidas-see-töötab.webp"
+     alt="Pancake VR-läätsede ehitus, parem valguse käitumine ja optiline kvaliteet."
+     style="width:100%; display:block; border-radius: var(--radius); filter: brightness(0.7);" 
+       loading="lazy" />
+</section>
+
+  <!-- TRACKING -->
+  <section class="card card-flex" id="tracking">
+    <div class="card-text">
+      <div class="kicker">Asukoha jälgimine</div>
+      <h2><span class="gradient-text">Kuidas tracking töötab?</span></h2>
+
+      <p>
+        <strong>Tracking on VR-i aju.</strong> See jälgib reaalajas, kus sa oled ja kuidas liigud, 
+        ning uuendab virtuaalset pilti vastavalt. Kasutatakse kaameraid, güroskoope, 
+        kiirendusandureid ja SLAM-algoritme (Simultaneous Localization and Mapping).
+      </p>
+
+      <h3>Inside-out tracking (kaasaegsed seadmed)</h3>
+      <p>
+        Kaamerad asuvad <strong>peakomplektis endas</strong> ja jälgivad ruumi ümberringi. 
+        Quest 3-l on neli laianurgalist kaamerat, Vision Pro-l koguni 12. 
+        Eelised: lihtne paigaldus, mobiilne kasutus, ei vaja lisaseadmeid.
+      </p>
+
+      <h3>Outside-in tracking (professionaalne kasutus)</h3>
+      <p>
+        Ruumis on <strong>eraldi sensorid</strong> (nt Valve Index Base Stations), mis jälgivad 
+        sind väljapoolt. Väga täpne ja sobib professionaalseks kasutuseks või hardcore gaming'uks. 
+        Nõuab paigaldust ja kaableid.
+      </p>
+
+      <h3>Käte tracking</h3>
+      <p>
+        Uuemad seadmed (Quest 3, Vision Pro) oskavad jälgida su käsi <strong>ilma kontrolleriteta</strong>. 
+        Vision Pro kasutab käsi ainsa sisendina. Quest 3-l on kontrollerid + käte tracking mõlemad olemas.
+      </p>
+    </div>
+
+    <div class="compare-images">
+      <img src="/assets/img/ostujuhid/vr-inside-out-tracking-cameras-vrprillid.webp" alt="Inside-out tracking kaamerad VR-prillidel. Oculus virtuaalprillid kaameratega." loading="lazy">
+      <img src="/assets/img/ostujuhid/outside-in-inside-out-tracking-jalgimine-virtuaalprillidega.webp" alt="Käte ja ümbruse tracking VR-is. Kuidas töötab inside-out ja kuidas töötab outside-in jälgimine VR-prillidega?" loading="lazy">
+      <img src="/assets/img/ostujuhid/hand-tracking-kate-jalgimine-vr-prillides.webp" alt="Käte tracking VR-is. Kuidas virtuaalprillid jälgivad sinu käeliigutusi reaalajas?" loading="lazy">
+    </div>
+  </section>
+
+
+  
+
+
+  <!-- STANDALONE VS PCVR -->
+  <section class="card" id="standalone-pcvr">
+    <div class="pad">
+      <div class="kicker">Seadme tüübid</div>
+      <h2><span class="gradient-text">Standalone VR vs PCVR – mis vahe on?</span></h2>
+
+      <p>
+        See on üks olulisemaid otsuseid VR-prillide ostmisel. 
+        <strong>Kumb sobib sulle?</strong>
+      </p>
+
+      <table style="table-layout: fixed;">
+        <colgroup>
+          <col style="width: 26%;">
+          <col style="width: 32%;">
+          <col style="width: 32%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Omadus</th>
+            <th>Standalone VR</th>
+            <th>PCVR</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Vajab arvutit?</strong></td>
+            <td>Ei ✅</td>
+            <td>Jah (võimas GPU nõutav)</td>
+          </tr>
+          <tr>
+            <td><strong>Juhtmevaba?</strong></td>
+            <td>Jah ✅</td>
+            <td>Enamasti kaabliga</td>
+          </tr>
+          <tr>
+            <td><strong>Graafika kvaliteet</strong></td>
+            <td>Hea</td>
+            <td>Maksimaalne ✅</td>
+          </tr>
+          <tr>
+            <td><strong>Hind</strong></td>
+            <td>Odavam ✅</td>
+            <td>Kallim (+ arvuti)</td>
+          </tr>
+          <tr>
+            <td><strong>Mängude valik</strong></td>
+            <td>Hea (1000+ Quest mängu)</td>
+            <td>Suurim (SteamVR) ✅</td>
+          </tr>
+          <tr>
+            <td><strong>Paigaldus</strong></td>
+            <td>Lihtne, plug & play ✅</td>
+            <td>Keerulisem seadistus</td>
+          </tr>
+          <tr>
+            <td><strong>Näited</strong></td>
+            <td>Meta Quest 3, Apple Vision Pro</td>
+            <td>Valve Index, HP Reverb G2</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p style="margin-top: 24px; padding: 16px; background: rgba(124,92,255,0.08); border-radius: 8px;">
+        <strong>Soovitus:</strong> 95% inimestest sobib standalone (Quest 3). PCVR on mõttekas 
+        ainult siis, kui sul on juba võimas gaming-arvuti ja tahad maksimaalset graafikat SteamVR mängudes.
+      </p>
+    </div>
+  </section>
+
+  <!-- PASSTHROUGH JA MIXED REALITY -->
+  <section class="card card-flex" id="passthrough">
+    <div class="card-text">
+      <div class="kicker">Segareaalsus</div>
+      <h2><span class="gradient-text">Passthrough ja Mixed Reality</span></h2>
+
+      <p>
+        <strong>Passthrough</strong> tähendab, et peakomplekti kaamerad näitavad sulle 
+        reaalset maailma läbi ekraanide – sa ei pea prille maha võtma, et oma tuba näha.
+      </p>
+
+      <p>
+        <strong>Mixed Reality (MR)</strong> läheb sammu võrra kaugemale: see lisab 
+        pärismaailma peale virtuaalseid objekte. Näiteks virtuaalne monitor su laual, 
+        mängufiguurid su põrandal või 3D mudel su käes.
+      </p>
+
+      <h3>Quest 3 passthrough</h3>
+      <p>
+        Quest 3-l on värvikaamerad, mis annavad hea passthrough-pildi. Ei ole päris nagu 
+        läbi klaasi vaatamine, aga piisavalt selge, et näed kus kõnnid ja kes su kõrval on. 
+        Mixed reality mängud (nt Demeo, First Encounters) kasutavad su tuba mänguväljana.
+      </p>
+
+      <h3>Vision Pro passthrough</h3>
+      <p>
+        Vision Pro passthrough on oluliselt parem – Micro-OLED ekraanid ja 12 kaamerat 
+        annavad teravamat pilti. Apple disainis Vision Pro <strong>MR-first</strong> seadmena: 
+        rakendused hõljuvad su toas, mitte eraldi VR-maailmas.
+      </p>
+
+      <h3>Miks see oluline on?</h3>
+      <p>
+        MR muudab VR-i praktilisemaks igapäevakasutuses – sa ei pea end "lülitama välja" 
+        reaalsest maailmast. Saad töötada virtuaalsete ekraanidega ja samas näha oma 
+        päris lauda, klaviatuuri ja kohvitassi.
+      </p>
+    </div>
+
+    <div class="compare-images">
+      <img src="/assets/img/ostujuhid/Quest-3-liitreaalsus-virtuaalprillidega.webp" alt="Quest 3 passthrough mixed reality" loading="lazy">
+      <img src="/assets/img/ostujuhid/apple-vision-pro-liitreaalsus-ruumis.webp" alt="Apple Vision Pro mixed reality kasutus virtuaalprillidega. Reaalsus ja virtuaalsus segunevad." loading="lazy">
+    </div>
+  </section>
+
+  <!-- VR IIVELDUS JA OHUTUS I variant -->
+  <!--
+  <section class="card" id="iiveldus" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Ohutus ja tervis</div>
+      <h2><span class="gradient-text">VR iiveldus ja ohutus</span></h2>
+
+      <h3>Miks VR tekitab mõnel iiveldust?</h3>
+      <p>
+        VR-iiveldus (simulator sickness) tekib siis, kui su silmad näevad liikumist, 
+        aga su keha ei tunne seda. Aju saab vastuolulisi signaale ja reageerib iiveldusega – 
+        sama mis meresõiduhaigus.
+      </p>
+
+      <h3>Kuidas seda vältida?</h3>
+      <ul class="list">
+        <li><strong>Alusta lühikeste sessioonidega:</strong> 15-20 min korraga, paus, 15-20 min uuesti</li>
+        <li><strong>Vali kõrge kaadrisagedusega seade:</strong> 90+ Hz vähendab riski oluliselt</li>
+        <li><strong>Väldi "locomotion"-mänge alguses:</strong> Teleportatsioon on mugavam kui jooksmine kontrolleriga</li>
+        <li><strong>Hea 6DoF tracking aitab:</strong> Täpne tracking = vähem vastolu aju ja silmade vahel</li>
+        <li><strong>Enamik inimesi harjub:</strong> 2-3 sessiooni järel väheneb iiveldus märgatavalt</li>
+      </ul>
+
+      <h3>Üldine ohutus</h3>
+      <ul class="list">
+        <li>Tee paus iga 30-45 minuti järel</li>
+        <li>Lapsed alla 12 ei peaks VR-i kasutama</li>
+        <li>Guardian/Safety Boundary on alati sisse lülitatud – see hoiab sind mööblist eemal</li>
+        <li>Kaasaegsed seadmed (Quest 3, Vision Pro) näitavad passthrough automaatselt, 
+        kui lähed boundary'le liiga lähedale</li>
+      </ul>
+    </div>
+  </section>
+-->
+  <!-- VR IIVELDUS JA OHUTUS II variant-->
+  <!--
+  <section class="card" id="iiveldus" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Ohutus ja tervis</div>
+      <h2><span class="gradient-text">VR iiveldus ja ohutus</span></h2>
+
+      <p>
+        VR on ohutu – aga nagu iga uue kogemusega, on mõned asjad,
+        mida tasub teada. <strong>Kõige levinum küsimus algajatelt:
+        "Kas VR tekitab iiveldust?"</strong> Lühike vastus: mõnele jah,
+        enamikul mitte – ja see läheb aja jooksul üle.
+      </p>
+
+      <h3>Miks VR iiveldust tekitab?</h3>
+      <p>
+        VR-iiveldus (simulator sickness) tekib <strong>sensorite vastuolust</strong> –
+        silmad näevad liikumist, aga sisekõrv ja lihased ütlevad, et sa seisad paigal.
+        Aju saab vastuolulisi signaale ja reageerib iiveldusega.
+        Täpselt sama mehhanism mis meresõidu- või autosõiduhaiguse puhul.
+      </p>
+      <p>
+        Sellepärast on <strong>6DoF tracking ja 90+ Hz kaadrisagedus</strong>
+        nii olulised – mida täpsemalt seade sinu liikumist jälgib ja
+        mida kiiremini pilt uueneb, seda väiksem on vastuolu ja iivelduse risk.
+      </p>
+
+      <h3>Viis peamist nõuannet iivelduse vältimiseks</h3>
+      <ul class="list">
+        <li><strong>Alusta lühikeste sessioonidega:</strong> esimesed korrad max 15-20 minutit –
+        isegi kui end hästi tunned</li>
+        <li><strong>Vali teleportatsiooniga mängud:</strong> Beat Saber, Superhot VR –
+        mitte smooth locomotion mängud, kus jooksed kontrolleriga</li>
+        <li><strong>Seadista IPD õigesti:</strong> vale silmadevahe seadistus
+        on üks sagedamaid iivelduse põhjusi</li>
+        <li><strong>Väldi VR-i tühja kõhuga või väsinuna:</strong>
+        kurnatud aju tuleb vastuoluliste signaalidega halvemini toime</li>
+        <li><strong>Tee pause:</strong> iga 20-30 minuti järel 5-10 minutit puhkust</li>
+      </ul>
+
+      <h3>Üldine ohutus</h3>
+      <ul class="list">
+        <li><strong>Guardian / Safety Boundary:</strong> sea alati mänguala piir –
+        kaasaegsed seadmed (Quest 3, Vision Pro) näitavad passthrough automaatselt,
+        kui lähed boundary'le liiga lähedale</li>
+        <li><strong>Ruumi vabastamine:</strong> eemalda teravad nurgad ja haprad esemed
+        mänguala lähedusest</li>
+        <li><strong>Lapsed:</strong> Meta soovitab VR-i alates 13. eluaastast –
+        alla 12-aastastel on silmad veel arengujärgus</li>
+        <li><strong>Epilepsia:</strong> kiirelt vahelduvad valgused VR-is võivad
+        olla ohtlikud fotosensitiivsele epilepsiale –
+        kontrolli mängu hoiatusi</li>
+      </ul>
+
+      <div class="quote-box">
+        <strong>Hea uudis:</strong> Umbes 40-70% algajatest kogeb mingil määral
+        iiveldust esimestel kordadel – aga enamik harjub 3-7 sessiooni jooksul.
+        Aju õpib VR-signaale töötlema ja iiveldus väheneb märgatavalt.
+      </div>
+    
+      <div style="margin-top: 24px; padding: 20px; background: rgba(124,92,255,0.1); border-radius: 12px; border: 1px solid rgba(124,92,255,0.2);">
+        <p style="margin: 0 0 12px; font-size: 15px;">
+          <strong>Kas kogeid VR iiveldust või tahad teada, kuidas sellega toime tulla?</strong><br>
+          Meie põhjalik juhend selgitab kõike – põhjused, harjumisplaan,
+          millised mängud on ohutumad ja millised seadmed tekitavad vähem iiveldust.
+        </p>
+        <a class="btn primary" href="/blog/vr-iiveldus-kuidas-valtida.html">Loe täielikku juhendit VR iiveldusest →</a>
+      </div>
+    </div>
+  </section>
+-->
+
+  <!-- VR IIVELDUS JA OHUTUS III variant-->
+  <section class="card" id="iiveldus" style="background: linear-gradient(135deg, rgba(124,92,255,0.08) 0%, rgba(34,197,94,0.08) 100%);">
+    <div class="pad">
+      <div class="kicker">Ohutus ja tervis</div>
+      <h2><span class="gradient-text">VR iiveldus ja ohutus</span></h2>
+  
+      <p>
+        VR on ohutu – aga kõige levinum küsimus algajatelt on:
+        <strong>"Kas VR tekitab iiveldust?"</strong> Lühike vastus:
+        mõnele jah, enamikul mitte – ja see läheb aja jooksul üle.
+      </p>
+      <p>
+        Iiveldus tekib <strong>sensorite vastuolust</strong> – silmad näevad liikumist,
+        aga keha ei tunne seda. Sellepärast on <strong>6DoF tracking ja 90+ Hz
+        kaadrisagedus</strong> nii olulised – täpsem tracking ja kiirem pilt
+        tähendab vähem vastuolu ja vähem iiveldust.
+      </p>
+  
+      <div style="margin-top: 20px; padding: 20px; background: rgba(124,92,255,0.1); border-radius: 12px; border: 1px solid rgba(124,92,255,0.2);">
+        <p style="margin: 0 0 12px; font-size: 15px;">
+          <strong>Tahad teada, kuidas iiveldust ennetada ja sellega toime tulla?</strong><br>
+          Meie põhjalik juhend selgitab põhjused, harjumisplaani ja millised seadmed tekitavad vähem iiveldust.
+        </p>
+        <a class="btn primary" href="/blog/vr-iiveldus-kuidas-valtida.html">Loe täielikku juhendit VR iiveldusest →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BLOKID -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Oled valmis ostma?</div>
+        <h2>Vaata parimaid VR-prille 2026</h2>
+        <p>
+          Nüüd kui tead, kuidas VR töötab – vaata meie põhjalikku ülevaadet 
+          parimatest seadmetest erinevate eelarvete jaoks.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/parimad-vr-prillid-2026.html">Parimad VR-prillid</a>
+          <a class="btn" href="/ostujuhid/kuidas-valida-vr-prille.html">Kuidas valida?</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Võrdlus</div>
+        <h2>Vision Pro vs Quest 3</h2>
+        <p>
+          €3499 vs €549 – milline sobib sulle? Vaata meie põhjalikku 
+          võrdlust kahe populaarseima seadme vahel.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/vordlused/apple-vision-pro-vs-meta-quest-3.html">Vaata võrdlust</a>
+          <a class="btn" href="/ostujuhid/apple-vision-pro-ulevaade.html">Vision Pro ülevaade</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Mis on 6DoF VR-is? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>6DoF tähendab kuut liikumisvabaduse telge.</strong> Kolm rotatsiooni 
+        (pitch, yaw, roll) + kolm liikumissuunda ruumis (X, Y, Z). See võimaldab sul 
+        VR-is päriselt liikuda: kummarduda, astuda lähemale ja piiluda nurga taha. 
+        Ilma 6DoF-ita saad ainult ringi vaadata.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on VR tracking? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Tracking on sinu liikumise reaalajas jälgimine.</strong> Kaamerad ja sensorid 
+        arvutavad, kus sa ruumis oled, ja uuendavad virtuaalset pilti vastavalt. 
+        Kaasaegsed seadmed kasutavad inside-out trackingut – kaamerad on peakomplektis endas.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis vahe on standalone VR-il ja PCVR-il? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Standalone VR</strong> (Quest 3, Vision Pro) töötab ilma arvutita – kõik on 
+        peakomplektis. Lihtne, mobiilne, juhtmevaba. <strong>PCVR</strong> ühendatakse 
+        võimsa arvutiga – parem graafika, suurem SteamVR mängude valik, aga kaabliga ja kallim.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on passthrough ja mixed reality? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Passthrough</strong> näitab sulle reaalset maailma läbi peakomplekti kaamerate. 
+        <strong>Mixed reality</strong> lisab sellele virtuaalseid objekte – näiteks virtuaalne 
+        monitor sinu laual. Quest 3 ja Vision Pro toetavad mõlemad MR-i.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR on silmadele kahjulik? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Tänapäeva seadmed on ohutud mõõduka kasutuse korral.</strong> Tee paus iga 
+        30-45 minuti järel. Lapsed alla 12 eluaasta ei peaks VR-i kasutama. 
+        Pikaajaline kasutus ilma pausideta võib tekitada silmade väsimust.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR tekitab iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Võib, aga harjutamise ja õige seadmega minimaalselt.</strong> Kvaliteetne 
+        6DoF tracking ja 90+ Hz kaadrisagedus vähendavad riski oluliselt. 
+        Alusta lühikeste sessioonidega – enamik inimesi harjub 2-3 korraga.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR sobib ainult mängimiseks? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Ei.</strong> VR-i kasutatakse ka töö jaoks (virtuaalsed ekraanid, koosolekud), 
+        hariduses, koolituses (meditsiiniline koolitus, lennusimulaatorid), 3D disainis 
+        ja arhitektuuris. Vision Pro on disainitud just töökasutusse.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  <!-- OSTA CTA -->
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Valmis ostma?</div>
+        <h2>Proovi ise järele</h2>
+        <p>Quest 3S on parim viis VR-i esmakordselt kogeda.</p>
+        <div class="btnrow">
+        <a class="btn good" href="/osta/meta-quest-3s.html">Quest 3S hinnad →</a>
+        <a class="btn" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" width="600" height="400" src="/assets/img/ostujuhid/kuidas-vr-tootab-6dof-tracking-visual.webp" alt="Kuidas VR töötab" onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+
+  <p class="meta-info">
+    <time datetime="2026-02-20">Avaldatud: 20. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~8 min</span>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<!-- AFFILIATE MODAL -->
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">
+        💡 Läbipaistvuse huvides
+      </h3>
+
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">
+        See leht sisaldab affiliate-linke. Kui ostad meie soovitatud
+        linkide kaudu, võime teenida väikese komisjonitasu ilma, et
+        sinu hind muutuks.
+      </p>
+
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);">
+        <strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong>
+      </p>
+    </div>
+
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)"
+              style="width: 100%; margin-top: 8px;">
+        Olen teadlik
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() {
+    const modal = document.getElementById('affiliateModal');
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+
+    if (event.target === modal ||
+        event.target.classList.contains('modal-close') ||
+        event.target.classList.contains('btn')) {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('affiliateModal');
+      if (modal.classList.contains('show')) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR 2026: kas tasub osta? Aus ostujuhend | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Kas VR on 2026. aastal ostuks valmis? Aus hinnang riistvarale, mängudele, mugavusele ja hinnale. Vaata, kas VR sobib just sinule." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Kas VR on 2026. aastal ostuks valmis? Aus vastus" />
+  <meta property="og:description" content="Kas VR on 2026. aastal ostuks valmis? Aus hinnang riistvarale, mängudele, mugavusele ja hinnale. Vaata, kas VR sobib just sinule." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/kas-vr-prillid-tasub-osta-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/kas-vr-prillid-tasub-osta-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* Valmisoleku mõõdik */
+    .maturity-bar-wrap { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+    .maturity-label { font-size: 13px; font-weight: 700; width: 180px; flex-shrink: 0; white-space: nowrap; }
+    .maturity-track { flex: 1; height: 8px; border-radius: 10px; background: rgba(255,255,255,0.06); overflow: hidden; }
+    .maturity-fill { height: 100%; border-radius: 10px; background: linear-gradient(90deg, #3b82f6, #60a5fa); }
+    .maturity-val { font-size: 12px; font-weight: 800; width: 120px; text-align: right; flex-shrink: 0; color: var(--muted); white-space: nowrap; }
+
+    /* Hinnatabell */
+    .price-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .price-table th { padding: 11px 14px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--stroke); text-align: left; color: var(--muted); }
+    .price-table td { padding: 11px 14px; font-size: 13px; border-bottom: 1px solid var(--stroke); }
+    .price-table tr:last-child td { border-bottom: none; }
+    .price-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .price-table td:first-child { font-weight: 700; color: var(--text); }
+    .kyps { color: #22c55e; font-weight: 700; }
+    .osaliselt { color: #f5c518; font-weight: 700; }
+    .vara { color: #f87171; font-weight: 700; }
+
+    /* Kellele sobib */
+    .for-whom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .for-card { border-radius: 14px; padding: 18px; border: 1px solid; }
+    .for-card.yes { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.2); }
+    .for-card.no  { background: rgba(96,165,250,0.06); border-color: rgba(96,165,250,0.2); }
+    .for-title { font-size: 14px; font-weight: 800; margin: 0 0 10px; }
+    .for-card.yes .for-title { color: #22c55e; }
+    .for-card.no  .for-title { color: #60a5fa; }
+    .for-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .for-list li { font-size: 13px; color: var(--muted); padding-left: 18px; position: relative; line-height: 1.4; }
+    .for-card.yes .for-list li::before { content: '✓'; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .for-card.no  .for-list li::before { content: '→'; position: absolute; left: 0; color: #60a5fa; }
+
+    /* Analoogia kaardid */
+    .analogy-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 16px 0; }
+    .analogy-card { border: 1px solid var(--stroke); border-radius: 12px; padding: 14px; text-align: center; }
+    .analogy-card.past { opacity: 0.5; }
+    .analogy-card.now { border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.06); }
+    .analogy-year { font-size: 18px; font-weight: 900; color: var(--cta); }
+    .analogy-what { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .analogy-status { font-size: 10px; font-weight: 700; margin-top: 6px; padding: 2px 8px; border-radius: 10px; display: inline-block; }
+    .status-past { background: rgba(255,255,255,0.06); color: var(--muted); }
+    .status-now { background: rgba(34,197,94,0.15); color: #22c55e; }
+
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+
+    .pull-quote { border-left: 3px solid var(--cta); padding: 16px 20px; margin: 20px 0; font-size: 16px; font-weight: 700; color: var(--text); line-height: 1.5; font-style: italic; }
+
+    @media (max-width: 640px) {
+      .for-whom-grid { grid-template-columns: 1fr; }
+      .analogy-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+</style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/ostujuhid/kas-vr-prillid-tasub-osta-2026.html"
+    },
+        "headline": "Kas VR on 2026. aastal ostuks valmis? Aus vastus",
+    "description": "Kas VR on 2026. aastal väärt ostmist? Riistvara, sisu, mugavus, hind. Kellele sobib ja kellele mitte?",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": { "@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee", "logo": { "@type": "ImageObject", "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp" } },
+    "inLanguage": "et",
+    "datePublished": "2026-02-23",
+    "image": "https://virtuaalnereaalsus.ee/assets/og/og-default.png",
+    "dateModified": "2026-10-22"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kas VR on 2026. aastal väärt ostmist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enamiku inimeste jaoks jah – eriti Quest 3 või Quest 3S hinnakategoorias. Riistvara on valmis tasemel, mängukataloog piisav ja iiveldus harv. Piirangud (aku, kaal) on reaalsed aga ei takista head kogemust."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas tasub oodata järgmist VR-generatsiooni?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VR-seadmeid täiustatakse pidevalt – alati tuleb midagi paremat. Kui ootad täiuslikkust, ootad igavesti. Quest 3 on 2026-l selgelt ostmiseks valmis. Järgmine suur hüpe tuleb tõenäoliselt 2027–2028 ja on kallim."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on VR suurimad puudused 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kolm peamist: aku kestus (~2–3 tundi), seadme kaal (~500g mis tunneb end pikema sessiooni järel) ja mängukataloog on väiksem kui PC või PS5-l. Need on reaalsed piirangud mida ei tasu alahinnata."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR sobib lastele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta soovitab Quest 3/3S kasutamist alates 13. eluaastast. Noorematele lastele ei soovitata pikaaegset kasutamist – silmad ja aju on alles arenenemas. Lühikesed seansid (15–20 min) on väiksemate lastega aktsepteeritavad aga igapäevane pikaajaline kasutus ei ole soovitatav."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas VR tekitab iiveldust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kaasaegsed seadmed on iivelduse probleemi drastiliselt vähendanud. Enamik inimesi ei koge märkimisväärset iiveldust. ~5–10% on tundlikumad – eriti kiire liikumisega mängudes. Enamik harjub 2–4 sessiooniga kui alustada aeglasemate mängudega."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kust saab VR-i Eestis proovida enne ostmist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mõned Eesti mängu- ja meelelahutuskeskused pakuvad VR-kogemust. Tallinna ja Tartu VR-arkaadiruumides saab proovida enne ostmist. Alternatiiv – Euronics ja Klick lubavad 14-päevase tagastuse e-kaubanduse seaduse alusel."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Kas VR on 2026. aastal ostuks valmis?", "item": "https://virtuaalnereaalsus.ee/ostujuhid/kas-vr-prillid-tasub-osta-2026.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/vr-tehnoloogia-areng-2015-2026-standalone-headset-evolutsioon.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "VR 2026: kas tasub osta? Aus ostujuhend",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/kas-vr-prillid-tasub-osta-2026.html",
+    "description": "Kas VR on 2026. aastal ostuks valmis? Aus hinnang riistvarale, mängudele, mugavusele ja hinnale. Vaata, kas VR sobib just sinule."
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<style>
+#progress-bar { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, #22c55e, #7c5cff); width: 0%; z-index: 1000; transition: width 0.1s ease; }
+</style>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="../assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kypsus">📌 VR valmisolek 2026</a>
+  <a href="#riistvara">📌 Riistvara – kus oleme 2026?</a>
+  <a href="#sisu">📌 Sisu – kas on piisavalt?</a>
+  <a href="#mugavus">😌 Mugavus – aus hinnang</a>
+  <a href="#hind">💰 Hind – kas saad piisavalt väärtust?</a>
+  <a href="#kellele">👤 Kellele VR täna sobib – ja kellele mitte</a>
+  <a href="#vastus">✅ Kas VR on 2026. aastal ostuks valmis?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html" target="_blank" rel="noopener noreferrer">Ostujuhid</a></li>
+      <li>Kas VR on 2026. aastal ostuks valmis?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Ostujuhend · 2026 · Aus hinnang</div>
+        <h1><span class="gradient-text">Kas VR on 2026. aastal ostuks valmis?</span></h1>
+        <p>
+          VR on olnud "järgmine suur asi" juba kümme aastat.<br>
+          Esimene laine tuli ja läks. Teine laine tekitas elevust.<br>
+          <strong>Kolmas laine – Quest 3, PSVR2, Apple Vision Pro, Samsung Galaxy XR – on teistsugune.</strong>
+        </p>
+        <p>
+          Lühike vastus: <strong>enamiku inimeste jaoks – jah, 2026 on õige aeg.</strong>
+          Aga "enamiku" ei tähenda "kõigi". <br>Vaatame nüüd siin ausalt, 
+          kellele VR täna sobib ja kellel tasub veel oodata.
+        </p>
+        <div class="btnrow" style="margin-top: 20px;">
+          <a class="btn primary" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Vaata parimaid mudeleid →</a>
+          <a class="btn" href="#vastus">Loe hinnangut</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/ostujuhid/vr-tehnoloogia-areng-2015-2026-standalone-headset-evolutsioon.webp"
+             alt="Kas VR on 2026 väärt ostmist? VR-tehnoloogia areng 2015–2026 – vasakul varane kogukas VR-peakomplekt juhtmetega, paremal kaasaegne sleek standalone headset minimalistlikus ruumis, neonvalguse peegeldusega" style="object-position: center 25%;" loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>VR-tehnoloogia on jõudnud punkti kus enamik kasutajaid saab päris väärtust – see leht aitab otsustada kas just sina oled valmis.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#kypsus" class="quick-link">📊 Valmisolek</a>
+    <a href="#riistvara" class="quick-link">⚙️ Riistvara</a>
+    <a href="#sisu" class="quick-link">🎮 Sisu</a>
+    <a href="#mugavus" class="quick-link">😌 Mugavus</a>
+    <a href="#hind" class="quick-link">💰 Hind</a>
+    <a href="#kellele" class="quick-link">👤 Kellele sobib</a>
+    <a href="#vastus" class="quick-link">✅ Vastus</a>
+  </div>
+
+  <!-- KÜPSUSE ÜLEVAADE -->
+  <section class="card" id="kypsus">
+    <div class="pad">
+      <div class="kicker">Kiire ülevaade</div>
+      <h2><span class="gradient-text">VR valmisolek 2026</span></h2>
+      <p>Enne detailide juurde minekut – siin on kiire ülevaade kus VR täna seisab:</p>
+
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Riistvara</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:90%"></div></div>
+        <span class="maturity-val">Valmis ✅</span>
+      </div>
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Mängukataloog</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:70%"></div></div>
+        <span class="maturity-val">Hea, kasvab</span>
+      </div>
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Mugavus</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:65%"></div></div>
+        <span class="maturity-val">Piisav</span>
+      </div>
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Iiveldus</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:80%"></div></div>
+        <span class="maturity-val">Harv probleem</span>
+      </div>
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Aku kestus</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:45%"></div></div>
+        <span class="maturity-val">Reaalne piirang</span>
+      </div>
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Hinna väärtus</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:80%"></div></div>
+        <span class="maturity-val">Hea (Quest 3S)</span>
+      </div>
+      <div class="maturity-bar-wrap">
+        <span class="maturity-label">Töökasutus</span>
+        <div class="maturity-track"><div class="maturity-fill" style="width:35%"></div></div>
+        <span class="maturity-val">Veel vara</span>
+      </div>
+
+      <div class="good-box" style="margin-top: 18px;">
+        <strong>✅ Kokkuvõte:</strong>
+        <span style="color: var(--muted);"> VR on 2026. aastal selgelt valmis <strong style="color: var(--text);">mängimiseks ja meelelahutuseks.</strong> Töövahendina on see veel arenemisjärgus. Igapäevaseks 8-tunniseks kasutuseks pole see veel valmis – aga õhtusel mängimisel ja spordil on see täiesti asjalik.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIISTVARA -->
+  <section class="card" id="riistvara">
+    <div class="pad">
+      <div class="kicker">Tehniline pool</div>
+      <h2><span class="gradient-text">Riistvara – kus oleme 2026?</span></h2>
+
+      <p>
+        2016. aasta esimene VR-laine (Oculus Rift CV1, HTC Vive)
+        oli tõeline revolutsioon – aga ka täis probleeme.
+        Nõudis võimsat PC-d, kaableid üle põranda,
+        väliseid sensoreid seintele ja maksis tuhandeid eurosid.
+        <strong>2026. aasta VR on fundamentaalselt erinev.</strong>
+      </p>
+
+      <h3>Mis on täna teisiti</h3>
+      <p>
+        Meta Quest 3 on täielikult juhtmevaba – ei mingeid kaableid,
+        ei mingeid väliseid sensoreid. Paned pähe, vajutad nuppu
+        ja oled VR-is 30 sekundi jooksul.
+        Resolutsioon on 2064×2208 pikslit silma kohta –
+        2016. aastal oli see 1080×1200. Tracking on täpne ja
+        käte jälgimine töötab ilma kontrolleriteta.
+        <strong>See ei ole enam laborikatsetus.</strong>
+      </p>
+
+      <h3>Võrdlus läbi aegade</h3>
+      <div class="analogy-grid">
+        <div class="analogy-card past">
+          <div class="analogy-year">2016</div>
+          <div class="analogy-what">Oculus Rift CV1<br>Kaablid, sensorid, €600+PC</div>
+          <div class="analogy-status status-past">Varased kogemused</div>
+        </div>
+        <div class="analogy-card past">
+          <div class="analogy-year">2019</div>
+          <div class="analogy-what">Quest 1<br>Esimene standalone, madal res.</div>
+          <div class="analogy-status status-past">Lubav prototüüp</div>
+        </div>
+        <div class="analogy-card past">
+          <div class="analogy-year">2021</div>
+          <div class="analogy-what">Quest 2<br>Massiturule, mustvalge MR</div>
+          <div class="analogy-status status-past">Hea aga piirangutega</div>
+        </div>
+        <div class="analogy-card now">
+          <div class="analogy-year">2026</div>
+          <div class="analogy-what">Quest 3 / PSVR2<br>Värviline MR, pancake läätsed</div>
+          <div class="analogy-status status-now">Valmis ✅</div>
+        </div>
+      </div>
+
+      <div class="good-box">
+        <strong>✅ Riistvara hinnang:</strong>
+        <span style="color: var(--muted);"> Riistvara on valmis tasemel. Quest 3 on parim standalone seade mis praegu saadaval ja PSVR2 pakub konsoolitasemel kogemust. See ei ole enam "tehnodemo".</span>
+      </div>
+
+      <h3>VR-prillide areng läbi aegade</h3>
+      <p>Vaata kuidas VR on arenenud kartongkarbist tänapäeva ja homse tehnoloogiani:</p>
+      <p style="font-size: 12px; color: var(--muted); margin-bottom: 8px;">👆 Kliki pildil suuremalt vaatamiseks</p>
+
+      <div class="vr-timeline">
+        <div class="vr-tl-item">
+          <div class="vr-tl-img">
+            <img src="/assets/img/ostujuhid/google-cardboard-2014-phone-vr-glasses.webp" alt="Google Cardboard 2014 – esimesed VR-prillid nutitelefoni ja papiga, VR-prillide arengu algus" loading="lazy" onerror="this.closest('.vr-tl-item').style.opacity='0.4'">
+          </div>
+          <div class="vr-tl-year">2014</div>
+          <div class="vr-tl-name">Google Cardboard</div>
+          <div class="vr-tl-desc">Nutitelefon + papp = VR. Odav, naljakas, aga toimis!</div>
+        </div>
+        <div class="vr-tl-item">
+          <div class="vr-tl-img">
+            <img src="/assets/img/ostujuhid/shinecon-phone-vr-glasses-virtuaalnereaalsus.webp" alt="Shinecon plastikust VR-prillid 2016–2019 – odavad nutitelefoni VR-prillid mis tõid VR massidesse" loading="lazy" onerror="this.closest('.vr-tl-item').style.opacity='0.4'">
+          </div>
+          <div class="vr-tl-year">2016–2019</div>
+          <div class="vr-tl-name">Shinecon / kastid</div>
+          <div class="vr-tl-desc">Plastikust karp, parem pilt – VR jõudis massidesse</div>
+        </div>
+        <div class="vr-tl-item">
+          <div class="vr-tl-img">
+            <img src="/assets/img/ostujuhid/meta-quest-3-vr-prillid-virtuaalnereaalsus.webp" alt="Meta Quest 3 VR-prillid 2023 – juhtmevabad standalone VR-prillid värvilise liitreaalsusega, parimad VR-prillid 2026" loading="lazy" onerror="this.closest('.vr-tl-item').style.opacity='0.4'">
+          </div>
+          <div class="vr-tl-year">2023</div>
+          <div class="vr-tl-name">Meta Quest 3</div>
+          <div class="vr-tl-desc">Juhtmevaba, terav, värviline MR – päriselt kasutatav!</div>
+        </div>
+        <div class="vr-tl-item">
+          <div class="vr-tl-img">
+            <img src="/assets/img/ostujuhid/Apple-Vision-Pro-liitreaalsuse-vr-prillid-Eestis-2026.webp" alt="Apple Vision Pro 2024 – spatial computing VR/MR-prillid, sisuliselt virtuaalne arvuti silmade ees, parim ekraan VR-prillides" loading="lazy" onerror="this.closest('.vr-tl-item').style.opacity='0.4'">
+          </div>
+          <div class="vr-tl-year">2024</div>
+          <div class="vr-tl-name">Apple Vision Pro</div>
+          <div class="vr-tl-desc">Üliterav ekraan, spatial computing – VR kohtub arvutiga</div>
+        </div>
+        <div class="vr-tl-item">
+          <div class="vr-tl-img">
+            <img src="/assets/img/ostujuhid/samsung-galaxy-xr-mixed-reality-prillid-android-xr-ulevaade-2026.webp" alt="Samsung Galaxy XR 2025 – Android XR liitreaalsuse prillid integreeritud Gemini AI-ga, esimesed AI-põhised VR-prillid" loading="lazy" onerror="this.closest('.vr-tl-item').style.opacity='0.4'">
+          </div>
+          <div class="vr-tl-year">2025</div>
+          <div class="vr-tl-name">Samsung Galaxy XR</div>
+          <div class="vr-tl-desc">Android + Gemini AI – VR saab lõpuks sinust aru</div>
+        </div>
+        <div class="vr-tl-item vr-tl-future">
+          <div class="vr-tl-img">
+            <img src="/assets/img/blog/meta-puffin-ar-prillid-tuleviku-liitreaalsus-kontsept.webp" alt="Tuleviku kerged AR/MR/XR prillid 2026+ – päikeseprillide suurused liitreaalsuse prillid, VR-prillide tulevik" loading="lazy" onerror="this.closest('.vr-tl-item').style.opacity='0.4'">
+          </div>
+          <div class="vr-tl-year">2026+</div>
+          <div class="vr-tl-name">Tuleviku AR/MR prillid</div>
+          <div class="vr-tl-desc">Kerged kui päikeseprillid – pärismaailm saab digitaalse kihi</div>
+        </div>
+      </div>
+
+      <style>
+        .vr-timeline {
+          display: grid;
+          grid-template-columns: repeat(6, 1fr);
+          gap: 12px;
+          margin: 20px 0;
+        }
+        .vr-tl-item {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          text-align: center;
+        }
+        .vr-tl-future { opacity: 0.75; }
+        .vr-tl-img {
+          width: 100%;
+          aspect-ratio: 1;
+          overflow: hidden;
+          border-radius: 10px;
+          cursor: pointer;
+          background: rgba(255,255,255,0.04);
+          border: 1px solid var(--stroke);
+        }
+        .vr-tl-img img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform 0.3s ease;
+        }
+        .vr-tl-img:hover img { transform: scale(1.06); }
+        .vr-tl-year { font-size: 11px; font-weight: 900; color: var(--cta); }
+        .vr-tl-name { font-size: 12px; font-weight: 700; color: var(--text); line-height: 1.3; }
+        .vr-tl-desc { font-size: 11px; color: var(--muted); line-height: 1.4; }
+        @media (max-width: 768px) {
+          .vr-timeline { grid-template-columns: 1fr; gap: 16px; }
+          .vr-tl-item { flex-direction: row; text-align: left; align-items: center; }
+          .vr-tl-img { width: 80px; height: 80px; flex-shrink: 0; aspect-ratio: unset; }
+          .vr-tl-year, .vr-tl-name, .vr-tl-desc { display: block; }
+        }
+      </style>
+
+      <!-- Lightbox -->
+      <div id="tlLightbox" class="lightbox" onclick="this.classList.remove('show')">
+        <button class="lightbox-close" aria-label="Sulge">✕</button>
+        <img id="tlLightboxImg" src="" alt="">
+      </div>
+      <script>
+        document.querySelectorAll('.vr-tl-img').forEach(wrap => {
+          wrap.addEventListener('click', () => {
+            const img = wrap.querySelector('img');
+            document.getElementById('tlLightboxImg').src = img.src;
+            document.getElementById('tlLightboxImg').alt = img.alt;
+            document.getElementById('tlLightbox').classList.add('show');
+          });
+        });
+      </script>
+    </div>
+  </section>
+
+  <!-- SISU -->
+  <section class="card" id="sisu">
+    <div class="pad">
+      <div class="kicker">Mida mängida ja teha</div>
+      <h2><span class="gradient-text">Sisu – kas on piisavalt?</span></h2>
+
+      <p>
+        VR entusiaste ja skeptikuid eristab just see küsimus –
+        riistvara võib olla suurepärane, aga kui pole mida teha, on see kallis mänguasi.
+        Siin on aus ülevaade mida VR-is täna teha saab.
+      </p>
+
+      <div class="card-flex" style="margin: 20px 0;">
+        <div class="card-text">
+          <h3>🎮 Mängud</h3>
+          <p>
+            Meta Horizon Store'is on 500+ mängu ja rakendust.
+            See ei ole sama palju kui Steam'i 50 000+, aga
+            <strong>kvaliteetseid kogemusi on piisavalt.</strong>
+            Batman: Arkham Shadow (2024) on täismõõdus AAA mäng –
+            mitte lühike demo. Asgard's Wrath 2 on 60+ tunni pikkune RPG.
+            Resident Evil 4 VR on terviklik mäng täielikult ümber tehtud VR jaoks.
+            Beat Saber, Pistol Whip, Supernatural – fitness ja rütmimängud
+            millesse saab veeta sadu tunde.
+          </p>
+        </div>
+        <figure class="card-image">
+          <img src="/assets/img/mangud/parimad-vr-mangud-2026-quest-3.webp"
+               alt="Parimad VR-mängud Meta Quest 3-l 2026 – Beat Saber, Batman Arkham Shadow, Asgard's Wrath 2"
+               loading="lazy" style="width:100%;border-radius:12px;">
+        </figure>
+      </div>
+
+      <div class="card-flex" style="margin: 20px 0;">
+        <div class="card-text">
+          <h3>🎬 Filmid ja meedia</h3>
+          <p>
+            Quest 3-ga saad vaadata filme virtuaalsel
+            200-tollisel ekraanil pimedas "kinos" –
+            voodis lamades, ükskõik kus.
+            3D filmid töötavad ja on üllatavalt head.
+            <strong>See on päriselt kasutatav funktsioon, mitte pelgalt efekt.</strong>
+            Apple TV+, Netflix, YouTube 360° – kõik toimib.
+          </p>
+        </div>
+        <figure class="card-image">
+          <img src="/assets/img/ostujuhid/quest3-app-vr-rakendused-ja-mangud-virtuaalnereaalsus.webp"
+               alt="VR-prillid filmide vaatamiseks – virtuaalne kino Quest 3-ga, 200-tolline ekraan kodus"
+               loading="lazy" style="width:100%;border-radius:12px;">
+        </figure>
+      </div>
+
+      <div class="card-flex" style="margin: 20px 0;">
+        <div class="card-text">
+          <h3>💪 Fitness</h3>
+          <p>
+            See on VR üks üllatavamaid kategooriaid.
+            Beat Saber kõrgel raskusastmel, Thrill of the Fight (poksimine),
+            Supernatural (fitness rakendus tellimuspõhine) –
+            need on päris trennid mis põletavad päriselt kaloreid.
+            Paljud kasutajad on leidnud et VR treening on
+            esimene treening mida nad teevad <em>meelsasti</em>,
+            sest see tundub mänguna, mitte kohustusena.
+          </p>
+        </div>
+        <figure class="card-image">
+          <img src="/assets/img/mangud/supernatural-vr-fitness-virtuaalprillidega.webp"
+               alt="VR-prillid spordiks ja fitnessiks – Beat Saber ja Supernatural Quest 3-l, VR treening kodus"
+               loading="lazy" style="width:100%;border-radius:12px;">
+        </figure>
+      </div>
+
+      <div class="card-flex" style="margin: 20px 0;">
+        <div class="card-text">
+          <h3>💼 Töö ja produktiivsus</h3>
+          <p>
+            Apple Vision Pro näitab suunda – virtuaalsed monitorid,
+            3D tööruum, videokoosolekud.
+            <strong>Aga aus vastus: igapäevane 8-tunnine kontoritöö VR-is ei ole 2026. aastal realistlik.</strong>
+            Seade kaalub liiga palju, aku kestab liiga lühikest aega
+            ja silmad väsivad. Lühikesed produktiivsussessioonid töötavad –
+            täispikk tööpäev veel mitte.
+          </p>
+        </div>
+        <figure class="card-image">
+          <img src="/assets/img/ostujuhid/Apple-Vision-Pro-liitreaalsuse-vr-prillid-Eestis-2026.webp"
+               alt="Apple Vision Pro VR-prillid tööks – virtuaalsed monitorid ja spatial computing kontoris"
+               loading="lazy" style="width:100%;border-radius:12px;">
+        </figure>
+      </div>
+
+      <div class="warn-box">
+        <strong>⚠️ Aus hoiatus:</strong>
+        <span style="color: var(--muted);"> VR mängukataloog on väiksem kui PC või PS5-l. Uued suured mängud tulevad harvemini. Kui ootad igakuist AAA-väljalasket nagu PS5-l – VR petab sind. Aga kui oled rahul praeguse kataloogiga ja kasvatava valikuga – piisab.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MUGAVUS -->
+  <section class="card" id="mugavus">
+    <div class="pad">
+      <div class="kicker">Igapäevane kasutus</div>
+      <h2><span class="gradient-text">Mugavus – aus hinnang</span></h2>
+
+      <p>
+        See on koht kus VR on paranenud aga pole veel täiuslik.
+        Ausalt öeldes on mugavus VR-i kõige subjektiivsem aspekt –
+        mõnele on Quest 3 täiesti mugav, teisele tekitab
+        juba 30 minutiga ebamugavust.
+      </p>
+
+      <h3>Kaal</h3>
+      <p>
+        Quest 3 kaalub 515 grammi – sama palju kui pool liitrit vett.
+        Vaikimisi riidest peavõruga on raskuskese ees
+        mis tekitab kaela koormuse.
+        <strong>Elite Strap lisavarustus (~€55–65) lahendab selle märkimisväärselt</strong>
+        – tasakaalustab kaalu ette-taha.
+        Selle ostmine koos seadmega on soovitatav.
+      </p>
+
+      <h3>Aku</h3>
+      <p>
+        Quest 3 annab ~2–2.5 tundi aktiivset mängimist.
+        See on VR-i kõige reaalsem piirang –
+        tunned seda iga kord kui mängid.
+        USB-C kaabliga saab laadida mängimise ajal
+        aga see lisab kaabli.
+        <strong>Enamik VR-seansse on niikuinii 45–90 minutit</strong>
+        (sest silmad ja keha väsivad) – seega aku tühjeneb
+        harvemini enne kui mängija ise soovib pausi.
+      </p>
+
+      <h3>Iiveldus</h3>
+      <p>
+        2016. aastal oli VR iiveldus tõsine probleem.
+        2026. aastal on see enamiku inimeste jaoks harv.
+        Kõrge värskendussagedus (90–120Hz), täpne tracking
+        ja hästi disainitud mängud on probleemi drastiliselt vähendanud.
+        <strong>~85–90% inimestest ei koge märkimisväärset iiveldust.</strong>
+        Kui sa tead et oled autosõitudest kergesti haige –
+        ole ettevaatlik, aga proovi enne otsustamist.
+      </p>
+      <div class="btnrow" style="margin-bottom: 16px;">
+        <a class="btn" href="/blog/vr-iiveldus-kuidas-valtida.html" target="_blank" rel="noopener noreferrer">Loe VR-iivelduse kohta veel →</a>
+      </div>
+
+      <div class="info-box">
+        <strong>💡 Prillide kandjatele:</strong>
+        <span style="color: var(--muted);"> Quest 3-s on piisavalt ruumi prillide kandmiseks. Saadaval on ka eraldi spacer lisavarustus. HTC Vive XR Elite-l on sisseehitatud dioptria regulatsioon. Prillide kandmine ei ole VR-is takistus.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIND -->
+  <section class="card" id="hind">
+    <div class="pad">
+      <div class="kicker">Raha ja väärtus</div>
+      <h2><span class="gradient-text">Hind – kas saad piisavalt väärtust?</span></h2>
+
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Hind</th>
+            <th>Kellele</th>
+            <th>Valmisolek</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Meta Quest 3S</td>
+            <td>~€329</td>
+            <td>Algajale, perele, eelarveteadlikule</td>
+            <td><span class="kyps">Valmis ✅</span></td>
+          </tr>
+          <tr>
+            <td>Meta Quest 3</td>
+            <td>~€549</td>
+            <td>Mängijale, mixed reality huvilistele</td>
+            <td><span class="kyps">Valmis ✅</span></td>
+          </tr>
+          <tr>
+            <td>Sony PSVR2</td>
+            <td>~€549 + PS5</td>
+            <td>PS5 omanikule, OLED huvilistele</td>
+            <td><span class="kyps">Valmis ✅</span></td>
+          </tr>
+          <tr>
+            <td>Valve Steam Frame</td>
+            <td>alates ~€1050</td>
+            <td>PC-mängijale, standalone + PCVR</td>
+            <td><span class="vara">Uus ❗</span></td>
+          </tr>
+          <tr>
+            <td>Apple Vision Pro</td>
+            <td>~€3499</td>
+            <td>Varajasele kasutajale, ettevõttele</td>
+            <td><span class="vara">Varajane ❗</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Millal on €329–549 väärt?</h3>
+      <p>
+        Kui kasutad seadet <strong>vähemalt 3–4 korda nädalas</strong>
+        – mängid, teed trenni, vaatad filme –
+        on €329–549 mõistlik investeering.
+        See on samas hinnaklassis konsooli ostmisega
+        ja annab kogemuse mida konsool ei anna.
+      </p>
+      <p>
+        Kui plaan on "proovin korra kuus" –
+        <strong>tõenäoliselt ei ole see seda väärt.</strong>
+        VR annab väärtust regulaarsele kasutajale,
+        mitte aeg-ajalt tolmuvale riiulikaunistusele.
+      </p>
+
+      <div class="info-box">
+        <strong>💡 Kas tasub oodata järgmist generatsiooni?</strong>
+        <span style="color: var(--muted);"> VR-seadmeid täiustatakse pidevalt – alati tuleb midagi paremat. Kui ootad täiuslikkust, ootad igavesti. Quest 3 on 2026. aastal selgelt ostmiseks valmis. Järgmine suur hüpe tuleb tõenäoliselt 2027–2028 ja on kallim. <strong style="color: var(--text);">Praegune seade annab juba suurepärase kogemuse.</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALOOGIA -->
+  <section class="card">
+    <div class="pad">
+      <div class="kicker">Perspektiiv</div>
+      <h2><span class="gradient-text">Kus VR on tehnoloogia arengukavas?</span></h2>
+      <p>
+        Uue tehnoloogia valmisolekut on raske hinnata ilma kontekstita.
+        Siin on hea analoogia:
+      </p>
+      <div style="display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin: 16px 0;">
+        <div style="border: 1px solid var(--stroke); border-radius: 12px; padding: 14px; text-align: center; opacity: 0.6;">
+          <div style="font-size: 22px; font-weight: 900; color: var(--cta);">2009</div>
+          <div style="font-size: 12px; color: var(--muted); margin-top: 4px;">Nutitelefon<br>iPhone 3G</div>
+          <div style="font-size: 10px; font-weight: 700; margin-top: 6px; padding: 2px 8px; border-radius: 10px; display: inline-block; background: rgba(255,255,255,0.06); color: var(--muted);">Varajane</div>
+        </div>
+        <div style="border: 1px solid var(--stroke); border-radius: 12px; padding: 14px; text-align: center; opacity: 0.6;">
+          <div style="font-size: 22px; font-weight: 900; color: var(--cta);">2017</div>
+          <div style="font-size: 12px; color: var(--muted); margin-top: 4px;">Nutikell<br>Apple Watch S3</div>
+          <div style="font-size: 10px; font-weight: 700; margin-top: 6px; padding: 2px 8px; border-radius: 10px; display: inline-block; background: rgba(255,255,255,0.06); color: var(--muted);">Varajane</div>
+        </div>
+        <div style="border: 1px solid var(--stroke); border-radius: 12px; padding: 14px; text-align: center; opacity: 0.6;">
+          <div style="font-size: 22px; font-weight: 900; color: var(--cta);">2018</div>
+          <div style="font-size: 12px; color: var(--muted); margin-top: 4px;">Elektriautod<br>Tesla Model 3</div>
+          <div style="font-size: 10px; font-weight: 700; margin-top: 6px; padding: 2px 8px; border-radius: 10px; display: inline-block; background: rgba(255,255,255,0.06); color: var(--muted);">Varajane</div>
+        </div>
+        <div style="border: 1px solid rgba(34,197,94,0.4); border-radius: 12px; padding: 14px; text-align: center; background: rgba(34,197,94,0.06);">
+          <div style="font-size: 22px; font-weight: 900; color: #22c55e;">2026</div>
+          <div style="font-size: 12px; color: var(--muted); margin-top: 4px;">VR<br>Quest 3 / PSVR2</div>
+          <div style="font-size: 10px; font-weight: 700; margin-top: 6px; padding: 2px 8px; border-radius: 10px; display: inline-block; background: rgba(34,197,94,0.15); color: #22c55e;">Valmis ✅</div>
+        </div>
+      </div>
+      <p>
+        Nutitelefon 2009-l töötas aga oli aeglane, aku kestis napilt
+        ja rakenduste valik oli väike. Täna on nutitelefon kõigi taskus.
+        <strong>VR on 2026-l seal kus nutitelefon oli ~2012–2013</strong> –
+        tehnoloogia töötab, ökosüsteem on olemas,
+        massiturule murdmine käib.
+        See ei ole veel "kõigil peas" – aga on selgelt
+        ületanud "liiga vara" faasi.
+      </p>
+    </div>
+  </section>
+
+  <!-- KELLELE SOBIB -->
+  <section class="card" id="kellele">
+    <div class="pad">
+      <div class="kicker">Otsustav küsimus</div>
+      <h2><span class="gradient-text">Kellele VR täna sobib – ja kellele mitte?</span></h2>
+
+      <div class="for-whom-grid">
+        <div class="for-card yes">
+          <div class="for-title">✅ Osta VR kui...</div>
+          <ul class="for-list">
+            <li>Oled mängur kes tahab uut kogemust</li>
+            <li>Fitness on tähtis – Beat Saber on päris treening</li>
+            <li>Simulaatorid (auto, lennuk) on sinu hobi</li>
+            <li>Oled uudishimulik katsetaja</li>
+            <li>Ostad perele – lapsed armastavad VR-i</li>
+            <li>Sul on ruumi mängimiseks (~2×2m)</li>
+            <li>Kasutad regulaarselt – 3-4× nädalas</li>
+            <li>Eelarve €329–549 on aktsepteeritav</li>
+          </ul>
+        </div>
+        <div class="for-card no">
+          <div class="for-title">⏳ Oota kui...</div>
+          <ul class="for-list">
+            <li>Ootad PS5-tasemel AAA mänge iga kuu</li>
+            <li>Tahad kasutada töövahendina 8h päevas</li>
+            <li>Oled väga tundlik liikumishaiguse suhtes</li>
+            <li>Mängid ainult aeg-ajalt – "korra kuus"</li>
+            <li>Sul pole 2×2m vaba ruumi</li>
+            <li>Eelarve on all €300</li>
+            <li>Tahad "täiuslikku" enne ostmist</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VASTUS -->
+  <section class="card" id="vastus" style="background: rgba(34,197,94,0.04); border-color: rgba(34,197,94,0.2);">
+    <div class="pad">
+      <div class="kicker">Lõplik vastus</div>
+      <h2><span class="gradient-text">Kas VR on 2026. aastal ostuks valmis?</span></h2>
+
+      <div style="background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.2); border-radius: 14px; padding: 22px; margin: 16px 0;">
+        <p style="font-size: 16px; font-weight: 700; color: var(--text); margin: 0 0 12px;">
+          Vastus: <span style="color: #22c55e;">Jah – mängimiseks ja meelelahutuseks.</span>
+        </p>
+        <p style="font-size: 14px; color: var(--muted); margin: 0; line-height: 1.7;">
+          VR ei ole enam tulevik – see on praegu.
+          Quest 3S €329 eest on odavaim kaasaegne VR-peakomplekt
+          millega saad täisväärtuslik kogemus.
+          Riistvara on valmis tasemel, mängukataloog on piisav,
+          iiveldus on harv ja seadistamine on lihtne.
+        </p>
+        <p style="font-size: 14px; color: var(--muted); margin: 12px 0 0; line-height: 1.7;">
+          <strong style="color: var(--text);">Piirangud on reaalsed</strong> – aku kestab 2–3 tundi,
+          seade kaalub ~500g ja mängukataloog on väiksem kui PC-l.
+          Need ei kao järgmise aastaga.
+          Aga need ei takista head VR-kogemust.
+        </p>
+      </div>
+
+      <div class="pull-quote">
+        "VR ei asenda diivanilt mängimist – see lisab täiesti uue kogemuse mida ekraan ei suuda anda."
+      </div>
+
+      <p>
+        Kui sa loed seda lehte ja mõtled kas osta –
+        <strong>tõenäoliselt on aeg selleks valmis.</strong>
+        Inimesed kes ei ole veel valmis ei googelda "kas VR on ostuks valmis".
+        Uudishimu on märk et oled valmis.
+      </p>
+
+      <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+        🧭 Otsustasid proovida, aga ei tea, millist seadet valida? <a href="/ostujuhid/leia-sobivad-vr-prillid.html" style="color:#a78bfa;text-decoration:underline;text-underline-offset:3px;">Leia sobivad VR-prillid</a> – vali kasutus ja eelarve ning tööriist näitab sobivust protsendina.
+      </p>
+    </div>
+  </section>
+
+  <!-- LIITREAALSUS MR KAART -->
+  <section class="card" style="border-color: rgba(124,92,255,0.3); background: rgba(124,92,255,0.04);">
+    <div class="pad">
+      <div class="kicker">Kuhu VR areneb?</div>
+      <h2><span class="gradient-text">Liitreaalsus (MR) – VR järgmine samm</span></h2>
+      <p>
+        VR ei arene ainult parema pildi ja kergemate prillide suunas.
+        Tõeline hüpe on <strong>liitreaalsus (Mixed Reality, MR)</strong> –
+        kus virtuaalsed objektid segunevad pärismaailmaga.
+        Meta Quest 3 värviline passthrough on alles algus.
+        Apple Vision Pro ja Samsung Galaxy XR näitavad,
+        kuhu see kõik liigub – kerged prillid mis täiustavad su pärismaailma,
+        mitte asendavad seda.
+      </p>
+      <p>
+        MR tähendab virtuaalseid ekraane su elutoas, navigatsiooni-nooli tänaval,
+        terviseinfot su vaateväljas – ja mänguväljakut mis on su enda tuba.
+      </p>
+      <div class="btnrow">
+        <a class="btn primary" href="/blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html" target="_blank" rel="noopener noreferrer">Loe rohkem liitreaalsusest →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Otsustasid proovida?</div>
+        <h2>Millised VR-prillid sobiksid esimeseks?</h2>
+        <p>Quest 3S hinnaga 329 € on parimad esimesed VR-prillid. Quest 3 seejuures hinnaga 549 € on parema ekraaniga. Valik on seega sinu!</p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/leia-sobivad-vr-prillid.html">🧭 Leia sobivad VR-prillid</a>
+          <a class="btn" href="/vordlused/meta-quest-3-vs-quest-3s.html" target="_blank" rel="noopener noreferrer">Quest 3 vs 3S võrdlus →</a>
+          <a class="btn" href="/ostujuhid/meta-quest-3s-ulevaade.html" target="_blank" rel="noopener noreferrer">Quest 3S ülevaade</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Enne ostmist</div>
+        <h2>Kust osta VR-prille Eestis?</h2>
+        <p>Eesti pood vs Amazon.de – hinnad, garantii, tarneajad. Kust saad parima hinna?</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html" target="_blank" rel="noopener noreferrer">Ostujuhend →</a>
+          <a class="btn" href="/vordlused/index.html" target="_blank" rel="noopener noreferrer">Kõik võrdlused</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas VR on 2026. aastal väärt ostmist? <span>▾</span></button>
+          <div class="faq-answer"><p>Enamiku inimeste jaoks jah – eriti Quest 3 või Quest 3S hinnakategoorias.
+        Riistvara on valmis tasemel, mängukataloog piisav ja iiveldus harv.
+        Piirangud (aku, kaal) on reaalsed aga ei takista head kogemust.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas tasub oodata järgmist VR-generatsiooni? <span>▾</span></button>
+          <div class="faq-answer"><p>VR-seadmeid täiustatakse pidevalt – alati tuleb midagi paremat.
+        Kui ootad täiuslikkust, ootad igavesti.
+        <strong>Quest 3 on 2026-l selgelt ostmiseks valmis.</strong>
+        Järgmine suur hüpe tuleb tõenäoliselt 2027–2028 ja on kallim.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on VR suurimad puudused 2026? <span>▾</span></button>
+          <div class="faq-answer"><p>Kolm peamist: aku kestus (~2–3 tundi), seadme kaal (~500g
+        mis tunneb end pikema sessiooni järel) ja mängukataloog
+        on väiksem kui PC või PS5-l.
+        Need on reaalsed piirangud mida ei tasu alahinnata.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR sobib lastele? <span>▾</span></button>
+          <div class="faq-answer"><p>Meta soovitab Quest 3/3S kasutamist alates 13. eluaastast.
+        Noorematele lastele ei soovitata pikaaegset kasutamist –
+        silmad ja aju on alles arenenemas.
+        Lühikesed seansid (15–20 min) on väiksemate lastega
+        aktsepteeritavad aga igapäevane pikaajaline kasutus ei ole soovitatav.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR tekitab iiveldust? <span>▾</span></button>
+          <div class="faq-answer"><p>Kaasaegsed seadmed on iivelduse probleemi drastiliselt vähendanud.
+        Enamik inimesi ei koge märkimisväärset iiveldust.
+        ~5–10% on tundlikumad – eriti kiire liikumisega mängudes.
+        Enamik harjub 2–4 sessiooniga kui alustada aeglasemate mängudega.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kust saab VR-i Eestis proovida enne ostmist? <span>▾</span></button>
+          <div class="faq-answer"><p>Mõned Eesti mängu- ja meelelahutuskeskused pakuvad VR-kogemust.
+        Tallinna ja Tartu VR-arkaadiruumides saab proovida
+        enne ostmist. Alternatiiv – Euronics ja Klick lubavad
+        14-päevase tagastuse e-kaubanduse seaduse alusel.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-23">Avaldatud: 23. veebruar 2026</time>
+    •
+    <time datetime="2026-10-20">Uuendatud: 20. oktoober 2026</time>
+    •
+    <span>Lugemisaeg: ~8 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html" target="_blank" rel="noopener noreferrer">Ostujuhid</a>
+      <a href="/vordlused/index.html" target="_blank" rel="noopener noreferrer">Võrdlused</a>
+      <a href="/mangud/index.html" target="_blank" rel="noopener noreferrer">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html" target="_blank" rel="noopener noreferrer">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

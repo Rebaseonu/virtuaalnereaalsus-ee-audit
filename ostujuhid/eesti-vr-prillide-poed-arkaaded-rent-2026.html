@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR keskused, mängutoad ja e-poed Eestis 2026 | Virtuaalnereaalsus.ee</title>
+  <meta name="description" content="VR keskused, mängutoad ja elamuskeskused Eestis 2026. Kõik VR e-poed, VR mängutoad Tallinnas ja renditeenused ühel lehel." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="VR keskused ja mängutoad Eestis 2026 – kõik ühel lehel" />
+  <meta property="og:description" content="Kõik kohad kus saab Eestis VR-prille osta, rentida või proovida 2026." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/eesti-vr-prillide-poed-arkaaded-rent-2026.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/eesti-vr-prillide-poed-arkaaded-rent-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* Poe kaart */
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .shop-card {
+      background: rgba(16,24,38,.72);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+    .shop-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+    }
+    .shop-card.specialist { border-color: rgba(34,211,238,0.3); background: rgba(34,211,238,0.04); }
+    .shop-card.large { border-color: rgba(124,92,255,0.3); background: rgba(124,92,255,0.04); }
+    .shop-card.accessories { border-color: rgba(34,197,94,0.3); background: rgba(34,197,94,0.04); }
+    .shop-card.experience { border-color: rgba(251,146,60,0.3); background: rgba(251,146,60,0.04); }
+
+    .shop-header { display: flex; align-items: center; gap: 12px; justify-content: space-between; }
+    .shop-icon { font-size: 28px; flex-shrink: 0; }
+    .shop-name { font-size: 18px; font-weight: 800; color: var(--text); }
+    .shop-url { font-size: 12px; color: var(--muted); }
+
+    .shop-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 11px; font-weight: 700; padding: 3px 10px;
+      border-radius: 20px; width: fit-content;
+    }
+    .badge-specialist { background: rgba(34,211,238,0.12); color: #22d3ee; border: 1px solid rgba(34,211,238,0.3); }
+    .badge-large { background: rgba(124,92,255,0.12); color: #a78bfa; border: 1px solid rgba(124,92,255,0.3); }
+    .badge-accessories { background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .badge-experience { background: rgba(251,146,60,0.12); color: #fb923c; border: 1px solid rgba(251,146,60,0.3); }
+    .badge-rent { background: rgba(245,197,24,0.12); color: #f5c518; border: 1px solid rgba(245,197,24,0.3); }
+
+    .shop-brands { display: flex; flex-wrap: wrap; gap: 6px; }
+    .shop-brand {
+      font-size: 11px; font-weight: 600; padding: 2px 8px;
+      border-radius: 20px; background: rgba(255,255,255,0.06);
+      border: 1px solid var(--stroke); color: var(--muted);
+    }
+    .shop-desc { font-size: 13px; color: var(--muted); line-height: 1.6; flex: 1; }
+    .shop-features { display: flex; flex-wrap: wrap; gap: 6px; }
+    .shop-feature { font-size: 11px; color: var(--muted); }
+
+    .shop-cta {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13px; font-weight: 700;
+      color: var(--cta); margin-top: auto;
+      padding-top: 8px; border-top: 1px solid var(--stroke);
+    }
+
+    .cat-header {
+      display: flex; align-items: center; gap: 12px;
+      margin: 40px 0 16px; padding-bottom: 12px;
+      border-bottom: 1px solid var(--stroke);
+    }
+    .cat-icon { font-size: 28px; }
+    .cat-title { font-size: 22px; font-weight: 700; margin: 0; }
+    .cat-count { font-size: 13px; color: var(--muted); margin-left: auto; }
+
+    @media (max-width: 768px) {
+      .shop-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/ostujuhid/eesti-vr-prillide-poed-arkaaded-rent-2026.html"
+    },
+        "headline": "VR-prillid Eestis – kõik e-poed, arkaadid ja rentimiskohad 2026",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": { "@type": "Organization", "name": "virtuaalnereaalsus.ee" },
+    "inLanguage": "et",
+    "datePublished": "2026-03-20",
+    "dateModified": "2026-03-20"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "VR Eestis – e-poed ja arkaadid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/eesti-vr-prillide-poed-arkaaded-rent-2026.html"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kust saab Eestis VR-prille laost kätte?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Euronics, Klick, 1A ja GameRoom hoiavad Meta Quest 3S ja PSVR2 laos — tarne 1-2 tööpäeva."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kus saab enne ostmist VR-i proovida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PlayVR arkaade keskusis Tallinnas saad proovida üle 50 mängu. Euronics ja Klick kauplustes on mõnel juhul demo-seadmed välja pandud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kust saab BOBOVR rihmakatti Eestis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BigBox.ee on parim koht BOBOVR tarvikute jaoks Eestis — lai valik, Eesti ladu, kiire tarne."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Eestis on võimalik VR-prille järelmaksuga osta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah — Euronics, Klick, Datagate ja 1A pakuvad järelmaksu võimalust. Tingimused erinevad — kontrolli igast poest eraldi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kust tellida VR üritusele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rent Extreme ja Mabrik toovad VR-seadmed kohale koos juhendajaga. Sobib sünnipäevadeks, firmapeodeks ja messideks."
+      }
+    }
+  ]
+}
+  </script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/eesti-vr-ecosystem-poed-arkaaded-rent-2026.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "VR keskused, mängutoad ja e-poed Eestis 2026",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/eesti-vr-prillide-poed-arkaaded-rent-2026.html",
+    "description": "VR keskused, mängutoad ja elamuskeskused Eestis 2026. Kõik VR e-poed, VR mängutoad Tallinnas ja renditeenused ühel lehel."
+  }
+  </script>
+</head>
+
+<body>
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#osta">🛒 Osta prille</a>
+  <a href="#tarvikud">🎮 Tarvikud</a>
+  <a href="#proovi">🥽 Proovi VR-i</a>
+  <a href="#rendi">📦 Rendi</a>
+  <a href="#kkk">❓ KKK</a>
+</aside>
+
+<main data-pagefind-body class="wrap">
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+      <li>VR Eestis – e-poed ja arkaadid</li>
+    </ol>
+  </nav>
+
+  <article>
+
+    <!-- HERO -->
+    <section class="card hero-card">
+      <div class="pad hero-flex">
+        <div class="hero-text">
+          <div class="kicker">Eesti VR turg · 2026</div>
+          <h1><span class="gradient-text">VR keskused, mängutoad ja e-poed Eestis</span> – kõik ühel lehel (2026)</h1>
+          <p>
+            <strong>Kust osta, kus mängida, kust rentida ja kus proovida enne endale ostmist?</strong><br>
+            Oleme koondanud kõik Eesti VR-pakkujad ühele lehele —
+            e-poodidest VR-keskusteni ja VR-mängutubadest kuni VR-renditeeenusteni.
+          </p>
+          <div class="stat-strip" style="grid-template-columns: repeat(4,1fr); margin-top:20px;">
+            <div class="stat-strip-item">
+              <div class="stat-strip-num gradient-text">15+</div>
+              <div class="stat-strip-label">e-poodi</div>
+            </div>
+            <div class="stat-strip-item">
+              <div class="stat-strip-num gradient-text">8+</div>
+              <div class="stat-strip-label">VR mängutoad</div>
+            </div>
+            <div class="stat-strip-item">
+              <div class="stat-strip-num gradient-text">2+</div>
+              <div class="stat-strip-label">VR renditeenust</div>
+            </div>
+            <div class="stat-strip-item">
+              <div class="stat-strip-num gradient-text">🇪🇪</div>
+              <div class="stat-strip-label">Eesti laod</div>
+            </div>
+          </div>
+          <div class="quick-links" style="margin-top:16px;">
+            <a href="#osta" class="quick-link">🛒 Osta prille</a>
+            <a href="#tarvikud" class="quick-link">🎮 Tarvikud</a>
+            <a href="#proovi" class="quick-link">🥽 Proovi VR-i</a>
+            <a href="#rendi" class="quick-link">📦 Rendi</a>
+          </div>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+            <img src="/assets/img/ostujuhid/eesti-vr-ecosystem-poed-arkaaded-rent-2026.webp"
+                 alt="VR-prillid Eestis — kust osta, rentida ja proovida 2026"
+                 width="1920" height="1080"
+                 loading="eager" fetchpriority="high" decoding="async"
+                 onerror="this.closest('.hero-image').style.display='none'">
+            <figcaption>Eestis on VR-prille võimalik osta mitmest e-poest, proovida arkaadides ja rentida üritustele.</figcaption>
+          </figure>
+      </div>
+    </section>
+
+    <!-- INFO BOX -->
+    <div class="info-box">
+      <strong>💡 Meie soovitus:</strong> Kui ostad esimest korda — vali suurem ja tuntum pood garantii ja tagastuse lihtsuse tõttu. Spetsialiseeritud VR-poodidest saad spetsiifilisemat nõu.
+    </div>
+
+    <!-- KATEGOORIA 1: OSTA PRILLE -->
+    <div class="cat-header" id="osta">
+      <span class="cat-icon">🛒</span>
+      <h2 class="cat-title">VR-prillide e-poed</h2>
+      <span class="cat-count">10 poodi</span>
+    </div>
+
+    <div class="shop-grid">
+
+      <a href="https://gameroom.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-2">🎮</span>
+          <div>
+            <div class="shop-name">GameRoom</div>
+            <div class="shop-url">gameroom.ee</div>
+          </div>
+          <img src="/assets/img/logo/gameroom-logo-virtuaalnereaalsus-eestis.png" alt="gameroom logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-2');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">🎮 Mängupood</span>
+        <p class="shop-desc">Mängijatele suunatud pood hea VR-valikuga. Meta Quest ja PSVR2 laos, tarvikud ja mängud.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest</span>
+          <span class="shop-brand">PSVR2</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">💳 Järelmaks</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://euronics.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-3">🏪</span>
+          <div>
+            <div class="shop-name">Euronics</div>
+            <div class="shop-url">euronics.ee</div>
+          </div>
+          <img src="/assets/img/logo/euronics-logo-virtuaalnereaalsus-eestis.webp" alt="euronics logo" style="height:70px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-3');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Eesti suurim elektroonikakauplus. VR-prillid laos, saad enne ostu kaupluses proovida. Tugev garantiiteenus.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest</span>
+          <span class="shop-brand">PSVR2</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🏪 Füüsiline pood</span>
+          <span class="shop-feature">🔧 Garantiiteenus</span>
+          <span class="shop-feature">💳 Järelmaks</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://klick.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-4">⚡</span>
+          <div>
+            <div class="shop-name">Klick</div>
+            <div class="shop-url">klick.ee</div>
+          </div>
+          <img src="/assets/img/logo/klick-logo-virtuaalnereaalsus-eestis.png" alt="klick logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-4');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Populaarne elektroonikakauplus hea VR-valikuga. Kiire tarne Eestis, konkurentsivõimeline hind.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest 2</span>
+          <span class="shop-brand">Meta Quest 3</span>
+          <span class="shop-brand">PSVR2</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">💳 Järelmaks</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://photopoint.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-5">📷</span>
+          <div>
+            <div class="shop-name">Photopoint</div>
+            <div class="shop-url">photopoint.ee</div>
+          </div>
+          <img src="/assets/img/logo/photopoint-logo-virtuaalnereaalsus-eestis.webp" alt="photopoint logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-5');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Tehnikakauplus hea HTC Vive valikuga. Professionaalsemad VR-lahendused ja tarvikud.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">HTC Vive</span>
+          <span class="shop-brand">Meta Quest</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">🔧 Tehniline tugi</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://datagate.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-6">💻</span>
+          <div>
+            <div class="shop-name">Datagate</div>
+            <div class="shop-url">datagate.ee</div>
+          </div>
+          <img src="/assets/img/logo/datagate-logo-virtuaalnereaalsus-eestis.png" alt="datagate logo" style="height:60px;max-width: 250px;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-6');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">IT-fokuseeritud kauplus VR-prillide ja professionaalsete lahenduste valikuga. Järelmaks saadaval.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest</span>
+          <span class="shop-brand">HTC Vive</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">💳 Järelmaks</span>
+          <span class="shop-feature">🏢 Äriklient</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://1a.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-7">1️⃣</span>
+          <div>
+            <div class="shop-name">1A / K-rauta</div>
+            <div class="shop-url">1a.ee</div>
+          </div>
+          <img src="/assets/img/logo/1a-ee-k-rauta-logo-virtuaalnereaalsus-eestis.png" alt="1a logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-7');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Laialdaselt tuntud kauplus Eestis. Meta Quest saadaval, hea garantiiteenus ja laiahaardeline klienditeeindus.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">🔧 Garantiiteenus</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://kaup24.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-8">🛍️</span>
+          <div>
+            <div class="shop-name">Kaup24</div>
+            <div class="shop-url">kaup24.ee</div>
+          </div>
+          <img src="/assets/img/logo/kaup24-logo-virtuaalnereaalsus-eestis.webp" alt="kaup24 logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-8');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Lai valik tarvikuid ja aksessuaare. BOBOVR rihmakatted, silikoonkaitsmed, laadijad jms.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">BOBOVR</span>
+          <span class="shop-brand">Tarvikud</span>
+          <span class="shop-brand">Kaitsmed</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">📦 Kiire tarne</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://www.01.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-9">0️⃣</span>
+          <div>
+            <div class="shop-name">01.ee</div>
+            <div class="shop-url">01.ee</div>
+          </div>
+          <img src="/assets/img/logo/ox-eesti-logo-virtuaalnereaalsus-eestis.webp" alt="01 logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-9');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Populaarne elektroonika e-pood laia VR-valikuga. Meta Quest 3 ja tarvikud laos, konkurentsivõimeline hind.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest 3</span>
+          <span class="shop-brand">Meta Quest 3S</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">📦 Kiire tarne</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://frog.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-10">🐸</span>
+          <div>
+            <div class="shop-name">Frog.ee</div>
+            <div class="shop-url">frog.ee</div>
+          </div>
+          <img src="/assets/img/logo/frog-ee-logo-virtuaalnereaalsus-eestis.webp" alt="frog logo" style="height:60px;max-width: 220px;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-10');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">🏪 E-pood</span>
+        <p class="shop-desc">Elektroonika e-pood Meta Quest seadmete valikuga. Hea hind ja kiire tarne Eestis.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">💰 Head hinnad</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://areaal.ee" target="_blank" rel="noopener" class="shop-card specialist">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-12">🏬</span>
+          <div>
+            <div class="shop-name">Areaal</div>
+            <div class="shop-url">areaal.ee</div>
+          </div>
+          <img src="/assets/img/logo/areaal-logo-virtuaalnereaalsus-eestis.webp" alt="areaal logo" style="height:60px;max-width: 250px;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-12');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-specialist">⭐ E-pood</span>
+        <p class="shop-desc">Elektroonika e-pood Meta Quest 3S valikuga. Hea alternatiiv suurematele kettidele.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Meta Quest 3S</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+    </div>
+
+    <!-- KATEGOORIA 2: TARVIKUD -->
+    <div class="cat-header" id="tarvikud">
+      <span class="cat-icon">🎮</span>
+      <h2 class="cat-title">Tarvikud ja lisaseadmed</h2>
+      <span class="cat-count">5 poodi</span>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Mida tarvikud annavad?</strong> Parem rihm (BOBOVR) pikendab kandmismugavust 2× — kohustuslik ost Quest 3 kasutajale. Silikoonikaitsmed hoiavad seadet puhtana. Läätsed (+diopter) välistavad prillide kandmise vajaduse.
+    </div>
+
+    <div class="shop-grid">
+
+      <a href="https://bigbox.ee" target="_blank" rel="noopener" class="shop-card accessories">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-13">📦</span>
+          <div>
+            <div class="shop-name">BigBox</div>
+            <div class="shop-url">bigbox.ee</div>
+          </div>
+          <img src="/assets/img/logo/bigbox-logo-virtuaalnereaalsus-eestis.png" alt="bigbox logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-13');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-accessories">🎮 VR tarvikud</span>
+        <p class="shop-desc">Parim tarvikute valik Eestis — BOBOVR rihmad, XREAL AR-prillid, laadimisalused, silikoonkaitsmed ja palju muud.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">BOBOVR</span>
+          <span class="shop-brand">XREAL</span>
+          <span class="shop-brand">Kiwi Design</span>
+          <span class="shop-brand">Rebuff Reality</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">📦 Kiire tarne</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://rde.ee" target="_blank" rel="noopener" class="shop-card accessories">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-14">🔧</span>
+          <div>
+            <div class="shop-name">RDE</div>
+            <div class="shop-url">rde.ee</div>
+          </div>
+          <img src="/assets/img/logo/rde-logo-virtuaalnereaalsus-eestis.png" alt="rde logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-14');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-accessories">🔧 Elektroonika</span>
+        <p class="shop-desc">Lai elektroonikavalik, tarvikud ja odavamad VR-mudelid. XREAL AR-prillid ja erinevad aksessuaarid.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">XREAL</span>
+          <span class="shop-brand">Esperanza</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+          <span class="shop-feature">💰 Head hinnad</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://smartech.ee" target="_blank" rel="noopener" class="shop-card accessories">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-15">📱</span>
+          <div>
+            <div class="shop-name">Smartech</div>
+            <div class="shop-url">smartech.ee</div>
+          </div>
+          <img src="/assets/img/logo/smartech-ee-logo-virtuaalnereaalsus-eestis.webp" alt="smartech logo" style="height:60px;max-width: 250px;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-15');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-accessories">📱 Nutiseadmed</span>
+        <p class="shop-desc">Nutiseadmete ja tarvikute pood. VR-seotud aksessuaarid ja kaasaegsed tehnikahitid.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Tarvikud</span>
+          <span class="shop-brand">Nutiseadmed</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Eesti ladu</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://alfashop.ee" target="_blank" rel="noopener" class="shop-card accessories">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-16">🛒</span>
+          <div>
+            <div class="shop-name">Alfashop</div>
+            <div class="shop-url">alfashop.ee</div>
+          </div>
+          <img src="/assets/img/logo/alfashop-ee-logo-virtuaalnereaalsus-eestis.webp" alt="alfashop logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-16');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-accessories">🛒 E-pood</span>
+        <p class="shop-desc">Lai valik elektroonika tarvikuid ja VR-seotud aksessuaare heade hindadega.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Tarvikud</span>
+          <span class="shop-brand">Kaitsmed</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">💰 Head hinnad</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+      <a href="https://miterassa.ee" target="_blank" rel="noopener" class="shop-card accessories">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-17">🎮</span>
+          <div>
+            <div class="shop-name">Miterassa</div>
+            <div class="shop-url">miterassa.ee</div>
+          </div>
+          <img src="/assets/img/logo/miterassa-logo-virtuaalnereaalsus-eestis.png" alt="miterassa logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-17');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-accessories">🎮 Sony spetsialist</span>
+        <p class="shop-desc">Sony Center Eestis — PSVR2 ja PlayStation tarvikute parim valik. Ametlik Sony edasimüüja garantiiga.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Sony PSVR2</span>
+          <span class="shop-brand">PlayStation</span>
+          <span class="shop-brand">Tarvikud</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🇪🇪 Ametlik Sony</span>
+          <span class="shop-feature">🔧 Garantiiteenus</span>
+        </div>
+        <span class="shop-cta">Vaata poodi →</span>
+      </a>
+
+    </div>
+
+    <!-- KATEGOORIA 3: PROOVI VR-I -->
+    <div class="cat-header" id="proovi">
+      <span class="cat-icon">🥽</span>
+      <h2 class="cat-title">VR mängutoad ja elamuskeskused Eestis</h2>
+      <span class="cat-count">8 kohta</span>
+    </div>
+
+    <div class="good-box">
+      <strong>✅ Miks proovida enne ostmist?</strong> VR-kogemus on raske kirjeldada — pead ise proovima. VR mängutubades ja elamuskeskustes saad katsetada erinevaid mänge ja seadmeid enne kui teed €349–999 ostu.
+    </div>
+
+    <div class="shop-grid">
+
+      <a href="https://playvr.ee" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-18">🎮</span>
+          <div>
+            <div class="shop-name">PlayVR</div>
+            <div class="shop-url">playvr.ee</div>
+          </div>
+          <img src="/assets/img/logos/playvr-logo.jpg" alt="playvr logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-18');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🎮 VR mängutuba</span>
+        <p class="shop-desc">Eesti suurim VR-arkaadide kett Tallinnas. Üle 50 mängu — märulid, seiklused, põgenemistoad, õudus. Sobib nii lastele kui täiskasvanutele.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">HTC Vive Pro</span>
+          <span class="shop-brand">50+ mängu</span>
+          <span class="shop-brand">Põgenemistoad</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Tallinn</span>
+          <span class="shop-feature">🎁 Kinkekaardid</span>
+          <span class="shop-feature">🎉 Üritused</span>
+        </div>
+        <span class="shop-cta">Broneeri koht →</span>
+      </a>
+
+      <a href="https://mabrik.ee/virtuaalreaalsus" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-19">🌟</span>
+          <div>
+            <div class="shop-name">Mabrik VR</div>
+            <div class="shop-url">mabrik.ee</div>
+          </div>
+          <img src="/assets/img/logos/mabrik-logo.jpg" alt="mabrik logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-19');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🌟 Kogemuskeskus</span>
+        <p class="shop-desc">VR kogemuskeskus ürituste ja sündmuste korraldamiseks. Ideaalne firmapeoks, sünnipäevaks või meeskonnapäevaks.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">HTC Vive</span>
+          <span class="shop-brand">Simulaatorid</span>
+          <span class="shop-brand">Üritused</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Tallinn</span>
+          <span class="shop-feature">🎉 Firmapeod</span>
+          <span class="shop-feature">👥 Grupid</span>
+        </div>
+        <span class="shop-cta">Vaata teenuseid →</span>
+      </a>
+
+      <a href="https://ruumistruumi.ee" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-20">🏗️</span>
+          <div>
+            <div class="shop-name">Ruumi Struumi</div>
+            <div class="shop-url">ruumistruumi.ee</div>
+          </div>
+          <img src="/assets/img/logos/ruumistruumi-logo.jpg" alt="ruumistruumi logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-20');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🏗️ VR lahendused</span>
+        <p class="shop-desc">VR-lahendused arhitektuuri ja disaini valdkonnas. Virtuaaltuurid, 3D visualisatsioonid ja VR-presentatsioonid ettevõtetele.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">Ärilahendused</span>
+          <span class="shop-brand">Virtuaaltuurid</span>
+          <span class="shop-brand">3D visualisatsioon</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🏢 B2B</span>
+          <span class="shop-feature">🏗️ Arhitektuur</span>
+        </div>
+        <span class="shop-cta">Vaata teenuseid →</span>
+      </a>
+
+    
+
+
+      <a href="https://baasjaam.ee/virtuaalreaalsus/" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-23">🕹️</span>
+          <div>
+            <div class="shop-name">Baasjaam VR Keskus</div>
+            <div class="shop-url">baasjaam.ee</div>
+          </div>
+          <img src="/assets/img/logos/baasjaam-logo.jpg" alt="baasjaam logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-23');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🎮 VR mängukeskus</span>
+        <p class="shop-desc">Tallinna VR keskus Kaarli pst 8 — mängi, avasta uusi maailmu ja suhtled teistega VR-is. Sobib nii algajatele kui kogenud mängijatele.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">VR mängud</span>
+          <span class="shop-brand">Grupid</span>
+          <span class="shop-brand">Üritused</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Tallinn kesklinn</span>
+          <span class="shop-feature">🎁 Kinkekaardid</span>
+        </div>
+        <span class="shop-cta">Broneeri koht →</span>
+      </a>
+
+      <a href="https://mustamae.another-world.com/" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-24">🌍</span>
+          <div>
+            <div class="shop-name">Another World VR Areen</div>
+            <div class="shop-url">another-world.com</div>
+          </div>
+          <img src="/assets/img/logos/another-world-logo.jpg" alt="another world logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-24');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🌍 VR areen</span>
+        <p class="shop-desc">Rahvusvaheline VR-areenide kett Tallinnas Mustamäe tee 50 — 150m² areen kuni 20 mängijale korraga. Üle 20 mängu, sünnipäevad ja firmapeod.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">2–20 mängijat</span>
+          <span class="shop-brand">150m² areen</span>
+          <span class="shop-brand">20+ mängu</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Mustamäe</span>
+          <span class="shop-feature">🎉 Firmapeod</span>
+          <span class="shop-feature">💰 25–30€/ini</span>
+        </div>
+        <span class="shop-cta">Broneeri koht →</span>
+      </a>
+
+      <a href="https://vrhistory.blueray.ee/et/" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-25">🏛️</span>
+          <div>
+            <div class="shop-name">VR History – Blueray</div>
+            <div class="shop-url">vrhistory.blueray.ee</div>
+          </div>
+          <img src="/assets/img/logos/vrhistory-logo.jpg" alt="vr history logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-25');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🏛️ VR ajarännakud</span>
+        <p class="shop-desc">Ainulaadsed VR-ajarännakud Eesti minevikku — Tallinn 1939/44, Toila 1938, Tartu 1913. Tartu Ülikooli hargettevõte. Kolm asukohta: Tallinn, Toila, Tartu.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">VR Tallinn 1939</span>
+          <span class="shop-brand">VR Toila 1938</span>
+          <span class="shop-brand">VR Tartu 1913</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Tallinn, Toila, Tartu</span>
+          <span class="shop-feature">🎓 Koolidele</span>
+          <span class="shop-feature">🎟️ Piletid veebis</span>
+        </div>
+        <span class="shop-cta">Vaata elamusi →</span>
+      </a>
+
+      <a href="https://teletorn.ee/elamused/vr-elamus-lend-umber-teletorni/" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-26">🗼</span>
+          <div>
+            <div class="shop-name">Tallinna Teletorn – VR elamus</div>
+            <div class="shop-url">teletorn.ee</div>
+          </div>
+          <img src="/assets/img/logos/teletorn-logo.jpg" alt="teletorn logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-26');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🗼 VR atraktsioon</span>
+        <p class="shop-desc">„Lend ümber Teletorni" — ainulaadne VR-elamus 175 meetri kõrgusel. Kõnni torni serval ja lenda ümber Tallinna Teletorni virtuaalreaalsuses. Maailmas erakordne elamus.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">175m kõrgus</span>
+          <span class="shop-brand">~10 min</span>
+          <span class="shop-brand">6+ aastat</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Kloostrimetsa tee 58A</span>
+          <span class="shop-feature">🎟️ Teletorni piletiga</span>
+        </div>
+        <span class="shop-cta">Vaata elamust →</span>
+      </a>
+
+      <a href="https://www.prototehas.ee/virtuaalreaalsus/" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-27">🔬</span>
+          <div>
+            <div class="shop-name">PROTO Avastustehas</div>
+            <div class="shop-url">prototehas.ee</div>
+          </div>
+          <img src="/assets/img/logos/proto-logo.jpg" alt="proto logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-27');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-experience">🔬 VR elamuskeskus</span>
+        <p class="shop-desc">Noblessneri elamuskeskus VR eksponaatide ja ainulaadsete VR-elamusõhtusöökidega — ainuke omataoline Skandinaavias. Sobib perekondadele, firmapeodeks ja koolidele.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">VR eksponaadid</span>
+          <span class="shop-brand">VR õhtusöök</span>
+          <span class="shop-brand">5D kino</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">📍 Noblessner, Tallinn</span>
+          <span class="shop-feature">🍽️ Fine dining + VR</span>
+          <span class="shop-feature">👨‍👩‍👧 Peredele</span>
+        </div>
+        <span class="shop-cta">Vaata elamusi →</span>
+      </a>
+
+    </div>
+
+    <!-- KATEGOORIA 4: RENDI -->
+    <div class="cat-header" id="rendi">
+      <span class="cat-icon">📦</span>
+      <h2 class="cat-title">VR-prillide rent</h2>
+      <span class="cat-count">2 teenust</span>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Millal rentida?</strong> Ürituseks, firmapeoks või sünnipäevaks — renditeenus toob seadmed kohale ja pakub vajadusel ka juhendaja.
+    </div>
+
+    <div class="shop-grid">
+
+      <a href="https://rentextreme.ee/virtuaalreaalsus" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-21">🎪</span>
+          <div>
+            <div class="shop-name">Rent Extreme</div>
+            <div class="shop-url">rentextreme.ee</div>
+          </div>
+          <img src="/assets/img/logos/rentextreme-logo.jpg" alt="rentextreme logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-21');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-rent">📦 Rent</span>
+        <p class="shop-desc">VR-prillide rent üritustele — pulmad, sünnipäevad, firmapeod, messid. Toovad seadmed kohale koos juhendajaga. HTC Vive, Oculus Quest.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">HTC Vive</span>
+          <span class="shop-brand">Oculus Quest</span>
+          <span class="shop-brand">11 mängu rentimisega</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🚚 Kohaletoimetamine</span>
+          <span class="shop-feature">👨‍💼 Juhendaja</span>
+          <span class="shop-feature">🎉 Üritused</span>
+        </div>
+        <span class="shop-cta">Küsi pakkumist →</span>
+      </a>
+
+      <a href="https://mabrik.ee/virtuaalreaalsus" target="_blank" rel="noopener" class="shop-card experience">
+        <div class="shop-header">
+          <span class="shop-icon" id="si-22">🌟</span>
+          <div>
+            <div class="shop-name">Mabrik VR rent</div>
+            <div class="shop-url">mabrik.ee</div>
+          </div>
+          <img src="/assets/img/logos/mabrik-logo.jpg" alt="mabrik logo" style="height:60px;width:auto;object-fit:contain;border-radius:6px;margin-left:auto;" onload="var e=document.getElementById('si-22');if(e)e.style.display='none';" onerror="this.style.display='none'">
+        </div>
+        <span class="shop-badge badge-rent">📦 Rent</span>
+        <p class="shop-desc">VR-seadmete rent ja täisteenuse paketid üritustele. Lai kogemus erinevate sündmuste korraldamisel.</p>
+        <div class="shop-brands">
+          <span class="shop-brand">HTC Vive</span>
+          <span class="shop-brand">Simulaatorid</span>
+        </div>
+        <div class="shop-features">
+          <span class="shop-feature">🚚 Kohaletoimetamine</span>
+          <span class="shop-feature">🎉 Firmapeod</span>
+        </div>
+        <span class="shop-cta">Küsi pakkumist →</span>
+      </a>
+
+    </div>
+
+    <!-- KKK -->
+    <section class="card" id="kkk" style="margin-top:32px;">
+      <div class="pad">
+        <div class="kicker">Sagedased küsimused</div>
+        <h2><span class="gradient-text">KKK – VR ostmine Eestis</span></h2>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-question">Kust saab Eestis VR-prille laost kätte? <span>▾</span></button>
+            <div class="faq-answer"><p>Euronics, Klick, 1A ja GameRoom hoiavad Meta Quest 3S ja PSVR2 laos — tarne 1-2 tööpäeva.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kus saab enne ostmist VR-i proovida? <span>▾</span></button>
+            <div class="faq-answer"><p>PlayVR arkaade keskusis Tallinnas saad proovida üle 50 mängu. Euronics ja Klick kauplustes on mõnel juhul demo-seadmed välja pandud.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kust saab BOBOVR rihmakatti Eestis? <span>▾</span></button>
+            <div class="faq-answer"><p>BigBox.ee on parim koht BOBOVR tarvikute jaoks Eestis — lai valik, Eesti ladu, kiire tarne.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kas Eestis on võimalik VR-prille järelmaksuga osta? <span>▾</span></button>
+            <div class="faq-answer"><p>Jah — Euronics, Klick, Datagate ja 1A pakuvad järelmaksu võimalust. Tingimused erinevad — kontrolli igast poest eraldi.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Kust tellida VR üritusele? <span>▾</span></button>
+            <div class="faq-answer"><p>Rent Extreme ja Mabrik toovad VR-seadmed kohale koos juhendajaga. Sobib sünnipäevadeks, firmapeodeks ja messideks.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="good-box" style="margin-top:24px;">
+      <strong>💡 Kas sinu pood puudub?</strong> Kui tead mõnda Eesti e-poodi mis pakub VR-tooteid aga siin kirjas pole — kirjuta meile! Hoiame nimekirja ajakohasena.
+    </div>
+
+  <!-- OSTA CTA -->
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Valmis ostma?</div>
+        <h2>Osta VR-prillid kohe kätte</h2>
+        <p>Quest 3S ja Quest 3 on Eestis kõige kättesaadavamad.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/osta/meta-quest-3s.html">Quest 3S hinnad →</a>
+          <a class="btn" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" width="600" height="400" src="/assets/img/ostujuhid/eesti-vr-ecosystem-poed-arkaaded-rent-2026.webp" alt="VR-prillid Eestis" onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+    <p class="meta-info">
+      <time datetime="2026-03-20">Uuendatud: 20. märts 2026</time>
+      • <span>Info põhineb avalikult kättesaadavatel andmetel</span>
+    </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      if (window.scrollY > 400 && (articleRight - tocLeft) < 20) {
+        toc.classList.add('active');
+      } else { toc.classList.remove('active'); }
+      if (!isScrollingByClick) {
+        let current = '';
+        sections.forEach(sec => { if (sec.getBoundingClientRect().top <= 120) current = '#' + sec.id; });
+        tocLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === current); });
+      }
+    });
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+  const scrollBtn = document.getElementById('scrollTop');
+  if (scrollBtn) {
+    window.addEventListener('scroll', () => { scrollBtn.classList.toggle('show', window.scrollY > 500); });
+    scrollBtn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<!--SAIDISISENE OTSING-->
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+
+</body>
+</html>

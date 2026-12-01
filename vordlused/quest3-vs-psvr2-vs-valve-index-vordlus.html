@@ -1,0 +1,1099 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quest 3 vs PSVR2 vs Valve Index 2026 – milline VR-seade valida? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Meta Quest 3, Sony PSVR2 ja Valve Index kõrvuti – hind, ekraan, mängud, mugavus. Aus kolmene võrdlus, mis aitab valida õige VR-seadme 2026." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="Quest 3 vs PSVR2 vs Valve Index 2026 – milline valida?" />
+  <meta property="og:description" content="Kolme VR-seadme aus võrdlus – hind, ekraan, mängud, mugavus. Quest 3, PSVR2 või Valve Index?" />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* Võitjakaardid iga kategooria jaoks */
+    .winner-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--stroke);
+      margin: 20px 0;
+    }
+    .winner-col {
+      padding: 20px 16px;
+      text-align: center;
+      border-right: 1px solid var(--stroke);
+    }
+    .winner-col:last-child { border-right: none; }
+    .winner-col.highlight {
+      background: rgba(124,92,255,0.10);
+    }
+    .winner-device {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .winner-score {
+      font-size: 36px;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .winner-col.q3 .winner-score { color: #22c55e; }
+    .winner-col.psvr .winner-score { color: #60a5fa; }
+    .winner-col.index .winner-score { color: var(--cta); }
+    .winner-label {
+      font-size: 15px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Kategooriate võrdlus */
+    .cat-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--stroke);
+      border-radius: 14px;
+      overflow: hidden;
+      margin: 16px 0;
+    }
+    .cat-compare-header {
+      background: rgba(255,255,255,0.04);
+      padding: 12px 14px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid var(--stroke);
+      border-right: 1px solid var(--stroke);
+    }
+    .cat-compare-header:last-child { border-right: none; }
+    .cat-compare-cell {
+      padding: 14px;
+      font-size: 15px;
+      line-height: 1.6;
+      border-bottom: 1px solid var(--stroke);
+      border-right: 1px solid var(--stroke);
+      vertical-align: top;
+    }
+    .cat-compare-cell:last-child { border-right: none; }
+    .cat-compare-cell.category {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+      background: rgba(255,255,255,0.02);
+    }
+    /* win klassid ilma taustavärvita – ühtlane visuaal */
+
+    /* Seadme hero kaardid */
+    .device-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .device-card {
+      border-radius: 16px;
+      padding: 22px 18px;
+      text-align: center;
+      border: 2px solid transparent;
+      transition: transform 0.2s;
+    }
+    .device-card:hover { transform: translateY(-3px); }
+    .device-card.q3 {
+      background: rgba(34,197,94,0.07);
+      border-color: rgba(34,197,94,0.25);
+    }
+    .device-card.psvr {
+      background: rgba(96,165,250,0.07);
+      border-color: rgba(96,165,250,0.25);
+    }
+    .device-card.index {
+      background: rgba(124,92,255,0.07);
+      border-color: rgba(124,92,255,0.25);
+    }
+    .device-emoji { font-size: 36px; margin-bottom: 10px; display: block; }
+    .device-name { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+    .device-tagline { font-size: 15px; color: var(--muted); line-height: 1.5; margin-bottom: 12px; }
+    .device-price { font-size: 18px; font-weight: 900; }
+    .device-card.q3 .device-price { color: #22c55e; }
+    .device-card.psvr .device-price { color: #60a5fa; }
+    .device-card.index .device-price { color: var(--cta); }
+    .device-verdict-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-top: 10px;
+    }
+    .q3 .device-verdict-badge { background: rgba(34,197,94,0.15); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .psvr .device-verdict-badge { background: rgba(96,165,250,0.12); color: #60a5fa; border: 1px solid rgba(96,165,250,0.3); }
+    .index .device-verdict-badge { background: rgba(124,92,255,0.12); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); }
+
+    /* Punktisummad */
+    .stars { display: inline-flex; gap: 2px; font-size: 15px; }
+    .stars .star { color: #f5c518; }
+    .stars .star-half { color: #f5c518; opacity: 0.5; }
+    .stars .star-empty { color: rgba(255,255,255,0.15); }
+
+    /* Kellele sobib */
+    .sobib-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .sobib-box {
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .sobib-box.q3 { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); }
+    .sobib-box.psvr { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); }
+    .sobib-box.index { background: rgba(124,92,255,0.07); border: 1px solid rgba(124,92,255,0.2); }
+    .sobib-box h3 { font-size: 15px; font-weight: 800; margin: 0 0 12px; }
+    .sobib-box ul { padding-left: 16px; margin: 0; }
+    .sobib-box li { font-size: 15px; line-height: 1.8; color: var(--muted); }
+
+    @media (max-width: 700px) {
+      .device-trio, .sobib-grid { grid-template-columns: 1fr; }
+      .cat-compare { grid-template-columns: 1fr 1fr; }
+      .cat-compare-header:nth-child(n+3),
+      .cat-compare-cell:nth-child(n+3) { display: none; }
+      .winner-strip { grid-template-columns: 1fr; }
+    }
+  .reveal { transition: opacity 0.5s ease, transform 0.5s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  details[open] summary span { transform: rotate(90deg); }
+  details summary { user-select: none; }
+  main.wrap > section, main.wrap > div { margin-bottom: 20px; }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"
+    },{
+      "@type": "ListItem", "position": 2, "name": "Võrdlused", "item": "https://virtuaalnereaalsus.ee/vordlused/"
+    },{
+      "@type": "ListItem", "position": 3, "name": "Quest 3 vs PSVR2 vs Valve Index", "item": "https://virtuaalnereaalsus.ee/vordlused/quest3-vs-psvr2-vs-valve-index.html"
+    }]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html"
+    },
+        "headline": "Quest 3 vs PSVR2 vs Valve Index 2026 – milline VR-seade valida?",
+    "description": "Meta Quest 3, Sony PSVR2 ja Valve Index aus kolmevõrdlus 2026 – hind, ekraan, mängud, mugavus.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-21",
+    "dateModified": "2026-02-21"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Milline on parim VR-seade 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 3 on parim üldine valik – juhtmevabadus, suurim mängude valik, mõistlik hind. PSVR2 on parim PS5 omanikele, kes hindavad OLED ekraani ja GT7 VR-i. Valve Index on parim PCVR-entusiastidele, kes tahavad Knuckles sõrmejälgimist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quest 3 vs PSVR2 – kumb on parem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quest 3 võidab juhtmevabaduse, mängude valiku ja hinna poolest. PSVR2 võidab ekraani (OLED), haptika ja eksklusiivsete tipptiitlite poolest. Kui sul on PS5 – PSVR2 on loogiline lisa. Kui ei ole – Quest 3 on selgelt parem valik."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Valve Index on 2026 veel ostuväärt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nišivalikuna – jah, kui tead miks. Knuckles sõrmejälgimine ja Lighthouse tracking on endiselt ainulaadsed. Aga 2019. aasta riistvara hinnaga ~999 € + vajalik võimas PC on raske soovitada üldostjale. Konkreetse eesmärgiga (Half-Life: Alyx, DCS World, VR arendus) – endiselt parim valik selleks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas PSVR2 töötab ka arvutiga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah, piiratud kujul. Sony müüb PSVR2 PC adapterit (~40 €), mis võimaldab SteamVR-i kasutamist. Aga eye tracking ja adaptiivpäästikud ei tööta PC-l täielikult. See ei ole sama kogemus kui PS5-l."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Milline seade sobib VR-fitnessiks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quest 3 selgelt – juhtmevabadus on treeningu ajal kriitiliselt oluline. Supernatural (VR-fitnessi parim rakendus) töötab ainult Quest-il. PSVR2 kaabel piirab liikumist, Valve Index 3 kaablit on treeningu ajal ohtlik."
+      }
+    }
+  ]
+}
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Quest 3 vs PSVR2 vs Valve Index 2026 – milline VR-seade valida?",
+  "url": "https://virtuaalnereaalsus.ee/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html",
+  "description": "Meta Quest 3, Sony PSVR2 ja Valve Index kõrvuti – hind, ekraan, mängud, mugavus. Aus kolmene võrdlus, mis aitab valida õige VR-seadme 2026.",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kokkuvote">📦 Kategooriate võidud – kiire ülevaad…</a>
+  <a href="#hind">💰 Hind ja tegelik kogumaksumus</a>
+  <a href="#ekraan">🖥️ Ekraan – OLED vs LCD</a>
+  <a href="#mangud">🎮 Mängude valik – kus on parim sisu?</a>
+  <a href="#jalgimine">📡 Jälgimine ja kontrollerid – kus on …</a>
+  <a href="#mugavus">😌 Mugavus ja kandmiskogemus</a>
+  <a href="#tehniline">📌 Tehniline võrdlus – kõik andmed kor…</a>
+  <a href="#kellele">👤 Kellele sobib kumb seade?</a>
+  <a href="#kkk">❓ KKK – Quest 3 vs PSVR2 vs Valve Ind…</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/vordlused/index.html">Võrdlused</a></li>
+      <li>Quest 3 vs PSVR2 vs Valve IndexMilline VR-seade valida?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad">
+      <div class="kicker">Suur võrdlus 2026</div>
+      <h1 style="text-align:center;"><span class="gradient-text">Quest 3 vs PSVR2 vs Valve Index</span><br>Milline VR-seade valida?</h1>
+      <p style="text-align:center; max-width: 680px; margin: 0 auto 24px;">
+        Kolm erinevat filosoofiat, kolm erinevat kasutajat.
+        <strong>Üks neist sobib sulle – aga milline?</strong>
+        Siin on aus vastus ilma turunduskeeleta.
+      </p>
+
+      <!-- Kolm seadet visuaalselt -->
+      <div class="device-trio">
+        <div class="device-card q3" style="background-image: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.65)), url('/assets/img/ostujuhid/meta-quest-3-vr-prillid-eestis-2026.webp'); background-size: cover; background-position: center;">
+          <span class="device-emoji">🥽</span>
+          <div class="device-name" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">Meta Quest 3</div>
+          <div class="device-tagline" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">Parim üldine valik.<br>Juhtmevabadus, suur mängude valik.</div>
+          <div class="device-price" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">~549 €</div>
+          <div class="device-verdict-badge" style="border-width: 2px; border-color: rgba(34,197,94,0.6); text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5); box-shadow: 0 0 12px rgba(0,0,0,0.8);">Enamikule parim</div>
+        </div>
+        <div class="device-card psvr" style="background-image: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.65)), url('/assets/img/ostujuhid/psvr2-playstation-virtuaalprillid-virtuaalnereaalsus.webp'); background-size: cover; background-position: center;">
+          <span class="device-emoji">🎮</span>
+          <div class="device-name" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">Sony PSVR2</div>
+          <div class="device-tagline" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">PS5 omanikule loogiline lisa.<br>OLED ekraan, haptika.</div>
+          <div class="device-price" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">~549 €</div>
+          <div class="device-verdict-badge" style="border-width: 2px; border-color: rgba(96,165,250,0.6); text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5); box-shadow: 0 0 12px rgba(0,0,0,0.8);">PS5 omanikule parim</div>
+        </div>
+        <div class="device-card index" style="background-image: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.65)), url('/assets/img/ostujuhid/valve-index-vr-prillid-virtuaalprillide-komplekt.webp'); background-size: cover; background-position: center;">
+          <span class="device-emoji">🖥️</span>
+          <div class="device-name" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">Valve Index</div>
+          <div class="device-tagline" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">PCVR entusiastile.<br>Finger tracking, täpne jälgimine.</div>
+          <div class="device-price" style="text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5);">~999 €</div>
+          <div class="device-verdict-badge" style="border-width: 2px; border-color: rgba(124,92,255,0.6); text-shadow: 0 0 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7), 0 0 40px rgba(0,0,0,0.5); box-shadow: 0 0 12px rgba(0,0,0,0.8);">Nišientusiastile parim</div>
+        </div>
+      </div>
+
+      <p style="background: rgba(167,139,250,0.07); border: 1px solid rgba(167,139,250,0.2); border-left: 3px solid #a78bfa; border-radius: 12px; padding: 14px 18px; font-size: 15px;">
+        <strong>Kiire vastus:</strong> Kui kahtled, vali Quest 3.
+        Kui sul on PS5 ja armastad Gran Turismo't, vali PSVR2.
+        Kui tead täpselt, mida PCVR tähendab – vali Valve Index.
+      </p>
+    </div>
+  </section>
+
+  <!-- SISUKAART -->
+  <div class="quick-links">
+    <a href="#kokkuvote" class="quick-link">🏆 Skooritabel</a>
+    <a href="#hind" class="quick-link">💶 Hind</a>
+    <a href="#ekraan" class="quick-link">🖥️ Ekraan</a>
+    <a href="#mangud" class="quick-link">🎮 Mängud</a>
+    <a href="#jalgimine" class="quick-link">🎯 Jälgimine</a>
+    <a href="#mugavus" class="quick-link">🎨 Mugavus</a>
+    <a href="#tehniline" class="quick-link">⚙️ Tehniline</a>
+    <a href="#kellele" class="quick-link">👤 Kellele sobib?</a>
+    <a href="#kkk" class="quick-link">❓ KKK</a>
+  </div>
+
+  <!-- KOKKUVÕTE / SKOOR -->
+  <section class="card reveal" id="kokkuvote" style="margin-top:18px;">
+    <div class="pad">
+      <div class="kicker">Kes võidab?</div>
+      <h2><span class="gradient-text">Kategooriate võidud – kiire ülevaade</span></h2>
+      <p>
+        Enne pikka võrdlust – siin on lühike vastus.
+        Iga kategooria võitja on tähistatud.
+        <strong>Quest 3 võidab enamiku kategooriaid –
+        aga PSVR2 ja Valve Index on oma niššides ületamatud.</strong>
+      </p>
+
+      <div class="winner-strip">
+        <div class="winner-col q3 highlight">
+          <div class="winner-device">Meta Quest 3</div>
+          <div class="winner-score">7</div>
+          <div class="winner-label">kategooria võitu</div>
+        </div>
+        <div class="winner-col psvr">
+          <div class="winner-device">Sony PSVR2</div>
+          <div class="winner-score">2</div>
+          <div class="winner-label">kategooria võitu</div>
+        </div>
+        <div class="winner-col index">
+          <div class="winner-device">Valve Index</div>
+          <div class="winner-score">3</div>
+          <div class="winner-label">kategooria võitu</div>
+        </div>
+      </div>
+
+      <!-- Suur võrdlustabel -->
+      <div class="cat-compare" role="table" aria-label="VR-seadmete võrdlus">
+        <div class="cat-compare-header" role="columnheader">Kategooria</div>
+        <div class="cat-compare-header" role="columnheader" style="color:#22c55e;">Quest 3</div>
+        <div class="cat-compare-header" role="columnheader" style="color:#60a5fa;">PSVR2</div>
+        <div class="cat-compare-header" role="columnheader" style="color:var(--cta);">Valve Index</div>
+
+        <div class="cat-compare-cell category">Hind</div>
+        <div class="cat-compare-cell win-q3">✅ ~549 €<br><span style="font-size:12px;color:var(--muted);">Parim väärtus</span></div>
+        <div class="cat-compare-cell">~549 € + PS5 ~499 €<br><span style="font-size:12px;color:var(--muted);">Kokku ~1048 €+</span></div>
+        <div class="cat-compare-cell">~999 €<br><span style="font-size:12px;color:var(--muted);">+ võimas PC</span></div>
+
+        <div class="cat-compare-cell category">Ekraan</div>
+        <div class="cat-compare-cell">LCD, 2064×2208<br><span style="font-size:12px;color:var(--muted);">Teravam resolutsioon</span></div>
+        <div class="cat-compare-cell win-psvr">✅ OLED, 2000×2040<br><span style="font-size:12px;color:var(--muted);">Sügavad mustad, elav</span></div>
+        <div class="cat-compare-cell">LCD, 1440×1600<br><span style="font-size:12px;color:var(--muted);">Vananenud resolutsioon</span></div>
+
+        <div class="cat-compare-cell category">Mängude valik</div>
+        <div class="cat-compare-cell win-q3">✅ 500+ tiitlit<br><span style="font-size:12px;color:var(--muted);">Suurim valik</span></div>
+        <div class="cat-compare-cell">~100 tiitlit<br><span style="font-size:12px;color:var(--muted);">Väiksem, aga kvaliteetne</span></div>
+        <div class="cat-compare-cell">5000+ (SteamVR)<br><span style="font-size:12px;color:var(--muted);">Suurim koguvalik</span></div>
+
+        <div class="cat-compare-cell category">Juhtimine</div>
+        <div class="cat-compare-cell win-q3">✅ Inside-out<br><span style="font-size:12px;color:var(--muted);">Seadistus puudub</span></div>
+        <div class="cat-compare-cell">Inside-out<br><span style="font-size:12px;color:var(--muted);">Eye tracking lisaks</span></div>
+        <div class="cat-compare-cell">Lighthouse<br><span style="font-size:12px;color:var(--muted);">Täpseim, keeruline seadistus</span></div>
+
+        <div class="cat-compare-cell category">Kontrollerid</div>
+        <div class="cat-compare-cell">Touch Plus<br><span style="font-size:12px;color:var(--muted);">Head üldkontrollerid</span></div>
+        <div class="cat-compare-cell win-psvr">✅ Sense<br><span style="font-size:12px;color:var(--muted);">Haptika + adaptiivpäästikud</span></div>
+        <div class="cat-compare-cell win-index">✅ Knuckles<br><span style="font-size:12px;color:var(--muted);">Sõrmejälgimine, ainulaadne</span></div>
+
+        <div class="cat-compare-cell category">Juhtmevabadus</div>
+        <div class="cat-compare-cell win-q3">✅ Täielikult juhtmevaba<br><span style="font-size:12px;color:var(--muted);">Kõige vabam</span></div>
+        <div class="cat-compare-cell">USB-C kaabel<br><span style="font-size:12px;color:var(--muted);">Piirab liikumist</span></div>
+        <div class="cat-compare-cell">3 kaablit<br><span style="font-size:12px;color:var(--muted);">Kõige piiratum</span></div>
+
+        <div class="cat-compare-cell category">Seadistuse lihtsus</div>
+        <div class="cat-compare-cell win-q3">✅ Väga lihtne<br><span style="font-size:12px;color:var(--muted);">Kastist välja, mängi</span></div>
+        <div class="cat-compare-cell">Lihtne<br><span style="font-size:12px;color:var(--muted);">Vajab PS5-t</span></div>
+        <div class="cat-compare-cell">Keeruline<br><span style="font-size:12px;color:var(--muted);">Base station'id seina</span></div>
+
+        <div class="cat-compare-cell category">PCVR tugi</div>
+        <div class="cat-compare-cell win-q3">✅ Air Link / kaabel<br><span style="font-size:12px;color:var(--muted);">Paindlik hübriid</span></div>
+        <div class="cat-compare-cell">PSVR2 PC adapter<br><span style="font-size:12px;color:var(--muted);">Piiratud funktsionaalsus</span></div>
+        <div class="cat-compare-cell">Ainult PCVR<br><span style="font-size:12px;color:var(--muted);">Tugev, aga piiratud</span></div>
+
+        <div class="cat-compare-cell category">Värskendussagedus</div>
+        <div class="cat-compare-cell">90 / 120 Hz<br><span style="font-size:12px;color:var(--muted);">Hea</span></div>
+        <div class="cat-compare-cell">90 / 120 Hz<br><span style="font-size:12px;color:var(--muted);">Hea</span></div>
+        <div class="cat-compare-cell win-index">✅ kuni 144 Hz<br><span style="font-size:12px;color:var(--muted);">Kõrgeim sagedus</span></div>
+
+        <div class="cat-compare-cell category">Vaateväli (FOV)</div>
+        <div class="cat-compare-cell">110°<br><span style="font-size:12px;color:var(--muted);">Standard</span></div>
+        <div class="cat-compare-cell">110°<br><span style="font-size:12px;color:var(--muted);">Standard</span></div>
+        <div class="cat-compare-cell win-index">✅ 130°<br><span style="font-size:12px;color:var(--muted);">Laiem nägemus</span></div>
+
+        <div class="cat-compare-cell category">Kaal</div>
+        <div class="cat-compare-cell win-q3">✅ 515g<br><span style="font-size:12px;color:var(--muted);">Kergeim</span></div>
+        <div class="cat-compare-cell">560g<br><span style="font-size:12px;color:var(--muted);">Keskmine</span></div>
+        <div class="cat-compare-cell">809g<br><span style="font-size:12px;color:var(--muted);">Kõige raskem</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIND -->
+  <section class="card reveal" id="hind">
+    <div class="pad">
+      <div class="kicker">Esimene filter</div>
+      <h2><span class="gradient-text">Hind ja tegelik kogumaksumus</span></h2>
+      <p>
+        Seadme hind on üks asi – aga tegelik kogumaksumus on teine.
+        <strong>PSVR2 ja Valve Index vajavad lisariistvara,
+        mis muudab tegeliku hinna oluliselt kõrgemaks.</strong>
+      </p>
+
+      <table class="tabel">
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Seadme hind</th>
+            <th>Vajalik lisariistvara</th>
+            <th>Tegelik miinimum</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong style="color:#22c55e;">Meta Quest 3</strong></td>
+            <td>~549 €</td>
+            <td>Midagi ei vaja</td>
+            <td><strong>~549 €</strong></td>
+          </tr>
+          <tr>
+            <td><strong style="color:#60a5fa;">Sony PSVR2</strong></td>
+            <td>~549 €</td>
+            <td>PS5 (~449 €-499)</td>
+            <td><strong>~1000 €-1050</strong></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--cta);">Valve Index</strong></td>
+            <td>~999 €</td>
+            <td>Gaming PC RTX 3080+ (~1200 €+)</td>
+            <td><strong>~2200 €+</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box" style="margin-top:20px;">
+        <strong>Aus sõna hinna kohta:</strong> Quest 3 on ainus seade,
+        mille hind on see, mida maksad.
+        PSVR2 eeldab PS5 olemasolu – kui sul seda pole,
+        on see 1000 €+ investeering.
+        Valve Index eeldab väga võimsat arvutit –
+        kogumaksumus uue kasutajana on lihtsalt 2000 €+.
+      </div>
+    </div>
+  </section>
+
+  <!-- EKRAAN -->
+  <section class="card reveal" id="ekraan" style="background: linear-gradient(135deg, rgba(96,165,250,0.06) 0%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="kicker">Visuaalne kogemus</div>
+      <h2><span class="gradient-text">Ekraan – OLED vs LCD</span></h2>
+      <p>
+        Ekraan on see, mida sa VR-is iga sekund näed.
+        Siin on oluline vahe seadmete vahel.
+      </p>
+
+      <h3 style="color:#60a5fa;">PSVR2 võidab ekraani kategoorias</h3>
+      <p>
+        PSVR2 kasutab <strong>OLED ekraani</strong> –
+        see tähendab tõeliselt musti toone,
+        elavaid värve ja kõrgemat kontrastsust.
+        VR-is on must toon eriti oluline –
+        ruumi pimedus on päris pime, mitte
+        hallika tooniga nagu LCD-l.
+        Õudusmängud, öised stseenid, kosmose mustus –
+        kõik näeb OLED-il märkimisväärselt paremini.
+      </p>
+      <p>
+        Quest 3-l on <strong>kõrgem resolutsioon</strong>
+        (2064×2208 vs 2000×2040), mis tähendab
+        teravamaid tekste ja detaile.
+        Aga LCD paneel ei suuda OLED-i musta tooni
+        jäljendada.
+      </p>
+      <p>
+        Valve Index on siin <strong>selgelt nõrgim</strong> –
+        2019. aasta 1440×1600 resolutsioon on täna
+        vananenud. Quest 3 on oluliselt teravam.
+      </p>
+
+      <div class="quote-box">
+        <strong>Kokkuvõte:</strong> Kui ekraan on prioriteet –
+        vali PSVR2. Kui resolutsioon on prioriteet –
+        vali Quest 3. Valve Index jääb mõlemal maha.
+      </div>
+    </div>
+  </section>
+
+  <!-- MÄNGUD -->
+  <section class="card reveal" id="mangud">
+    <div class="pad">
+      <div class="kicker">Sisu on kuningas</div>
+      <h2><span class="gradient-text">Mängude valik – kus on parim sisu?</span></h2>
+
+      <table class="tabel">
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Kataloogi maht</th>
+            <th>Tugevaimad eksklusiivid</th>
+            <th>Nõrkus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong style="color:#22c55e;">Quest 3</strong></td>
+            <td>500+ tiitlit (Horizon Store)</td>
+            <td>Asgard's Wrath 2, RE4 VR, Beat Saber moodid</td>
+            <td>Mõned PCVR eksklusiivid puuduvad</td>
+          </tr>
+          <tr>
+            <td><strong style="color:#60a5fa;">PSVR2</strong></td>
+            <td>~100 tiitlit</td>
+            <td>Horizon Call of the Mountain, GT7 VR, RE Village VR</td>
+            <td>Väike valik, uued mängud aeglaselt</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--cta);">Valve Index</strong></td>
+            <td>5000+ (SteamVR)</td>
+            <td>Half-Life: Alyx, DCS World, MSFS, iRacing</td>
+            <td>Palju vana ja lõpetamata sisu</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top: 24px;">Mida see tähendab praktikas?</h3>
+      <p>
+        <strong>Quest 3</strong> on tasakaalus – piisavalt
+        palju tippmänge, piisavalt palju valikut.
+        Indie mängud, suuremad tiitlid, crossplay
+        teiste platvormidega.
+      </p>
+      <p>
+        <strong>PSVR2</strong> on nagu luksusrestoran –
+        vähe roogasid, aga need, mis on,
+        on erakordse kvaliteediga.
+        Horizon ja GT7 VR on maailmatasemel.
+        Aga valik on piiratud.
+      </p>
+      <p>
+        <strong>Valve Index / SteamVR</strong> on nagu
+        tohutu raamatukogu – üle 5000 tiitli,
+        aga nende hulgas on palju lõpetamata,
+        amatöörlikku või aegunud sisu.
+        Tippmängud (Half-Life: Alyx, simulaatorid)
+        on aga ületamatud.
+      </p>
+    </div>
+  </section>
+
+  <!-- JÄLGIMINE -->
+  <section class="card reveal" id="jalgimine" style="background: linear-gradient(135deg, rgba(124,92,255,0.07) 0%, rgba(34,197,94,0.07) 100%);">
+    <div class="pad">
+      <div class="kicker">Täpsus ja tunded</div>
+      <h2><span class="gradient-text">Jälgimine ja kontrollerid – kus on parim täpsus?</span></h2>
+
+      <h3 style="color:var(--cta);">Valve Index Knuckles – ainulaadne maailmas</h3>
+      <p>
+        Valve Index Knuckles kontrollerid on
+        kategooria omaette – <strong>87 sensorit käe kohta,
+        täielik sõrmejälgimine.</strong>
+        Näpu laiutamine, sõrme sirjendamine,
+        esemete looselt hoidmine – kõik jälgitud.
+        Half-Life: Alyx on selleks loodud ja näitab,
+        mida see võimaldab.
+        <strong>Muid seadmeid sellise täpsusega kontrollerid puuduvad.</strong>
+      </p>
+
+      <h3 style="color:#60a5fa;">PSVR2 Sense – haptika on mäng muutja</h3>
+      <p>
+        PSVR2 Sense kontrollerid ei paku sõrmejälgimist,
+        aga neil on midagi muud ainulaadset:
+        <strong>adaptiivpäästikud ja haptika.</strong>
+        Tunned, kuidas vibu ping pingutab,
+        kuidas relva päästik vajub –
+        füüsiline tagasiside on PSVR2-l parim.
+        Gran Turismo 7-s tunned rehvide murdumist
+        ja tee vibratsiooni. See muudab kogemuse.
+      </p>
+
+      <h3 style="color:#22c55e;">Quest 3 – piisavalt hea, aga mitte erakordne</h3>
+      <p>
+        Quest 3 Touch Plus kontrollerid on head
+        üldkontrollerid – täpsed, mugavad, töökindlad.
+        <strong>Aga neil puuduvad nii Knuckles'i
+        sõrmejälgimine kui Sense'i haptika.</strong>
+        Hand tracking (käsituvastus ilma kontrolleriteta)
+        on huvitav lisand, aga ei asenda kontrollereid
+        täpsuse poolest.
+      </p>
+
+      <h3 style="margin-top:20px;">Lighthouse vs Inside-out jälgimine</h3>
+      <p>
+        Valve Index kasutab <strong>Lighthouse</strong>
+        väliseid baasijaamu – täpseim jälgimine,
+        töötab pimedas, jälgib kontrollereid
+        isegi selja taga. Aga vajab paigaldust
+        ja seadistust.
+      </p>
+      <p>
+        Quest 3 ja PSVR2 kasutavad <strong>inside-out</strong>
+        jälgimist – kaamerad seadmel endal.
+        Seadistust ei vaja, aga väga kiiretel
+        liigutustel (Beat Saber Expert+, mõõgavõitlus)
+        võib jälgimine olla vähem täpne kui Lighthouse.
+      </p>
+    </div>
+  </section>
+
+  <!-- MUGAVUS -->
+  <section class="card reveal" id="mugavus">
+    <div class="pad">
+      <div class="kicker">Pikaajaline kasutus</div>
+      <h2><span class="gradient-text">Mugavus ja kandmiskogemus</span></h2>
+
+      <p>
+        Kaal ja tasakaal on VR-is kriitilised –
+        <strong>raske seade nina peal tundub esimese
+        5 minutiga okei, aga 45 minutiga on kael väsinud.</strong>
+      </p>
+
+      <table class="tabel">
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Kaal</th>
+            <th>Tasakaal</th>
+            <th>Prillikandjad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong style="color:#22c55e;">Quest 3</strong></td>
+            <td>515g – kergeim</td>
+            <td>Ees raske, taga kerge. Elite strap aitab.</td>
+            <td>Prilliruum olemas, aga kitsas. IPD reguleeritav.</td>
+          </tr>
+          <tr>
+            <td><strong style="color:#60a5fa;">PSVR2</strong></td>
+            <td>560g – keskmine</td>
+            <td>Ümmargune kujundus jaotab kaalu hästi.</td>
+            <td>Lens spacing reguleeritav. Prillid mahuvad.</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--cta);">Valve Index</strong></td>
+            <td>809g – raskeim</td>
+            <td>Nina peal raske. Pikad sessioonid väsitavad.</td>
+            <td>Parim prillide tugi – suurim ruum, selge IPD.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box" style="margin-top:20px;">
+        <strong>Realistlik pilt:</strong> Quest 3 stock pea-rihm
+        on ebamugav pärast 30 minutit – Elite Strap
+        (~49 €) on peaaegu kohustuslik lisaost.
+        PSVR2 on hästi disainitud ja sobib enamikule
+        hästi. Valve Index 809g on 2-tunniste
+        sessioonide puhul tõsine probleem.
+      </div>
+    </div>
+  </section>
+
+  <!-- TEHNILINE -->
+  <section class="card reveal" id="tehniline">
+    <div class="pad">
+      <div class="kicker">Numbrid laual</div>
+      <h2><span class="gradient-text">Tehniline võrdlus – kõik andmed korraga</span></h2>
+
+      <table class="tabel">
+        <thead>
+          <tr>
+            <th>Spetsifikatsioon</th>
+            <th style="color:#22c55e;">Quest 3</th>
+            <th style="color:#60a5fa;">PSVR2</th>
+            <th style="color:var(--cta);">Valve Index</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Ekraani tüüp</strong></td><td>LCD (pancake)</td><td>OLED</td><td>LCD</td></tr>
+          <tr><td><strong>Resolutsioon (silma kohta)</strong></td><td>2064 × 2208</td><td>2000 × 2040</td><td>1440 × 1600</td></tr>
+          <tr><td><strong>Värskendussagedus</strong></td><td>90 / 120 Hz</td><td>90 / 120 Hz</td><td>80 / 90 / 120 / 144 Hz</td></tr>
+          <tr><td><strong>Vaateväli (FOV)</strong></td><td>~110°</td><td>~110°</td><td>~130°</td></tr>
+          <tr><td><strong>Läätsed</strong></td><td>Pancake</td><td>Fresnel</td><td>Fresnel</td></tr>
+          <tr><td><strong>Jälgimine</strong></td><td>Inside-out (4 kaamerat)</td><td>Inside-out + eye tracking</td><td>Lighthouse 2.0</td></tr>
+          <tr><td><strong>Eye tracking</strong></td><td>Ei</td><td>Jah</td><td>Ei</td></tr>
+          <tr><td><strong>Protsessor</strong></td><td>Snapdragon XR2 Gen 2</td><td>PS5 (mängukonsool)</td><td>Vajab PC GPU-d</td></tr>
+          <tr><td><strong>Mälu</strong></td><td>128 / 512 GB</td><td>Ei (PS5 salvestab)</td><td>Ei (PC salvestab)</td></tr>
+          <tr><td><strong>Aku</strong></td><td>~2-3 tundi</td><td>Kaabliga (pole piirangut)</td><td>Kaabliga (pole piirangut)</td></tr>
+          <tr><td><strong>Kaal</strong></td><td>515g</td><td>560g</td><td>809g</td></tr>
+          <tr><td><strong>Juhtmevabadus</strong></td><td>Täielikult juhtmevaba</td><td>USB-C kaabel</td><td>3 kaablit</td></tr>
+          <tr><td><strong>Hind (2026)</strong></td><td>~549 €</td><td>~549 €</td><td>~999 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- KELLELE -->
+  <section class="card reveal" id="kellele" style="background: linear-gradient(135deg, rgba(34,197,94,0.06) 0%, rgba(96,165,250,0.06) 50%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="kicker">Lõplik soovitus</div>
+      <h2><span class="gradient-text">Kellele sobib kumb seade?</span></h2>
+
+      <div class="sobib-grid">
+        <div class="sobib-box q3">
+          <h3 style="color:#22c55e;">🥽 Vali Quest 3, kui...</h3>
+          <ul>
+            <li>Ostad oma esimese VR-seadme</li>
+            <li>Tahad juhtmevabadust treeninguks või mängimiseks</li>
+            <li>Sul pole PS5-t ega võimsat arvutit</li>
+            <li>Tahad perele või lastele (13+) mõeldud seadet</li>
+            <li>Hindad suurimat mängude valikut</li>
+            <li>Tahad seadet, mis töötab ka PCVR-ina (Air Link)</li>
+            <li>Eelarve on maksimaalselt 600 €</li>
+          </ul>
+        </div>
+        <div class="sobib-box psvr">
+          <h3 style="color:#60a5fa;">🎮 Vali PSVR2, kui...</h3>
+          <ul>
+            <li>Sul on juba PS5</li>
+            <li>Gran Turismo 7 VR on sinu jaoks prioriteet</li>
+            <li>Horizon Call of the Mountain pakub huvi</li>
+            <li>Väärtustad OLED ekraani ja haptikat</li>
+            <li>Resident Evil VR-mängud on su žanr</li>
+            <li>Sobib piiratum mängude valik, aga kõrgem kvaliteet</li>
+            <li>Ei häiri kaabliga mängimine</li>
+          </ul>
+        </div>
+        <div class="sobib-box index">
+          <h3 style="color:var(--cta);">🖥️ Vali Valve Index, kui...</h3>
+          <ul>
+            <li>Sul on juba võimas gaming PC (RTX 3080+)</li>
+            <li>Half-Life: Alyx on põhipõhjus – tahad täiskogemust</li>
+            <li>Knuckles sõrmejälgimine on sinu jaoks oluline</li>
+            <li>Mängid simulaatoreid (DCS World, MSFS)</li>
+            <li>Beat Saber Expert+ tase – Lighthouse täpsus loeb</li>
+            <li>Arendad VR-rakendusi ja vajad parimat jälgimist</li>
+            <li>Eelarve pole takistus (999 € + PC)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="quote-box" style="margin-top: 24px; border-left-color: #f5c518;">
+        <strong>Kui kahtled, valik on lihtne:</strong>
+        Meta Quest 3. See on ainus seade,
+        mis töötab kastist välja ilma lisariistvarata,
+        on juhtmevaba, omab suurimat mängude valikut
+        ja on mõistliku hinnaga. PSVR2 ja Valve Index
+        on suurepärased seadmed konkreetsele kasutajale –
+        aga Quest 3 on parim seade enamikule inimestest.
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Vali Quest 3?</div>
+        <h2>Quest 3 vs Quest 3S</h2>
+        <p>
+          Quest 3 on otsustatud – aga kas Quest 3
+          või odavam Quest 3S? Vaata meie kahest võrdlust.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs Quest 3S</a>
+          <a class="btn" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta Eestis?</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Loe ülevaateid</div>
+        <h2>Põhjalikud seadmeülevaated</h2>
+        <p>
+          Iga seadme kohta on meil täielik ülevaade –
+          tehnilised andmed, parimad mängud ja aus hinnang.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PSVR2 ülevaade</a>
+          <a class="btn" href="/ostujuhid/valve-index-ulevaade-arvustus.html">Valve Index ülevaade</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card reveal" id="kkk">
+    <div class="pad">
+      <div class="kicker">Sagedased küsimused</div>
+      <h2><span class="gradient-text">KKK – Quest 3 vs PSVR2 vs Valve Index</span></h2>
+      <div class="faq-accordion">
+
+        <div class="faq-item">
+          <button class="faq-question">Milline on parim VR-seade 2026? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>Meta Quest 3</strong> on parim üldine valik – juhtmevabadus, suurim mängude valik, mõistlik hind. PSVR2 on parim PS5 omanikele, kes hindavad OLED ekraani ja GT7 VR-i. Valve Index on parim PCVR-entusiastidele, kes tahavad Knuckles sõrmejälgimist.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Quest 3 vs PSVR2 – kumb on parem? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>Quest 3 võidab</strong> juhtmevabaduse, mängude valiku ja hinna poolest. <strong>PSVR2 võidab</strong> ekraani (OLED), haptika ja eksklusiivsete tipptiitlite poolest. Kui sul on PS5 – PSVR2 on loogiline lisa. Kui ei ole – Quest 3 on selgelt parem valik.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Valve Index on 2026 veel ostuväärt? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;">Nišivalikuna – <strong>jah, kui tead miks.</strong> Knuckles sõrmejälgimine ja Lighthouse tracking on endiselt ainulaadsed. Aga 2019. aasta riistvara hinnaga ~999 € + vajalik võimas PC on raske soovitada üldostjale. Konkreetse eesmärgiga (Half-Life: Alyx, DCS World, VR arendus) – endiselt parim valik selleks.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR2 töötab ka arvutiga? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>Jah, piiratud kujul.</strong> Sony müüb PSVR2 PC adapterit (~40 €), mis võimaldab SteamVR-i kasutamist. Aga eye tracking ja adaptiivpäästikud ei tööta PC-l täielikult. See ei ole sama kogemus kui PS5-l.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Milline seade sobib VR-fitnessiks? <span>▾</span></button>
+          <div class="faq-answer"><p style="margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.6;"><strong>Quest 3 selgelt</strong> – juhtmevabadus on treeningu ajal kriitiliselt oluline. Supernatural (VR-fitnessi parim rakendus) töötab ainult Quest-il. PSVR2 kaabel piirab liikumist, Valve Index 3 kaablit on treeningu ajal ohtlik.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <p></p>
+  <p class="meta-info">
+    <time datetime="2026-02-21">Avaldatud: 21. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~12 min</span>
+  </p>
+
+  
+  <section class="card hero-card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vali endale sobiv seade</h2>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/meta-quest-3.html" rel="nofollow noopener">Meta Quest 3 hinnad (alates 555€) →</a>
+          <a class="btn good" href="/osta/sony-psvr2.html" rel="nofollow noopener">Sony PSVR2 hinnad (alates 429€) →</a>
+          <a class="btn good" href="/osta/valve-index.html" rel="nofollow noopener">Valve Index hinnad (alates 999€) →</a>
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length) {
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); }});
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => ro.observe(el));
+  }
+</script>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

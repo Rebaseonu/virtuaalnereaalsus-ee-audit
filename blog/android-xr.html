@@ -1,0 +1,2231 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+  </script>
+
+  <title>Android XR – Google’i platvorm uue põlvkonna XR-seadmetele | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Mis on Android XR? Selgitame Google’i XR-platvormi, Gemini AI-d, Google Play rakendusi, Jetpack XR SDK-d, ARCore’i ning erinevaid XR-seadmete klasse alates Galaxy XR-ist kuni XREAL AURA-ni.">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/blog/android-xr.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Android XR – Google’i platvorm uue põlvkonna XR-seadmetele">
+  <meta property="og:description" content="Mis on Android XR, mida see tähendab XR-prillide ja peakomplektide jaoks ning kuidas sobituvad sellesse Gemini, Google Play, AURA ja uued AI-prillid?">
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/blog/android-xr.html">
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Android XR – Google’i platvorm uue põlvkonna XR-seadmetele">
+  <meta name="twitter:description" content="Mis on Android XR, mida see tähendab XR-prillide ja peakomplektide jaoks ning kuidas sobituvad sellesse Gemini, Google Play, AURA ja uued AI-prillid?">
+  <meta name="twitter:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+
+  <script src="/pagefind/pagefind-ui.js" defer onload="new PagefindUI({ element: '#pagefind-container', showSubResults: true, translations: { placeholder: 'Otsi VR-seadet või teemat...', zero_results: 'Tulemusi ei leitud otsingule [SEARCH_TERM]', many_results: '[COUNT] tulemust otsingule [SEARCH_TERM]', one_result: '[COUNT] tulemus otsingule [SEARCH_TERM]' } })"></script>
+
+  <style>
+    .section {
+      background: rgba(16,24,38,.72);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.25);
+    }
+
+    .section + .section {
+      margin-top: 24px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+
+    .table-wrap table {
+      width: 100%;
+      min-width: 640px;
+    }
+
+    .figure {
+      margin: 18px 0;
+    }
+
+    .figure img {
+      display: block;
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--stroke);
+      box-shadow: 0 18px 45px rgba(0,0,0,.35);
+    }
+
+    .figure figcaption {
+      font-size: 11px;
+      color: var(--muted);
+      padding-top: 7px;
+      text-align: center;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .grid4 {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .cta-band {
+      background: linear-gradient(135deg,rgba(124,92,255,.18),rgba(34,197,94,.08));
+      border: 1px solid rgba(124,92,255,.35);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .xr-flow {
+      display: grid;
+      grid-template-columns: repeat(4,minmax(0,1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .xr-flow-item {
+      position: relative;
+      background: rgba(124,92,255,.08);
+      border: 1px solid rgba(124,92,255,.25);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .xr-flow-item:not(:last-child)::after {
+      content: "→";
+      position: absolute;
+      right: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--cta);
+      font-size: 22px;
+      z-index: 2;
+    }
+
+    .device-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .device-card {
+      border: 1px solid var(--stroke);
+      border-top: 3px solid var(--stroke);
+      border-radius: 14px;
+      padding: 18px;
+      background: rgba(11,15,20,.28);
+    }
+
+    .device-card.headset {
+      border-top-color: var(--cta);
+      background: rgba(124,92,255,.06);
+    }
+
+    .device-card.glasses {
+      border-top-color: var(--cta2);
+      background: rgba(34,197,94,.05);
+    }
+
+    .device-card.display {
+      border-top-color: #7df9ff;
+      background: rgba(125,249,255,.05);
+    }
+
+    .device-card.audio {
+      border-top-color: #f59e0b;
+      background: rgba(245,158,11,.05);
+    }
+
+    .device-card h3 {
+      margin-top: 0;
+    }
+
+    .device-card .device-label {
+      display: inline-block;
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 8px;
+    }
+
+    .four-types {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .four-types .card {
+      height: 100%;
+    }
+
+    .hero-flex {
+      position: relative;
+      min-height: 480px;
+      border: 1px solid var(--stroke);
+      background: rgba(16,24,38,.72);
+      box-shadow: 0 20px 60px rgba(0,0,0,.4);
+      overflow: hidden;
+    }
+
+    .hero-flex .hero-text {
+      position: relative;
+      z-index: 3;
+      max-width: 800px;
+      padding: 34px;
+      text-shadow: 0 2px 18px rgba(0,0,0,.55);
+    }
+
+    .hero-flex .hero-image {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-flex .hero-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(
+        90deg,
+        rgba(11,15,20,.80) 0%,
+        rgba(11,15,20,.55) 42%,
+        rgba(11,15,20,.25) 75%,
+        rgba(11,15,20,.12) 100%
+      );
+    }
+
+    .hero-flex .hero-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(.55);
+    }
+
+    .android-diagram {
+      margin: 22px 0;
+      padding: 22px;
+      background: rgba(11,15,20,.4);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      overflow-x: auto;
+      white-space: pre;
+      color: #e9eef6;
+      line-height: 1.65;
+    }
+
+    .layer-stack {
+      display: grid;
+      gap: 10px;
+      margin: 20px 0;
+    }
+
+    .layer {
+      padding: 17px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--stroke);
+      background: rgba(11,15,20,.3);
+    }
+
+    .layer strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .layer.platform {
+      border-color: rgba(124,92,255,.45);
+      background: rgba(124,92,255,.08);
+    }
+
+    .layer.sdk {
+      border-color: rgba(34,197,94,.4);
+      background: rgba(34,197,94,.06);
+    }
+
+    .layer.arcore {
+      border-color: rgba(125,249,255,.35);
+      background: rgba(125,249,255,.05);
+    }
+
+    .quote-box {
+      margin: 20px 0;
+      padding: 16px 18px;
+      border-left: 3px solid var(--cta);
+      background: rgba(124,92,255,.08);
+      border-radius: 8px;
+      font-style: italic;
+      color: #e9eef6;
+    }
+
+    .quote-box.green {
+      border-left-color: var(--cta2);
+      background: rgba(34,197,94,.06);
+    }
+
+    .quote-box.warn {
+      border-left-color: #f59e0b;
+      background: rgba(245,158,11,.08);
+    }
+
+    .comparison-note {
+      margin-top: 18px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-flex {
+        min-height: 560px;
+      }
+
+      .hero-flex .hero-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+      }
+
+      .hero-flex .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(.38);
+        object-position: center;
+      }
+
+      .hero-flex .hero-text {
+        position: relative;
+        z-index: 2;
+        padding: 24px 20px;
+      }
+
+      .split,
+      .grid4,
+      .device-grid,
+      .four-types {
+        grid-template-columns: 1fr;
+      }
+
+      .xr-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .xr-flow-item:not(:last-child)::after {
+        content: "↓";
+        right: auto;
+        top: auto;
+        bottom: -19px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .figure img {
+        max-height: 320px;
+      }
+
+      .cta-band {
+        align-items: flex-start;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Android XR – Google’i platvorm uue põlvkonna XR-seadmetele",
+    "description": "Mis on Android XR, mida see tähendab XR-prillide ja peakomplektide jaoks ning kuidas sobituvad sellesse Gemini, Google Play, AURA ja uued AI-prillid?",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/blog/android-xr.html"
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-09-18",
+    "dateModified": "2026-09-18"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Avaleht",
+        "item": "https://virtuaalnereaalsus.ee/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogi",
+        "item": "https://virtuaalnereaalsus.ee/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Android XR",
+        "item": "https://virtuaalnereaalsus.ee/blog/android-xr.html"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "name": "Android XR – Google’i platvorm uue põlvkonna XR-seadmetele | Virtuaalnereaalsus.ee",
+    "url": "https://virtuaalnereaalsus.ee/blog/android-xr.html",
+    "description": "Mis on Android XR? Selgitame Google’i XR-platvormi, Gemini AI-d, Google Play rakendusi, Jetpack XR SDK-d, ARCore’i ning erinevaid XR-seadmete klasse.",
+    "datePublished": "2026-09-18",
+    "dateModified": "2026-09-18"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Mis on Android XR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Android XR on Google’i Androidil põhinev platvorm, mis on loodud XR-peakomplektide, juhtmega XR-prillide, display-prillide ja audio-prillide jaoks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Android XR on Google’i enda VR-prillid?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ei. Android XR on platvorm, mitte üks konkreetne riistvaratoode. Sellel platvormil võivad töötada erinevate tootjate seadmed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas XREAL AURA kasutab Android XR-i?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jah. XREAL AURA on Android XR-i juhtmega XR-prillide ehk spatial-computing'u suuna näide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas tavalised Androidi äpid töötavad Android XR-is?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Paljud olemasolevad Androidi rakendused võivad töötada XR-is 2D-paneelidena. Spetsiaalselt XR-i jaoks kohandatud rakendused saavad kasutada rohkem ruumilisi võimalusi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas kõik Android XR-i rakendused peavad olema 3D?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ei. Rakendus võib olla lihtsalt 2D-paneel. Täielik XR-rakendus võib kasutada 3D-objekte, ruumilist heli, kätega suhtlemist ja keskkonnateadlikkust."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mis on Jetpack XR SDK?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See on Androidi arendajatele mõeldud tööriistakomplekt, millega saab olemasolevatele rakendustele XR-võimalusi lisada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mis on ARCore for Jetpack XR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See aitab rakendustel füüsilist keskkonda tajuda ja sellega arvestada – näiteks paigutada virtuaalseid objekte pärisruumi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mis vahe on audio- ja display-prillidel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Audio-prillid keskenduvad kaamerale, mikrofonidele, kõlaritele ja AI-le. Display-prillid lisavad sellele ka visuaalse infokihi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Android XR tähendab ainult VR-i?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ei. Android XR hõlmab nii immersiivset XR-i kui ka kergemaid AI-prille."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Millised Android XR seadmed on praegu olemas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Galaxy XR on kommertslik XR-peakomplekt. XREAL AURA on Android XR-i juhtmega XR-prillide suuna 2026. aasta toode. Audio- ja display-prillide ökosüsteem on samal ajal edasi arenemas ning kõikide võimalike tulevaste mudelite lõplikud omadused ei ole veel avalikud."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp"
+               alt="Virtuaalnereaalsus.ee"
+               class="site-logo"
+               loading="eager"
+               width="388"
+               height="227">
+        </a>
+
+        <button id="hamburger"
+                aria-label="Ava menüü"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+          <span id="hamburgerIcon" aria-hidden="true" style="font-size:18px;">☰</span> Menüü
+        </button>
+
+        <nav aria-label="Peamenüü">
+          <ul id="nav-menu">
+            <li><a href="/">Avaleht</a></li>
+            <li><a href="/ostujuhid/">Ostujuhid</a></li>
+            <li><a href="/vordlused/">Võrdlused</a></li>
+            <li><a href="/mangud/">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/">Tarvikud</a></li>
+            <li><a href="/vr-eestis/">VR Eestis</a></li>
+            <li><a href="/blog/" aria-current="page">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!"
+                style="cursor:pointer;"
+                onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="stickyToc" class="sticky-toc" aria-label="Artikli sisukord">
+  <h3>Selles loos</h3>
+  <a href="#mis-on">Mis on Android XR?</a>
+  <a href="#xr-ei-tahenda">XR ei tähenda ainult VR-i</a>
+  <a href="#gemini">Android XR + Gemini</a>
+  <a href="#google-play">Google Play ja Androidi äpid</a>
+  <a href="#jetpack">Jetpack XR SDK</a>
+  <a href="#arcore">ARCore for Jetpack XR</a>
+  <a href="#seadmed">Android XR seadmed</a>
+  <a href="#horizon">Android XR vs Horizon OS</a>
+  <a href="#kasutus">Mida saab Android XR-iga teha?</a>
+  <a href="#praegu">Kus Android XR praegu seisab?</a>
+  <a href="#tulevik">Kuhu Android XR liigub?</a>
+  <a href="#prillid">AI-prillid vs spatial computing’u prillid</a>
+  <a href="#yhena">Android XR ühe lausega</a>
+  <a href="#hinnang">Minu hinnang</a>
+  <a href="#faq">KKK</a>
+</div>
+
+<main class="wrap" data-pagefind-body>
+
+  <ul class="breadcrumb">
+    <li><a href="https://virtuaalnereaalsus.ee/">Avaleht</a></li>
+    <li><a href="https://virtuaalnereaalsus.ee/blog/">Blogi</a></li>
+    <li>Android XR</li>
+  </ul>
+
+  <article>
+
+    <!-- HERO -->
+    <section class="hero-flex reveal">
+      <figure class="hero-image">
+        <img src="/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp"
+             alt="XREAL AURA – üks Android XR-i spatial computing'u näiteid"
+             fetchpriority="high">
+      </figure>
+
+      <div class="hero-text">
+        <div class="kicker">Blogi · Android XR · 2026</div>
+
+        <h1>
+          <span class="gradient-text">
+            Android XR – Google’i platvorm uue põlvkonna XR-seadmetele
+          </span>
+        </h1>
+
+        <p>
+          <strong>Android XR ei ole üks konkreetne Google’i VR-prillide mudel.</strong>
+          See on Google’i Androidil põhinev platvorm, mille eesmärk on tuua
+          Androidi rakendused, Gemini AI ja ruumiline arvutamine väga erinevatesse
+          seadmetesse – alates täielikest XR-peakomplektidest kuni tavalise
+          prilli kujuliste audio- ja display-prillideni.
+        </p>
+
+        <div class="btnrow">
+          <a class="btn primary" href="#mis-on">🔎 Mis on Android XR?</a>
+          <a class="btn good" href="#seadmed">👓 Vaata seadmeklasse</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 1 -->
+    <section id="mis-on" class="section reveal">
+      <h2>1. Mis on Android XR?</h2>
+
+      <div class="split">
+        <div>
+          <p>
+            <strong>Android XR on Google’i laiendus Androidi platvormile, mis on mõeldud
+            erinevate XR-seadmete jaoks</strong> – alates täielikest XR-peakomplektidest
+            kuni juhtmega XR-prillide, display-prillide ja audio-prillideni.
+          </p>
+
+          <p>
+            Oluline on kohe alguses üks asi selgeks teha:
+            <strong>Android XR ei ole Google’i enda üks kindel VR-prillide mudel,
+            vaid platvorm.</strong>
+          </p>
+
+          <p>
+            Selle peale saavad ehitada nii Google, seadmetootjad kui ka rakenduste
+            arendajad.
+          </p>
+        </div>
+
+        <figure class="figure">
+          <img src="/assets/img/blog/android-xr-platvorm-spatial-computing.webp"
+               alt="Android XR ja XREAL AURA spatial computing"
+               loading="lazy">
+          <figcaption>
+            Android XR võib jõuda väga erineva kujuga seadmetesse.
+          </figcaption>
+        </figure>
+      </div>
+
+      <p>
+        Android XR ühendab mitu senini üsna eraldi olnud maailma:
+      </p>
+
+      <div class="grid4">
+        <div class="card">
+          <div class="pad">
+            <h3>📱 Androidi rakendused</h3>
+            <p>Klassikaline Androidi rakenduste ökosüsteem.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🥽 XR</h3>
+            <p>XR-peakomplektid ja ruumilised seadmed.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🧠 Ruumiline arvutamine</h3>
+            <p>Digitaalsete akende ja objektide paigutamine ruumi.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🤖 Gemini</h3>
+            <p>AI, mis saab XR-seadme kaudu rohkem konteksti.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-box green">
+        <strong>Kaks suurt kasutusviisi:</strong>
+        immersiivne XR hõlmab näiteks XR-peakomplekte ja juhtmega XR-prille;
+        augmenteeritud ehk pärismaailmaga seotud XR hõlmab display- ja audio-prille.
+      </div>
+
+      <p>
+        Seega ei tähenda Android XR enam ainult seda, et inimene paneb pähe
+        suure VR-peakomplekti.
+      </p>
+    </section>
+
+
+    <!-- 2 -->
+    <section id="xr-ei-tahenda" class="section reveal">
+      <h2>2. XR ei tähenda enam ainult VR-peakomplekti</h2>
+
+      <p>
+        Android XR-i puhul on kasulik mõelda kõigepealt seadmekategooriatele,
+        mitte konkreetsele tootele. Kui VR-i ja XR-i mõisted pole veel selged,
+        alusta artiklist
+        <a href="/ostujuhid/mis-on-virtuaalne-reaalsus.html">Mis on virtuaalne reaalsus?</a>
+      </p>
+
+      <div class="split">
+        <div class="android-diagram">ANDROID XR
+│
+├── IMMERSIVE
+│   ├── XR-peakomplektid
+│   │   └── Galaxy XR
+│   │
+│   └── Wired XR-prillid
+│       └── XREAL AURA
+│
+└── AUGMENTED
+    ├── Display glasses
+    │   └── AI + ekraan
+    │
+    └── Audio glasses
+        └── AI + heli</div>
+
+        <div>
+          <figure class="figure">
+            <img src="/assets/img/blog/android-xr-prillid-vs-peakomplekt-vaade.gif"
+                 alt="Erinevus XR-prillide läbipaistva vaate ja XR-peakomplekti täisvaate vahel"
+                 loading="lazy">
+            <figcaption>
+              Sama sisu, kaks täiesti erinevat kogemust: prillid jätavad reaalse ruumi nähtavaks, peakomplekt asendab kogu vaatevälja.
+            </figcaption>
+          </figure>
+
+          <figure class="figure" style="margin-top:14px">
+            <img src="/assets/img/blog/ai-display-glasses-vs-ar-audio-glasses.webp"
+                 alt="AI-heliprillide ja AR-ekraaniga prillide erinevuse võrdlus"
+                 loading="lazy"
+                 style="object-fit:contain;max-height:600px;background:rgba(11,15,20,.4)">
+            <figcaption>
+              Audio glasses keskenduvad AI-abile läbi heli; display glasses lisavad nähtava ekraani.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="quote-box">
+        <strong>Android XR = platvorm, mitte üks seadmekategooria.</strong>
+      </div>
+
+      <p>
+        See on oluline, sest tavakasutaja võib Android XR-i nähes muidu eeldada,
+        et tegemist on lihtsalt Google’i vastusega Meta Questile.
+      </p>
+
+      <p>
+        Tegelikult on eesmärk palju laiem.
+      </p>
+    </section>
+
+
+    <!-- 3 -->
+    <section id="gemini" class="section reveal">
+      <h2>3. Android XR + Gemini</h2>
+
+      <p>
+        Gemini on Android XR-i juures üks keskseid uusi kihte.
+      </p>
+
+      <p>
+        Mõte ei ole ainult selles, et AI oleks telefonis või arvutis eraldi
+        rakendusena olemas. XR-seade võib kasutada korraga kaamerat, mikrofone,
+        kõlareid, ekraani, telefoniühendust ja muud saadaolevat konteksti.
+      </p>
+
+      <div class="grid4">
+        <div class="card">
+          <div class="pad">
+            <h3>👁️ Kaamera</h3>
+            <p>AI saab kasutaja loal saada visuaalset infot ümbritseva kohta.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🎙️ Mikrofon</h3>
+            <p>Häälest saab loomulikum viis AI-ga suhtlemiseks.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🔊 Heli</h3>
+            <p>Vastused ja juhised võivad tulla otse prillidest.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>📱 Kontekst</h3>
+            <p>AI võib arvestada nähtavat, kuuldavat ja kasutaja tegevust.</p>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        See võimaldab näiteks:
+      </p>
+
+      <ul>
+        <li>küsida, mida kaamera ees nähakse;</li>
+        <li>saada abi navigeerimisel;</li>
+        <li>saada tõlget või subtiitreid;</li>
+        <li>saata või lugeda sõnumeid;</li>
+        <li>küsida nähtava objekti kohta;</li>
+        <li>saada kontekstitundlikku abi;</li>
+        <li>kasutada AI-d pärismaailmas liikumise ajal.</li>
+      </ul>
+
+      <figure class="figure" style="margin-top:16px">
+        <img src="/assets/img/blog/gemini-android-xr-kontekstuaalne-abi.webp"
+             alt="Gemini Android XR-is annab kontekstitundlikku abi selle põhjal, mida kaamera näeb">
+        <figcaption>
+          Gemini Android XR-is saab aru, mida sa näed, ja vastab konteksti arvestades.
+        </figcaption>
+      </figure>
+
+      <div class="quote-box green">
+        <strong>„VR-is lähed sina digitaalsesse maailma. AI-prillides tuleb digitaalne abi sinu pärisellu.“</strong>
+      </div>
+    </section>
+
+
+    <!-- 4 -->
+    <section id="google-play" class="section reveal">
+      <h2>4. Google Play – Android tuleb XR-i kaasa</h2>
+
+      <p>
+        Android XR-i üks tugevamaid ideid on see, et rakenduste ökosüsteemi
+        ei alustata nullist.
+      </p>
+
+      <p>
+        Olemasolevad Androidi rakendused võivad Android XR-is töötada näiteks
+        <strong>2D-paneelidena</strong>.
+      </p>
+
+      <div class="xr-flow">
+        <div class="xr-flow-item">
+          <strong>1. Tavaline Androidi äpp</strong>
+          <p>2D-paneel ruumis</p>
+        </div>
+
+        <div class="xr-flow-item">
+          <strong>2. XR-iks kohandatud äpp</strong>
+          <p>Ruumiline kasutajaliides</p>
+        </div>
+
+        <div class="xr-flow-item">
+          <strong>3. Täis-XR-äpp</strong>
+          <p>3D + spatial audio</p>
+        </div>
+
+        <div class="xr-flow-item">
+          <strong>4. Keskkonnaga seotud XR</strong>
+          <p>Käed + ruum + objektid</p>
+        </div>
+      </div>
+
+      <div class="quote-box">
+        <strong>
+          „Android XR-i suur mõte ei ole teha uusi XR-äppe nullist, vaid tuua
+          olemasolev Androidi ökosüsteem järk-järgult ruumi.“
+        </strong>
+      </div>
+
+      <p>
+        See tähendab, et XR-i kasutuselevõtt ei pea sõltuma ainult sellest,
+        kui palju spetsiaalselt XR-i jaoks loodud rakendusi parasjagu saadaval on.
+      </p>
+    </section>
+
+
+    <!-- 5 -->
+    <section id="jetpack" class="section reveal">
+      <h2>5. Jetpack XR SDK – kuidas Androidi äpp ruumiliseks saab?</h2>
+
+      <p>
+        <strong>Jetpack XR SDK</strong> on Androidi arendajatele mõeldud
+        tööriistakomplekt, mille abil saab olemasolevatele Androidi rakendustele
+        XR-võimalusi lisada.
+      </p>
+
+      <p>
+        See ei ole uus programmeerimiskeel ega ühe klikiga 3D-konverter.
+      </p>
+
+      <div class="layer-stack">
+        <div class="layer">
+          <strong>Androidi äpp</strong>
+          Tavaline Androidi rakendus.
+        </div>
+
+        <div class="layer platform">
+          <strong>2D-paneel XR-is</strong>
+          Olemasolev rakendus saab töötada ruumis paikneva aknana.
+        </div>
+
+        <div class="layer sdk">
+          <strong>Ruumiline kasutajaliides</strong>
+          Jetpack XR SDK abil saab lisada XR-spetsiifilisi võimalusi.
+        </div>
+
+        <div class="layer arcore">
+          <strong>Täielik XR-kogemus</strong>
+          3D, ruumiline heli, käed, ankrud ja keskkonnaga seotud interaktsioonid.
+        </div>
+      </div>
+
+      <p>
+        Jetpack XR SDK abil saab rakendusele lisada näiteks:
+      </p>
+
+      <ul>
+        <li>spatial windows;</li>
+        <li>3D-objekte;</li>
+        <li>ruumilist heli;</li>
+        <li>kätega suhtlemist;</li>
+        <li>ankruid;</li>
+        <li>keskkonnaga seotud interaktsioone;</li>
+        <li>muid XR-funktsioone.</li>
+      </ul>
+
+      <div class="quote-box green">
+        <strong>
+          Androidi arendaja ei pea olemasolevat rakendust tingimata nullist ümber
+          kirjutama, et XR-i võimalusi kasutama hakata.
+        </strong>
+      </div>
+    </section>
+
+
+    <!-- 6 -->
+    <section id="arcore" class="section reveal">
+      <h2>6. ARCore for Jetpack XR – kuidas äpp ruumi mõistab?</h2>
+
+      <p>
+        Siin tuleb eristada kolme asja.
+      </p>
+
+      <div class="grid4">
+        <div class="card">
+          <div class="pad">
+            <h3>Android XR</h3>
+            <p><strong>Platvorm.</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Jetpack XR SDK</h3>
+            <p><strong>Tööriistad rakenduse XR-iks kohandamiseks.</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>ARCore for Jetpack XR</h3>
+            <p><strong>Tööriistad füüsilise keskkonna tajumiseks.</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Rakendus</h3>
+            <p><strong>See kasutab neid võimalusi üheks kogemuseks.</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        ARCore võimaldab rakendusel saada infot füüsilise ruumi kohta.
+      </p>
+
+      <ul>
+        <li>kus asub pind;</li>
+        <li>kuhu saab virtuaalse objekti paigutada;</li>
+        <li>kuidas objekt füüsilise ruumiga seotud on;</li>
+        <li>kuidas digitaalne objekt ruumis paikneb.</li>
+      </ul>
+
+      <p>
+        Näiteks võib virtuaalse objekti asetada lauale ning see jääb sinna
+        ruumis „ankurdatuna“.
+      </p>
+
+      <div class="quote-box">
+        <strong>
+          Android XR annab platvormi, Jetpack XR SDK aitab rakendusel XR-is
+          töötada ning ARCore aitab rakendusel füüsilist maailma mõista.
+        </strong>
+      </div>
+    </section>
+
+
+    <!-- 7 -->
+    <section id="seadmed" class="section reveal">
+      <h2>7. Android XR seadmed päriselus</h2>
+
+      <p>
+        Android XR-i mõistmiseks tuleb vaadata ka seda, milliste seadmeteni
+        platvorm päriselt jõuab.
+      </p>
+
+      <div class="device-grid">
+
+        <div class="device-card headset">
+          <span class="device-label">XR-peakomplekt</span>
+          <h3>🥽 <a href="/ostujuhid/samsung-galaxy-xr-ulevaade.html">Galaxy XR</a></h3>
+
+          <ul>
+            <li>täielik XR-peakomplekt;</li>
+            <li>Android XR-i esimene oluline kommertslik näide;</li>
+            <li>mõeldud immersiivseks kasutuseks;</li>
+            <li>rohkem Meta Quest’i tüüpi kasutuskogemus.</li>
+          </ul>
+
+          <p>
+            Galaxy XR näitab Android XR-i peakomplekti suunda.
+          </p>
+        </div>
+
+        <div class="device-card glasses">
+          <span class="device-label">Wired XR-prillid</span>
+          <h3>👓 <a href="/ostujuhid/xreal-aura-ulevaade.html">XREAL AURA</a></h3>
+
+          <ul>
+            <li>juhtmega XR-prillid;</li>
+            <li>Android XR;</li>
+            <li>spatial computing;</li>
+            <li>70° diagonaalne FOV;</li>
+            <li>prillide kujuline seade;</li>
+            <li>ühendub juhtmega kaasneva compute puck'iga.</li>
+          </ul>
+
+          <p>
+            AURA on oluline, sest see näitab, et Android XR ei pea tähendama
+            suurt peakomplekti.
+          </p>
+        </div>
+
+        <div class="device-card display">
+          <span class="device-label">Display glasses</span>
+          <h3>🕶️ Ekraaniga AI-prillid</h3>
+
+          <p>
+            Need on kergemad igapäevaseks kasutuseks mõeldud AI-prillid,
+            millel on väike ekraan või ekraanikiht.
+          </p>
+
+          <p>Eesmärk on pigem:</p>
+
+          <ul>
+            <li>teated;</li>
+            <li>juhised;</li>
+            <li>tõlge;</li>
+            <li>lühike info;</li>
+            <li>kontekstipõhine AI abi.</li>
+          </ul>
+
+          <p>
+            Ekraaniga AI-prillide täpsed tehnilised andmed (vaateväli,
+            resolutsioon, värskendussagedus) ei ole veel ametlikult kinnitatud.
+          </p>
+        </div>
+
+        <div class="device-card audio">
+          <span class="device-label">Audio glasses</span>
+          <h3>🔊 AI-prillid ilma ekraanita</h3>
+
+          <p>
+            Need võivad välja näha väga tavaliste prillide moodi, kuid sisaldavad:
+          </p>
+
+          <ul>
+            <li>kaamerat;</li>
+            <li>mikrofone;</li>
+            <li>kõlareid;</li>
+            <li>AI/Gemini integratsiooni;</li>
+            <li>telefoniühendust.</li>
+          </ul>
+
+          <div class="quote-box green">
+            <strong>
+              „Need on eelkõige AI sinu kõrvas ja kaameras, mitte virtuaalne
+              ekraan sinu ees.“
+            </strong>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 8 -->
+    <section id="horizon" class="section reveal">
+      <h2>8. Android XR vs Meta Horizon OS</h2>
+
+      <p>
+        Android XR ja Horizon OS on kaks erinevat platvormi lähenemist XR-ile.
+        Siin on mõistlik võrrelda nende põhimõtteid ilma üht või teist
+        „võitjaks“ kuulutamata.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Teema</th>
+              <th>Android XR</th>
+              <th>Meta Horizon OS</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Platvormi looja</td>
+              <td>Google</td>
+              <td>Meta</td>
+            </tr>
+
+            <tr>
+              <td>Alus</td>
+              <td>Android</td>
+              <td>Android (kohandatud AOSP fork)</td>
+            </tr>
+
+            <tr>
+              <td>Seadmete suund</td>
+              <td>XR-peakomplektid, juhtmega XR-prillid, display- ja audio-prillid</td>
+              <td>Meta Quest ja teised Horizon OS-i seadmed</td>
+            </tr>
+
+            <tr>
+              <td>Androidi rakendused</td>
+              <td>Paljud olemasolevad Androidi rakendused saavad töötada 2D XR-rakendustena</td>
+              <td>Androidi rakendusi saab Horizon OS-ile kohandada ja avaldada Meta Horizon Store'is</td>
+            </tr>
+
+            <tr>
+              <td>Rakenduspood</td>
+              <td>Google Play</td>
+              <td>Meta Horizon Store</td>
+            </tr>
+
+            <tr>
+              <td>AI</td>
+              <td>Gemini</td>
+              <td>Meta AI</td>
+            </tr>
+
+            <tr>
+              <td>Arendustööriistad</td>
+              <td>Jetpack XR SDK, ARCore, OpenXR, Unity</td>
+              <td>Meta Horizon SDK-d, OpenXR, Unity</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="comparison-note">
+        Kõige olulisem erinevus on lähenemises: Android XR püüab siduda XR-i
+        laiemalt Androidi ökosüsteemiga ja erinevate seadmeklassidega.
+      </p>
+
+      <p>
+        Horizon OS-iga seadmeid saab Eestis osta näiteks lehtedelt
+        <a href="/osta/meta-quest-3.html">Meta Quest 3</a> ja
+        <a href="/osta/meta-quest-3s.html">Meta Quest 3S</a>.
+      </p>
+    </section>
+
+
+    <!-- 9 -->
+    <section id="kasutus" class="section reveal">
+      <h2>9. Mida saab Android XR-iga teha?</h2>
+
+      <div class="four-types">
+
+        <div class="card">
+          <div class="pad">
+            <h3>🖥️ Töö</h3>
+
+            <p>
+              Android XR võib olla uus viis virtuaalse tööruumi kasutamiseks.
+            </p>
+
+            <ul>
+              <li>virtuaalne töölaud;</li>
+              <li>mitu akent;</li>
+              <li>veebibrauser ja dokumendid;</li>
+              <li>suhtlusvahendid ja videokõned;</li>
+              <li>suur virtuaalne ekraan.</li>
+            </ul>
+
+            <p>
+              Näiteks võib AURA-taolise seadme puhul mõelda:
+              <strong>sülearvuti + klaviatuur + hiir + suur virtuaalne tööruum.</strong>
+              XREAL näitas Google I/O 2026 üritusel ka AURA ühendamist
+              sülearvutiga DisplayPorti kaudu.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🎬 Filmid ja video</h3>
+
+            <ul>
+              <li>suur virtuaalne ekraan;</li>
+              <li>videote vaatamine;</li>
+              <li>3D-sisu;</li>
+              <li>virtuaalne kinokeskkond.</li>
+            </ul>
+
+            <p>
+              See võib olla eriti huvitav reisil, kus suur privaatne ekraan
+              on praktilisem kui füüsiline monitor.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🎮 Mängud</h3>
+
+            <p>
+              Rakenduste areng võib liikuda:
+            </p>
+
+            <div class="android-diagram">2D Androidi mäng
+      ↓
+XR-iks kohandatud mäng
+      ↓
+täielik XR-mäng</div>
+
+            <p>
+              Seega ei pea Android XR-i mängukogemus algama kohe täielikust
+              3D-XR-ist.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🤖 Igapäevane AI</h3>
+
+            <ul>
+              <li>kontekstitundlik abi Geminiga;</li>
+              <li>tõlge;</li>
+              <li>navigeerimine;</li>
+              <li>sõnumid.</li>
+            </ul>
+
+            <p>
+              Aluseks on tavaliselt seadme kaamera, mikrofonid ja kõlarid.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <figure class="figure reveal" style="margin-top:20px">
+        <img src="/assets/img/blog/xreal-aura-air-virtual-desktop-android-xr.webp"
+             alt="XREAL AURA virtuaalne töölaud Android XR-iga"
+             loading="lazy">
+        <figcaption>
+          Android XR-iga saab suure virtuaalse tööruumi tuua kaasa igale poole.
+        </figcaption>
+      </figure>
+
+      <div class="quote-box green">
+        <strong>
+          „XR ei ole enam ainult koht, kuhu minna mängima. Sellest võib saada
+          uus viis, kuidas Androidi rakendusi ja digitaalset infot pärismaailmaga
+          koos kasutada.“
+        </strong>
+      </div>
+    </section>
+
+
+    <!-- 10 -->
+    <section id="praegu" class="section reveal">
+      <h2>10. Kus Android XR praegu seisab?</h2>
+
+      <p>
+        Android XR-i puhul on eriti oluline eristada seda, mis on juba olemas,
+        sellest, mis alles areneb.
+      </p>
+
+      <div class="grid4">
+
+        <div class="card">
+          <div class="pad">
+            <h3>Praegu</h3>
+            <ul>
+              <li>Galaxy XR on kommertstoode.</li>
+              <li>Android XR platvorm on reaalselt kasutatav.</li>
+              <li>Google Play / Androidi rakenduste tugi on oluline osa platvormist.</li>
+              <li>Arendustööriistad on edasi arenenud.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>2026. aasta sügis</h3>
+            <ul>
+              <li>XREAL AURA on tulemas.</li>
+              <li>AURA on Android XR-i juhtmega XR-prillide suuna oluline näide.</li>
+              <li>Euroopa saadavus järgneb esimesele turuletoomise lainele.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Arenev osa</h3>
+            <ul>
+              <li>audio glasses;</li>
+              <li>display glasses;</li>
+              <li>tootjate lõplikud kommertsmudelid;</li>
+              <li>rakenduste ökosüsteem;</li>
+              <li>uued AI-võimalused.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Oluline piir</h3>
+            <p>
+              Kõik Android XR-i seadmekategooriad ei ole veel samal tasemel
+              valmis ja müügil. Mõne kategooria täpne riistvara ja kommertsvorm
+              on alles kujunemas.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="quote-box warn">
+        <strong>
+          Android XR-i ei tasu kirjeldada nii, nagu oleks kogu seadmeökosüsteem
+          juba valmis. Platvorm areneb kiiresti ning osa seadmeklasse on alles
+          tulemas.
+        </strong>
+      </div>
+
+      <p>
+        Kui plaanid VR-prille osta juba praegu, tasub Android XR-i pigem
+        jälgida. Ostuotsuse tegemisel aitab sind see juhend:
+      </p>
+
+      <div class="btnrow" style="margin-top:16px">
+        <a class="btn primary" href="/ostujuhid/kuidas-valida-vr-prille.html">🧭 Kuidas valida VR-prille</a>
+      </div>
+    </section>
+
+
+    <!-- 11 -->
+    <section id="tulevik" class="section reveal">
+      <h2>11. Kuhu Android XR liigub?</h2>
+
+      <p>
+        Android XR proovib ühendada:
+      </p>
+
+      <div class="grid4">
+        <div class="card">
+          <div class="pad">
+            <h3>Android</h3>
+            <p>Küps rakenduste ja seadmete ökosüsteem.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Gemini</h3>
+            <p>AI, mis võib muutuda XR-i loomulikuks kasutajaliideseks.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Spatial computing</h3>
+            <p>Digitaalse info sidumine füüsilise ruumiga.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>XR-seadmed</h3>
+            <p>Peakomplektidest prillide ja AI-seadmeteni.</p>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        Tulevik ei pruugi tähendada üht suurt universaalset VR-peakomplekti.
+      </p>
+
+      <div class="quote-box">
+        <strong>
+          „Tuleviku XR-seade ei pea olema tingimata suur VR-peakomplekt.
+          See võib olla sama hästi tavalise prilli kujuline seade, mis oskab
+          näha, kuulda, kuvada ja mõista seda, mis sinu ümber toimub.“
+        </strong>
+      </div>
+
+      <p>
+        AURA on selles arengus huvitav vahepealne vorm:
+        <strong>tavalise prilli kujuline + spatial computing + suur virtuaalne tööruum.</strong>
+      </p>
+    </section>
+
+
+    <!-- 12 -->
+    <section id="prillid" class="section reveal">
+      <h2>12. AI-prillid vs spatial-computing'u prillid</h2>
+
+      <p>
+        See on üks lihtsamaid viise kogu Android XR-i seadmevalikut mõista.
+        Kõik prillid ei püüa teha sama asja.
+      </p>
+
+      <div class="four-types">
+
+        <div class="card">
+          <div class="pad">
+            <h3>🔊 Audio glasses</h3>
+
+            <h4>„Kuula mind.“</h4>
+
+            <ul>
+              <li>kaamera;</li>
+              <li>mikrofonid;</li>
+              <li>kõlarid;</li>
+              <li>Gemini;</li>
+              <li>telefoniühendus;</li>
+              <li>ilma ekraanita või väga piiratud visuaalse kihiga.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🕶️ Display glasses</h3>
+
+            <h4>„Näita mulle vajalikku infot.“</h4>
+
+            <ul>
+              <li>kerged;</li>
+              <li>igapäevased;</li>
+              <li>väike ekraan;</li>
+              <li>AI;</li>
+              <li>teated;</li>
+              <li>juhised;</li>
+              <li>tõlge;</li>
+              <li>kontekstuaalne info.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>👓 Wired XR glasses / AURA</h3>
+
+            <h4>„Pane digitaalne ruum minu ümber.“</h4>
+
+            <ul>
+              <li>suur virtuaalne ekraan;</li>
+              <li>spatial computing;</li>
+              <li>rakendused;</li>
+              <li>töö;</li>
+              <li>meedia;</li>
+              <li>mängud;</li>
+              <li>ruumiline kasutus.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>🥽 XR-headset</h3>
+
+            <h4>„Too mind digitaalsesse ruumi.“</h4>
+
+            <ul>
+              <li>tugev immersioon;</li>
+              <li>virtuaalne keskkond;</li>
+              <li>3D;</li>
+              <li>ruumiline arvutamine;</li>
+              <li>täielikum XR-kogemus.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="quote-box green">
+        <strong>
+          See neljane jaotus aitab kiiresti mõista, miks Android XR ei ole
+          lihtsalt „Google’i VR“.
+        </strong>
+      </div>
+    </section>
+
+
+    <!-- 13 -->
+    <section id="yhena" class="section reveal">
+      <h2>13. Android XR ühe lausega</h2>
+
+      <div class="cta-band">
+        <div>
+          <h3 style="font-size:22px;margin-bottom:6px">
+            Android XR ei ole üks prill.
+          </h3>
+
+          <p style="margin:0">
+            See on platvorm terve järgmise põlvkonna XR-seadmete jaoks.
+          </p>
+        </div>
+      </div>
+
+      <div class="quote-box" style="margin-top:20px;">
+        <strong>
+          „Android XR on Google’i platvorm, mis toob Androidi rakendused,
+          Gemini AI ja ruumilise arvutamise erinevatesse XR-seadmetesse –
+          alates audio- ja display-prillidest kuni AURA-taoliste
+          spatial-computing prillide ja täielike XR-peakomplektideni.“
+        </strong>
+      </div>
+
+      <h3>Viis põhipunkti</h3>
+
+      <ol>
+        <li><strong>Android XR ≠ VR-prillid</strong></li>
+        <li><strong>Androidi rakenduste ökosüsteem tuleb XR-i kaasa</strong></li>
+        <li><strong>XR võib tähendada väga erinevaid seadmeid</strong></li>
+        <li><strong>Gemini lisab AI-le konteksti</strong></li>
+        <li><strong>Android XR-i peamine mõte on ökosüsteem, mitte üks konkreetne seade</strong></li>
+      </ol>
+    </section>
+
+
+    <!-- 14 -->
+    <section id="hinnang" class="section reveal">
+      <h2>14. Minu hinnang</h2>
+
+      <div class="cta-band">
+        <div>
+          <h3 style="font-size:22px;margin-bottom:6px">
+            Android XR-i kõige huvitavam osa ei ole üks konkreetne seade.
+          </h3>
+
+          <p style="margin:0">
+            Huvitav on <strong>platvormi arhitektuur</strong>.
+          </p>
+        </div>
+      </div>
+
+      <p>
+        Kui Google suudab platvormi tasandil ühendada:
+      </p>
+
+      <div class="grid4">
+        <div class="card">
+          <div class="pad">
+            <h3>Androidi rakendused</h3>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Gemini</h3>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>Spatial computing</h3>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h3>AI-prillid + XR-peakomplektid</h3>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        siis võib sellest kujuneda Androidi järgmine oluline kasutusviis.
+      </p>
+
+      <p>
+        AURA näitab seejuures, et spatial computing ei pea tingimata tähendama
+        suurt peakomplekti – seda saab tuua ka prillide kujulisse seadmesse.
+      </p>
+
+      <div class="quote-box green">
+        <strong>
+          Samas on Android XR alles arenev platvorm.
+        </strong>
+        Seadmekategooriad, rakenduste tugi ja kasutusmudelid võivad lähiajal
+        kiiresti muutuda.
+      </div>
+
+      <p>
+        Seetõttu tasub Android XR-i vaadata pigem kui
+        <strong>uut Androidi suunda</strong>, mitte kui juba lõplikult valmis toodet.
+      </p>
+    </section>
+
+
+    <!-- Lõpu visuaal -->
+    <figure class="figure reveal">
+      <a href="/ostujuhid/xreal-aura-ulevaade.html" style="display:block;color:inherit;text-decoration:none">
+        <img src="/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp"
+             alt="Android XR ja XREAL AURA spatial computing"
+             loading="lazy">
+        <figcaption>
+          Android XR-i üks huvitavaid suundi on tuua ruumiline arvutamine
+          prillivormis seadmetesse.
+          <span style="text-decoration:underline">Loe XREAL AURA ülevaadet →</span>
+        </figcaption>
+      </a>
+    </figure>
+
+
+    <!-- KOKKUVÕTE -->
+    <section class="section reveal">
+      <h2>Android XR – Androidi järgmine suund?</h2>
+
+      <blockquote class="quote-box" style="margin:0 0 14px;">
+        Android XR-i mõte ei ole lihtsalt teha veel üks VR-platvorm.
+        Selle ambitsioon on ühendada Androidi rakendused, Gemini AI,
+        ruumiline arvutamine ja väga erinevad seadmeklassid üheks
+        laiemaks ökosüsteemiks.
+      </blockquote>
+
+      <blockquote class="quote-box green" style="margin:0;">
+        See tähendab, et tuleviku Android ei pruugi alati olla telefonis
+        või arvutiekraanil. Osa sellest võib olla sinu ümber – ekraaniga
+        prillides, ilma ekraanita AI-prillides, spatial-computing'u prillides
+        või täielikus XR-peakomplektis.
+      </blockquote>
+    </section>
+
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq reveal">
+      <h2>❓ Korduma kippuvad küsimused</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Mis on Android XR?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            Android XR on Google’i Androidil põhinev platvorm, mis on loodud
+            XR-peakomplektide, juhtmega XR-prillide, display-prillide ja
+            audio-prillide jaoks.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Kas Android XR on Google’i enda VR-prillid?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            Ei. Android XR on platvorm, mitte üks konkreetne riistvaratoode.
+            Sellel platvormil võivad töötada erinevate tootjate seadmed.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Kas XREAL AURA kasutab Android XR-i?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            Jah. XREAL AURA on Android XR-i juhtmega XR-prillide ehk
+            spatial-computing'u suuna näide.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Kas tavalised Androidi äpid töötavad Android XR-is?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            Paljud olemasolevad Androidi rakendused võivad töötada XR-is
+            2D-paneelidena. Spetsiaalselt XR-i jaoks kohandatud rakendused
+            saavad kasutada rohkem ruumilisi võimalusi.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Kas kõik Android XR-i rakendused peavad olema 3D?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            Ei. Rakendus võib olla lihtsalt 2D-paneel. Täielik XR-rakendus
+            võib kasutada 3D-objekte, ruumilist heli, kätega suhtlemist
+            ja keskkonnateadlikkust.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Mis on Jetpack XR SDK?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            See on Androidi arendajatele mõeldud tööriistakomplekt, millega
+            saab olemasolevatele rakendustele XR-võimalusi lisada.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Mis on ARCore for Jetpack XR?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            See aitab rakendustel füüsilist keskkonda tajuda ja sellega
+            arvestada – näiteks paigutada virtuaalseid objekte pärisruumi.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Mis vahe on audio- ja display-prillidel?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            <strong>Audio-prillid</strong> keskenduvad kaamerale, mikrofonidele,
+            kõlaritele ja AI-le. <strong>Display-prillid</strong> lisavad sellele
+            ka visuaalse infokihi.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Kas Android XR tähendab ainult VR-i?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            Ei. Android XR hõlmab nii immersiivset XR-i kui ka kergemaid AI-prille.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button">
+          Millised Android XR seadmed on praegu olemas?
+        </button>
+
+        <div class="faq-answer">
+          <p>
+            <a href="/ostujuhid/samsung-galaxy-xr-ulevaade.html">Galaxy XR</a> on kommertslik XR-peakomplekt.
+            <a href="/ostujuhid/xreal-aura-ulevaade.html">XREAL AURA</a> on Android XR-i
+            juhtmega XR-prillide suuna 2026. aasta toode. Audio- ja display-prillide
+            ökosüsteem on samal ajal edasi arenemas ning kõikide võimalike tulevaste
+            mudelite lõplikud omadused ei ole veel avalikud.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <p class="meta-info">
+      Avaldatud:
+      <time datetime="2026-09-18">18. september 2026</time>
+      · Lugemisaeg: ~10 min
+    </p>
+
+  </article>
+</main>
+
+
+<button id="scrollTopBtn" type="button" aria-label="Tagasi üles">↑</button>
+
+
+<footer>
+  <div class="wrap">
+
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/">Avaleht</a>
+      <a href="/ostujuhid/">Ostujuhid</a>
+      <a href="/vordlused/">Võrdlused</a>
+      <a href="/mangud/">Mängud &amp; Rakendused</a>
+      <a href="/blog/">Blogi</a>
+    </nav>
+
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+
+    <div class="footrow">
+      <div>
+        © <span id="year"></span>
+        <a href="/" style="color:var(--cta);">
+          Virtuaalne reaalsus Eestis – virtuaalnereaalsus.ee
+        </a>
+        &nbsp;·&nbsp;
+        <a href="/autor/andres-liiv.html" style="color:var(--muted);">
+          Autor: Andres Liiv
+        </a>
+      </div>
+
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">
+          Affiliate avalikustus
+        </a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+
+<!-- Affiliate Modal -->
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+
+    <button class="modal-close"
+            onclick="closeAffiliateModal(event)"
+            aria-label="Sulge">
+      &#x2715;
+    </button>
+
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">
+        💡 Läbipaistvuse huvides
+      </h3>
+
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">
+        See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu,
+        võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.
+      </p>
+
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);">
+        <strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong>
+      </p>
+    </div>
+
+    <div style="padding:0 24px 24px;">
+      <button class="btn primary"
+              onclick="closeAffiliateModal(event)"
+              style="width:100%;margin-top:8px;">
+        Olen teadlik
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<script>
+function openAffiliateModal(){
+  document.getElementById("affiliateModal").classList.add("show");
+  document.body.style.overflow="hidden";
+}
+
+function closeAffiliateModal(e){
+  const m=document.getElementById("affiliateModal");
+
+  if(
+    e.target===m ||
+    e.target.classList.contains("modal-close") ||
+    e.target.classList.contains("btn")
+  ){
+    m.classList.remove("show");
+    document.body.style.overflow="";
+  }
+}
+
+document.addEventListener("keydown",(e)=>{
+  if(e.key==="Escape"){
+    const m=document.getElementById("affiliateModal");
+
+    if(m.classList.contains("show")){
+      m.classList.remove("show");
+      document.body.style.overflow="";
+    }
+  }
+});
+</script>
+
+
+<script>
+// Progress bar
+window.addEventListener(
+  'scroll',
+  ()=>{
+    const s=document.documentElement.scrollTop;
+    const h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+    const p=document.getElementById('progress-bar');
+
+    if(p){
+      p.style.width=(h ? s/h*100 : 0)+'%';
+    }
+  },
+  {passive:true}
+);
+
+
+// Back to top
+const scrollBtn=document.getElementById('scrollTopBtn');
+
+if(scrollBtn){
+  window.addEventListener(
+    'scroll',
+    ()=>{
+      scrollBtn.classList.toggle('show',window.scrollY>500);
+    },
+    {passive:true}
+  );
+
+  scrollBtn.addEventListener(
+    'click',
+    ()=>{
+      window.scrollTo({
+        top:0,
+        behavior:'smooth'
+      });
+    }
+  );
+}
+
+
+// Hamburger
+const hamburger=document.getElementById('hamburger');
+const navMenu=document.getElementById('nav-menu');
+const hamburgerIcon=document.getElementById('hamburgerIcon');
+
+if(hamburger && navMenu){
+
+  hamburger.addEventListener(
+    'click',
+    ()=>{
+      const open=navMenu.classList.toggle('nav-open');
+
+      hamburger.setAttribute(
+        'aria-expanded',
+        open
+      );
+
+      if(hamburgerIcon){
+        hamburgerIcon.textContent=open?'✕':'☰';
+      }
+    }
+  );
+
+  navMenu.querySelectorAll('a').forEach(
+    a=>a.addEventListener(
+      'click',
+      ()=>{
+        navMenu.classList.remove('nav-open');
+        hamburger.setAttribute('aria-expanded','false');
+
+        if(hamburgerIcon){
+          hamburgerIcon.textContent='☰';
+        }
+      }
+    )
+  );
+
+  document.addEventListener(
+    'click',
+    e=>{
+      if(
+        !hamburger.contains(e.target) &&
+        !navMenu.contains(e.target)
+      ){
+        navMenu.classList.remove('nav-open');
+        hamburger.setAttribute('aria-expanded','false');
+
+        if(hamburgerIcon){
+          hamburgerIcon.textContent='☰';
+        }
+      }
+    }
+  );
+}
+
+
+// FAQ
+for(
+  const item of document.querySelectorAll('.faq-item')
+){
+  const b=item.querySelector('.faq-question');
+
+  if(b){
+    b.addEventListener(
+      'click',
+      ()=>{
+        const active=item.classList.contains('active');
+
+        document
+          .querySelectorAll('.faq-item')
+          .forEach(i=>i.classList.remove('active'));
+
+        if(!active){
+          item.classList.add('active');
+        }
+      }
+    );
+  }
+}
+
+
+// Sticky TOC
+(function(){
+
+  const toc=document.getElementById('stickyToc');
+
+  if(!toc)return;
+
+  const links=[
+    ...toc.querySelectorAll('a[href^="#"]')
+  ];
+
+  const headings=links
+    .map(
+      link=>({
+        link,
+        el:document.getElementById(
+          link.getAttribute('href').slice(1)
+        )
+      })
+    )
+    .filter(x=>x.el);
+
+  let locked=false;
+  let timer;
+
+  function update(){
+
+    if(locked)return;
+
+    const threshold=
+      (parseInt(
+        getComputedStyle(document.documentElement)
+          .getPropertyValue('--header-height')
+      )||160)+40;
+
+    let current=null;
+
+    for(const x of headings){
+      if(
+        x.el.getBoundingClientRect().top<=threshold
+      ){
+        current=x.link;
+      }
+    }
+
+    links.forEach(
+      l=>l.classList.remove('active')
+    );
+
+    if(current){
+      current.classList.add('active');
+    }
+  }
+
+  links.forEach(
+    link=>link.addEventListener(
+      'click',
+      ()=>{
+        locked=true;
+
+        links.forEach(
+          l=>l.classList.remove('active')
+        );
+
+        link.classList.add('active');
+
+        clearTimeout(timer);
+
+        timer=setTimeout(
+          ()=>{
+            locked=false;
+            update();
+          },
+          1200
+        );
+      }
+    )
+  );
+
+  window.addEventListener(
+    'scroll',
+    ()=>{
+      toc.classList.toggle(
+        'active',
+        window.scrollY>200
+      );
+
+      update();
+    },
+    {passive:true}
+  );
+
+  toc.classList.toggle(
+    'active',
+    window.scrollY>200
+  );
+
+  update();
+
+})();
+
+
+// Reveal
+(function(){
+
+  const els=document.querySelectorAll('.reveal');
+
+  if(!els.length)return;
+
+  const ob=new IntersectionObserver(
+    entries=>{
+      entries.forEach(
+        e=>{
+          if(e.isIntersecting){
+            e.target.classList.add('visible');
+            ob.unobserve(e.target);
+          }
+        }
+      );
+    },
+    {
+      threshold:.08
+    }
+  );
+
+  els.forEach(
+    e=>ob.observe(e)
+  );
+
+})();
+</script>
+
+</body>
+</html>

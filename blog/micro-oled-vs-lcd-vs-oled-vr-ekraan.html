@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Micro-OLED vs OLED vs LCD – mis vahe on VR-ekraanidel? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Micro-OLED vs OLED vs LCD VR-prillides – mis vahe on päriselt? Miks PSVR2 OLED on parem kui Quest 3 LCD? Selge selgitus 2026." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="Micro-OLED vs OLED vs LCD VR-ekraanid – mis vahe on päriselt?" />
+  <meta property="og:description" content="Micro-OLED vs OLED vs LCD VR-prillides – selge selgitus algajale ja entusiastile. Millise ekraaniga VR-prillid on sinu jaoks õiged?" />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* Ekraanitehnoloogia kaardid */
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .tech-card {
+      border-radius: 14px;
+      padding: 20px;
+      border: 1px solid;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tech-card.lcd {
+      background: rgba(96,165,250,0.06);
+      border-color: rgba(96,165,250,0.25);
+    }
+    .tech-card.oled {
+      background: rgba(167,139,250,0.06);
+      border-color: rgba(167,139,250,0.25);
+    }
+    .tech-card.micro {
+      background: rgba(34,211,238,0.06);
+      border-color: rgba(34,211,238,0.25);
+    }
+    .tech-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .tech-card.lcd .tech-label { color: #60a5fa; }
+    .tech-card.oled .tech-label { color: #a78bfa; }
+    .tech-card.micro .tech-label { color: #22d3ee; }
+    .tech-name {
+      font-size: 20px;
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--text);
+    }
+    .tech-price-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      width: fit-content;
+    }
+    .tech-card.lcd .tech-price-tag { background: rgba(96,165,250,0.12); color: #60a5fa; border: 1px solid rgba(96,165,250,0.25); }
+    .tech-card.oled .tech-price-tag { background: rgba(167,139,250,0.12); color: #a78bfa; border: 1px solid rgba(167,139,250,0.25); }
+    .tech-card.micro .tech-price-tag { background: rgba(34,211,238,0.12); color: #22d3ee; border: 1px solid rgba(34,211,238,0.25); }
+    .tech-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-top: 4px;
+    }
+    .tech-devices {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--stroke);
+    }
+    .tech-devices strong { color: var(--text); }
+
+    /* Omaduste võrdlusriba */
+    .prop-bar-wrap { margin: 8px 0; }
+    .prop-label { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    .prop-bar { height: 8px; border-radius: 4px; background: rgba(255,255,255,0.07); overflow: hidden; }
+    .prop-fill { height: 100%; border-radius: 4px; }
+    .fill-lcd  { background: linear-gradient(90deg, #3b82f6, #60a5fa); }
+    .fill-oled { background: linear-gradient(90deg, #7c3aed, #a78bfa); }
+    .fill-micro { background: linear-gradient(90deg, #0891b2, #22d3ee); }
+
+    /* Võrdlustabel */
+    .comp-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; }
+    .comp-table th { padding: 11px 14px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--stroke); text-align: left; }
+    .comp-table th.lcd-h { color: #60a5fa; }
+    .comp-table th.oled-h { color: #a78bfa; }
+    .comp-table th.micro-h { color: #22d3ee; }
+    .comp-table td { padding: 11px 14px; border-bottom: 1px solid var(--stroke); vertical-align: top; color: var(--muted); }
+    .comp-table tr:last-child td { border-bottom: none; }
+    .comp-table td.row-label { font-weight: 700; color: var(--text); width: 130px; }
+    .comp-table td.lcd-v { color: #93c5fd; }
+    .comp-table td.oled-v { color: #c4b5fd; }
+    .comp-table td.micro-v { color: #67e8f9; }
+    .comp-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .win-badge { display: inline-flex; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 10px; margin-left: 5px; vertical-align: middle; }
+    .win-lcd   { background: rgba(96,165,250,0.12); color: #60a5fa; border: 1px solid rgba(96,165,250,0.25); }
+    .win-oled  { background: rgba(167,139,250,0.12); color: #a78bfa; border: 1px solid rgba(167,139,250,0.25); }
+    .win-micro { background: rgba(34,211,238,0.12); color: #22d3ee; border: 1px solid rgba(34,211,238,0.25); }
+
+    /* Seadme soovituskaardid */
+    .device-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .device-rec {
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .device-rec-type { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+    .device-rec-name { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+    .device-rec-why { font-size: 12px; color: var(--muted); line-height: 1.4; }
+
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+    .reveal { transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    main.wrap > section, main.wrap > div { margin-bottom: 20px; }
+
+    @media (max-width: 640px) {
+      .tech-grid { grid-template-columns: 1fr; }
+      .device-rec-grid { grid-template-columns: 1fr; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"
+    },{
+      "@type": "ListItem", "position": 2, "name": "Blogi", "item": "https://virtuaalnereaalsus.ee/blog/"
+    },{
+      "@type": "ListItem", "position": 3, "name": "Micro-OLED vs OLED vs LCD VR-ekraanid", "item": "https://virtuaalnereaalsus.ee/blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html"
+    }]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html"
+    },
+        "headline": "Micro-OLED vs OLED vs LCD – mis vahe on VR-ekraanidel?",
+    "description": "Micro-OLED vs OLED vs LCD VR-prillides – selge selgitus. Miks PSVR2 OLED on parem kui Quest 3 LCD? Millal tasub Micro-OLED eest rohkem maksta?",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-03-10",
+    "dateModified": "2026-03-10",
+    "url": "https://virtuaalnereaalsus.ee/blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html",
+    "image": "https://virtuaalnereaalsus.ee/assets/og/og-default.png"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mis vahe on OLED ja LCD ekraanidel VR-is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OLED kuvab musta värvuse kustutades piksli täielikult – tulemuseks on sügav must ja äärmiselt kõrge kontrastsus. LCD kasutab taustvalgustust, mis ei kustu kunagi täielikult – must jääb hallikaks. VR-is on erinevus kõige märgatavam tumedates stseenides, kosmosemängudes ja õudusmängudes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mis on Micro-OLED ja miks see on parem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Micro-OLED on OLED-tehnoloogia, mis on valmistatud räniplaadile. See võimaldab äärmiselt väikeseid piksleid ja kõrgemat tihedust – pilt on teravamalt selge ja heledus kuni 5000 nit. Apple Vision Pro ja Samsung Galaxy XR kasutavad Micro-OLED ekraane. Hind on kõrge, kuna tootmine on keeruline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas LCD on VR-is alati halvem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mitte tingimata. Meta Quest 3 LCD pancake läätsedega on väga hea ekraan – kõrge resolutsioon (2064×2208 silma kohta), 120Hz ja lai vaateväli. Heledates stseenides ja mängudes ei ole erinevus OLED-iga märgatav. LCD eeliseks on kõrgem heledus ja madalamad tootmiskulud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Millised VR-prillid kasutavad OLED ekraani?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PSVR2 kasutab OLED HDR ekraane – see on tema suurim eelis Quest 3 ees. Samsung Galaxy XR ja Apple Vision Pro kasutavad Micro-OLED ekraane. Meta Quest 3, Quest 3S ja Pico 4 Ultra kasutavad LCD pancake ekraane."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas burn-in on OLED VR-prillides reaalne probleem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Burn-in tekib, kui staatiline pilt on ekraanil väga kaua – see on OLED teoreetiline nõrkus. VR-is on see harv probleem, kuna pilt liigub pidevalt ja seansid on lühikesed. PSVR2 kasutajate seas pole burn-in laialdane probleem olnud. LCD-l burn-in probleemi ei eksisteeri."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Micro-OLED jõuab odavamatesse VR-prillides?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tõenäoliselt jah – aga mitte enne 2027–2028. Tootmiskulud langevad iga aastaga. Praegu on Micro-OLED ainult premium seadmetes (Apple Vision Pro ~3499 €, Samsung Galaxy XR ~1500+ €). Meta on teatanud, et tulevased Quest seadmed võivad kasutada Mixed Reality läätseid koos parema ekraaniga."
+      }
+    }
+  ]
+}
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/blog/micro-oled-vs-oled-vs-lcd-vr-ekraanid-2026.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Micro-OLED vs OLED vs LCD – mis vahe on VR-ekraanidel?",
+  "url": "https://virtuaalnereaalsus.ee/blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html",
+  "description": "Micro-OLED vs OLED vs LCD VR-prillides – mis vahe on päriselt? Miks PSVR2 OLED on parem kui Quest 3 LCD? Selge selgitus 2026.",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+
+<body>
+<div id="progress-bar"></div>
+
+<header>
+  <div class="wrap"><div class="headgrid">
+    <div class="row1">
+      <a href="/index.html" class="logo"><img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227"></a>
+      <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">          <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul></nav>
+      <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+    </div>
+    <div class="row2">
+      <div class="slogan">VR-prillid &bull; Ostujuhid &bull; Mängud</div>
+      <div id="pagefind-container"></div>
+    </div>
+  </div></div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#snippet">✅ Kiirvastus &ndash; kolme lausega</a>
+  <a href="#lcd">📌 LCD &ndash; kuidas töötab ja millal…</a>
+  <a href="#oled">📌 OLED &ndash; miks must on päriselt …</a>
+  <a href="#micro-oled">📌 Micro-OLED &ndash; miks see on tein…</a>
+  <a href="#vordlus">📦 Kolme tehnoloogia võrdlus</a>
+  <a href="#vr-prillid">🖥️ Milline ekraan sobib sulle?</a>
+  <a href="#kkk">🖥️ KKK &ndash; ekraanitehnoloogia VR-i…</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+      <li>Micro-OLED vs OLED vs LCD &ndash;mis vahe on päriselt?</li>
+    </ol>
+  </nav>
+  <article>
+
+<!-- HERO -->
+<section class="card hero-card">
+  <div class="pad hero-flex">
+    <div class="hero-text">
+      <div class="kicker">Ekraanitehnoloogia &bull; VR-selgitus &bull; 2026</div>
+      <h1>Micro-OLED vs OLED vs LCD &ndash;<br><span class="gradient-text">mis vahe on päriselt?</span></h1>
+      <p>
+        Vaatad VR-prillide spetsifikatsioone ja näed kolme sõna:
+        LCD, OLED, Micro-OLED. <strong>Mis vahe on?</strong>
+        Kas see mõjutab sinu kogemust päriselt
+        või on see lihtsalt turunduskeel?
+      </p>
+      <p>
+        Lühivastus: jah, vahe on reaalne &ndash; eriti tumedates stseenides
+        ja musta värvi kuvamisel. Siin on selge selgitus
+        ilma tehnilise žargooniita.
+      </p>
+    </div>
+    <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/blog/micro-oled-vs-oled-vs-lcd-vr-ekraanid-2026.webp"
+           alt="Micro-OLED vs OLED vs LCD VR-ekraanide võrdlus 2026 – ekraanitehnoloogiate erinevused"
+           loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Micro-OLED on VR-ekraanide tipp – must must, ere valge ja piisavalt terav et tekst oleks loetav.</figcaption>
+      </figure>
+  </div>
+</section>
+
+<!-- KIIRLINGID -->
+<div class="quick-links">
+  <a href="#snippet" class="quick-link">⚡ Kiirvastus</a>
+  <a href="#lcd" class="quick-link">🔵 LCD</a>
+  <a href="#oled" class="quick-link">🟣 OLED</a>
+  <a href="#micro-oled" class="quick-link">🩵 Micro-OLED</a>
+  <a href="#vordlus" class="quick-link">📊 Võrdlus</a>
+  <a href="#vr-prillid" class="quick-link">🥽 VR-prillid</a>
+  <a href="#kkk" class="quick-link">❓ KKK</a>
+</div>
+
+<!-- KIIRVASTUS / SNIPPET -->
+<section class="card" id="snippet" style="border-color: rgba(34,211,238,0.3); background: rgba(34,211,238,0.03);">
+  <div class="pad">
+    <h2>Kiirvastus &ndash; kolme lausega</h2>
+    <p style="font-size: 15px; line-height: 1.8;">
+      <strong>LCD</strong> on soodsam, heledamates stseenides hea, aga must jääb alati hallikaks
+      kuna taustvalgustus ei kustu kunagi täielikult.<br>
+      <strong>OLED</strong> kustutab musta piksli täielikult &ndash; tulemuseks on sügav must,
+      kõrge kontrast ja elavam pilt. Enamiku inimeste jaoks märgatav erinevus.<br>
+      <strong>Micro-OLED</strong> on OLED räniplaadil &ndash; äärmiselt tihe, terav ja hele,
+      aga kallis. Praegu ainult premium seadmetes nagu Apple Vision Pro ja Samsung Galaxy XR.
+    </p>
+
+    <div class="tech-grid">
+      <div class="tech-card lcd">
+        <span class="tech-label">LCD</span>
+        <div class="tech-name">Liquid Crystal Display</div>
+        <span class="tech-price-tag">Soodne</span>
+        <p class="tech-desc">Kasutab taustvalgustust ja vedelkristalle. Heledus on kõrge, aga must jääb alati veidi hallikaks.</p>
+        <div class="tech-devices"><strong>VR-prillides:</strong> Meta Quest 3, Quest 3S, Pico 4 Ultra, HTC Vive XR Elite</div>
+      </div>
+      <div class="tech-card oled">
+        <span class="tech-label">OLED</span>
+        <div class="tech-name">Organic Light-Emitting Diode</div>
+        <span class="tech-price-tag">Keskmise hinnaga</span>
+        <p class="tech-desc">Iga piksel kiirgab ise valgust ja kustub täielikult. Sügav must, kõrge kontrast, elavad värvid.</p>
+        <div class="tech-devices"><strong>VR-prillides:</strong> Sony PSVR2, esimene PSVR (2016)</div>
+      </div>
+      <div class="tech-card micro">
+        <span class="tech-label">Micro-OLED</span>
+        <div class="tech-name">Micro-OLED on Silicon</div>
+        <span class="tech-price-tag">Premium</span>
+        <p class="tech-desc">OLED räniplaadil – pikslid on mikroskoopilised. Äärmiselt terav, hele ja kontrastne. Kallis toota.</p>
+        <div class="tech-devices"><strong>VR-prillides:</strong> Apple Vision Pro, Samsung Galaxy XR</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LCD -->
+<section class="card" id="lcd">
+  <div class="pad">
+    <div class="kicker">Kõige levinum VR-ekraan</div>
+    <h2><span class="gradient-text">LCD &ndash; kuidas töötab ja millal piisab?</span></h2>
+
+    <p>
+      LCD (Liquid Crystal Display) on praegu kõige levinuim ekraanitehnoloogia
+      VR-prillides. Meta Quest 3, Quest 3S, Pico 4 Ultra &ndash; kõik kasutavad LCD-d.
+    </p>
+    <p>
+      <strong>Kuidas töötab:</strong> LCD-ekraan kasutab ühte suurt taustvalgustust
+      (tavaliselt LED-id ekraani taga), mis valgustab kogu ekraani ühtlaselt.
+      Vedelkristallid reguleerivad, kui palju valgust läbi lasevad iga piksli jaoks.
+      See tähendab, et isegi täiesti musta piksel laseb veidi valgust läbi
+      &ndash; <strong>täielikult musta on LCD-l võimatu kuvada.</strong>
+    </p>
+    <p>
+      <strong>Mida see VR-is tähendab:</strong> Kosmosestseen, öine maastik,
+      tumedad koopad &ndash; need stseenid näevad LCD-l veidi hallikad.
+      Musta asemel näed tumehalli. Päevavalguses mängudes
+      ja heledates stseenides ei ole vahe märgatav.
+    </p>
+
+    <div style="margin: 20px 0;">
+      <h3 style="font-size: 15px; margin-bottom: 12px;">LCD omadused VR-is</h3>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Heledus</span><span style="color:#60a5fa;">Kõrge ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-lcd" style="width:85%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Kontrast</span><span style="color:#60a5fa;">Keskmine</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-lcd" style="width:55%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Musta sügavus</span><span style="color:#60a5fa;">Madal ⚠️</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-lcd" style="width:35%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Reageerimine (response time)</span><span style="color:#60a5fa;">Hea</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-lcd" style="width:75%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Hind/kvaliteet</span><span style="color:#60a5fa;">Suurepärane ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-lcd" style="width:90%;"></div></div>
+      </div>
+    </div>
+
+    <div class="good-box">
+      <strong>✅ LCD sobib sulle kui:</strong>
+      <span style="color:var(--muted);"> Mängid peamiselt heledaid mänge (spordisimulaatorid, seiklusmängud päevavalguses),
+      eelarve on oluline faktor ja tahad parimat hinna-kvaliteedi suhet.
+      Quest 3 LCD pancake läätsedega on <strong style="color:var(--text);">väga hea ekraan</strong> &ndash;
+      see ei ole "halb", see on lihtsalt erinev.</span>
+    </div>
+  </div>
+</section>
+
+<!-- OLED -->
+<section class="card" id="oled">
+  <div class="pad">
+    <div class="kicker">Sügav must, elav värvid</div>
+    <h2><span class="gradient-text">OLED &ndash; miks must on päriselt must?</span></h2>
+
+    <p>
+      OLED (Organic Light-Emitting Diode) on fundamentaalselt erinev tehnoloogia.
+      Siin <strong>kiirgab iga piksel ise valgust</strong> &ndash; eraldi, iseseisvalt.
+      Kui piksel peab olema must, lülitub see lihtsalt välja. Täielikult.
+    </p>
+    <p>
+      Tulemuseks on <strong>teoreetiliselt lõpmatu kontrastsus</strong> &ndash;
+      valge on hele, must on täiesti pime. VR-is on see erinevus
+      erakordselt märgatav. Kui panid PSVR2 pähe esimest korda
+      pärast Quest 3-t, on reaktsioon enamasti sama:
+      <em>"Wow, see tundub nagu vaatad läbi akna, mitte ekraani."</em>
+    </p>
+    <p>
+      Sony PSVR2 on praegu ainus laialdaselt kättesaadav VR-peakomplekt
+      OLED HDR ekraanidega. Ja see on tema <strong>kõige olulisem eelis</strong>
+      Meta Quest 3 ees &ndash; isegi kui protsessor on aeglasem
+      ja mängukataloog väiksem.
+    </p>
+
+    <div style="margin: 20px 0;">
+      <h3 style="font-size: 15px; margin-bottom: 12px;">OLED omadused VR-is</h3>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Heledus</span><span style="color:#a78bfa;">Keskmine (OLED on piiratum)</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-oled" style="width:65%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Kontrast</span><span style="color:#a78bfa;">Väga kõrge ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-oled" style="width:95%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Musta sügavus</span><span style="color:#a78bfa;">Täiuslik ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-oled" style="width:100%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Reageerimine</span><span style="color:#a78bfa;">Suurepärane ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-oled" style="width:95%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Hind/kvaliteet</span><span style="color:#a78bfa;">Hea</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-oled" style="width:70%;"></div></div>
+      </div>
+    </div>
+
+    <div class="warn-box">
+      <strong>⚠️ OLED üks nõrkus &ndash; burn-in:</strong>
+      <span style="color:var(--muted);"> Pikaajaline staatilise pildi kuvamine võib põhjustada nn "burn-in" ehk
+      kujutise jäljendi ekraanile. VR-is on see harv probleem kuna pilt liigub pidevalt,
+      aga tasub teada. LCD-l burn-in probleemi ei ole.</span>
+    </div>
+
+    <div class="good-box">
+      <strong>✅ OLED sobib sulle kui:</strong>
+      <span style="color:var(--muted);"> Mängid õudus-, kosmose- või atmosfäärikaid mänge,
+      film- ja videokogemus on tähtis, tahad parimat visuaalset immersioonitunnet
+      ja sul on juba PlayStation 5.</span>
+    </div>
+  </div>
+</section>
+
+<!-- MICRO-OLED -->
+<section class="card" id="micro-oled">
+  <div class="pad">
+    <div class="kicker">Ekraanitehnoloogia tipp</div>
+    <h2><span class="gradient-text">Micro-OLED &ndash; miks see on teine tase?</span></h2>
+
+    <p>
+      Micro-OLED on OLED-tehnoloogia järgmine samm.
+      Tavalise OLED ekraani pikslid on valmistatud plastikust või klaasist alusele.
+      Micro-OLED pikslid on valmistatud <strong>räniplaadile (silicon wafer)</strong>
+      &ndash; sama materjal mis protsessorites.
+    </p>
+    <p>
+      See võimaldab teha <strong>äärmiselt väikeseid piksleid</strong> &ndash;
+      tihedus on kuni 3000+ PPI (pixels per inch), võrreldes tavalise OLED
+      ~500 PPI-ga. Tulemuseks on pilt mis on nii terav, et silm
+      ei suuda üksikuid piksleid eristada isegi lähivaates.
+    </p>
+    <p>
+      Lisaks on Micro-OLED <strong>oluliselt heledam</strong> kui tavaline OLED &ndash;
+      kuni 5000 nit võrreldes OLED ~800 nit-iga.
+      See on oluline HDR sisu jaoks ja kasutamisel heledas ruumis.
+    </p>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0;">
+      <div style="background:rgba(34,211,238,0.06);border:1px solid rgba(34,211,238,0.2);border-radius:12px;padding:16px;">
+        <div style="font-size:12px;font-weight:800;color:#22d3ee;margin-bottom:10px;">✅ Micro-OLED eelised</div>
+        <ul style="list-style:none;padding:0;margin:0;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;">
+          <li>→ Äärmiselt terav pilt (3000+ PPI)</li>
+          <li>→ Kõrge heledus (kuni 5000 nit)</li>
+          <li>→ OLED sügav must ja kontrast</li>
+          <li>→ Kiire reageerimine</li>
+          <li>→ Väike füüsiline suurus &ndash; kompaktne seade</li>
+        </ul>
+      </div>
+      <div style="background:rgba(248,113,113,0.06);border:1px solid rgba(248,113,113,0.2);border-radius:12px;padding:16px;">
+        <div style="font-size:12px;font-weight:800;color:#f87171;margin-bottom:10px;">⚠️ Micro-OLED piirangud</div>
+        <ul style="list-style:none;padding:0;margin:0;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;">
+          <li>→ Väga kallis toota</li>
+          <li>→ Praegu ainult ~3500&ndash;4000+ € seadmetes</li>
+          <li>→ Vaateväli võib olla kitsam</li>
+          <li>→ Nõuab keerukamaid läätsi</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin: 20px 0;">
+      <h3 style="font-size: 15px; margin-bottom: 12px;">Micro-OLED omadused VR-is</h3>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Heledus</span><span style="color:#22d3ee;">Erakordne ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-micro" style="width:98%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Kontrast</span><span style="color:#22d3ee;">Erakordne ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-micro" style="width:98%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Pikslite tihedus (teravus)</span><span style="color:#22d3ee;">Parim olemasolev ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-micro" style="width:100%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Musta sügavus</span><span style="color:#22d3ee;">Täiuslik ✅</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-micro" style="width:100%;"></div></div>
+      </div>
+      <div class="prop-bar-wrap">
+        <div class="prop-label"><span>Hind/kvaliteet</span><span style="color:#22d3ee;">Kallis ⚠️</span></div>
+        <div class="prop-bar"><div class="prop-fill fill-micro" style="width:40%;"></div></div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Micro-OLED tulevik:</strong>
+      <span style="color:var(--muted);"> Tootmiskulud langevad iga aastaga.
+      2027&ndash;2028 võib Micro-OLED jõuda keskmise hinnaga VR-prillides.
+      Praegu on see ainult premium segmendis &ndash;
+      Apple Vision Pro (~3499 €) ja Samsung Galaxy XR (~1500&ndash;2000 €).</span>
+    </div>
+  </div>
+</section>
+
+<!-- VÕRDLUSTABEL -->
+<section class="card reveal" id="vordlus">
+  <div class="pad">
+    <div class="kicker">Kõrvuti</div>
+    <h2><span class="gradient-text">Kolme tehnoloogia võrdlus</span></h2>
+
+    <table class="comp-table">
+      <thead>
+        <tr>
+          <th>Omadus</th>
+          <th class="lcd-h">LCD</th>
+          <th class="oled-h">OLED</th>
+          <th class="micro-h">Micro-OLED</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="row-label">Must värv</td>
+          <td class="lcd-v">Hall (taustvalgus)</td>
+          <td class="oled-v">Täielik must <span class="win-badge win-oled">✅</span></td>
+          <td class="micro-v">Täielik must <span class="win-badge win-micro">✅</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">Kontrast</td>
+          <td class="lcd-v">~1000:1</td>
+          <td class="oled-v">Lõpmatu <span class="win-badge win-oled">✅</span></td>
+          <td class="micro-v">Lõpmatu <span class="win-badge win-micro">✅</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">Heledus</td>
+          <td class="lcd-v">Kõrge ~1000 nit <span class="win-badge win-lcd">✅</span></td>
+          <td class="oled-v">Keskmine ~800 nit</td>
+          <td class="micro-v">Erakordne ~5000 nit <span class="win-badge win-micro">✅</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">Pikslite tihedus</td>
+          <td class="lcd-v">Hea (~25 PPD)</td>
+          <td class="oled-v">Hea (~25 PPD)</td>
+          <td class="micro-v">Erakordne (50+ PPD) <span class="win-badge win-micro">✅</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">Reageerimine</td>
+          <td class="lcd-v">Hea (~5ms)</td>
+          <td class="oled-v">Suurepärane (~1ms) <span class="win-badge win-oled">✅</span></td>
+          <td class="micro-v">Suurepärane (~1ms) <span class="win-badge win-micro">✅</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">Burn-in risk</td>
+          <td class="lcd-v">Puudub <span class="win-badge win-lcd">✅</span></td>
+          <td class="oled-v">Madal risk</td>
+          <td class="micro-v">Madal risk</td>
+        </tr>
+        <tr>
+          <td class="row-label">Tootmishind</td>
+          <td class="lcd-v">Soodne <span class="win-badge win-lcd">✅</span></td>
+          <td class="oled-v">Keskmine</td>
+          <td class="micro-v">Väga kallis</td>
+        </tr>
+        <tr>
+          <td class="row-label">VR-prillid 2026</td>
+          <td class="lcd-v">Quest 3, Quest 3S, Pico 4 Ultra</td>
+          <td class="oled-v">PSVR2</td>
+          <td class="micro-v">Apple Vision Pro, Samsung Galaxy XR</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="info-box">
+      <strong>💡 Oluline nüanss:</strong>
+      <span style="color:var(--muted);"> Ekraan on ainult üks komponent.
+      Läätsed, protsessori võimsus, mängukataloog ja mugavus mõjutavad kogemust
+      sama palju kui ekraanitehnoloogia. PSVR2 OLED on ilus &ndash;
+      aga Quest 3 LCD pancake läätsedega võib tunduda teravamana
+      kuna resolutsioon on kõrgem ja läätsed on täiustunud.</span>
+    </div>
+  </div>
+</section>
+
+<!-- KUMBA VALIDA -->
+<section class="card reveal" id="vr-prillid">
+  <div class="pad">
+    <div class="kicker">Praktiline järeldus</div>
+    <h2><span class="gradient-text">Milline ekraan sobib sulle?</span></h2>
+    <p>Ekraanitehnoloogia valik sõltub sellest, <strong>mida sa VR-is peamiselt teed.</strong></p>
+
+    <div class="device-rec-grid">
+      <div class="device-rec">
+        <div class="device-rec-type" style="color:#60a5fa;">LCD &bull; Quest 3</div>
+        <div class="device-rec-name">Mängija ja aktiivne kasutaja</div>
+        <div class="device-rec-why">500+ mängu, 120Hz sujuvus, suurepärane hinna-kvaliteedi suhe. Heledates mängudes ei märka ekraani "puudust".</div>
+      </div>
+      <div class="device-rec">
+        <div class="device-rec-type" style="color:#a78bfa;">OLED &bull; PSVR2</div>
+        <div class="device-rec-name">Immersiooni otsija</div>
+        <div class="device-rec-why">Tumedates mängudes, õuduses, kosmoses ja filmides on OLED märgatavalt parem. PS5 omanikule selge valik.</div>
+      </div>
+      <div class="device-rec">
+        <div class="device-rec-type" style="color:#22d3ee;">Micro-OLED &bull; Samsung / AVP</div>
+        <div class="device-rec-name">Premium kasutaja</div>
+        <div class="device-rec-why">Parim visuaalne kvaliteet mis praegu olemas. Tööks, loominguks ja premium kogemuseks. Kõrge hind.</div>
+      </div>
+    </div>
+
+    <div style="background:rgba(167,139,250,0.06);border:1px solid rgba(167,139,250,0.2);border-radius:14px;padding:20px;margin:16px 0;">
+      <strong style="color:#a78bfa;font-size:15px;">Meie soovitus enamikule:</strong>
+      <p style="margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.7;">
+        <strong style="color:var(--text);">Quest 3 LCD</strong> on absoluutselt piisav ja suurepärane algajale ning mängijale.
+        Kui sul on PS5 ja tahad parimat immersioonitunnet &ndash;
+        <strong style="color:var(--text);">PSVR2 OLED</strong> on selge edasiminek.
+        <strong style="color:var(--text);">Micro-OLED</strong> on tulevik &ndash; praegu ainult neile
+        kellele hind ei ole takistus.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="card"><div class="pad">
+    <div class="kicker">OLED kogemus konsoolis</div>
+    <h2 style="color: #22d3ee;">Sony PSVR2 &ndash; parim OLED VR 2026</h2>
+    <p>OLED HDR, eye tracking, haptiline tagasiside &ndash; kõik detailides lahti kirjutatud.</p>
+    <div class="btnrow">
+      <a class="btn primary" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PSVR2 ülevaade &rarr;</a>
+      <a class="btn" href="/ostujuhid/psvr2-15-kusimust-enne-ostu.html">15 küsimust enne ostu</a>
+    </div>
+  </div></div>
+  <div class="card"><div class="pad">
+    <div class="kicker">Micro-OLED tulevik</div>
+    <h2>Samsung Galaxy XR &ndash; Micro-OLED Android XR-is</h2>
+    <p>Uusim Micro-OLED ekraaniga VR-peakomplekt Androidi ökosüsteemis. Mis see endast kujutab?</p>
+    <div class="btnrow">
+      <a class="btn good" href="/ostujuhid/samsung-galaxy-xr-ulevaade.html">Samsung Galaxy XR ülevaade &rarr;</a>
+      <a class="btn" href="/blog/fresnel-vs-pancake-vr-laatsed.html">Läätsed: Fresnel vs Pancake</a>
+    </div>
+  </div></div>
+</section>
+
+<!-- KKK -->
+<section class="card reveal" id="kkk">
+  <div class="pad">
+    <div class="kicker">Sagedased küsimused</div>
+    <h2><span class="gradient-text">KKK &ndash; ekraanitehnoloogia VR-is</span></h2>
+    <div class="faq-accordion">
+      <div class="faq-item">
+        <button class="faq-question">Mis vahe on OLED ja LCD ekraanidel VR-is? <span>▾</span></button>
+        <div class="faq-answer"><p>OLED kuvab musta värvuse kustutades piksli täielikult &ndash; tulemuseks on sügav must ja äärmiselt kõrge kontrastsus. LCD kasutab taustvalgustust, mis ei kustu kunagi täielikult &ndash; must jääb hallikaks. VR-is on erinevus kõige märgatavam tumedates stseenides, kosmosemängudes ja õudusmängudes.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Mis on Micro-OLED ja miks see on parem? <span>▾</span></button>
+        <div class="faq-answer"><p>Micro-OLED on OLED-tehnoloogia, mis on valmistatud räniplaadile. See võimaldab äärmiselt väikeseid piksleid ja kõrgemat tihedust &ndash; pilt on teravamalt selge ja heledus kuni 5000 nit. Apple Vision Pro ja Samsung Galaxy XR kasutavad Micro-OLED ekraane. Hind on kõrge, kuna tootmine on keeruline.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas LCD on VR-is alati halvem? <span>▾</span></button>
+        <div class="faq-answer"><p>Mitte tingimata. Meta Quest 3 LCD pancake läätsedega on väga hea ekraan &ndash; kõrge resolutsioon (2064×2208 silma kohta), 120Hz ja lai vaateväli. Heledates stseenides ja mängudes ei ole erinevus OLED-iga märgatav. LCD eeliseks on kõrgem heledus ja madalamad tootmiskulud.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Millised VR-prillid kasutavad OLED ekraani? <span>▾</span></button>
+        <div class="faq-answer"><p>PSVR2 kasutab OLED HDR ekraane &ndash; see on tema suurim eelis Quest 3 ees. Samsung Galaxy XR ja Apple Vision Pro kasutavad Micro-OLED ekraane. Meta Quest 3, Quest 3S ja Pico 4 Ultra kasutavad LCD pancake ekraane.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas burn-in on OLED VR-prillides reaalne probleem? <span>▾</span></button>
+        <div class="faq-answer"><p>Burn-in tekib, kui staatiline pilt on ekraanil väga kaua &ndash; see on OLED teoreetiline nõrkus. VR-is on see harv probleem, kuna pilt liigub pidevalt ja seansid on lühikesed. PSVR2 kasutajate seas pole burn-in laialdane probleem olnud. LCD-l burn-in probleemi ei eksisteeri.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Kas Micro-OLED jõuab odavamatesse VR-prillides? <span>▾</span></button>
+        <div class="faq-answer"><p>Tõenäoliselt jah &ndash; aga mitte enne 2027&ndash;2028. Tootmiskulud langevad iga aastaga. Praegu on Micro-OLED ainult premium seadmetes (Apple Vision Pro ~3499 €, Samsung Galaxy XR ~1500+ €). Meta on teatanud, et tulevased Quest seadmed võivad kasutada Mixed Reality läätseid koos parema ekraaniga.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- OSTA CTA -->
+  <section class="card" style="margin: 0 0 32px;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vali oma ekraanitehnoloogia järgi</h2>
+      <p><strong>OLED</strong> — sügav must, kõrge kontrastsus: <a href="/osta/sony-psvr2.html">Sony PSVR2</a>.<br>
+      <strong>Micro-OLED</strong> — teravamad, heledamad, kallimad: <a href="/osta/apple-vision-pro.html">Apple Vision Pro</a>, <a href="/osta/samsung-galaxy-xr.html">Samsung Galaxy XR</a>.<br>
+      <strong>LCD/Pancake</strong> — parim hinna ja kvaliteedi suhe: <a href="/osta/meta-quest-3.html">Quest 3</a>, <a href="/osta/meta-quest-3s.html">Quest 3S</a>, <a href="/osta/pico-4-ultra.html">Pico 4 Ultra</a>.</p>
+      <div class="btnrow">
+        <a class="btn good" href="/osta/sony-psvr2.html">PSVR2 hinnad →</a>
+        <a class="btn good" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+        <a class="btn" href="/osta/apple-vision-pro.html">Apple Vision Pro →</a>
+        <a class="btn" href="/osta/samsung-galaxy-xr.html">Samsung Galaxy XR →</a>
+      </div>
+    </div>
+  </section>
+
+<p class="meta-info">
+  <time datetime="2026-03-10">Avaldatud: 10. märts 2026</time> &bull;
+  <span>Lugemisaeg: ~8 min</span> &bull;
+  <a href="#" onclick="openAffiliateModal();return false;" style="color:var(--muted);">Affiliate avalikustus</a>
+</p>
+
+</article></main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">&#x2715;</button>
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">Läbipaistvuse huvides</h3>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding:0 24px 24px;"><button class="btn primary" onclick="closeAffiliateModal(event)" style="width:100%;margin-top:8px;">Olen teadlik</button></div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length) {
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); }});
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => ro.observe(el));
+  }
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

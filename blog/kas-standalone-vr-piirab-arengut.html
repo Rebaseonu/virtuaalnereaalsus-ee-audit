@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kas standalone VR piirab arengut? Quest 3 vs PC VR vs PSVR2 | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Kas Meta Quest 3 mobiilikiip on liiga piiratud võrreldes PC VR ja PSVR2-ga? Tehniline analüüs – protsessor, graafika, aku, renderdus. Aus vastus 2026." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Kas standalone VR piirab arengut? Quest 3 vs PC VR vs PSVR2" />
+  <meta property="og:description" content="Tehniline analüüs – kas standalone VR mobiilikiip on liiga nõrk? Protsessor, graafika, aku, renderdus. Aus vastus." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/blog/kas-standalone-vr-piirab-arengut.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/blog/kas-standalone-vr-piirab-arengut.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* Võrdlustabel */
+    .spec-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .spec-table th { padding: 11px 14px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--stroke); text-align: left; color: var(--muted); }
+    .spec-table th.standalone-h { color: #22c55e; }
+    .spec-table th.pcvr-h { color: #60a5fa; }
+    .spec-table th.psvr-h { color: #a78bfa; }
+    .spec-table td { padding: 11px 14px; font-size: 13px; border-bottom: 1px solid var(--stroke); vertical-align: top; }
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .spec-table td:first-child { font-weight: 700; width: 150px; color: var(--text); }
+    .win { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 10px; margin-left: 5px; }
+    .win-s { background: rgba(34,197,94,0.12); color: #22c55e; border: 1px solid rgba(34,197,94,0.25); }
+    .win-p { background: rgba(96,165,250,0.12); color: #60a5fa; border: 1px solid rgba(96,165,250,0.25); }
+    .win-ps { background: rgba(167,139,250,0.12); color: #a78bfa; border: 1px solid rgba(167,139,250,0.25); }
+
+    /* Kolm sammast */
+    .three-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
+    .three-card { border-radius: 14px; padding: 18px; border: 1px solid var(--stroke); }
+    .three-card.standalone { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.2); }
+    .three-card.pcvr { background: rgba(96,165,250,0.06); border-color: rgba(96,165,250,0.2); }
+    .three-card.psvr { background: rgba(167,139,250,0.06); border-color: rgba(167,139,250,0.2); }
+    .three-title { font-size: 13px; font-weight: 800; margin: 0 0 6px; }
+    .three-card.standalone .three-title { color: #22c55e; }
+    .three-card.pcvr .three-title { color: #60a5fa; }
+    .three-card.psvr .three-title { color: #a78bfa; }
+    .three-sub { font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    /* Hindamisribad */
+    .rating-row { display: flex; align-items: center; gap: 12px; margin: 7px 0; }
+    .rating-label { font-size: 13px; font-weight: 700; width: 160px; flex-shrink: 0; }
+    .rating-track { flex: 1; height: 8px; border-radius: 10px; background: rgba(255,255,255,0.06); overflow: hidden; }
+    .rating-fill { height: 100%; border-radius: 10px; }
+    .fill-green { background: linear-gradient(90deg, #22c55e, #4ade80); }
+    .fill-blue  { background: linear-gradient(90deg, #3b82f6, #60a5fa); }
+    .fill-purple{ background: linear-gradient(90deg, #7c5cff, #a78bfa); }
+    .rating-val { font-size: 12px; font-weight: 800; width: 32px; text-align: right; flex-shrink: 0; color: var(--muted); }
+
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+
+    .pull-quote { border-left: 3px solid var(--cta); padding: 16px 20px; margin: 20px 0; font-size: 16px; font-weight: 700; color: var(--text); line-height: 1.5; font-style: italic; }
+
+    @media (max-width: 640px) {
+      .three-grid { grid-template-columns: 1fr; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/blog/kas-standalone-vr-piirab-arengut.html"
+    },
+        "headline": "Kas standalone VR piirab PC-VR arengut? Quest 3 vs PC VR vs PSVR2",
+    "description": "Tehniline analüüs – kas standalone VR mobiilikiip on liiga nõrk? Protsessor, graafika, aku, renderdus.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": { "@type": "Organization", "name": "virtuaalnereaalsus.ee" },
+    "inLanguage": "et",
+    "datePublished": "2026-02-23",
+    "dateModified": "2026-02-23"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kas standalone VR on liiga nõrk tõsiseks mängimiseks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei – standalone VR on piisavalt võimas 90% mängukogemuste jaoks. Piirang tuleb esile ainult AAA-klassi PC VR mängudes täie resolutsiooniga. Enamiku standalone mängude jaoks on Snapdragon XR2 Gen 2 täiesti piisav."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Quest 3 saab kasutada PC VR-ina?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – Quest 3 ühendub PC-ga Air Linki (WiFi) või USB-C kaabliga. PCVR režiimis kasutab Quest 3 PC GPU-d – jõudlus on sama mis Valve Indexil sama PC-ga. See teeb Quest 3-st hübriidi: standalone + PCVR ühes seadmes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas standalone VR graafika paraneb tulevikus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – iga kiibistiku generatsioon toob ~30–50% jõudluse kasvu. 2028–2030 aastaks on standalone VR jõudlus tõenäoliselt seal kus PSVR2 täna on. PC VR jõudlus kasvab ka aga standalone \"piisavalt hea\" lävi tõuseb märkimisväärselt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas pilverenderdus lahendab standalone piirangu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Teoreetiliselt jah – aga see nõuab ~5ms latentsust mida praegune WiFi ja 5G ei garanteeri igal pool. Pilverenderdus on reaalne tuleviku suund aga lähikümnendil jääb see nišitehnoloogiaks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas PSVR2 on palju parem kui Quest 3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PSVR2 graafika on märkimisväärselt parem – PS5 GPU on ~3.5× võimsam. Lisaks on PSVR2-l OLED ekraan, eye tracking ja haptilised kontrollerid. Aga PSVR2 nõuab PS5 (~€449) ja on juhtmega. Kogemust saad paremaks – aga maksad rohkem ja kaotad liikumisvabaduse."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Blogi", "item": "https://virtuaalnereaalsus.ee/blog/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Kas standalone VR piirab PC-VR arengut?", "item": "https://virtuaalnereaalsus.ee/blog/kas-standalone-vr-piirab-arengut.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/blog/kumb-parem-standalone-vr-vs-pcvr-tuleviku-areng.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Kas standalone VR piirab arengut? Quest 3 vs PC VR vs PSVR2",
+  "url": "https://virtuaalnereaalsus.ee/blog/kas-standalone-vr-piirab-arengut.html",
+  "description": "Kas Meta Quest 3 mobiilikiip on liiga piiratud võrreldes PC VR ja PSVR2-ga? Tehniline analüüs – protsessor, graafika, aku, renderdus. Aus vastus 2026.",
+  "inLanguage": "et",
+  "author": {
+    "@type": "Person",
+    "name": "Andres Liiv",
+    "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Domus Capital OÜ",
+    "url": "https://virtuaalnereaalsus.ee",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+    }
+  }
+}
+</script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kolm-kategooriat">📦 Kolm erinevat VR kategooriat</a>
+  <a href="#protsessor">⚙️ Protsessor – mobiilikiip vs GPU</a>
+  <a href="#graafika">🖼️ Graafika – mida sa tegelikult näed?</a>
+  <a href="#aku">🔋 Aku – standalone VR kõige reaalsem …</a>
+  <a href="#praktika">🎮 Praktikas – mida mängija tegelikult…</a>
+  <a href="#vastus">✅ Kas standalone VR piirab arengut?</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+      <li>Kas standalone VR piirab PC-VR arengut?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Tehniline analüüs · Ostujuhend · 2026</div>
+        <h1><span class="gradient-text">Kas standalone VR piirab PC-VR arengut?</span></h1>
+        <p>
+          Quest 3 sees töötab väike mobiilikiip.
+          PSVR2 taga aga on PlayStation 5. Valve Indexi taga on RTX 4080.<br>
+          <strong>Kas see vahe on praktikas oluline?</strong>
+          Ja kas standalone VR on piirangutest hoolimata
+          piisavalt hea tõsiseks mängimiseks? Ehk kas PC VR oleks jõudnud kaugemale,
+          kui standalone poleks nii populaarseks saanud. <br>Huvitav debatt!
+        </p>
+        <p>
+          Lühike vastus: <strong>enamikule kasutajatest – jah, piisab.</strong>
+          Aga nüansid on olulised. Vaatame neid ausalt.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/blog/kumb-parem-standalone-vr-vs-pcvr-tuleviku-areng.webp"
+               alt="Standalone VR vs PC VR tehniline võrdlus 2026 – Quest 3 mobiilikiip versus PCVR võimas graafikakaart, kumb on parem?"
+               width="1920" height="1080"
+               loading="eager"
+               fetchpriority="high"
+               decoding="async"
+               onerror="this.closest('.hero-image').style.display='none'">
+          <figcaption>Standalone VR töötab mobiilikiibiga iseseisvalt – PCVR saab jõu võimsalt lauaarvutilt. Kas see vahe on praktikas oluline?</figcaption>
+        </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#kolm-kategooriat" class="quick-link">📦 3 kategooriat</a>
+    <a href="#protsessor" class="quick-link">⚙️ Protsessor</a>
+    <a href="#graafika" class="quick-link">🖼️ Graafika</a>
+    <a href="#aku" class="quick-link">🔋 Aku</a>
+    <a href="#praktika" class="quick-link">🎮 Praktikas</a>
+    <a href="#vastus" class="quick-link">✅ Vastus</a>
+  </div>
+
+  <!-- KOLM KATEGOORIAT -->
+  <section class="card" id="kolm-kategooriat">
+    <div class="pad">
+      <div class="kicker">Kõigepealt selgeks</div>
+      <h2><span class="gradient-text">Kolm erinevat VR kategooriat</span></h2>
+      <p>Enne tehnilist analüüsi – täpsustame millest räägime, sest "VR" on lai mõiste.</p>
+
+      <div class="three-grid">
+        <div class="three-card standalone">
+          <div class="three-title">🥽 Standalone VR</div>
+          <p class="three-sub">Quest 3, Quest 3S, Pico 4 Ultra – kõik arvutustehnika sees, ei vaja PC-d ega konsooli. Mobiilikiip.</p>
+        </div>
+        <div class="three-card psvr">
+          <div class="three-title">🎮 Konsooli VR</div>
+          <p class="three-sub">PSVR2 – ühendub PS5-ga. PS5 GPU teeb renderduse. Palju võimsam kui mobiilikiip.</p>
+        </div>
+        <div class="three-card pcvr">
+          <div class="three-title">💻 PC VR</div>
+          <p class="three-sub">Valve Index, Pimax, Quest 3 PCVR režiimis – ühendub PC-ga. RTX kaart teeb renderduse. Maksimaalne jõudlus.</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <strong>💡 Oluline nüanss Quest 3 kohta:</strong>
+        <span style="color: var(--muted);"> Quest 3 on <em>hübriid</em> – standalone režiimis kasutab mobiilikiippi, PCVR režiimis (Air Link / USB-C) kasutab PC GPU-d. See tähendab et Quest 3 omanik saab mõlema maailma parima kui tal on ka võimas PC.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTSESSOR -->
+  <section class="card" id="protsessor">
+    <div class="pad">
+      <div class="kicker">Süda ja aju</div>
+      <h2><span class="gradient-text">Protsessor – mobiilikiip vs GPU</span></h2>
+
+      <p>
+        Quest 3 kasutab <strong>Qualcomm Snapdragon XR2 Gen 2</strong> –
+        sama kiibiperekond mis tippklassi Android telefonides.
+        See on energiasäästlik, väike ja piisavalt jahutatav
+        et mahtuda peakomplekti ilma ventilaatorita.
+        PSVR2 taga on PS5 protsessor, Valve Indexi taga on
+        täismahuline lauaarvuti GPU – tüüpiliselt RTX 3080 kuni RTX 4090.
+      </p>
+
+      <h3>Kui suur on tegelik jõudlusvahe?</h3>
+      <p>
+        Numbrites on PC VR ligikaudu <strong>10–20 korda võimsam</strong>
+        kui Quest 3 standalone režiimis.
+        See kõlab dramaatiliselt – aga mida see praktikas tähendab?
+      </p>
+
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>Parameeter</th>
+            <th class="standalone-h">Quest 3 (standalone)</th>
+            <th class="psvr-h">PSVR2 (PS5)</th>
+            <th class="pcvr-h">PC VR (RTX 4080)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kiip / GPU</td>
+            <td>Snapdragon XR2 Gen 2</td>
+            <td>PS5 GPU (RDNA 2)</td>
+            <td>RTX 4080 / 4090</td>
+          </tr>
+          <tr>
+            <td>GPU jõudlus (TFLOPS)</td>
+            <td>~2.9 TFLOPS</td>
+            <td>~10.3 TFLOPS <span class="win win-ps">3.5× tugevam</span></td>
+            <td>~49–82 TFLOPS <span class="win win-p">17–28× tugevam</span></td>
+          </tr>
+          <tr>
+            <td>RAM</td>
+            <td>8GB</td>
+            <td>16GB <span class="win win-ps">2×</span></td>
+            <td>16–32GB VRAM + süsteemi RAM</td>
+          </tr>
+          <tr>
+            <td>Jahutus</td>
+            <td>Passiivne (ventilaatorita)</td>
+            <td>Aktiivne (PS5 jahutab)</td>
+            <td>Aktiivne (PC jahutab)</td>
+          </tr>
+          <tr>
+            <td>Energiatarve</td>
+            <td>~5–7W</td>
+            <td>~200W (PS5)</td>
+            <td>~300–450W (PC + GPU)</td>
+          </tr>
+          <tr>
+            <td>Resolutsioon (max)</td>
+            <td>2064×2208 / silm</td>
+            <td>2000×2040 / silm</td>
+            <td>Sõltub peakomplektist, kuni 3840×3840</td>
+          </tr>
+          <tr>
+            <td>Max kaadrisagedus</td>
+            <td>120Hz</td>
+            <td>120Hz</td>
+            <td>144Hz+ (Valve Index)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="pull-quote">
+        "10–20× jõudlusvahe kõlab hirmutavalt aga mängudes ei tähenda see 10–20× paremat kogemust."
+      </div>
+
+      <p>
+        Põhjus on lihtne: VR mängude arendajad optimeerivad oma mänge
+        sihtplatvormi jaoks. Quest 3 mängud on tehtud Quest 3 jaoks –
+        need näevad välja head Quest 3-l.
+        PC VR mängud on tehtud PC jaoks – need näevad välja head PC-l.
+        <strong>Absoluutne jõudlus ei ole ainus faktor, optimiseerimine loeb sama palju.</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- GRAAFIKA -->
+  <section class="card" id="graafika">
+    <div class="pad">
+      <div class="kicker">Silmadega nähtav erinevus</div>
+      <h2><span class="gradient-text">Graafika – mida sa tegelikult näed?</span></h2>
+
+      <p>
+        See on küsimus millele arvud ei vasta piisavalt hästi –
+        <strong>mida näeb silm päriselt?</strong>
+      </p>
+
+      <h3>Standalone VR graafika 2026-l</h3>
+      <p>
+        Quest 3 parimad mängud – Batman: Arkham Shadow,
+        Asgard's Wrath 2, Resident Evil 4 VR –
+        näevad välja <strong>PS4 Pro kuni PS5 tasemele</strong> ekraanil.
+        See ei ole PS2 graafika. See on täiesti vastuvõetav,
+        kohati iseloomulik visuaalne stiil.
+        Arendajad on õppinud standalone riistvara piires
+        väga palju ära tegema.
+      </p>
+
+      <h3>Kus vahe on nähtav</h3>
+      <p>
+        Vahe tuleb esile konkreetsetes asjades:
+        <strong>varjude kvaliteet, kauguse detailid, valgustuse realism.</strong>
+        PC VR-is (Half-Life: Alyx, Lone Echo 2) on maailmad
+        detailsemad, valgus käitub realistlikumalt ja
+        kauged objektid on teravad. Quest 3 standalone versioonis
+        on samad mängud visuaalselt astme võrra alla.
+      </p>
+
+      <h3>Ray-tracing ja AI upscaling</h3>
+      <p>
+        PC VR saab kasutada NVIDIA ray-tracing ja DLSS tehnoloogiaid –
+        reaalajas valguse peegeldused ja AI-põhine pildi teravdamine.
+        <strong>Quest 3 standalone režiimis need puuduvad täielikult.</strong>
+        PSVR2 PS5-l on piiratud ray-tracing tugi.
+        Praktikas kasutavad vähesed VR mängud ray-tracingi
+        sest see on ressursimahukas – aga tulevik läheb sinna suunda.
+      </p>
+
+      <h3>Hindamine – graafiline kvaliteet platvormide kaupa</h3>
+      <div style="margin: 12px 0;">
+        <div style="font-size: 12px; font-weight: 700; color: #22c55e; margin-bottom: 6px;">Quest 3 (standalone)</div>
+        <div class="rating-row">
+          <span class="rating-label">Tekstuuride kvaliteet</span>
+          <div class="rating-track"><div class="rating-fill fill-green" style="width:65%"></div></div>
+          <span class="rating-val">6.5</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Valgustus</span>
+          <div class="rating-track"><div class="rating-fill fill-green" style="width:60%"></div></div>
+          <span class="rating-val">6.0</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Kauguse detailid</span>
+          <div class="rating-track"><div class="rating-fill fill-green" style="width:55%"></div></div>
+          <span class="rating-val">5.5</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Üldmulje mängides</span>
+          <div class="rating-track"><div class="rating-fill fill-green" style="width:75%"></div></div>
+          <span class="rating-val">7.5</span>
+        </div>
+      </div>
+
+      <div style="margin: 12px 0;">
+        <div style="font-size: 12px; font-weight: 700; color: #a78bfa; margin-bottom: 6px;">PSVR2 (PS5)</div>
+        <div class="rating-row">
+          <span class="rating-label">Tekstuuride kvaliteet</span>
+          <div class="rating-track"><div class="rating-fill fill-purple" style="width:82%"></div></div>
+          <span class="rating-val">8.2</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Valgustus</span>
+          <div class="rating-track"><div class="rating-fill fill-purple" style="width:85%"></div></div>
+          <span class="rating-val">8.5</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Kauguse detailid</span>
+          <div class="rating-track"><div class="rating-fill fill-purple" style="width:80%"></div></div>
+          <span class="rating-val">8.0</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Üldmulje mängides</span>
+          <div class="rating-track"><div class="rating-fill fill-purple" style="width:85%"></div></div>
+          <span class="rating-val">8.5</span>
+        </div>
+      </div>
+
+      <div style="margin: 12px 0;">
+        <div style="font-size: 12px; font-weight: 700; color: #60a5fa; margin-bottom: 6px;">PC VR (RTX 4080)</div>
+        <div class="rating-row">
+          <span class="rating-label">Tekstuuride kvaliteet</span>
+          <div class="rating-track"><div class="rating-fill fill-blue" style="width:95%"></div></div>
+          <span class="rating-val">9.5</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Valgustus</span>
+          <div class="rating-track"><div class="rating-fill fill-blue" style="width:95%"></div></div>
+          <span class="rating-val">9.5</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Kauguse detailid</span>
+          <div class="rating-track"><div class="rating-fill fill-blue" style="width:92%"></div></div>
+          <span class="rating-val">9.2</span>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Üldmulje mängides</span>
+          <div class="rating-track"><div class="rating-fill fill-blue" style="width:95%"></div></div>
+          <span class="rating-val">9.5</span>
+        </div>
+      </div>
+
+      <div class="warn-box">
+        <strong>⚠️ Aga presence loeb rohkem kui graafika:</strong>
+        <span style="color: var(--muted);"> Paljud kogenud VR-kasutajad ütlevad et Quest 3 standalone graafika on "piisavalt hea" sest <strong style="color: var(--text);">aju täidab lüngad presence efekti tõttu.</strong> Kui oled mängu sees ja süda läheb kiiremaks – ei mõtle sa tekstuuride resolutsioonile.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AKU -->
+  <section class="card" id="aku">
+    <div class="pad">
+      <div class="kicker">Praktiline piirang</div>
+      <h2><span class="gradient-text">Aku – standalone VR kõige reaalsem piirang</span></h2>
+
+      <p>
+        Protsessori ja graafika vahe on teoreetiline –
+        enamiku mängijate jaoks mitte igapäevaselt märgatav.
+        <strong>Aku on piirang mida tunned iga kord.</strong>
+      </p>
+
+      <p>
+        Quest 3 annab ~2–2.5 tundi aktiivset mängimist.
+        Quest 3S pisut rohkem – ~2.5–3 tundi.
+        Mõned kasutajad mängivad USB-C kaabel sees
+        mis laeb samal ajal – see pikendab sessiooni
+        aga lisab kaabli mis piirab liikumist.
+      </p>
+
+      <h3>Miks aku on nii väike?</h3>
+      <p>
+        Peakomplekti kaal on kriitiliselt tähtis –
+        iga lisagramm tunneb end kaelas.
+        Suurem aku = raskem seade = väsib kiiremini.
+        Lisaks tekitab kiip soojust mis tuleb hajutada –
+        suurema akuga tuleb rohkem soojust,
+        ventilaator müra ja kaal.
+        <strong>See on füüsikaline kompromiss mida ei saa lihtsalt lahendada.</strong>
+      </p>
+
+      <h3>Võrdlus juhtmega süsteemidega</h3>
+      <p>
+        PSVR2 ja Valve Index on ühendatud kaabliga –
+        energiat saab lõputult, sessiooni pikkust
+        piirab ainult mängija füüsiline vastupidavus.
+        Pikem juhtmega sessioon on täiesti normaalne.
+        Standalone VR-is on 3-tunnine sessioon erand, mitte reegel.
+      </p>
+
+      <div class="info-box">
+        <strong>💡 Praktiline lahendus:</strong>
+        <span style="color: var(--muted);"> Enamik VR-sessioone on niikuinii 45–90 minutit – sest silmad ja keha väsivad kiiremini kui aku tühjeneb. Seega aku piirang on teoreetiliselt suurem probleem kui see praktikas sageli on.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRAKTIKA -->
+  <section class="card" id="praktika">
+    <div class="pad">
+      <div class="kicker">Numbrid vs reaalsus</div>
+      <h2><span class="gradient-text">Praktikas – mida mängija tegelikult tunneb?</span></h2>
+
+      <p>
+        Tehniline analüüs ütleb üht – mängija kogemus võib olla teine.
+        Vaatame konkreetseid stsenaariume.
+      </p>
+
+      <h3>Stsenaarium 1: Beat Saber, Pistol Whip, spordimängud</h3>
+      <p>
+        <strong>Standalone võidab.</strong>
+        Need mängud ei vaja tippgraafikat – need vajavad täpset jälgimist,
+        madalat latentsust ja liikumisvabadust.
+        Kaablita mängimine on siin selge eelis.
+        Quest 3 standalone jõudlus on täiesti piisav.
+      </p>
+
+      <h3>Stsenaarium 2: Half-Life: Alyx, Lone Echo 2</h3>
+      <p>
+        <strong>PC VR võidab selgelt.</strong>
+        Need on mängud mis on ehitatud PC jõudluse jaoks –
+        keerukad varjud, detailsed maailmad, AI vastased.
+        Quest 3-l on neist versioonid aga need on
+        visuaalselt astme võrra madalamal.
+        Kui sul on võimas PC – ühenda Quest 3 PC-ga (PCVR režiim)
+        ja saad sama kogemuse mis Valve Indexiga.
+      </p>
+
+      <h3>Stsenaarium 3: GT7 PSVR2-ga, iRacing PC VR-ga</h3>
+      <p>
+        <strong>PSVR2 / PC VR võidab.</strong>
+        Võidusõidusimulaatorid kasutavad iga viimast
+        renderduse jõudlust – täpne valgustus,
+        kaugele ulatuvad rajad, detailsed autod.
+        Standalone VR on siin kompromissklass.
+      </p>
+
+      <h3>Stsenaarium 4: VRChat, sotsiaalne VR</h3>
+      <p>
+        <strong>Standalone on piisav, sageli parem.</strong>
+        Sotsiaalne VR ei nõua tipptaseme graafikat –
+        see nõuab liikumisvabadust ja mugavust.
+        Quest 3 kaablita kasutus on siin mugavam
+        kui Valve Index kaabliga.
+      </p>
+
+      <div class="good-box">
+        <strong>✅ Kokkuvõte praktikast:</strong>
+        <span style="color: var(--muted);"> Standalone piirang on reaalne ainult siis kui mängid mänge mis <em>nõuavad</em> PC VR jõudlust. Enamiku mängude ja kasutusstsenaariumi jaoks on Quest 3 standalone täiesti piisav – ja mõnikord parem kaablita liikumisvabaduse tõttu.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TULEVIK -->
+  <section class="card">
+    <div class="pad">
+      <div class="kicker">Mis edasi?</div>
+      <h2><span class="gradient-text">Arengusuunad – kuhu standalone liigub?</span></h2>
+
+      <p>
+        Snapdragon XR2 Gen 2 on 2023. aasta kiip.
+        Qualcomm on juba teatanud järgmistest generatsioonidest
+        mis lubavad oluliselt suuremat jõudlust.
+        <strong>Iga kiibistiku generatsioon toob ~30–50% jõudluse kasvu.</strong>
+      </p>
+      <p>
+        Paralleelselt areneb pilverenderdus –
+        idee et raske renderdus toimub serveris
+        ja tulemus saadetakse peakomplekti üle WiFi.
+        See eemaldaks standalone jõudluse piirangu täielikult –
+        aga nõuab väga madalat latentsust (~5ms)
+        mida praegune WiFi 6E ja 5G veel ei garanteeri igal pool.
+      </p>
+      <p>
+        <strong>Reaalne prognoos:</strong> 2028–2030 aastaks on standalone
+        VR-i jõudlus seal kus PSVR2 täna on.
+        PC VR jõudlus kasvab ka – vahe ei kao
+        aga standalone "piisavalt hea" lävi tõuseb märkimisväärselt.
+      </p>
+    </div>
+  </section>
+
+  <!-- VASTUS -->
+  <section class="card" id="vastus" style="background: rgba(34,197,94,0.04); border-color: rgba(34,197,94,0.2);">
+    <div class="pad">
+      <div class="kicker">Lõplik vastus</div>
+      <h2><span class="gradient-text">Kas standalone VR piirab arengut?</span></h2>
+
+      <div style="background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.2); border-radius: 14px; padding: 22px; margin: 16px 0;">
+        <p style="font-size: 16px; font-weight: 700; color: var(--text); margin: 0 0 12px;">Vastus: <span style="color: #22c55e;">Ei blokeeri – aga kompromissid on reaalsed.</span></p>
+        <p style="font-size: 14px; color: var(--muted); margin: 0; line-height: 1.7;">
+          Standalone VR piirab tipptaseme graafikat ja sessiooni kestvust –
+          aga see ei tähenda kehva kogemust.
+          Quest 3 mängud on optimeeritud Quest 3 jaoks
+          ja näevad oma platvormi piires head välja.
+          <strong style="color: var(--text);">90% VR kasutajatest ei puutu standalone piirangutega kokku igapäevaselt.</strong>
+        </p>
+        <p style="font-size: 14px; color: var(--muted); margin: 12px 0 0; line-height: 1.7;">
+          Piirang on reaalne ainult kui: mängid AAA PC VR mänge täie jõudlusega,
+          vajad pikemaid kui 2-tunniseid sessioone kaablita,
+          või oled simulatsioonientusiast kus iga detail loeb.
+          Kõigil muudel juhtudel – <strong style="color: var(--text);">standalone on piisavalt hea.</strong>
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px;">
+        <div style="background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); border-radius: 12px; padding: 16px;">
+          <strong style="color: #22c55e; display: block; margin-bottom: 8px;">✅ Vali standalone kui...</strong>
+          <ul style="list-style:none; padding:0; margin:0; font-size:13px; color:var(--muted); display:flex; flex-direction:column; gap:5px;">
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Liikumisvabadus on prioriteet</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Mängid spordi ja rütmimänge</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Sul pole võimsat PC-d</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Eelarve on piiratud</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Sotsiaalne VR on peamine kasutus</li>
+          </ul>
+        </div>
+        <div style="background: rgba(96,165,250,0.06); border: 1px solid rgba(96,165,250,0.2); border-radius: 12px; padding: 16px;">
+          <strong style="color: #60a5fa; display: block; margin-bottom: 8px;">💻 Kaaluge PC VR kui...</strong>
+          <ul style="list-style:none; padding:0; margin:0; font-size:13px; color:var(--muted); display:flex; flex-direction:column; gap:5px;">
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Sul on RTX 3080 või tugevam PC</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Simulaatorid on peamine kasutus</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Pildikvaliteet on prioriteet nr 1</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Pikad sessioonid on vajalikud</li>
+            <li style="padding-left:14px; position:relative;"><span style="position:absolute;left:0;">→</span>Half-Life: Alyx tüüpi mängud</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Standalone sobib sulle?</div>
+        <h2>Quest 3 vs Quest 3S – kumb valida?</h2>
+        <p>Mõlemad on standalone – aga hind ja ekraan erinevad. Selge vastus kumba osta.</p>
+        <div class="btnrow">
+          <a class="btn good" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs 3S võrdlus →</a>
+          <a class="btn" href="/ostujuhid/meta-quest-3s-ulevaade.html">Quest 3S ülevaade</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Kaalud PC VR-i?</div>
+        <h2>Quest 3 vs PSVR2 vs Valve Index</h2>
+        <p>Suur kolmevõistlus – standalone vs konsooli vs PC VR. Kumb on sinu jaoks?</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html">Kolmevõistlus →</a>
+          <a class="btn" href="/ostujuhid/kuidas-valida-vr-prillid-pc-arvutiga.html">PC VR ostujuhend</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas standalone VR on liiga nõrk tõsiseks mängimiseks? <span>▾</span></button>
+          <div class="faq-answer"><p>Ei – standalone VR on piisavalt võimas 90% mängukogemuste jaoks.
+        Piirang tuleb esile ainult AAA-klassi PC VR mängudes täie resolutsiooniga.
+        Enamiku standalone mängude jaoks on Snapdragon XR2 Gen 2 täiesti piisav.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Quest 3 saab kasutada PC VR-ina? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah</strong> – Quest 3 ühendub PC-ga Air Linki (WiFi) või
+        USB-C kaabliga. PCVR režiimis kasutab Quest 3 PC GPU-d –
+        jõudlus on sama mis Valve Indexil sama PC-ga.
+        See teeb Quest 3-st hübriidi: standalone + PCVR ühes seadmes.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas standalone VR graafika paraneb tulevikus? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah</strong> – iga kiibistiku generatsioon toob ~30–50% jõudluse kasvu.
+        2028–2030 aastaks on standalone VR jõudlus tõenäoliselt seal
+        kus PSVR2 täna on. PC VR jõudlus kasvab ka
+        aga standalone "piisavalt hea" lävi tõuseb märkimisväärselt.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas pilverenderdus lahendab standalone piirangu? <span>▾</span></button>
+          <div class="faq-answer"><p>Teoreetiliselt jah – aga see nõuab ~5ms latentsust
+        mida praegune WiFi ja 5G ei garanteeri igal pool.
+        Pilverenderdus on reaalne tuleviku suund aga
+        lähikümnendil jääb see nišitehnoloogiaks.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR2 on palju parem kui Quest 3? <span>▾</span></button>
+          <div class="faq-answer"><p>PSVR2 graafika on märkimisväärselt parem – PS5 GPU on ~3.5× võimsam.
+        Lisaks on PSVR2-l OLED ekraan, eye tracking ja haptilised kontrollerid.
+        Aga PSVR2 nõuab PS5 (~€449) ja on juhtmega.
+        <strong>Kogemust saad paremaks – aga maksad rohkem ja kaotad liikumisvabaduse.</strong></p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  <p></p>
+
+  
+  <!-- OSTA CTA -->
+  <section class="card" style="margin: 32px 0;">
+    <div class="pad">
+      <div class="kicker">Valmis ostma?</div>
+      <h2>Vaata hindasid ja saadavust</h2>
+      <p>Quest 3 ja PSVR2 on parimad valikud 2026. Valve Index sobib tõsisele PC VR entusiastile.</p>
+      <div class="btnrow">
+          <a class="btn good" href="/osta/meta-quest-3.html">Quest 3 hinnad →</a>
+          <a class="btn good" href="/osta/sony-psvr2.html">PSVR2 hinnad →</a>
+          <a class="btn" href="/osta/valve-index.html">Valve Index →</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-23">Avaldatud: 23. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~9 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

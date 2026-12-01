@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meta Quest 3S ülevaade 2026 – aus hinnang odavaimale kaasaegsele VR-prillile | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Meta Quest 3S ülevaade 2026 – specs, ekraan, Fresnel läätsed, mixed reality, mängud. Kellele sobib ja kellele mitte? Aus vastus €329 hinnaga VR-prillile." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Meta Quest 3S ülevaade 2026 – aus hinnang odavaimale kaasaegsele VR-prillile" />
+  <meta property="og:description" content="Meta Quest 3S – specs, ekraan, Fresnel läätsed, mixed reality, mängud. Kellele sobib?" />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/ostujuhid/meta-quest-3s-ulevaade.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/ostujuhid/meta-quest-3s-ulevaade.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    /* Hindamise ribad */
+    .rating-bar-wrap { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+    .rating-bar-label { font-size: 13px; font-weight: 700; width: 130px; flex-shrink: 0; color: var(--text); }
+    .rating-bar-track {
+      flex: 1; height: 8px; border-radius: 10px;
+      background: rgba(255,255,255,0.06);
+      overflow: hidden;
+    }
+    .rating-bar-fill {
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa);
+    }
+    .rating-bar-cover { display: none; }
+    .rating-bar-val { font-size: 12px; font-weight: 800; width: 32px; text-align: right; flex-shrink: 0; color: var(--muted); }
+
+    /* Plussid/miinused */
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .pros, .cons { border-radius: 14px; padding: 18px; }
+    .pros { background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); }
+    .cons { background: rgba(96,165,250,0.06); border: 1px solid rgba(96,165,250,0.2); }
+    .pros h3 { color: #22c55e; font-size: 14px; font-weight: 800; margin: 0 0 12px; }
+    .cons h3 { color: #60a5fa; font-size: 14px; font-weight: 800; margin: 0 0 12px; }
+    .pros-list, .cons-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+    .pros-list li { font-size: 13px; color: var(--muted); padding-left: 20px; position: relative; line-height: 1.4; }
+    .pros-list li::before { content: '✓'; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .cons-list li { font-size: 13px; color: var(--muted); padding-left: 20px; position: relative; line-height: 1.4; }
+    .cons-list li::before { content: '–'; position: absolute; left: 0; color: #60a5fa; font-weight: 700; }
+
+    /* Kokkuvõtte skoor */
+    .verdict-box {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 24px;
+      align-items: center;
+      background: rgba(124,92,255,0.06);
+      border: 1px solid rgba(124,92,255,0.25);
+      border-radius: 18px;
+      padding: 24px;
+      margin: 20px 0;
+    }
+    .verdict-score { text-align: center; }
+    .verdict-num { font-size: 64px; font-weight: 900; line-height: 1; background: linear-gradient(135deg, #7df9ff, #b36bff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .verdict-max { font-size: 18px; color: var(--muted); }
+    .verdict-label { font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 4px; }
+    .verdict-text h3 { font-size: 18px; font-weight: 800; margin: 0 0 8px; color: var(--text); }
+    .verdict-text p { font-size: 14px; color: var(--muted); margin: 0; line-height: 1.6; }
+
+    /* Kellele sobib */
+    .for-whom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .for-card { border-radius: 14px; padding: 18px; border: 1px solid; }
+    .for-card.yes { background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.2); }
+    .for-card.no  { background: rgba(96,165,250,0.06); border-color: rgba(96,165,250,0.2); }
+    .for-title { font-size: 14px; font-weight: 800; margin: 0 0 10px; }
+    .for-card.yes .for-title { color: #22c55e; }
+    .for-card.no  .for-title { color: #60a5fa; }
+    .for-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .for-list li { font-size: 13px; color: var(--muted); padding-left: 18px; position: relative; line-height: 1.4; }
+    .for-card.yes .for-list li::before { content: '→'; position: absolute; left: 0; color: #22c55e; font-size: 11px; }
+    .for-card.no  .for-list li::before { content: '→'; position: absolute; left: 0; color: #60a5fa; font-size: 11px; }
+
+    /* Specs tabel */
+    .spec-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .spec-table td { padding: 11px 14px; font-size: 13px; border-bottom: 1px solid var(--stroke); vertical-align: top; }
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-table td:first-child { font-weight: 700; color: var(--text); width: 160px; }
+    .spec-table td:last-child { color: var(--muted); }
+    .spec-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+    /* Info ja hoiatuskastid */
+    .warn-box { background: rgba(245,197,24,0.07); border: 1px solid rgba(245,197,24,0.2); border-left: 3px solid #f5c518; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .warn-box strong { color: #f5c518; }
+    .info-box { background: rgba(96,165,250,0.07); border: 1px solid rgba(96,165,250,0.2); border-left: 3px solid #60a5fa; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .info-box strong { color: #60a5fa; }
+    .good-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.2); border-left: 3px solid #22c55e; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .good-box strong { color: #22c55e; }
+    .bad-box { background: rgba(239,68,68,0.07); border: 1px solid rgba(239,68,68,0.2); border-left: 3px solid #ef4444; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .bad-box strong { color: #f87171; }
+
+    /* Hinnakast */
+    @media (max-width: 640px) {
+      .pros-cons { grid-template-columns: 1fr; }
+      .for-whom-grid { grid-template-columns: 1fr; }
+      .verdict-box { grid-template-columns: 1fr; text-align: center; }
+    }
+
+    /* Kasutajate arvamused */
+    .quote { 
+      font-size: 14px; line-height: 1.5; padding: 16px; border-radius: 12px; border-left: 4px solid;
+      font-style: italic; position: relative;
+    }
+    .quote.good { background: rgba(34,197,94,0.08); border-left-color: #22c55e; }
+    .quote.warn { background: rgba(245,197,24,0.08); border-left-color: #f5c518; }
+    .quote cite { 
+      font-style: normal; font-weight: 600; color: var(--text); 
+      font-size: 13px; margin-top: 8px; display: block;
+    }
+    /* Loe ka blokk */
+    .related-links-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .related-link-card { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: rgba(255,255,255,0.04); border: 1px solid var(--stroke); border-radius: 12px; text-decoration: none; color: inherit; transition: background 0.2s, border-color 0.2s; }
+    .related-link-card:hover { background: rgba(255,255,255,0.08); border-color: var(--cta); }
+    .related-badge { font-size: 10px; font-weight: 700; color: var(--cta); text-transform: uppercase; letter-spacing: 0.06em; }
+    .related-title { font-size: 14px; font-weight: 700; color: var(--text); }
+    .related-desc { font-size: 12px; color: var(--muted); line-height: 1.4; }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "name": "Meta Quest 3S ülevaade 2026",
+    "reviewBody": "Meta Quest 3S on odavaim kaasaegne VR-komplekt – sama protsessor kui Quest 3, kõik samad mängud, aga Fresnel läätsed ja väiksem resolutsioon. Algajale suurepärane valik, nõudlikule kasutajale tasub kaaluda Quest 3.",
+    "reviewRating": { "@type": "Rating", "ratingValue": "8.0", "bestRating": "10" },
+    "author": { "@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html", "affiliation": { "@type": "Organization", "name": "Domus Capital OÜ" } },
+    "itemReviewed": {
+      "@type": "Product",
+      "name": "Meta Quest 3S",
+      "description": "Meta Quest 3S on taskukohane standalone VR-prill Snapdragon XR2 Gen 2 protsessori ja värvilise passthrough'ga. Sobib algajatele ja peredele.",
+      "image": "https://virtuaalnereaalsus.ee/assets/img/ostujuhid/meta-quest-3s-vr-prillid-virtuaalnereaalsus.webp",
+      "brand": { "@type": "Brand", "name": "Meta" },
+      "offers": { "@type": "Offer", "price": "329", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
+    },
+    "datePublished": "2026-02-23",
+    "dateModified": "2026-08-27"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Kas Meta Quest 3S on hea algajale?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah – Quest 3S on suurepärane algajatele. Sama protsessor kui Quest 3, kõik samad 500+ mängu, värviline mixed reality. Fresnel läätsed on kompromiss aga algajale kes ei tea mida oodata – piisavalt hea." }
+    },{
+      "@type": "Question",
+      "name": "Mis vahe on Quest 3 ja Quest 3S vahel?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Peamine erinevus on läätsedes – Quest 3 kasutab pancake läätsi (teravamad, õhem seade), Quest 3S kasutab Fresnel läätsi (odavamad, ähmane äär, \"god rays\"). Resolutsioon on Quest 3-l ~25% kõrgem. Protsessor, mängud ja mixed reality on mõlemal sama." }
+    },{
+      "@type": "Question",
+      "name": "Kas Quest 3S mängib kõiki samu mänge kui Quest 3?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah – Quest 3 ja Quest 3S kasutavad täpselt sama Meta Horizon Store'i. Pole ühtegi mängu mis töötaks Quest 3-l aga mitte Quest 3S-l. Kõik uued mängud tulevad mõlemale korraga." }
+    },{
+      "@type": "Question",
+      "name": "Kas Quest 3S sobib Quest 2 omanikule uuendamiseks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah – Quest 3S on Quest 2-lt märkimisväärne hüpe. Kiirem protsessor (~2× kiirem), värviline passthrough (vs. mustvalge), parem jälgimine, uuemad mängud. Läätsed on sarnased aga kõik muu on parem." }
+    },{
+      "@type": "Question",
+      "name": "Mis on \"god rays\" ja kas need häirivad?",
+      "acceptedAnswer": { "@type": "Answer", "text": "\"God rays\" on Fresnel läätsede optikaline artefakt – tumedal taustal tekivad heledate elementide (tekst, HUD) ümber kiired. Oleneb inimesest – mõnele ei häiri üldse, teised on väga tundlikud. Kui mängid palju tumedaid mänge – proovi enne ostmist kui võimalik." }
+    },{
+      "@type": "Question",
+      "name": "Kuidas kontrollida oma IPD enne ostmist?",
+      "acceptedAnswer": { "@type": "Answer", "text": "IPD (interpupillary distance) on kaugus sinu silmade vahel. Saad mõõta kodus peegli ees joonlauaga või lasta optikul mõõta. Quest 3S toetab 58mm, 63mm ja 68mm. Kui su IPD on näiteks 60mm – 63mm asend annab parema tulemuse kui 58mm aga pole täiuslik." }
+    },{
+      "@type": "Question",
+      "name": "Kas Quest 3S töötab PC-ga?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah – Air Linki (WiFi) või USB-C kaabliga. Steam VR mängud töötavad täielikult. Streaming resolutsioon on pisut madalam kui Quest 3-l aga funktsionaalselt täiesti kasutatav." }
+    }]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Ostujuhid", "item": "https://virtuaalnereaalsus.ee/ostujuhid/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Meta Quest 3S – odavaim kaasaegne VR-komplekt", "item": "https://virtuaalnereaalsus.ee/ostujuhid/meta-quest-3s-ulevaade.html"}
+    ]
+  }
+  </script>
+  
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/ostujuhid/meta-quest-3s-vr-prillid-virtuaalnereaalsus.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Meta Quest 3S ülevaade 2026 – aus hinnang odavaimale kaasaegsele VR-prillile",
+    "url": "https://virtuaalnereaalsus.ee/ostujuhid/meta-quest-3s-ulevaade.html",
+    "description": "Meta Quest 3S ülevaade 2026 – specs, ekraan, Fresnel läätsed, mixed reality, mängusoovitused ja hinnaanalüüs. Leia, kas see on õige VR-valik sulle.",
+    "inLanguage": "et",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "datePublished": "2026-02-23",
+    "dateModified": "2026-08-27"
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#specs">📊 Spetsifikatsioonid</a>
+  <a href="#ekraan">🖥️ Ekraan ja Fresnel läätsed – aus hin…</a>
+  <a href="#disain">😌 Disain ja mugavus</a>
+  <a href="#mangud">🎮 Mängud – täielik Meta ecosystem</a>
+  <a href="#mixed-reality">📌 Mixed Reality – värviline passthrou…</a>
+  <a href="#kellele">👤 Kellele Quest 3S sobib – ja kellele…</a>
+  <a href="#verdict">✅ Meie hinnang</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+      <li>Meta Quest 3S – odavaim kaasaegne VR-komplekt</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">Ülevaade 2026 · Meta · Standalone VR</div>
+        <h1><span class="gradient-text">Meta Quest 3S</span> – odavaim kaasaegne VR-komplekt</h1>
+        <p>
+          €329 eest saad <strong>sama protsessori kui Quest 3,
+          kõik samad mängud ja värviliset mixed reality.</strong>
+          Kompromiss on läätsedes – Fresnel, mitte pancake.
+          Äär on ähmasem, seade paksem.
+        </p>
+        <p>
+          Aga küsimus pole kas kompromiss on olemas –
+          küsimus on <strong>kas see kompromiss on €200 väärt?</strong>
+          Enamikule algajatele ei ole. Nõudlikule kasutajale – võib-olla.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="#verdict">Meie hinnang →</a>
+          <a class="btn" href="#kellele">Kellele sobib?</a>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/ostujuhid/meta-quest-3s-vr-prillid-virtuaalnereaalsus.webp"
+             alt="Meta Quest 3S VR-prillide ülevaade 2026. Virtuaalnereaalsus.ee" loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Meta Quest 3S toob Quest 3 platvormi taskukohasema hinnaga – ideaalne esimene VR-seade.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRLINGID -->
+  <div class="quick-links">
+    <a href="#specs" class="quick-link">📊 Specs</a>
+    <a href="#ekraan" class="quick-link">🖥️ Ekraan ja läätsed</a>
+    <a href="#disain" class="quick-link">🎨 Disain</a>
+    <a href="#mangud" class="quick-link">🎮 Mängud</a>
+    <a href="#mixed-reality" class="quick-link">👁️ Mixed reality</a>
+    <a href="#kellele" class="quick-link">👤 Kellele sobib</a>
+    <a href="#verdict" class="quick-link">⭐ Hinnang</a>
+  </div>
+
+  <!-- HIND -->
+  <div class="price-box">
+    <div>
+      <div class="price-main">€329</div>
+      <div class="price-sub">Eestis ja Euroopas · 2026 · Standalone VR</div>
+    </div>
+    <div class="price-versions">
+      <div class="price-version"><strong>128GB</strong> – €329 · algajale piisav</div>
+      <div class="price-version"><strong>256GB</strong> – €399 · rohkem mänge korraga</div>
+    </div>
+    <a class="btn good" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Kust osta Eestis →</a>
+  </div>
+
+  <!-- KIIRE ÜLEVAADE -->
+  <div class="pros-cons">
+    <div class="pros">
+      <h3>✅ Plussid</h3>
+      <ul class="pros-list">
+        <li>Sama protsessor kui Quest 3 (Snapdragon XR2 Gen 2)</li>
+        <li>Kõik samad mängud – 500+ Meta Horizon Store'is</li>
+        <li>Värviline mixed reality – suur hüpe Quest 2-lt</li>
+        <li>€200 odavam kui Quest 3</li>
+        <li>Pisut kergem kui Quest 3 (514g vs 515g)</li>
+        <li>Parem aku kui Quest 3 (~2,5–3h vs ~2–2,5h)</li>
+        <li>PC VR tugi – Air Link ja USB-C kaabel</li>
+        <li>Quest 2 tarvikud osaliselt ühilduvad</li>
+      </ul>
+    </div>
+    <div class="cons">
+      <h3>❌ Miinused</h3>
+      <ul class="cons-list">
+        <li>Fresnel läätsed – äär on ähmasem, "sweet spot" väiksem</li>
+        <li>Väiksem resolutsioon (1832×1920 vs 2064×2208 silma kohta)</li>
+        <li>3 fikseeritud IPD-seadet – kui su silmad ei sobi, pilt on ähmasem</li>
+        <li>Paksem disain kui Quest 3</li>
+        <li>Passthrough on "udusem" ja vähem terav kui Quest 3-l</li>
+        <li>"God rays" – läätsede helkimis efekt tumedal taustal</li>
+        <li>Pole silmaläätse-regulatsiooni (ainult füüsilised IPD sammud)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SPECS -->
+  <section class="card" id="specs">
+    <div class="pad">
+      <div class="kicker">Tehnilised andmed</div>
+      <h2><span class="gradient-text">Spetsifikatsioonid</span></h2>
+
+      <table class="spec-table">
+        <tbody>
+          <tr><td>Hind</td><td>€329 (128GB) / €399 (256GB)</td></tr>
+          <tr><td>Protsessor</td><td>Qualcomm Snapdragon XR2 Gen 2 – sama kui Quest 3</td></tr>
+          <tr><td>RAM</td><td>8GB</td></tr>
+          <tr><td>Salvestusruum</td><td>128GB / 256GB</td></tr>
+          <tr><td>Ekraani tüüp</td><td>LCD (üks paneel, jagatud kahele silmale)</td></tr>
+          <tr><td>Läätsed</td><td>Fresnel (mitte pancake nagu Quest 3-l)</td></tr>
+          <tr><td>Resolutsioon</td><td>1832×1920 px silma kohta</td></tr>
+          <tr><td>Värskendussagedus</td><td>72 / 90 / 120Hz</td></tr>
+          <tr><td>Vaateväli (FOV)</td><td>~96° horisontaalne</td></tr>
+          <tr><td>IPD regulatsioon</td><td>3 fikseeritud asend: 58mm, 63mm, 68mm</td></tr>
+          <tr><td>Passthrough</td><td>Värviline RGB – udusem kui Quest 3-l</td></tr>
+          <tr><td>Jälgimine</td><td>Inside-out, 4 kaamerat – sama kui Quest 3</td></tr>
+          <tr><td>Kontrolleri</td><td>Touch Plus – samad mis Quest 3-l</td></tr>
+          <tr><td>Kaal</td><td>514g (1g kergem kui Quest 3)</td></tr>
+          <tr><td>Aku kestus</td><td>~2,5–3 tundi aktiivsel mängimisel</td></tr>
+          <tr><td>WiFi</td><td>WiFi 6E</td></tr>
+          <tr><td>PC VR</td><td>Air Link (WiFi) / USB-C kaabel</td></tr>
+          <tr><td>Käte jälgimine</td><td>Jah – ilma kontrolleriteta</td></tr>
+          <tr><td>Operatsioonisüsteem</td><td>Meta Horizon OS</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- EKRAAN JA LÄÄTSED -->
+  <section class="card" id="ekraan">
+    <div class="pad">
+      <div class="kicker">Kõige olulisem erinevus Quest 3-st</div>
+      <h2><span class="gradient-text">Ekraan ja Fresnel läätsed – aus hinnang</span></h2>
+
+      <p>
+        Siin on koht kus Quest 3S teeb selge kompromissi –
+        ja seda tasub mõista enne ostmist.
+        <strong>Quest 3S kasutab Fresnel läätsi, Quest 3 kasutab pancake läätsi.</strong>
+        See on erineva generatsiooni optika.
+      </p>
+
+      <h3>Mis on Fresnel läätsed?</h3>
+      <p>
+        Fresnel läätsed on ringikujuliste soontega läätsed mis on odavamad toota
+        aga millel on konkreetsed puudused. Pilt on terav ainult ekraani keskel –
+        nn "sweet spot". Mida rohkem liigud pilguga äärte poole,
+        seda ähmasemaks pilt muutub. Lisaks tekitavad Fresnel läätsed
+        nn <strong>"god rays"</strong> – heledate elementide ümber tekivad kiired
+        tumedal taustal. Tumedas ruumis mängides on see märgatav.
+      </p>
+
+      <h3>Mis on pancake läätsed (Quest 3-l)?</h3>
+      <p>
+        Pancake läätsed on peegeldavate elementide süsteem mis on
+        palju kompaktsem ja annab ühtlasema pildi üle kogu ekraani.
+        Äär on sama terav kui keskosa, "god rays" praktiliselt puuduvad
+        ja seade on oluliselt õhem. Hind on kõrgem.
+      </p>
+
+      <div class="warn-box">
+        <strong>⚠️ Oluline teada IPD kohta:</strong>
+        <span style="color: var(--muted);"> Quest 3S-l on ainult 3 fikseeritud IPD asendit: 58mm, 63mm ja 68mm.
+        Kui sinu pupillidevaheline kaugus (IPD) on näiteks 61mm – pead valima kas 58mm või 63mm.
+        Mõlemad annavad ebaoptimaalse tulemuse ehk pilt pole nii terav kui võiks.
+        Quest 3-l on <strong style="color: var(--text);">pidev IPD regulatsioon</strong> mis sobib täpselt sinu silmadele.</span>
+      </div>
+
+      <h3>Resolutsioon</h3>
+      <p>
+        Quest 3S resolutsioon on 1832×1920 px silma kohta –
+        sama mis Quest 2-l. Quest 3-l on 2064×2208 px silma kohta.
+        Numbrites on see ~25% vähem piksleid.
+        Praktikas tähendab see et tekst on vähem terav,
+        kauged detailid mängudes on hägusemad
+        ja üldine pildikvaliteet on samm alla.
+      </p>
+
+      <div class="info-box">
+        <strong>💡 Perspektiivis:</strong>
+        <span style="color: var(--muted);"> Quest 3S ekraan on parem kui Quest 2 oli.
+        Kui tuleb Quest 2-lt – Quest 3S tundub hea.
+        Kui võrdled Quest 3-ga kõrvuti – erinevus on selgelt näha.
+        Algajale kes ei tea mida oodata – Quest 3S pildikvaliteet on piisavalt hea.</span>
+      </div>
+
+      <h3>Hindamine</h3>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Pilditeravus</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:65%"></div></div>
+        <span class="rating-bar-val">65%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Värvide täpsus</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:75%"></div></div>
+        <span class="rating-bar-val">75%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Vaateväli</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:70%"></div></div>
+        <span class="rating-bar-val">70%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">God rays / ähmasus</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:45%"></div></div>
+        <span class="rating-bar-val">45%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISAIN JA MUGAVUS -->
+  <section class="card" id="disain">
+    <div class="pad">
+      <div class="kicker">Füüsiline kogemus</div>
+      <h2><span class="gradient-text">Disain ja mugavus</span></h2>
+
+      <p>
+        Quest 3S on Fresnel läätsede tõttu paksem kui Quest 3 –
+        see on visuaalselt märgatav. Kaal on peaaegu sama (514g vs 515g)
+        aga <strong>Quest 3S on ette-raskemalt tasakaalustatud</strong>
+        sest raskuskese on ees.
+      </p>
+      <p>
+        Vaikimisi on kaasas riidest peavõru – see on oma töö
+        aga pikematel sessioonidel tekib surve. Soovitame
+        eraldi Elite Strap lisavarustust mis parandab mugavust märkimisväärselt.
+        Quest 3S-ga on osaliselt ühilduvad Quest 2 Elite Strap tarvikud.
+      </p>
+
+      <div class="info-box">
+        <strong>💡 Prillide kasutajatele:</strong>
+        <span style="color: var(--muted);"> Quest 3S-s on läätsede ja näo vahel piisavalt ruumi prillide kandmiseks.
+        Saadaval on ka eraldi prillide spacer lisavarustus.
+        IPD on 3 fikseeritud asendiga – kontrolli oma IPD enne ostmist
+        et veenduda sobivuses (58mm, 63mm või 68mm).</span>
+      </div>
+
+      <h3>Hindamine</h3>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Mugavus (vaikimisi)</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:65%"></div></div>
+        <span class="rating-bar-val">65%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Mugavus (Elite Strap)</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:85%"></div></div>
+        <span class="rating-bar-val">85%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Disain / esteetika</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:70%"></div></div>
+        <span class="rating-bar-val">70%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Seadistuse lihtsus</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:90%"></div></div>
+        <span class="rating-bar-val">90%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÄNGUD -->
+  <section class="card" id="mangud">
+    <div class="pad">
+      <div class="kicker">Quest 3S tugevaim argument</div>
+      <h2><span class="gradient-text">Mängud – täielik Meta ecosystem</span></h2>
+
+      <p>
+        <strong>See on Quest 3S kõige tugevam külg.</strong>
+        Meta Horizon Store'is on 500+ mängu ja rakendust –
+        täpselt samad mis Quest 3-l. Pole ühtegi mängu
+        mis töötaks Quest 3-l aga mitte Quest 3S-l.
+        Kõik uued mängud tulevad mõlemale korraga.
+      </p>
+
+      <h3>Parimad mängud Quest 3S-l</h3>
+      <p>
+        Batman: Arkham Shadow, Beat Saber, Asgard's Wrath 2,
+        Resident Evil 4 VR, Among Us VR, Pistol Whip, Walkabout Mini Golf,
+        Superhot VR, The Room VR – kõik töötavad Quest 3S-l täielikult.
+      </p>
+
+      <h3>PC VR tugi</h3>
+      <p>
+        Quest 3S ühendub PC-ga Air Linki (WiFi) või USB-C kaabliga.
+        Steam VR mängud töötavad – Half-Life: Alyx, Beat Saber PCVR,
+        Valve mängud. <strong>Streaming resolutsioon on pisut madalam kui Quest 3-l</strong>
+        aga funktsionaalselt täiesti kasutatav.
+      </p>
+
+      <div class="good-box">
+        <strong>✅ Mängude kokkuvõte:</strong>
+        <span style="color: var(--muted);"> 500+ standalone mängu + Steam VR tugi = Quest 3S on sisult täisväärtuslikud VR-prillid.
+        Pildikvaliteedi kompromiss on ekraaniga, mitte mängude valikusega.</span>
+      </div>
+
+      <h3>Hindamine</h3>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Mängukataloog</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:95%"></div></div>
+        <span class="rating-bar-val">95%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Jõudlus mängudes</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:85%"></div></div>
+        <span class="rating-bar-val">85%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">PC VR kogemus</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:75%"></div></div>
+        <span class="rating-bar-val">75%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIXED REALITY -->
+  <section class="card" id="mixed-reality">
+    <div class="pad">
+      <div class="kicker">Üks suur uuendus vs Quest 2</div>
+      <h2><span class="gradient-text">Mixed Reality – värviline passthrough</span></h2>
+
+      <p>
+        Quest 2-l oli passthrough mustvalge – kasutatav aga reaalsusest kaugel.
+        <strong>Quest 3S-l on värviline RGB passthrough</strong> mis tähendab
+        et näed oma reaaalset ümbritsevat maailma värviliselt läbi seadme.
+        See avab tervelt uue mängude ja rakenduste kategooria.
+      </p>
+      <p>
+        Passthrough pildikvaliteet on aga udusem ja vähem terav kui Quest 3-l –
+        Quest 3-l on paremad kaamerad ja sügavuskaardi andur.
+        <strong>Quest 3S passthrough on kasutatav aga mitte muljetavaldav.</strong>
+        Lühikeste mixed reality sessioonide jaoks – piisavalt hea.
+        Tundide kaupa mixed reality produktiivsustöö jaoks – Quest 3 on parem.
+      </p>
+
+      <div class="warn-box">
+        <strong>⚠️ Mixed reality algajale vs. professionaalile:</strong>
+        <span style="color: var(--muted);"> Kui tahad proovida mixed reality mänge ja rakendusi – Quest 3S on piisav.
+        Kui tahad kasutada mixed reality tõsiselt (töö, loovus, pikad sessioonid) –
+        Quest 3 passthrough on märkimisväärselt parem.</span>
+      </div>
+
+      <h3>Hindamine</h3>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Passthrough värv</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:75%"></div></div>
+        <span class="rating-bar-val">75%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">Passthrough teravus</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:60%"></div></div>
+        <span class="rating-bar-val">60%</span>
+      </div>
+      <div class="rating-bar-wrap">
+        <span class="rating-bar-label">MR mängude tugi</span>
+        <div class="rating-bar-track"><div class="rating-bar-fill" style="width:95%"></div></div>
+        <span class="rating-bar-val">95%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KELLELE SOBIB -->
+  <section class="card" id="kellele">
+    <div class="pad">
+      <div class="kicker">Otsustav küsimus</div>
+      <h2><span class="gradient-text">Kellele Quest 3S sobib – ja kellele mitte?</span></h2>
+
+      <div class="for-whom-grid">
+        <div class="for-card yes">
+          <div class="for-title">✅ Quest 3S on õige kui...</div>
+          <ul class="for-list">
+            <li>Oled VR-is algaja ja ei tea mida oodata</li>
+            <li>Eelarve on tähtis – €200 vahe on reaalne raha</li>
+            <li>Mängud on peamine kasutusviis</li>
+            <li>Tuled Quest 2-lt – iga aspekt on parem</li>
+            <li>Ostad pereliikmele või lapsele (13+)</li>
+            <li>Fitness ja Beat Saber tüüpi mängud on peamine</li>
+            <li>Sotsiaalne VR (VRChat, Horizon Worlds)</li>
+            <li>Tahad proovida VR-i enne suuremat investeeringut</li>
+          </ul>
+        </div>
+        <div class="for-card no">
+          <div class="for-title">❌ Kaalu Quest 3 kui...</div>
+          <ul class="for-list">
+            <li>Pildikvaliteet on sinu jaoks prioriteet nr 1</li>
+            <li>Oled tundlik ähmaste äärte ja "god rays" suhtes</li>
+            <li>Su IPD ei sobi 58/63/68mm sammudega</li>
+            <li>Kasutad palju mixed reality tõsiselt</li>
+            <li>Mängid palju tumedaid/õudusžanri mänge (god rays häirivad)</li>
+            <li>Tahad õhemat ja kergemat seadet</li>
+            <li>Oled kogenud VR-kasutaja kes teab mida tahab</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERDICT -->
+  <section class="card" id="verdict">
+    <div class="pad">
+      <div class="kicker">Lõplik hinnang</div>
+      <h2><span class="gradient-text">Meie hinnang</span></h2>
+
+      <div class="verdict-box">
+        <div class="verdict-score">
+          <div class="verdict-num">8.0</div>
+          <div class="verdict-max">/ 10</div>
+          <div class="verdict-label">Üldhinne</div>
+        </div>
+        <div class="verdict-text">
+          <h3>Suurepärane algajatele, kompromiss nõudlikele</h3>
+          <p>
+            Quest 3S on täpselt see mis lubab – odavaim kaasaegne VR-peakomplekt.
+            Sama protsessor, samad mängud, värviline mixed reality.
+            Fresnel läätsed on reaalne kompromiss aga algajale piisavalt hea.
+            €329 eest saad täisväärtuslik VR-kogemus – lihtsalt mitte parima ekraaniga.
+          </p>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0;">
+        <div>
+          <div class="rating-bar-wrap">
+            <span class="rating-bar-label">Ekraan / optika</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width:65%"></div></div>
+            <span class="rating-bar-val">6.5</span>
+          </div>
+          <div class="rating-bar-wrap">
+            <span class="rating-bar-label">Jõudlus</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width:85%"></div></div>
+            <span class="rating-bar-val">8.5</span>
+          </div>
+          <div class="rating-bar-wrap">
+            <span class="rating-bar-label">Mängud &amp; Rakendused</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width:95%"></div></div>
+            <span class="rating-bar-val">9.5</span>
+          </div>
+        </div>
+        <div>
+          <div class="rating-bar-wrap">
+            <span class="rating-bar-label">Mugavus</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width:70%"></div></div>
+            <span class="rating-bar-val">7.0</span>
+          </div>
+          <div class="rating-bar-wrap">
+            <span class="rating-bar-label">Hinna väärtus</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width:90%"></div></div>
+            <span class="rating-bar-val">9.0</span>
+          </div>
+          <div class="rating-bar-wrap">
+            <span class="rating-bar-label">Mixed Reality</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width:70%"></div></div>
+            <span class="rating-bar-val">7.0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="good-box">
+        <strong>✅ Meie soovitus:</strong>
+        <span style="color: var(--muted);"> Quest 3S on <strong style="color: var(--text);">parimad esimesed VR-prillid €329 hinnaga.</strong><br>
+        Kui oled algaja ja soovid esmatutvust VR-maailmaga – osta Quest 3S, ära kahtle.<br>
+        Kui oled kogenud VR-kasutaja või pildikvaliteet on tähtis – Quest 3 on €200 vahe väärt.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Kahtled Quest 3 ja 3S vahel?</div>
+        <h2>Quest 3 vs Quest 3S võrdlus</h2>
+        <p>Põhjalik kõrvutis – ekraan, läätsed, hind, mugavus. Selge vastus kumb on sinu jaoks.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs 3S võrdlus →</a>
+          <a class="btn" href="/vordlused/index.html">Kõik võrdlused</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Otsustasid Quest 3S kasuks?</div>
+        <h2>Kust osta Quest 3S Eestis?</h2>
+        <p>Eesti poed, Euroopa e-pood, hinnad 2026. Kust saad parima hinna?</p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/kust-osta-vr-prille-eestis-2026.html">Ostujuhend →</a>
+          <a class="btn" href="/mangud/parimad-vr-mangud-2026.html">Parimad mängud 2026</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+
+      <div class="faq-accordion">
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Meta Quest 3S on hea algajale? <span>▾</span></button>
+          <div class="faq-answer">
+            <p><strong>Jah – Quest 3S on suurepärane algajatele.</strong>
+            Sama protsessor kui Quest 3, kõik samad 500+ mängu,
+            värviline mixed reality. Fresnel läätsed on kompromiss
+            aga algajale kes ei tea mida oodata – piisavalt hea.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Mis vahe on Quest 3 ja Quest 3S vahel? <span>▾</span></button>
+          <div class="faq-answer">
+            <p>Peamine erinevus on läätsedes – Quest 3 kasutab pancake läätsi
+            (teravamad, õhem seade), Quest 3S kasutab Fresnel läätsi
+            (odavamad, ähmane äär, "god rays").
+            Resolutsioon on Quest 3-l ~25% kõrgem.
+            <strong>Protsessor, mängud ja mixed reality on mõlemal sama.</strong></p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Quest 3S mängib kõiki samu mänge kui Quest 3? <span>▾</span></button>
+          <div class="faq-answer">
+            <p><strong>Jah</strong> – Quest 3 ja Quest 3S kasutavad täpselt sama
+            Meta Horizon Store'i. Pole ühtegi mängu mis töötaks Quest 3-l
+            aga mitte Quest 3S-l. Kõik uued mängud tulevad mõlemale korraga.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Quest 3S sobib Quest 2 omanikule uuendamiseks? <span>▾</span></button>
+          <div class="faq-answer">
+            <p><strong>Jah</strong> – Quest 3S on Quest 2-lt märkimisväärne hüpe.
+            Kiirem protsessor (~2× kiirem), värviline passthrough (vs. mustvalge),
+            parem jälgimine, uuemad mängud. Läätsed on sarnased aga kõik muu on parem.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Mis on "god rays" ja kas need häirivad? <span>▾</span></button>
+          <div class="faq-answer">
+            <p>"God rays" on Fresnel läätsede optikaline artefakt – tumedal taustal
+            tekivad heledate elementide (tekst, HUD) ümber kiired.
+            Oleneb inimesest – mõnele ei häiri üldse, teised on väga tundlikud.
+            <strong>Kui mängid palju tumedaid mänge – proovi enne ostmist kui võimalik.</strong></p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kuidas kontrollida oma IPD enne ostmist? <span>▾</span></button>
+          <div class="faq-answer">
+            <p>IPD (interpupillary distance) on kaugus sinu silmade vahel.
+            Saad mõõta kodus peegli ees joonlauaga või lasta optikul mõõta.
+            Quest 3S toetab 58mm, 63mm ja 68mm.
+            <strong>Kui su IPD on näiteks 60mm – 63mm asend annab parema tulemuse
+            kui 58mm aga pole täiuslik.</strong></p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Kas Quest 3S töötab PC-ga? <span>▾</span></button>
+          <div class="faq-answer">
+            <p><strong>Jah</strong> – Air Linki (WiFi) või USB-C kaabliga.
+            Steam VR mängud töötavad täielikult.
+            Streaming resolutsioon on pisut madalam kui Quest 3-l
+            aga funktsionaalselt täiesti kasutatav.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-23">Avaldatud: 23. veebruar 2026</time>
+    •
+    <time datetime="2026-08-27">Uuendatud: 27. august 2026</time>
+    •
+    <span>Lugemisaeg: ~10 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color: var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  
+  <!-- LOE KA -->
+  <section class="related-articles" style="margin: 32px 0;">
+    <h3 style="font-size:15px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:16px;">📖 Loe ka</h3>
+    <div class="related-links-grid">
+      <a href="/blog/fresnel-vs-pancake-vr-laatsed.html" class="related-link-card">
+        <span class="related-badge">Tehnika</span>
+        <span class="related-title">Fresnel vs Pancake läätsed VR-prillides</span>
+        <span class="related-desc">Quest 3S kasutab Fresnel läätsi – mida see tähendab?</span>
+      </a>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

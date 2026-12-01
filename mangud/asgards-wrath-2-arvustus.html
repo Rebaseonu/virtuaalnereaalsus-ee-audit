@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asgard's Wrath 2 arvustus – parim VR-mäng üldse? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Asgard's Wrath 2 arvustus eesti keeles 2026. IGN 10/10, Metacritic 87. 100+ tundi mängimist, eepiline RPG Quest 3-l. Hind, ostunõuanded ja aus hinnang." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Asgard's Wrath 2 arvustus – parim VR-mäng üldse?" />
+  <meta property="og:description" content="IGN 10/10, Metacritic 87. 100+ tundi eepilist RPG-d Quest 3-l. Aus arvustus eesti keeles." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/asgards-wrath-2-arvustus.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/asgards-wrath-2-arvustus.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    .score-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(245,197,24,0.12); border: 1px solid rgba(245,197,24,0.35); border-radius: 12px; padding: 8px 16px; }
+    .score-num { font-size: 28px; font-weight: 800; color: #f5c518; line-height: 1; }
+    .score-label { font-size: 12px; color: var(--muted); line-height: 1.3; }
+    .score-source { font-weight: 700; color: var(--text); }
+    .stars { display: inline-flex; gap: 2px; font-size: 18px; }
+    .star { color: #f5c518; text-shadow: 0 0 6px rgba(245,197,24,0.4); }
+
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+    @media (max-width: 640px) { .pros-cons { grid-template-columns: 1fr; } }
+    .pros-box { background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.25); border-radius: 14px; padding: 20px; }
+    .cons-box { background: rgba(239,68,68,0.07); border: 1px solid rgba(239,68,68,0.25); border-radius: 14px; padding: 20px; }
+    .pros-box h3 { color: #22c55e; margin: 0 0 12px; font-size: 16px; }
+    .cons-box h3 { color: #ef4444; margin: 0 0 12px; font-size: 16px; }
+    .pros-box li, .cons-box li { font-size: 14px; line-height: 1.6; color: var(--text); margin-bottom: 6px; }
+
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+    .feature-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-align: center; transition: transform 0.2s; }
+    .feature-card:hover { transform: translateY(-3px); }
+    .feature-icon { font-size: 36px; margin-bottom: 10px; display: block; }
+    .feature-title { font-size: 15px; font-weight: 700; color: var(--text); margin: 0 0 6px; }
+    .feature-desc { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    .verdict-box { background: linear-gradient(135deg, rgba(124,92,255,0.12), rgba(34,211,238,0.08)); border: 1px solid rgba(124,92,255,0.3); border-radius: 18px; padding: 28px; margin: 32px 0; }
+    .verdict-score { font-size: 72px; font-weight: 900; color: #f5c518; line-height: 1; text-align: center; text-shadow: 0 0 30px rgba(245,197,24,0.3); }
+    .verdict-title { font-size: 22px; font-weight: 800; text-align: center; margin: 8px 0; }
+    .verdict-text { font-size: 15px; line-height: 1.7; color: var(--muted); text-align: center; margin: 0; }
+
+    .compare-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 14px; }
+    .compare-table th { background: rgba(124,92,255,.15); color: var(--purple); padding: 14px 12px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 12px; border-bottom: 1px solid var(--stroke); vertical-align: middle; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table .winner { color: #22c55e; font-weight: 700; }
+    .compare-table .highlight-row { background: rgba(245,197,24,0.05); }
+
+    .critic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+    .critic-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-align: center; }
+    .critic-score { font-size: 36px; font-weight: 900; color: #f5c518; line-height: 1; margin-bottom: 4px; }
+    .critic-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .critic-quote { font-size: 12px; color: var(--muted); line-height: 1.5; font-style: italic; }
+
+    .buy-box { background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(124,92,255,0.08)); border: 1px solid rgba(34,197,94,0.3); border-radius: 18px; padding: 28px; margin: 32px 0; }
+    .buy-price { font-size: 42px; font-weight: 900; color: #22c55e; line-height: 1; }
+    .buy-platform { font-size: 13px; color: var(--muted); margin: 4px 0 16px; }
+    .buy-note { font-size: 13px; color: var(--muted); margin-top: 12px; line-height: 1.5; }
+
+    .faq-accordion .faq-item { border-bottom: 1px solid var(--stroke); }
+    .faq-accordion .faq-item:last-child { border-bottom: none; }
+    .faq-question { width: 100%; background: none; border: none; color: var(--text); font-size: 15px; font-weight: 600; padding: 18px 0; cursor: pointer; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .faq-question span { color: var(--muted); font-size: 18px; transition: transform 0.2s; flex-shrink: 0; }
+    .faq-item.open .faq-question span { transform: rotate(180deg); }
+    .faq-answer { display: none; padding: 0 0 18px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .faq-item.open .faq-answer { display: block; }
+
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+    .related-card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; text-decoration: none; color: var(--text); transition: transform 0.2s, border-color 0.2s; display: block; }
+    .related-card:hover { transform: translateY(-3px); border-color: rgba(124,92,255,0.4); }
+    .related-card-icon { font-size: 28px; margin-bottom: 8px; display: block; }
+    .related-card-title { font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--text); }
+    .related-card-desc { font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0; }
+
+    .warning-box { background: rgba(251,191,36,0.08); border: 1px solid rgba(251,191,36,0.3); border-radius: 12px; padding: 16px 20px; margin: 16px 0; font-size: 14px; color: var(--text); line-height: 1.6; }
+    .warning-box strong { color: #fbbf24; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Asgard's Wrath 2 arvustus – parim VR-mäng üldse?",
+    "url": "https://virtuaalnereaalsus.ee/mangud/asgards-wrath-2-arvustus.html",
+    "description": "Asgard's Wrath 2 arvustus eesti keeles 2026. IGN 10/10, Metacritic 87. 100+ tundi mängimist, eepiline RPG Quest 3-l.",
+    "inLanguage": "et",
+    "datePublished": "2026-05-29",
+    "dateModified": "2026-05-29",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud & Rakendused", "item": "https://virtuaalnereaalsus.ee/mangud/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Asgard's Wrath 2 arvustus", "item": "https://virtuaalnereaalsus.ee/mangud/asgards-wrath-2-arvustus.html"}
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Asgard's Wrath 2 arvustus – parim VR-mäng üldse?",
+    "description": "Asgard's Wrath 2 põhjalik arvustus eesti keeles. IGN andis täispunktid, Metacritic 87/100. Kas see on tõesti VR parim RPG?",
+    "url": "https://virtuaalnereaalsus.ee/mangud/asgards-wrath-2-arvustus.html",
+    "datePublished": "2026-05-29",
+    "dateModified": "2026-05-29",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kas Asgard's Wrath 2 mängimiseks on vaja esimest osa?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ei ole vaja. Asgard's Wrath 2 on täiesti iseseisev mäng ja sisaldab valikuna eelmise osa lühikokkuvõtet. Saad alustada otse teisest osast ilma igasuguse eelneva kogemuseta."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kui kaua Asgard's Wrath 2 mängimine võtab?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Põhilugu võtab umbes 30–40 tundi, kuid koos kõikide kõrvalmissioonide ja uurimisega on mängijad raporteerinud 80–100+ tundi mängimist. See on üks pikimaid VR-mänge üldse."}
+      },
+      {
+        "@type": "Question",
+        "name": "Millistel platvormidel Asgard's Wrath 2 töötab?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Asgard's Wrath 2 töötab Meta Quest 2, Meta Quest Pro ja Meta Quest 3 peakomplektidel. Parim kogemus on Quest 3-l, kus on saadaval kõrgem renderduslahutus ja Enhanced Rendering mode."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kas Asgard's Wrath 2 sobib VR-algajale?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Pigem mitte kohe esimese mänguna. Mäng on pikk ja keerukas ning eeldab VR-iga harjumist. Algajal võib tekkida raskusi nii VR-iiveldusega kui ka mängu keerukusega. Soovitame enne mõnda lihtsamat mängu proovida."}
+      },
+      {
+        "@type": "Question",
+        "name": "Mis on Asgard's Wrath 2 hind?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Asgard's Wrath 2 hind Meta Quest poes on 59,99 USD (umbes 55€). Mäng on aeg-ajalt allahindlusel olnud kuni 38,99 USD-ni. Quest 3 ostjad said mängu tasuta kuni jaanuarini 2024."}
+      }
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","w1qiihnlv2");
+  </script>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span> <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kokkuvote">⚡ Kiirkokkuvõte</a>
+  <a href="#mis-teeb-eriliseks">✨ Miks see erineb</a>
+  <a href="#ulevaade">🎮 Ülevaade</a>
+  <a href="#hind">💰 Hind ja ostmine</a>
+  <a href="#vordlus">📊 Võrdlus</a>
+  <a href="#kriitikud">⭐ Kriitikud</a>
+  <a href="#kkk">❓ KKK</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Asgard's Wrath 2 arvustus</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="hero-kicker">🎮 VR-mängu arvustus · Quest 3</div>
+        <h1><span class="gradient-text">Asgard's Wrath 2 — kas see on tõesti VR parim mäng?</span></h1>
+        <p>IGN andis täispunktid. Metacritic ütleb 87. Sanzaru Games lubas 100 tundi eepilise RPG-d — ja nad ei valetanud. Aga kas see sobib sulle?</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; align-items:center;">
+          <div class="score-badge">
+            <div>
+              <div class="score-num">10</div>
+              <div class="score-label"><span class="score-source">IGN</span><br>Editors' Choice</div>
+            </div>
+          </div>
+          <div class="score-badge">
+            <div>
+              <div class="score-num">87</div>
+              <div class="score-label"><span class="score-source">Metacritic</span><br>Universal Acclaim</div>
+            </div>
+          </div>
+          <div class="score-badge">
+            <div>
+              <div class="score-num">93%</div>
+              <div class="score-label"><span class="score-source">OpenCritic</span><br>soovitab</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img src="/assets/img/mangud/asgards-wrath-2-vr-mang-meta-quest-3-arvustus.webp"
+             alt="Asgard's Wrath 2 VR mäng Meta Quest 3"
+             loading="eager" width="600" height="400"
+             onerror="this.closest('.hero-image').style.display='none'">
+      </figure>
+    </div>
+  </section>
+
+  <!-- KIIRKOKKUVÕTE -->
+  <section class="card reveal" id="kokkuvote" style="margin-top:24px;">
+    <div class="pad">
+      <h2>⚡ Kiirkokkuvõte — kellele sobib, kellele mitte</h2>
+      <div class="pros-cons">
+        <div class="pros-box">
+          <h3>✅ Sobib sulle, kui...</h3>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li>✔ Armastad RPG-mänge (Skyrim, Witcher stiil)</li>
+            <li>✔ Tahad Quest 3-l tõeliselt suurt mängu</li>
+            <li>✔ Oled VR-ga juba harjunud</li>
+            <li>✔ Tahad 80–100 tundi sisu</li>
+            <li>✔ Naudid põnevat lugu ja keerukat lahingut</li>
+            <li>✔ Tahad näha Quest 3 graafilist maksimumi</li>
+          </ul>
+        </div>
+        <div class="cons-box">
+          <h3>❌ Ei sobi, kui...</h3>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li>✖ Oled täiesti uus VR-kasutaja</li>
+            <li>✖ Tahad kiireid, lihtsaid seanssi</li>
+            <li>✖ VR-iiveldus on sinu probleem</li>
+            <li>✖ Eelistad multiplayer-mänge</li>
+            <li>✖ Sul on ainult Quest 2 (töötab, aga on piiratum)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS TEEB ERILISEKS -->
+  <section class="card reveal" id="mis-teeb-eriliseks" style="margin-top:24px;">
+    <div class="pad">
+      <h2>✨ Mis teeb Asgard's Wrath 2 nii eriliseks?</h2>
+      <p>VR-mängude seas on harva midagi, mis tõeliselt vau-efekti tekitab. Asgard's Wrath 2 on üks neist vähestest.</p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🌍</span>
+          <div class="feature-title">Enneolematu mastaap</div>
+          <p class="feature-desc">7 saagat, 7 maailma, kümneid tunde sisutihedat avastamist. Midagi sellist pole VR-is varem nähtud.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">⚔️</span>
+          <div class="feature-title">Sügav lahingumehhanism</div>
+          <p class="feature-desc">Mõõk, vibu, maagia — kõik töötab ootuspäraselt. Füüsiline lahing, mis paneb sind päriselt liikuma.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">📖</span>
+          <div class="feature-title">Eepiline lugu</div>
+          <p class="feature-desc">Norra ja Vana-Egiptuse mütoloogia põimumine. Loki reetmine, jumalik kättemaks, eepilised pöördepunktid.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🏛️</span>
+          <div class="feature-title">Elav maailm</div>
+          <p class="feature-desc">Baas torniga, kus on poed, kõrvalmissioonid ja tegelased. Ei tunne, et mängid — tunned, et elad seal.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🎨</span>
+          <div class="feature-title">Graafika Quest 3-l</div>
+          <p class="feature-desc">Enhanced Rendering mode Quest 3-l tõstab latt kõrgemale kui ükski teine standalone VR-mäng.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">⏱️</span>
+          <div class="feature-title">100+ tundi sisu</div>
+          <p class="feature-desc">Põhilugu 30–40 tundi, koos kõigega 80–100+. Parim hinna ja sisu suhe VR-is.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PÕHJALIK ÜLEVAADE -->
+  <section class="card reveal" id="ulevaade" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🎮 Põhjalik ülevaade</h2>
+
+      <h3 style="color:var(--cta);margin-top:24px;">Lugu ja maailm</h3>
+      <div class="hero-flex" style="margin-bottom:24px;">
+        <div class="hero-text">
+          <p>Sa oled jumal. Mitte metafoorselt — päriselt. Asgard's Wrath 2-s kehastud sa Kosmiliseks Valvuriks, kes on Loki poolt reetmise läbi vangi võetud. Vabanenuna saadetakse sind muistsesse Egiptusesse, kus ootab ees massiivne seiklus läbi eri mütoloogiate.</p>
+          <p>Mängu loo tugevus peitub selles, et see pole lihtsalt "leia ese, tapa boss, edasi". Iga saaga on eraldi lugu oma tegelaste, pöördepunktide ja emotsionaalsete hetkedega. Mõnel hetkel seisad maailmas, vaatad ümber ja mõtled — uskumatu, et see töötab Quest 3-l.</p>
+          <p>Eelmine osa pole vajalik — mäng sisaldab valikuna kokkuvõtet esimese osa sündmustest. Saad alustada otse ilma igasuguse eelneva kogemuseta.</p>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/mangud/asgards-wrath-2-maailm-avastus-quest-3.webp"
+               alt="Asgard's Wrath 2 mängumaailma avastamine — eepiline RPG Quest 3 VR-seiklus"
+               loading="lazy" width="600" height="400"
+               onerror="this.closest('.hero-image').style.display='none'">
+        </figure>
+      </div>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Lahingumehhanism</h3>
+      <div class="hero-flex" style="margin-bottom:24px;">
+        <div class="hero-text">
+          <p>Asgard's Wrath 2 lahing on Quest 3 mängude seas absoluutselt parimas klassis. Mõõgavõitlus nõuab päris tehnikat — ei piisa pelgalt käte vehkimisest. Vibulaskmine on uskumatult rahuldav, ja maagia lisab strateegilist kihti.</p>
+          <p>Lisaks saad enda teenistusse võtta mortaalsetest kangelastest liitlasi — iga neist erineva võitlusstiili ja võimetega. Üks mängib raskekehalist sõdalast, teine kasutab kavalust. Selle süsteemi sügavus üllatab meeldivalt.</p>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/mangud/asgards-wrath-2-lahing-parim-vr-mang-quest-3.webp"
+               alt="Asgard's Wrath 2 lahingumehhanism — mõõgavõitlus Quest 3-l"
+               loading="lazy" width="600" height="400"
+               onerror="this.closest('.hero-image').style.display='none'">
+        </figure>
+      </div>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Graafika ja tehniline pool</h3>
+      <div class="hero-flex" style="margin-bottom:24px;">
+        <div class="hero-text">
+          <p>Quest 3-l on Asgard's Wrath 2 tehniline saavutus, mis tekitab siiani aukartust. Enhanced Rendering mode tõstab lahutust ja detailitaset kõrgemale kui ükski teine standalone VR-mäng. Maastikud on hingematvad, tegelaste animatsioonid sujuvad.</p>
+          <p>Mäng töötab Quest 2-l samuti, kuid seal tuleb leppida mõnevõrra madalama graafika ja vahel aeglasema laadimisega. Quest 3-l on see aga täielik kogemus.</p>
+        </div>
+        <figure class="hero-image" style="margin:0;padding:0;">
+          <img src="/assets/img/mangud/asgards-wrath-2-graafika-enhanced-rendering-quest-3.webp"
+               alt="Asgard's Wrath 2 graafika Enhanced Rendering mode Quest 3"
+               loading="lazy" width="600" height="400"
+               onerror="this.closest('.hero-image').style.display='none'">
+        </figure>
+      </div>
+
+      <div class="warning-box">
+        <strong>⚠️ Oluline teada 2026:</strong> Mängu arendaja Sanzaru Games suleti Meta poolt jaanuaris 2026. Mäng ise töötab edasi ja on ostmiseks saadaval, kuid uusi suuremaid uuendusi või jätku pole oodata.
+      </div>
+
+      <h3 style="color:var(--cta);margin-top:28px;">Kus on puudused?</h3>
+      <p>Täielikkuse huvides — midagi negatiivset on ka. Mõned mängijad leidsid, et alguses on mäng liiga keerukas, eriti VR-algajatele. Inventari haldamine on kohati kohmakas. Ja see on tõsi — mäng eeldab kannatlikkust.</p>
+      <p>Üks positsioon on ka see, et mäng pole muutunud väga palju alates 2023. aasta detsembrist — suuremaid laiendusmooduleid pole lisandunud. Aga see mis on, on enam kui piisav.</p>
+    </div>
+  </section>
+
+  <!-- HIND JA OSTMINE -->
+  <section class="card reveal" id="hind" style="margin-top:24px;">
+    <div class="pad">
+      <h2>💰 Hind ja ostmine</h2>
+      <div class="buy-box">
+        <div style="display:flex; flex-wrap:wrap; gap:32px; align-items:center; justify-content:space-between;">
+          <div>
+            <div class="buy-price">~55€</div>
+            <div class="buy-platform">Meta Quest Store · Quest 2, Quest Pro, Quest 3</div>
+            <p class="buy-note">💡 Aeg-ajalt on mäng allahindlusel kuni ~36€-ni. Tasub jälgida Meta Quest poe sooduspakkumisi.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <a href="#" class="btn good" rel="nofollow noopener" target="_blank">🛒 Vaata Meta Quest poes</a>
+            <a href="/ostujuhid/meta-quest-3-arvustus.html" class="btn">📖 Meta Quest 3 ülevaade</a>
+          </div>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);">Mäng on saadaval ainult Meta Quest platvormil — PCVR ega PlayStation VR2 versiooni pole. Quest 3 ostjad said mängu tasuta kuni jaanuar 2024.</p>
+    </div>
+  </section>
+
+  <!-- VÕRDLUS -->
+  <section class="card reveal" id="vordlus" style="margin-top:24px;">
+    <div class="pad">
+      <h2>📊 Asgard's Wrath 2 vs teised suurmängud</h2>
+      <p>Võrdlus teiste VR-mängude top'iga</p>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Mäng</th>
+              <th>Pikkus</th>
+              <th>Žanr</th>
+              <th>Hind</th>
+              <th>Parim platvorm</th>
+              <th>Kriitikute skoor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td><strong>Asgard's Wrath 2</strong> ⭐</td>
+              <td class="winner">80–100+ h</td>
+              <td>RPG / Action</td>
+              <td>~55€</td>
+              <td>Quest 3</td>
+              <td class="winner">87/100</td>
+            </tr>
+            <tr>
+              <td>Half-Life: Alyx</td>
+              <td>15–20 h</td>
+              <td>FPS / Horror</td>
+              <td>~60€</td>
+              <td>PCVR</td>
+              <td>93/100</td>
+            </tr>
+            <tr>
+              <td>Beat Saber</td>
+              <td>Lõputu</td>
+              <td>Rütmimäng</td>
+              <td>~30€</td>
+              <td>Kõik</td>
+              <td>90/100</td>
+            </tr>
+            <tr>
+              <td>Superhot VR</td>
+              <td>3–5 h</td>
+              <td>Puzzle / Action</td>
+              <td>~25€</td>
+              <td>Kõik</td>
+              <td>84/100</td>
+            </tr>
+            <tr>
+              <td>Walkabout Mini Golf</td>
+              <td>Lõputu</td>
+              <td>Sport / Sotsiaal</td>
+              <td>~15€</td>
+              <td>Kõik</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin-top:8px;">Kui tahad kõige rohkem sisu oma rahaga, on Asgard's Wrath 2 selge võitja. Half-Life: Alyx on kriitikute lemmik, aga nõuab PCVR-i.</p>
+    </div>
+  </section>
+
+  <!-- KRIITIKUTE HINNANGUD -->
+  <section class="card reveal" id="kriitikud" style="margin-top:24px;">
+    <div class="pad">
+      <h2>⭐ Mida kriitikud ütlesid?</h2>
+      <div class="critic-grid">
+        <div class="critic-card">
+          <div class="critic-score">10/10</div>
+          <div class="critic-name">IGN</div>
+          <p class="critic-quote">"Seab uue kuldstandardi VR-le ja konkureerib parimatel RPG-del mistahes platvormil."</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">87</div>
+          <div class="critic-name">Metacritic</div>
+          <p class="critic-quote">Universal Acclaim — 85% kriitikutest andsid positiivse hinnangu, 0% negatiivse.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">93%</div>
+          <div class="critic-name">OpenCritic</div>
+          <p class="critic-quote">93% kriitikutest soovitab mängu. Üks kõrgemaid soovituse protsente VR-mängude seas.</p>
+        </div>
+        <div class="critic-card">
+          <div class="critic-score">★★★★★</div>
+          <div class="critic-name">NPR</div>
+          <p class="critic-quote">"Mänguviis, tempo ja lugu on jumalatelt kingitus." Retsensendi uus lemmik VR-mäng.</p>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);margin-top:16px;">Mängijate hinnang Meta Quest poes: üle 8.2/10 kasutajate seas. Üks populaarsemaid ja kõrgemalt hinnatud mänge Quest platvormil.</p>
+    </div>
+  </section>
+
+  <!-- MEIE VERDICT -->
+  <section class="reveal" style="margin-top:24px;">
+    <div class="verdict-box">
+      <div class="verdict-score">9/10</div>
+      <div class="verdict-title">Virtuaalnereaalsus.ee hinnang</div>
+      <p class="verdict-text">Asgard's Wrath 2 on Quest 3 parim single-player kogemus, mida raha eest saab. Mastaap, lugu ja lahing on kõik tasemel, mida VR-is harva näeb. Miinus üks punkt liiga keeruka alguse ja algajatele sobivuse puudumise eest. Kui sul on Quest 3 ja oled RPG-fänn — see on kohustuslik ost.</p>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card reveal" id="kkk" style="margin-top:24px;">
+    <div class="pad">
+      <h2>❓ Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kas Asgard's Wrath 2 mängimiseks on vaja esimest osa? <span>▾</span></button>
+          <div class="faq-answer"><p>Ei ole vaja. Asgard's Wrath 2 on täiesti iseseisev mäng ja sisaldab valikuna eelmise osa lühikokkuvõtet. Saad alustada otse teisest osast ilma igasuguse eelneva kogemuseta — mäng ise viib su kurssi.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kui kaua Asgard's Wrath 2 mängimine võtab? <span>▾</span></button>
+          <div class="faq-answer"><p>Põhilugu võtab umbes 30–40 tundi, kuid koos kõikide kõrvalmissioonide, uurimise ja kogutavate leidmisega on mängijad raporteerinud 80–100+ tundi mängimist. See on üks pikimaid VR-mänge üldse — raha eest saad väga palju sisu.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Millistel platvormidel Asgard's Wrath 2 töötab? <span>▾</span></button>
+          <div class="faq-answer"><p>Asgard's Wrath 2 töötab Meta Quest 2, Meta Quest Pro ja Meta Quest 3 peakomplektidel. Parim kogemus on Quest 3-l, kus on saadaval kõrgem renderduslahutus ja Enhanced Rendering mode. PCVR ega PlayStation VR2 versiooni pole.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Asgard's Wrath 2 sobib VR-algajale? <span>▾</span></button>
+          <div class="faq-answer"><p>Pigem mitte kohe esimese mänguna. Mäng on pikk ja keerukas ning eeldab VR-iga harjumist. Algajal võib tekkida raskusi nii VR-iiveldusega kui ka mängu keerukusega. Soovitame enne proovida lihtsamaid mänge nagu Beat Saber või Superhot VR, ja siis naasta Asgard's Wrath 2 juurde.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Mis on Asgard's Wrath 2 hind ja kust osta? <span>▾</span></button>
+          <div class="faq-answer"><p>Asgard's Wrath 2 hind Meta Quest poes on 59,99 USD (umbes 55€). Mäng on aeg-ajalt allahindlusel olnud kuni ~36€-ni. Ostmine käib läbi Meta Quest rakenduse või Meta veebipoe. Quest 3 ostjad said mängu tasuta kuni jaanuarini 2024.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEOTUD LEHED -->
+  <section class="card reveal" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🔗 Vaata ka</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/mangud/parimad-vr-mangud-2026.html">
+          <span class="related-card-icon">🏆</span>
+          <div class="related-card-title">Parimad VR-mängud 2026</div>
+          <p class="related-card-desc">Toimetuse valik — parimad mängud žanrite kaupa kõigile tasemetele.</p>
+        </a>
+        <a class="related-card" href="/mangud/half-life-alyx-arvustus.html">
+          <span class="related-card-icon">🔫</span>
+          <div class="related-card-title">Half-Life: Alyx arvustus</div>
+          <p class="related-card-desc">Kas Half-Life: Alyx on parem kui Asgard's Wrath 2? Loe arvustust.</p>
+        </a>
+        <a class="related-card" href="/mangud/beat-saber-hind-ostmine-quest3-psvr2.html">
+          <span class="related-card-icon">🎵</span>
+          <div class="related-card-title">Beat Saber ostujuhend</div>
+          <p class="related-card-desc">Hind, platvormid, DLC ja kõik, mida pead teadma enne ostmist.</p>
+        </a>
+        <a class="related-card" href="/ostujuhid/meta-quest-3-arvustus.html">
+          <span class="related-card-icon">🥽</span>
+          <div class="related-card-title">Meta Quest 3 ülevaade</div>
+          <p class="related-card-desc">Parim platvorm Asgard's Wrath 2 mängimiseks — loe miks.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SARNASED MÄNGUD -->
+  <section class="card reveal" style="margin-top:24px;">
+    <div class="pad">
+      <h2>🎮 Kui sulle meeldis AW2, proovi ka neid</h2>
+      <p>Asgard's Wrath 2 on lõpetatud — mis edasi? Need mängud pakuvad sarnast kogemust:</p>
+      <div class="feature-grid" style="margin-top:16px;">
+        <div class="feature-card">
+          <span class="feature-icon">🧊</span>
+          <div class="feature-title">Lone Echo 2</div>
+          <p class="feature-desc">Eepiline sci-fi seiklus, sügav lugu ja imepärane atmosfäär. Parim narratiivne VR-kogemus pärast AW2.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🏹</span>
+          <div class="feature-title">In Death: Unchained</div>
+          <p class="feature-desc">Vibu-põhine roguelike, mis nõuab oskust ja kannatlikkust. Suur korduvmängitavus, erinevad maailmad.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">⚔️</span>
+          <div class="feature-title">Blade & Sorcery: Nomad</div>
+          <p class="feature-desc">Füüsikapõhine mõõgavõitlus Quest 3-l. Ei ole lugu, aga lahing on absoluutselt meeldejääv.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🌊</span>
+          <div class="feature-title">Walkabout Mini Golf</div>
+          <p class="feature-desc">Parim VR sotsiaalmäng — lõõgastav vaheldus pärast intensiivset AW2 seanssi. Sobib ka perega.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UUDISKIRI -->
+  <section class="card reveal" style="margin-top:24px; background:linear-gradient(135deg,rgba(124,92,255,0.08),rgba(34,211,238,0.05)); border-color:rgba(124,92,255,0.25);">
+    <div class="pad" style="text-align:center;">
+      <div class="kicker">Ära maga maha</div>
+      <h2 style="font-size:1.5rem;margin:8px 0 12px;"><span class="gradient-text">Teavita mind VR-mängude allahindlustest</span></h2>
+      <p style="color:var(--muted);font-size:15px;max-width:500px;margin:0 auto 20px;">Asgard's Wrath 2 on olnud kuni 35% allahindlusel. Liitu uudiskirjaga — saad teada kui VR-mängud odavamaks lähevad.</p>
+      <a href="/blog/index.html#uudiskiri" class="btn good">📧 Liitu uudiskirjaga</a>
+      <p style="font-size:12px;color:var(--muted);margin-top:12px;">Rämpsposti pole. Ainult parimad VR-pakkumised ja uudised.</p>
+    </div>
+  </section>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding:24px;">
+      <h3 style="margin-top:0;margin-bottom:16px;color:#7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:20px;color:var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size:15px;line-height:1.7;margin-bottom:0;color:var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding:0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width:100%;margin-top:8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+function closeAffiliateModal(event) {
+  const modal = document.getElementById('affiliateModal');
+  if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      if (window.scrollY > 400 && (articleRight - tocLeft) < 20) { toc.classList.add('active'); } else { toc.classList.remove('active'); }
+      let current = '';
+      sections.forEach(sec => { if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id; });
+      tocLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === current); });
+    });
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  })
+"></script>
+
+</body>
+</html>

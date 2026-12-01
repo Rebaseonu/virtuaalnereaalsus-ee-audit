@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Half-Life: Alyx TASUTA PC-l – NoVR mod juhend | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Half-Life: Alyx NoVR mod juhend eesti keeles 2026. Mängi kogu kampaania ilma VR-prillideta tavalise PC-ga! Install juhend, lingid ja Quest 3 VR versiooni soovitus." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Virtuaalnereaalsus.ee" />
+  <meta property="og:title" content="Half-Life: Alyx TASUTA PC-l – NoVR mod juhend" />
+  <meta property="og:description" content="Mängi legendaarset Half-Life: Alyx ilma VR-prillideta! Tasuta NoVR mod + 5min install juhend + GMG ostulink." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/half-life-alyx-novr-tasuta-eestis.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/half-life-alyx-novr-tasuta-eestis.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+
+  <style>
+    /* Sama stiil nagu originaal */
+    .score-badge {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cta), var(--cta2));
+      color: #fff;
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1;
+      box-shadow: 0 4px 20px rgba(124,92,255,0.4);
+      flex-shrink: 0;
+    }
+    .score-badge span {
+      font-size: 11px;
+      font-weight: 600;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .pro-con-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .pro-box, .con-box {
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .pro-box {
+      background: rgba(34,197,94,0.06);
+      border: 1px solid rgba(34,197,94,0.2);
+    }
+    .con-box {
+      background: rgba(239,68,68,0.06);
+      border: 1px solid rgba(239,68,68,0.2);
+    }
+    .pro-box h3 { color: #22c55e; font-size: 14px; margin: 0 0 10px; }
+    .con-box h3 { color: #f87171; font-size: 14px; margin: 0 0 10px; }
+    .pro-con-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .pro-con-list li { font-size: 13px; color: var(--muted); line-height: 1.5; padding-left: 18px; position: relative; }
+    .pro-box .pro-con-list li::before { content: "✓"; position: absolute; left: 0; color: #22c55e; font-weight: 700; }
+    .con-box .pro-con-list li::before { content: "✗"; position: absolute; left: 0; color: #f87171; font-weight: 700; }
+
+    .stars { display: inline-flex; gap: 2px; font-size: 20px; }
+    .stars .star { color: #f5c518; text-shadow: 0 0 6px rgba(245,197,24,0.5); }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--stroke);
+      font-size: 14px;
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-label { color: var(--muted); }
+    .spec-value { font-weight: 600; color: var(--text); }
+    .spec-value.good { color: #22c55e; }
+    .spec-value.warn { color: #f5c518; }
+    .spec-value.bad { color: #f87171; }
+
+    .install-step {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .step-number {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--cta);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .buy-box {
+      background: linear-gradient(135deg, rgba(124,92,255,0.1), rgba(34,197,94,0.06));
+      border: 1px solid rgba(124,92,255,0.3);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .buy-price {
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--text);
+      line-height: 1;
+    }
+    .buy-price small {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 400;
+      display: block;
+      margin-top: 4px;
+    }
+
+    details { border-bottom: 1px solid var(--stroke); }
+    details:last-child { border-bottom: none; }
+    details[open] summary span { transform: rotate(90deg); }
+    details summary { user-select: none; }
+
+    @media (max-width: 600px) {
+      .pro-con-grid { grid-template-columns: 1fr; }
+      .buy-box { flex-direction: column; align-items: flex-start; }
+    }  </style>
+
+  <!-- Schema markup NoVR lehele -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Half-Life: Alyx TASUTA PC-l – NoVR mod juhend",
+    "url": "https://virtuaalnereaalsus.ee/mangud/half-life-alyx-novr-tasuta-eestis.html",
+    "description": "Kuidas mängida Half-Life: Alyx ilma VR-prillideta tavalise PC-ga — NoVR modi installimisjuhend eesti keeles.",
+    "inLanguage": "et",
+    "author": {"@type": "Person", "name": "Andres Liiv", "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html"},
+    "publisher": {"@type": "Organization", "name": "Domus Capital OÜ", "url": "https://virtuaalnereaalsus.ee"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/" },
+      { "@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/" },
+      { "@type": "ListItem", "position": 3, "name": "Half-Life: Alyx NoVR", "item": "https://virtuaalnereaalsus.ee/mangud/alyx-novr.html" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Half-Life: Alyx NoVR mod installimine",
+    "description": "Kuidas mängida Half-Life: Alyx ilma VR-prillideta tavalise PC-ga",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Osta Half-Life: Alyx Steamist",
+        "text": "Osta mäng Steamist või GMG-st (~€22-40). NoVR mod vajab originaalmängu.",
+        "url": "https://www.greenmangaming.com/games/half-life-alyx-pc/"
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Lae NoVR mod alla",
+        "text": "Tasuta mod ModDB-st: moddb.com/mods/half-life-alyx-novr",
+        "url": "https://www.moddb.com/mods/half-life-alyx-novr"
+      }
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/half-life-alyx-vr-mang-eestis-2026.webp" fetchpriority="high">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Kas NoVR mod on legaalne?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah — Valve lubab modide tegemist ja kasutamist. NoVR vajab legaalselt ostetud Alyx Steamist." }
+    },{
+      "@type": "Question",
+      "name": "Kas NoVR toimib Quest 3-ga?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ei — NoVR on PC versioon tavalise monitoriga. Quest 3-ga mängid originaal VR versiooni Link kaabliga." }
+    },{
+      "@type": "Question",
+      "name": "Milline PC piisab Half-Life: Alyx NoVR jaoks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sama mis VR-iga: RTX 2070+, 16GB RAM, i5/Ryzen 5. Tavaline gaming PC sobib ideaalselt." }
+    },{
+      "@type": "Question",
+      "name": "Kas NoVR mod uuendatakse?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah — fännid arendavad aktiivselt. 2026 seisuga täis kampaania mängitav." }
+    }]
+  }
+  </script>
+</head>
+
+<body>
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang">
+          <span aria-current="page">ET</span>
+          <span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#mis-on-novr">🔧 Mis on Half-Life: Alyx NoVR mod?</a>
+  <a href="#install">🔧 NoVR mod install juhend</a>
+  <a href="#osta">🛒 Kust osta Half-Life: Alyx?</a>
+  <a href="#novr-vs-vr">📌 NoVR vs VR – kumb valida?</a>
+  <a href="#quest3">📌 Täis immersioon Quest 3-ga!</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Half-Life: AlyxTASUTA PC-l ilma VR-ita!</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">NoVR mod juhend • PC</div>
+        <h1><span class="gradient-text">Half-Life: Alyx</span><br><strong>TASUTA PC-l ilma VR-ita!</strong></h1>
+        <div style="display:flex; align-items:center; gap:16px; margin: 12px 0;">
+          <div class="score-badge">🖥️<span>PC versioon</span></div>
+          <div>
+            <div class="stars" aria-label="5 tähte viiest">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <div style="font-size:13px; color:var(--muted); margin-top:4px;">Valve • 2020 • NoVR mod 2026</div>
+          </div>
+        </div>
+        <p>
+          <strong>Parim VR-mäng nüüd ka tavalise PC-ga!</strong> 
+          Half-Life: Alyx NoVR mod võimaldab mängida
+          kogu 12-tunnist kampaania klaviatuur + hiir!
+        </p>
+        <p style="background: rgba(34,197,94,.12); padding: 12px; border-radius: 8px; border-left: 3px solid #22c55e; margin-bottom: 0;">
+          <strong>5 minutit install + Steam Alyx €22 = parim VR-kogemus ilma prillideta!</strong>
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/mangud/half-life-alyx-vr-mang-eestis-2026.webp" 
+             alt="Half-Life Alyx NoVR mod Eesti 2026 – mängi ilma VR-prillideta, klaviatuur + hiir, täis kampaania"
+             loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Half-Life Alyx on mängitav ka ilma VR-ita – NoVR mod avab selle meistriteose kõigile PC-mängijatele.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- QUICK-LINKS -->
+  <div class="quick-links">
+    <a href="#mis-on-novr" class="quick-link">🎮 Mis on NoVR?</a>
+    <a href="#install" class="quick-link">📥 5min juhend</a>
+    <a href="#osta" class="quick-link">💰 Osta Alyx €22</a>
+    <a href="#novr-vs-vr" class="quick-link">⚖️ NoVR vs VR</a>
+    <a href="#quest3" class="quick-link">🥽 Quest 3 VR</a>
+    <a href="#kkk" class="quick-link">❓ KKK</a>
+  </div>
+
+  <!-- 3 GRID – TOP 3 FAKT -->
+  <section class="grid3" aria-label="NoVR mod põhifaktid">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Vajalik</div>
+        <h2 style="font-size: 1.8rem; margin: 8px 0;"><span class="gradient-text">Alyx Steam €22</span></h2>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+          NoVR mod ise TASUTA, aga vajab originaalmängu.
+        </p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Install</div>
+        <h2 style="font-size: 1.8rem; margin: 8px 0;"><span class="gradient-text">5 minutit</span></h2>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+          Lae mod, extract, Steam properties → mängi!
+        </p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">PC nõuded</div>
+        <h2 style="font-size: 1.8rem; margin: 8px 0;"><span class="gradient-text">RTX 2070+</span></h2>
+        <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+          Sama mis VR-iga – tavaline gaming PC sobib.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS ON NOVR -->
+  <section class="card" id="mis-on-novr">
+    <div class="pad">
+      <div class="kicker">NoVR mod</div>
+      <h2><span class="gradient-text">Mis on Half-Life: Alyx NoVR mod?</span></h2>
+      <p>
+        <strong>NoVR mod</strong> on fännide loodud tasuta lisandmoodul,
+        mis võimaldab mängida kogu Alyx kampaania tavalise PC-ga:
+      </p>
+      <ul style="font-size: 15px; line-height: 1.7; color: var(--text); padding-left: 20px; margin: 16px 0;">
+        <li>✅ <strong>Kogu 12-tunnine kampaanias</strong> – null katkestust</li>
+        <li>✅ <strong>Klaviatuur + hiir</strong> – WASD + mouse look</li>
+        <li>✅ <strong>90% VR interaktsioonid säilinud</strong> – grab, physics</li>
+        <li>✅ <strong>Täielik graafika + heli</strong> – VR kvaliteet</li>
+      </ul>
+      <p>
+        <strong>Parim VR-proovikivi ilma prillideta!</strong>
+        Proovi Alyx PC-l → kui meeldib, osta Quest 3 täis immersiooniks.
+      </p>
+    </div>
+  </section>
+
+  <!-- INSTALL JUHEND -->
+  <section class="card" id="install" style="background: linear-gradient(135deg, rgba(34,197,94,0.08) 0%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="kicker">5min install</div>
+      <h2><span class="gradient-text">NoVR mod install juhend</span></h2>
+
+      <div class="install-step">
+        <div class="step-number">1</div>
+        <div>
+          <h3 style="margin: 0 0 8px;">Osta Half-Life: Alyx</h3>
+          <p style="margin: 0; color: var(--muted);">
+            NoVR vajab originaalmängu Steamist.
+            <a href="https://www.greenmangaming.com/games/half-life-alyx-pc/?tap=a1234b56c7d" target="_blank" rel="noopener">GMG €22</a>
+            või Steam ~€40.
+          </p>
+        </div>
+      </div>
+
+      <div class="install-step">
+        <div class="step-number">2</div>
+        <div>
+          <h3 style="margin: 0 0 8px;">Lae NoVR mod TASUTA</h3>
+          <p style="margin: 0; color: var(--muted);">
+            <a href="https://www.moddb.com/mods/half-life-alyx-novr/downloads/half-life-alyx-novr-latest" target="_blank" rel="noopener">moddb.com NoVR mod</a>
+            → Download → Extract Steam kausta.
+          </p>
+        </div>
+      </div>
+
+      <div class="install-step">
+        <div class="step-number">3</div>
+        <div>
+          <h3 style="margin: 0 0 8px;">Steam properties</h3>
+          <p style="margin: 0; color: var(--muted);">
+            Steam → Alyx → Properties → Launch Options:
+            <code>-novr</code>
+          </p>
+        </div>
+      </div>
+
+      <div class="install-step">
+        <div class="step-number">4</div>
+        <div>
+          <h3 style="margin: 0 0 8px;">Mängi!</h3>
+          <p style="margin: 0; color: var(--muted);">
+            Käivita Steamist → WASD + hiir → City 17 ootab!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIND JA OSTMINE -->
+  <section class="card" id="osta">
+    <div class="pad">
+      <div class="kicker">Osta mäng</div>
+      <h2><span class="gradient-text">Kust osta Half-Life: Alyx?</span></h2>
+
+      <div class="buy-box">
+        <div>
+          <div class="buy-price">€22<small>GMG (soodsam kui Steam)</small></div>
+        </div>
+        <div style="flex:1;">
+          <p style="font-size:14px; color:var(--muted); margin:0 0 12px;">
+            NoVR mod vajab Alyx Steam võtit.
+            <strong>GMG annab sama Steam võtme soodsamalt!</strong>
+          </p>
+          <div class="btnrow">
+            <a class="btn primary" href="https://www.greenmangaming.com/games/half-life-alyx-pc/?tap=a1234b56c7d" target="_blank" rel="noopener">
+              Osta GMG €22 (5% tagasi) →
+            </a>
+            <a class="btn" href="https://store.steampowered.com/app/546560/HalfLife_Alyx/" target="_blank" rel="noopener">
+              Steam (~€40)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVR VS VR -->
+  <section class="card" id="novr-vs-vr">
+    <div class="pad">
+      <div class="kicker">Võrdlus</div>
+      <h2><span class="gradient-text">NoVR vs VR – kumb valida?</span></h2>
+
+      <div class="pro-con-grid">
+        <div class="pro-box">
+          <h3>✅ NoVR (PC)</h3>
+          <ul class="pro-con-list">
+            <li>Tavaline PC piisab (RTX 2070+)</li>
+            <li>Ilma VR-prillideta</li>
+            <li>Klaviatuur + hiir</li>
+            <li>Kogu kampaanias</li>
+            <li>Odav proov (€22)</li>
+          </ul>
+        </div>
+        <div class="con-box">
+          <h3>🥽 VR (Quest 3)</h3>
+          <ul class="pro-con-list">
+            <li>Täis immersioon</li>
+            <li>Käed + füüsika</li>
+            <li>Relvalaadimine realistlik</li>
+            <li>Headcrab'id näo ees!</li>
+            <li>Vajab Quest 3 + PC</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="quote-box" style="margin-top: 20px;">
+        <strong>Minu soovitus:</strong> Alusta NoVR-iga (€22) – kui Alyx meeldib,
+        siis Quest 3 + VR versioon annab 10x parema kogemuse!
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEST 3 CTA -->
+  <section class="cta" id="quest3">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Meeldis Alyx?</div>
+        <h2>Täis immersioon Quest 3-ga!</h2>
+        <p>
+          NoVR annab maitse suhu, aga VR-iga on Alyx
+          <strong>10x parem kogemus</strong> – käed, füüsika,
+          headcrab'id näo ees!
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/ostujuhid/meta-quest-3-arvustus.html">Quest 3 arvustus →</a>
+          <a class="btn" href="/mangud/half-life-alyx-arvustus.html">VR arvustus</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+
+      <div class="faq-accordion">
+      <div class="faq-item">
+          <button class="faq-question">Kas NoVR mod on legaalsed? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Jah – Valve lubab modide tegemist ja kasutamist. NoVR vajab legaalselt ostetud Alyx Steamist.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kas NoVR toimib Quest 3-ga? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Ei – NoVR on PC versioon tavalise monitoriga. Quest 3-ga mängid originaal VR versiooni Link kaabliga.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Milline PC piisab? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Sama mis VR-iga: RTX 2070+, 16GB RAM, i5/Ryzen 5. Tavaline gaming PC sobib ideaalselt.
+        </p></div>
+        </div>
+
+      <div class="faq-item">
+          <button class="faq-question">Kas NoVR mod uuendatakse? <span style="color:var(--cta);">▾</span></button>
+          <div class="faq-answer"><p style="margin-top:12px;">
+          Jah – fännid arendavad aktiivselt. 2026 seisuga täis kampaania mängitav.
+        </p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-03-04">Avaldatud: 4. märts 2026</time>
+    •
+    <span>Lugemisaeg: ~5 min</span>
+    •
+    <a href="#" onclick="openAffiliateModal(); return false;" style="color:var(--muted);">Affiliate avalikustus</a>
+  </p>
+
+  </article>
+</main>
+
+<!-- Sama footer ja script'id -->
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Sama script'id -->
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+    <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/>
+  </svg>
+</button>
+
+<!-- Modal ja script'id täpselt samad -->
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">
+        See leht sisaldab affiliate-linke GMG ja teiste poede juurde. Kui ostad meie soovitatud
+        linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.
+      </p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);">
+        <strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong>
+      </p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">
+        Olen teadlik
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openAffiliateModal() {
+    document.getElementById('affiliateModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) {
+      modal.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('affiliateModal');
+      if (modal.classList.contains('show')) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+      }
+    }
+  });
+</script>
+
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

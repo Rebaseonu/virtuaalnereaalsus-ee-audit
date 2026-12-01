@@ -1,0 +1,1104 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR-sport ja fitness 2026 – treeni mängides | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Parimad VR-spordimängud ja fitnessrakendused 2026 Eestis – Beat Saber, Supernatural, Thrill of the Fight 2, kaloripõletus, VR-treening Quest 3-l. Kui palju kaloreid põletatakse ja milline seade sobib?" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="VR-sport ja fitness 2026 – treeni mängides" />
+  <meta property="og:description" content="VR-treening põletab kaloreid nagu päris sportimine – aga tunne on hoopis teine. Parimad VR-spordimängud ja fitnessrakendused 2026." />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/vr-sport-fitness-mangud-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/vr-sport-fitness-mangud-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    .stars { display: inline-flex; gap: 2px; font-size: 18px; line-height: 1; }
+    .stars .star { color: #f5c518; text-shadow: 0 0 6px rgba(245,197,24,0.5); }
+    .stars .star-empty { color: rgba(255,255,255,0.2); }
+
+    .game-card {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      margin-bottom: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .game-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(34,197,94,0.15); }
+    .game-card-img { width: 200px; height: 100%; min-height: 160px; object-fit: cover; }
+    .game-card-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+    .game-card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .game-card-title { font-size: 20px; font-weight: 700; margin: 0; color: var(--text); }
+    .game-card-meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .platform-badge { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 20px; background: rgba(124,92,255,0.15); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); white-space: nowrap; }
+    .platform-badge.pcvr { background: rgba(34,197,94,0.1); color: #22c55e; border-color: rgba(34,197,94,0.3); }
+    .platform-badge.psvr { background: rgba(59,130,246,0.1); color: #60a5fa; border-color: rgba(59,130,246,0.3); }
+    .game-card-desc { font-size: 14px; line-height: 1.7; color: var(--muted); margin: 0; }
+    .game-card-footer { display: flex; align-items: center; gap: 16px; margin-top: 4px; flex-wrap: wrap; }
+    .game-price { font-size: 13px; font-weight: 600; color: var(--text); }
+    .game-verdict { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; }
+    .verdict-must { background: rgba(245,197,24,0.15); color: #f5c518; border: 1px solid rgba(245,197,24,0.3); }
+    .verdict-great { background: rgba(34,197,94,0.1); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .verdict-good { background: rgba(124,92,255,0.1); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); }
+    .verdict-sub { background: rgba(96,165,250,0.1); color: #60a5fa; border: 1px solid rgba(96,165,250,0.3); }
+
+    .category-header { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke); }
+    .category-icon { font-size: 24px; }
+    .category-title { font-size: 22px; font-weight: 700; margin: 0; }
+
+    .sim-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .sim-list-item { display: flex; gap: 16px; align-items: flex-start; padding: 14px 16px; background: rgba(255,255,255,0.03); border: 1px solid var(--stroke); border-radius: 12px; }
+    .sim-list-num { font-size: 22px; font-weight: 900; color: rgba(34,197,94,0.3); min-width: 32px; line-height: 1.2; }
+    .sim-list-content { flex: 1; }
+    .sim-list-title { font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+    .sim-list-desc { font-size: 13px; color: var(--muted); margin: 0 0 6px; line-height: 1.6; }
+    .sim-list-meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+    /* Kalorite tabel */
+    .calorie-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
+    .calorie-box { background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.2); border-radius: 12px; padding: 16px; text-align: center; }
+    .calorie-num { font-size: 32px; font-weight: 900; color: #22c55e; line-height: 1; }
+    .calorie-label { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .calorie-sport { font-size: 14px; font-weight: 600; margin-top: 6px; }
+
+    /* Intensiivsusriba */
+    .intensity-bar { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+    .intensity-label { font-size: 12px; color: var(--muted); min-width: 70px; }
+    .intensity-track { flex: 1; height: 6px; background: rgba(255,255,255,0.1); border-radius: 3px; overflow: hidden; }
+    .intensity-fill { height: 100%; border-radius: 3px; background: linear-gradient(90deg, #22c55e, #f5c518); }
+
+    @media (max-width: 600px) {
+      .game-card { grid-template-columns: 1fr; }
+      .game-card-img { width: 100%; height: 180px; }
+    }  
+    </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/vr-sport-fitness-mangud-2026.html"
+    },
+        "headline": "VR-sport ja fitness 2026 – treeni mängides",
+    "description": "Parimad VR-spordimängud ja fitnessrakendused 2026. Kalorite põletamine, intensiivsus, seadmesoovitused.",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-21",
+    "dateModified": "2026-09-09"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Kui palju kaloreid VR-treening põletab?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sõltub mängust ja intensiivsusest. Beat Saber Expert tasemel põletab ~8-12 kalorit minutis – võrreldav sörkjooksuga. Thrill of the Fight 2 on intensiivsem, kuni 15 kalorit minutis. Rahulikumad mängud põletavad 4-6 kalorit minutis." }
+    },{
+      "@type": "Question",
+      "name": "Milline VR-seade sobib fitnessiks kõige paremini?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Quest 3 on fitnessiks parim valik – juhtmevabadus on treeningu ajal oluline, liikumisvabadus on suurem. PSVR2 kaabel piirab liikumist. Supernatural töötab ainult Quest 3-l." }
+    },{
+      "@type": "Question",
+      "name": "Kas VR-treening asendab päris treeningut?",
+      "acceptedAnswer": { "@type": "Answer",  "text": "VR-treening on päris füüsiline koormus – pulsitõus, higistamine, kaloripõletus on reaalsed. See ei asenda raskustreeningut, aga kardiotreeningu ja koordinatsiooni arendamiseks on see efektiivne ja motiveeriv alternatiiv." }
+    },{
+      "@type": "Question",
+      "name": "Kas Supernatural töötab ainult Quest-il?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jah – Supernatural on ainult Quest 3 ja Quest 3S platvormil. PSVR2-l ega PCVR-il see ei tööta. Hea alternatiiv teistel platvormidel on FitXR ja Les Mills Bodycombat." }
+    },{
+      "@type": "Question",
+      "name": "Kas VR-treening on ohutu kõigile?",
+      "acceptedAnswer": { "@type": "Answer", "text": "VR-treening sobib enamikule tervetele täiskasvanutele. Erandid: rasedus, vestibulaarsüsteemi häired, epilepsia, südamehaigused intensiivsel tasemel. Alla 13-aastastele ei soovita pikaajalist VR-kasutust. Alusta lühikeste sessioonidega (15-20 min) ja suurenda järk-järgult." }
+    },{
+      "@type": "Question",
+      "name": "Kui suur ruum on VR-treeninguks vaja?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Minimaalselt 2×2 meetrit – aga rohkem on parem. Poksi ja intensiivsete treeningute jaoks on 2,5×2,5m soovituslik. Eemaldad ümbritsevad esemed ja kasutad Guardian-piiri ohutuse tagamiseks." }
+    }]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/"},
+      {"@type": "ListItem", "position": 3, "name": "VR-treening 2026 – higista mängides", "item": "https://virtuaalnereaalsus.ee/mangud/vr-sport-fitness-mangud-2026.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/vr-jalgpalli-mangimine-virtuaalreaalsus.webp" fetchpriority="high">
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/">Avaleht</a></li>
+            <li><a href="/ostujuhid/">Ostujuhid</a></li>
+            <li><a href="/vordlused/">Võrdlused</a></li>
+            <li><a href="/mangud/">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/">Tarvikud</a></li>
+            <li><a href="/vr-eestis/">VR Eestis</a></li>
+            <li><a href="/blog/">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#kalorid">📌 Kui palju kaloreid VR-treening päri…</a>
+  <a href="#rütmimangud">🎮 Rütmimängud – treeni muusika taktis</a>
+  <a href="#poks">📌 Poks ja võitluskunstid</a>
+  <a href="#fitness-apps">💪 Juhendatud fitnessrakendused</a>
+  <a href="#sport">🎮 Spordimängud VR-is</a>
+  <a href="#nouanded">📌 Nõuanded VR-treenijale – kuidas alg…</a>
+  <a href="#seade">👤 Milline VR-seade sobib fitnessiks k…</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/">Avaleht</a></li>
+      <li><a href="/mangud/">Mängud &amp; Rakendused</a></li>
+      <li>VR-treening 2026 – higista mängides</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">VR-sport ja fitness</div>
+        <h1><span class="gradient-text">VR-treening 2026 – higista mängides</span></h1>
+        <p>
+          Mis oleks, kui treenimine tunduks nii lõbus,
+          et unustaksid, et treenid?
+          <strong>VR-fitness ei ole tuleviku lubadus –
+          see on 2026. aasta reaalsus.</strong>
+          Uuringud kinnitavad: Beat Saber Expert tasemel
+          põletab kaloreid võrreldavalt sörkjooksuga.
+          Thrill of the Fight 2 on intensiivsem kui enamik
+          päris poksitreeninguid.
+        </p>
+        <p>
+          Saladus on lihtne: <strong>kui sa naudid,
+          ei pea end sundima.</strong> VR-treenijad
+          liiguvad keskmiselt 30-45 minutit sessioonil –
+          mitte sellepärast, et peaks, vaid sellepärast,
+          et tahavad veel ühe mängu läbida.
+        </p>
+        <p style="background: rgba(34,197,94,.08); padding: 12px; border-radius: 8px; border-left: 3px solid #22c55e; margin-bottom: 0;">
+          <strong>Parim seade fitnessiks:</strong> Quest 3 –
+          juhtmevabadus on treeningu ajal oluline.
+          Kaabel jalge all on ohtlik ja piirab liikumist.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" style="filter:brightness(0.99)"; src="/assets/img/mangud/vr-fitness-treening-virtuaalreaalsuses-sportimine.webp" 
+        alt="VR fitness treening ja VR sportimine. Mängi jalgpalli oma elutoas virtuaalreaalsuses virtuaalprillidega." 
+        loading="eager" onerror="this.style.display='none'">
+        <figcaption>VR-treening on kõige lõbusam viis higistada – mängid ja märkad alles hiljem et tegid täisväärtusliku treeningu.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <div class="quick-links">
+    <a href="#kalorid" class="quick-link">Kui palju kaloreid põletatakse?</a>
+    <a href="#rütmimangud" class="quick-link">Rütmimängud</a>
+    <a href="#poks" class="quick-link">Poks ja võitluskunstid</a>
+    <a href="#fitness-apps" class="quick-link">Fitnessrakendused</a>
+    <a href="#sport" class="quick-link">Spordimängud</a>
+    <a href="#nouanded" class="quick-link">Nõuanded VR-treenijale</a>
+    <a href="#seade" class="quick-link">Milline seade sobib?</a>
+    <a href="#kkk" class="quick-link">KKK</a>
+  </div>
+
+  <!-- KALORID -->
+  <section class="card" id="kalorid" style="margin-top: 18px;">
+    <div class="pad">
+      <div class="kicker">Teadus räägib</div>
+      <h2><span class="gradient-text">Kui palju kaloreid VR-treening päriselt põletab?</span></h2>
+
+      <p>
+        Küsimus, mida kõik küsivad – ja vastus on üllatavalt
+        positiivne. <strong>VR-fitness ei ole "lihtsalt mängimine" –
+        see on päris füüsiline koormus.</strong>
+        Siin on reaalsed võrdlusnumbrid 30-minutise
+        sessioonipõhiselt keskmisele täiskasvanule.
+      </p>
+
+      <div class="calorie-grid">
+        <div class="calorie-box">
+          <div class="calorie-num">200–300</div>
+          <div class="calorie-label">kalorit 30 min</div>
+          <div class="calorie-sport">Beat Saber (Expert)</div>
+        </div>
+        <div class="calorie-box">
+          <div class="calorie-num">300–450</div>
+          <div class="calorie-label">kalorit 30 min</div>
+          <div class="calorie-sport">Thrill of the Fight 2</div>
+        </div>
+        <div class="calorie-box">
+          <div class="calorie-num">250–350</div>
+          <div class="calorie-label">kalorit 30 min</div>
+          <div class="calorie-sport">Supernatural</div>
+        </div>
+        <div class="calorie-box">
+          <div class="calorie-num">150–200</div>
+          <div class="calorie-label">kalorit 30 min</div>
+          <div class="calorie-sport">Pistol Whip</div>
+        </div>
+        <div class="calorie-box">
+          <div class="calorie-num">180–250</div>
+          <div class="calorie-label">kalorit 30 min</div>
+          <div class="calorie-sport">Sörkjooks (võrdlus)</div>
+        </div>
+        <div class="calorie-box">
+          <div class="calorie-num">100–150</div>
+          <div class="calorie-label">kalorit 30 min</div>
+          <div class="calorie-sport">Kõndimine (võrdlus)</div>
+        </div>
+      </div>
+
+      <div class="quote-box" style="margin-top: 20px;">
+        <strong>Oluline kontekst:</strong> Kalorite arv sõltub
+        palju mängija kehakaalust, vanusest ja
+        raskusastmest. Expert-tasemel Beat Saber on
+        oluliselt intensiivsem kui Easy-tasemel.
+        Numbrid on ligikaudsed keskmised – päris
+        monitor randmel annab täpsema vastuse.
+      </div>
+
+      <h3>Milles VR-treening erineb päris treeningust?</h3>
+      <p>
+        VR-treening on suurepärane <strong>kardiotrening ja
+        koordinatsiooni arendamiseks</strong> –
+        pulsitõus, higistamine ja kaloripõletus on reaalsed.
+        Aga see ei asenda raskustreeningut –
+        lihasmass ei kasva VR-kontrolleritega.
+        Parim lähenemine: VR kardio + traditsiooniline
+        jõutrening täiendavad teineteist hästi.
+      </p>
+    </div>
+  </section>
+
+  <!-- TOP 3 GRID -->
+  <section class="grid3" aria-label="VR-fitness top 3">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim algajale</div>
+        <h2 style="font-size: 1.5rem; margin: 8px 0;"><span class="gradient-text">Beat Saber</span></h2>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">Lõbus, ei tundu treeninguna, raskusaste kasvab sinu tempoga. Parim sissejuhatus VR-fitnessi.</p>
+        <div class="intensity-bar"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:65%"></div></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim kaloripõletaja</div>
+        <h2 style="font-size: 1.5rem; margin: 8px 0;"><span class="gradient-text">Thrill of the Fight 2</span></h2>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">Realistlik poks. Intensiivsem kui enamik päris treeninguid. Ainult tõsistele sportlastele.</p>
+        <div class="intensity-bar"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:95%"></div></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim juhendatud treening</div>
+        <h2 style="font-size: 1.5rem; margin: 8px 0;"><span class="gradient-text">Supernatural</span></h2>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">Päris treenerid, spektaaklaarsed maastikud, uued treeningud iga päev. VR-i parim fitnessrakendus.</p>
+        <div class="intensity-bar"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:80%"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÜTMIMÄNGUD -->
+  <section class="card" id="rütmimangud">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🎵</span>
+        <h2 class="category-title" style="margin:0;">Rütmimängud – treeni muusika taktis</h2>
+      </div>
+      <p>
+        Rütmimängud on VR-fitnessi kõige populaarsem kategooria –
+        ja põhjusega. <strong>Muusika maskeerib treenimise tunnet</strong>
+        nii hästi, et 30 minutit läheb märkamatult.
+      </p>
+
+      <!-- Beat Saber -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/beat-saber-vr-mang-eestis-2026.webp" alt="Beat Saber fitness treening" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Beat Saber</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            VR-fitnessi kuningas – lihtsaim viis alustada ja
+            sügavaim viis jätkata. Easy tasemel on see lõõgastav
+            rütmimäng. Expert+ tasemel on see üks intensiivsemaid
+            kardiotreeninguid, mida VR pakub.
+            <strong>Suur moodipood Quest 3-l lisab pidevalt
+            uut muusikat</strong> – treeningud ei muutu iialgi
+            rutiinseks. Loo oma playlist, sea eesmärgid,
+            jälgi tulemusi sisseehitatud statistikaga.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€30</span>
+            <div class="intensity-bar" style="flex:1"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:65%"></div></div></div>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pistol Whip -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/pistol-whisp-vr-mang.webp" alt="Pistol Whip fitness" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Pistol Whip</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Beat Saber kohtub actionfilmiga –
+            lased vaenlasi muusika taktis ja
+            kaldud kõrvale kuulide eest kogu kehaga.
+            <strong>Kuulide eest kõrvakaldumine lisab
+            jala- ja kehatöö</strong>, mida Beat Saberis
+            ei ole – treening on terviklikum.
+            Filmilik atmosfäär hoiab motivatsiooni kõrgel.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€25</span>
+            <div class="intensity-bar" style="flex:1"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:55%"></div></div></div>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised rütmimängud</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Synth Riders</p>
+            <p class="sim-list-desc">Elektrooniline muusika ja voolutavad käeliigutused – rohkem tants kui lõikamine. Pehme ja voolav stiil vs Beat Saberi teravad löögid. Hea vaheldus.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge psvr">PSVR2</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Audio Trip</p>
+            <p class="sim-list-desc">Tantsupõhine rütmimäng – liigud kogu kehaga muusika järgi, mitte ainult kätega. Rohkem tantsimine kui sport, aga efektiivne kardio. Eriti hea neile, kellele tants meeldib.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- POKS -->
+  <section class="card" id="poks" style="background: linear-gradient(135deg, rgba(34,197,94,0.06) 0%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🥊</span>
+        <h2 class="category-title" style="margin:0;">Poks ja võitluskunstid</h2>
+      </div>
+      <p>
+        VR-poks on tõsine treening – mitte arcade,
+        vaid päris füüsiline koormus.
+        <strong>30 minutit Thrill of the Fight 2 on
+        võrreldav päris poksiringis treenimisega.</strong>
+        See ei ole liialdus.
+      </p>
+
+      <!-- Thrill of the Fight 2 -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/thrill-of-the-fight-2-vr-poksimine-virtuaalprillidega.webp" alt="Thrill of the Fight 2 VR poks" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Thrill of the Fight 2</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            VR-i realistlikem poksimismäng –
+            mitte nuppe vajutades, vaid päriselt
+            löögiliigutusi sooritades.
+            <strong>Kaitsed, kombinatsioonid, distantsi hoidmine</strong> –
+            kõik nagu päris poksiringis.
+            Vastased muutuvad järjest raskemaks, tehnika loeb.
+            Higistamine garanteeritud juba 10 minutiga.
+            Ei soovita VR-i algajatele – kuid fitnessihuvilistele
+            on see absoluutne number üks.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€10</span>
+            <div class="intensity-bar" style="flex:1"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:95%"></div></div></div>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Creed Rise to Glory -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/Creed-Rise-to-Glory-vr-mangud-poks.webp" alt="Creed Rise to Glory VR" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Creed: Rise to Glory</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+            <span class="platform-badge psvr">PSVR2</span>
+            <span class="platform-badge pcvr">PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Creed filmisarjal põhinev VR-poks –
+            rohkem arcade-stiilis kui Thrill of the Fight 2,
+            aga visuaalselt põnevam ja narratiiviga toetatud.
+            Treenid Apollo Creedi saalis, võitled tuttavate
+            vastastega. <strong>Hea kompromiss realismi
+            ja meelelahutuse vahel.</strong>
+            Sobib neile, kes tahavad poksi maitseda
+            ilma liiga raske treeningu surveta.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€20</span>
+            <div class="intensity-bar" style="flex:1"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:75%"></div></div></div>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised võitlusmängud treeninguks</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Knockout League</p>
+            <p class="sim-list-desc">Arcade-stiilis poks värvikate vastastega – rohkem mäng kui treening, aga füüsiliselt aktiivne. Hea algajatele, kes tahavad poksi proovida ilma realistliku raskuseta.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€15</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Blade & Sorcery VR</p>
+            <p class="sim-list-desc">Füüsikapõhine võitlusmäng mõõkade, kirve ja noadega – mitte traditsiooniline treening, aga käte ja kehatöö on intensiivne. Valve Index Knuckles-iga (lõpetatud toode) oli parim kogemus, praegu vaata Valve Steam Frame'i.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FITNESS APPS -->
+  <section class="card" id="fitness-apps">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🏋️</span>
+        <h2 class="category-title" style="margin:0;">Juhendatud fitnessrakendused</h2>
+      </div>
+      <p>
+        Mõned VR-fitnessrakendused ei ole mängud,
+        vaid päris treeningplatvormid –
+        <strong>professionaalsed treenerid,
+        struktureeritud programmid, edenemise jälgimine.</strong>
+        Tellimuspõhised, aga motiveerivad kui ükski teine.
+      </p>
+
+      <!-- Supernatural -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/supernatural-vr-fitness-virtuaalprillidega.webp" alt="Supernatural VR fitness maastik" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Supernatural</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Ainult Quest 3 / 3S</span>
+          </div>
+          <p class="game-card-desc">
+            VR-fitnessi kuldstandard – professionaalsed
+            treenerid juhendavad sind spektaaklaarsetes
+            looduskeskkondades: Antarktika, Islandi vulkaanid,
+            Maroko kõrb, Brasiilia vihmamets.
+            <strong>Uued treeningud iga päev</strong> –
+            flows (rütmipõhised), boxing (poks),
+            HIIT, meditatsioon. Jälgib kaloreid,
+            aktiivseid minuteid, edenemist nädalate lõikes.
+            Suurim VR-i eripära: treenid Mount Everesti
+            nõlval ja unustad, et oled elutoas.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€10/kuus</span>
+            <div class="intensity-bar" style="flex:1"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:80%"></div></div></div>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FitXR -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/fit-xr-vr-treening-fitness-virtuaalprillidega.webp" alt="FitXR VR fitness stuudio" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">FitXR</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star-empty">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Quest 3 / 3S</span>
+          </div>
+          <p class="game-card-desc">
+            VR-fitness stuudio poks, tants, HIIT ja
+            squat-klassidega – <strong>grupitreeningud
+            koos teiste kasutajatega reaalajas.</strong>
+            Näed teisi treenijaid enda kõrval,
+            mis suurendab motivatsiooni.
+            Supernatural-i hea alternatiiv neile,
+            kellele grupidünaamika on motiveerivam
+            kui üksiktreening loodusmaastikes.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€8/kuus</span>
+            <div class="intensity-bar" style="flex:1"><span class="intensity-label">Intensiivsus</span><div class="intensity-track"><div class="intensity-fill" style="width:70%"></div></div></div>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised fitnessrakendused</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Les Mills Bodycombat VR</p>
+            <p class="sim-list-desc">Maailmakuulsa Les Mills fitness-brändi VR-versioon – struktureeritud karate, tai poksi ja kickboxing-põhised treeningud. Sobib neile, kes tunnevad Les Millsi saalisid ja tahavad sama formaati VR-is.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge psvr">PSVR2</span>
+              <span class="game-price">~€25 (ühekordne)</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">OhShape</p>
+            <p class="sim-list-desc">Liigud kogu kehaga läbi seinas olevate aukude – kummardad, kaldud, kükitad. Ainulaadne VR-fitnessi kontseptsioon, mis treenib kogu keha, mitte ainult käsi. Lihtne õppida, efektiivne treening.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-price">~€15</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SPORDIMÄNGUD -->
+  <section class="card" id="sport">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">⚽</span>
+        <h2 class="category-title" style="margin:0;">Spordimängud VR-is</h2>
+      </div>
+      <p>
+        VR-spordimängud ei ole alati intensiivne treening,
+        aga nad on füüsiliselt aktiivsed ja lõbusad –
+        <strong>hea valik neile, kes tahavad sportida
+        sotsiaalselt ja mänguliselt.</strong>
+      </p>
+
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num">1</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Eleven Table Tennis ⭐⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Realistlikem lauatennis VR-is – füüsika on nii täpne, et professionaalsed lauatennisistid kasutavad seda treeninguks. Online multiplayer, erinevad vastased, täielik liigutusvabadus. Üks VR-i kõige muljetavaldavamaid spordisimulaatoreid.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge psvr">PSVR2</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-verdict verdict-must" style="font-size: 11px;">Must-play</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">2</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Walkabout Mini Golf ⭐⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Lõõgastav minigolf fantastilistes maailmades. Kuni 4 mängijat korraga üle interneti – suurepärane sotsiaalne VR-kogemus. Ei ole intensiivne treening, aga füüsiliselt aktiivne ja lõbus.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge psvr">PSVR2</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-verdict verdict-must" style="font-size: 11px;">Must-play</span>
+              <span class="game-price">~€15</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Premium Bowling ⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Realistlik VR-bowling täiusliku palli füüsikaga. Lihtsam kui lauatennis, aga väga rahuldust pakkuv. Sobib igale vanusele ja võimekusele.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-verdict verdict-great" style="font-size: 11px;">Suurepärane</span>
+              <span class="game-price">~€10</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Racket Club ⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Squash ja padel VR-is – intensiivne, kiirete reaktsioonidega sport. Online multiplayer, edetabelid, erinevad mängurežiimid. Hea alternatiiv lauatennisele neile, kellele meeldib kiirem tempo.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="platform-badge pcvr">PCVR</span>
+              <span class="game-verdict verdict-great" style="font-size: 11px;">Suurepärane</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num">5</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Gorilla Tag ⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Lihtsaim ja kõige füüsilisem VR-mäng – oled gorill, mängid peitust, liigud käte liigutusega. Tasuta. Lapsed armastavad, täiskasvanud higistab. Üllatavalt intensiivne.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Quest 3</span>
+              <span class="game-verdict verdict-good" style="font-size: 11px;">Tasuta + hea</span>
+              <span class="game-price">Tasuta</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- NÕUANDED -->
+  <section class="card" id="nouanded" style="background: linear-gradient(135deg, rgba(34,197,94,0.06) 0%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="kicker">Praktilised nõuanded</div>
+      <h2><span class="gradient-text">Nõuanded VR-treenijale – kuidas algust teha</span></h2>
+
+      <h3>1. Alusta lühidalt, kasva järk-järgult</h3>
+      <p>
+        Esimestel kordadel piisa 10-15 minutist –
+        VR-i liigutused kasutavad lihaseid,
+        mida sa pole varem samamoodi koormand.
+        Õlavalud ja randmevalu on tavalised alguses.
+        Kasva 30-45 minutini nädalate jooksul.
+      </p>
+
+      <h3>2. Joo vett enne ja pärast</h3>
+      <p>
+        VR-treeningu ajal higistamine on intensiivne –
+        aga VR-prillid varjavad higistamise tunnet.
+        Paljud inimesed ei märka, kui dehüdreerituks
+        nad saavad. <strong>Joo 0,5 liitrit vett enne
+        treeningut</strong> ja hoia pudel käeulatuses.
+      </p>
+
+      <h3>3. Puhasta prillid pärast treeningut</h3>
+      <p>
+        Higiläbiline VR-prillide padi on ebameeldiv
+        ja lühendab seadme eluiga. Enamik seadmeid
+        tuleb koos vahetatava padjakestega –
+        osta varupadjakesed või kasuta
+        spetsiaalseid higikindlaid pealiskatteid.
+        Quest 3 jaoks on populaarsed järelturu
+        silikoonpadjakesed (~€15-20).
+      </p>
+
+      <h3>4. Loo eraldi treeningruum</h3>
+      <p>
+        VR-treening vajab ruumi – vähemalt 2×2m,
+        soovitavalt rohkem. Guardian-piir on ohutuse
+        jaoks oluline. Eemaldad ümbritsevad esemed
+        ja veendu, et põrand ei libise.
+        <strong>Palju VR-treenijaid kasutavad
+        spordimatti</strong> põranda kaitseks
+        ja parema haardumise tagamiseks.
+      </p>
+
+      <h3>5. Jälgi tulemusi</h3>
+      <p>
+        Quest 3 sisseehitatud Move app jälgib
+        aktiivset aega ja põletatud kaloreid.
+        Supernatural ja FitXR pakuvad oma statistikat.
+        <strong>Edenemise nägemine on motiveeriv</strong> –
+        seata iganädalane eesmärk (nt 3×30min)
+        ja jälgi täitmist.
+      </p>
+    </div>
+  </section>
+
+  <!-- MILLINE SEADE -->
+  <section class="card" id="seade">
+    <div class="pad">
+      <div class="kicker">Seadme valik</div>
+      <h2><span class="gradient-text">Milline VR-seade sobib fitnessiks kõige paremini?</span></h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Seade</th>
+            <th>Fitnessi sobivus</th>
+            <th>Miks / miks mitte</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Meta Quest 3</strong></td>
+            <td>⭐⭐⭐⭐⭐ Parim</td>
+            <td>Juhtmevabadus – liikumisvabadus on piiramatu. Supernatural töötab ainult Quest-il.</td>
+          </tr>
+          <tr>
+            <td><strong>Meta Quest 3S</strong></td>
+            <td>⭐⭐⭐⭐⭐ Väga hea</td>
+            <td>Sama juhtmevabadus, odavam hind. Fitnessiks täiuslik valik eelarvepiiranguga.</td>
+          </tr>
+          <tr>
+            <td><strong>PSVR2</strong></td>
+            <td>⭐⭐⭐ Sobiv</td>
+            <td>USB-C kaabel piirab liikumist. Poksimise ajal on kaabel ohtlik. Gran Turismo 7 VR on selle platvormi fitness-argument.</td>
+          </tr>
+          <tr>
+            <td><strong>Valve Index</strong> <em>(lõpetatud)</em></td>
+            <td>⭐⭐ Piiratud</td>
+            <td>Kolm kaablit arvutiga – intensiivsel treenimise ajal takistab märkimisväärselt. Kaal (809g) on pikematel sessioonidel kurnav.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="quote-box" style="margin-top: 20px;">
+        <strong>Selge soovitus:</strong> Quest 3 (või Quest 3S eelarve pealt)
+        on fitnessiks parim VR-seade. Juhtmevabadus ei ole luksus –
+        intensiivse treeningu ajal on kaabel jalge all ohtlik
+        ja piiraks liikumisvabadust. Supernatural –
+        VR-fitnessi parim rakendus – töötab ainult Quest-il.
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Quest 3 huvitab?</div>
+        <h2>Quest 3 vs Quest 3S</h2>
+        <p>
+          Mõlemad sobivad fitnessiks suurepäraselt.
+          Milles nad erinevad ja kumb on sinu jaoks?
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/vordlused/meta-quest-3-vs-quest-3s.html">Quest 3 vs Quest 3S</a>
+          <a class="btn" href="/ostujuhid/vr-prillid-eestis-kust-osta.html">Kust osta Eestis?</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Vaata ka</div>
+        <h2>Kõik parimad VR-mängud</h2>
+        <p>
+          Fitness on üks osa VR-maailmast –
+          vaata ka ülejäänud parimaid mänge
+          kõigis žanrites.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/mangud/parimad-vr-mangud-2026.html">Kõik parimad VR-mängud</a>
+          <a class="btn" href="/mangud/vr-simulaatorid-mangud-2026.html">VR-simulaatorid</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Kui palju kaloreid VR-treening põletab? <span>▾</span></button>
+          <div class="faq-answer"><p>Sõltub mängust. <strong>Beat Saber Expert tasemel</strong>
+        põletab ~200-300 kalorit 30 minutiga –
+        võrreldav sörkjooksuga. <strong>Thrill of the Fight 2</strong>
+        on intensiivsem, kuni 300-450 kalorit.
+        Rahulikumad mängud nagu Walkabout Mini Golf
+        põletavad oluliselt vähem.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Milline VR-seade sobib fitnessiks kõige paremini? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Quest 3 on selgelt parim</strong> –
+        juhtmevabadus on treeningu ajal oluline.
+        Supernatural – VR-fitnessi parim rakendus –
+        töötab ainult Quest-il. PSVR2 kaabel
+        piirab liikumist intensiivsel treenimise ajal.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR-treening asendab päris treeningut? <span>▾</span></button>
+          <div class="faq-answer"><p>VR-treening on <strong>päris füüsiline koormus</strong> –
+        pulsitõus, higistamine ja kaloripõletus on reaalsed.
+        See ei asenda raskustreeningut, aga kardio ja
+        koordinatsiooni jaoks on see efektiivne alternatiiv.
+        Parim lähenemine: VR kardio + traditsiooniline
+        jõutrening täiendavad teineteist.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Supernatural töötab ainult Quest-il? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah – Supernatural on ainult Quest 3
+        ja Quest 3S platvormil.</strong>
+        PSVR2-l ega PCVR-il see ei tööta.
+        Hea alternatiiv teistel platvormidel on
+        FitXR ja Les Mills Bodycombat.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas VR-treening on ohutu kõigile? <span>▾</span></button>
+          <div class="faq-answer"><p>VR-treening sobib enamikule <strong>tervetele täiskasvanutele.</strong>
+        Ettevaatust: rasedus, vestibulaarsüsteemi häired, epilepsia
+        ja tõsised südamehaigused intensiivsel tasemel.
+        Alla 13-aastastele ei soovita pikaajalist VR-kasutust.
+        <strong>Alusta lühikeste sessioonidega</strong> (15-20 min)
+        ja suurenda järk-järgult – nii kohaneb keha ja
+        vestibulaarsüsteem VR-liikumisega.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kui suur ruum on VR-treeninguks vaja? <span>▾</span></button>
+          <div class="faq-answer"><p>Minimaalselt <strong>2×2 meetrit</strong> –
+        aga rohkem on parem. Poksi ja intensiivsete
+        treeningute jaoks on 2,5×2,5m soovituslik.
+        Eemaldad ümbritsevad esemed ja kasutad
+        Guardian-piiri ohutuse tagamiseks.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-21">Avaldatud: 21. veebruar 2026</time>
+    •
+    <time datetime="2026-09-09">Uuendatud: 9. september 2026</time>
+    •
+    <span>Lugemisaeg: ~10 min</span>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/">Avaleht</a>
+      <a href="/ostujuhid/">Ostujuhid</a>
+      <a href="/vordlused/">Võrdlused</a>
+      <a href="/mangud/">Mängud &amp; Rakendused</a>
+      <a href="/blog/">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

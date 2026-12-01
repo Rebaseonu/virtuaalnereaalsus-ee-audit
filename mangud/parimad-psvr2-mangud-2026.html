@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Parimad PSVR2 mängud 2026 – mis tasub osta? | Virtuaalnereaalsus.ee</title>
+
+  <meta name="description" content="Parimad PlayStation VR2 mängud 2026 – Horizon Call of the Mountain, Gran Turismo 7, Resident Evil Village VR ja palju muud. Hinnangud ja aus soovitus." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Parimad PSVR2 mängud 2026 – mis tasub osta?" />
+  <meta property="og:description" content="PSVR2 parimad mängud hinnangute ja soovitustega. Horizon, Gran Turismo, Resident Evil – mis tasub osta ja mis jätab külmaks?" />
+  <meta property="og:url" content="https://virtuaalnereaalsus.ee/mangud/parimad-psvr2-mangud-2026.html" />
+  <meta property="og:image" content="https://virtuaalnereaalsus.ee/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="canonical" href="https://virtuaalnereaalsus.ee/mangud/parimad-psvr2-mangud-2026.html" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+
+  <style>
+    .stars { display: inline-flex; gap: 2px; font-size: 18px; line-height: 1; }
+    .stars .star { color: #f5c518; text-shadow: 0 0 6px rgba(245,197,24,0.5); }
+    .stars .star-empty { color: rgba(255,255,255,0.2); }
+
+    .game-card {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      margin-bottom: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .game-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124,92,255,0.15); }
+    .game-card-img { width: 200px; height: 100%; min-height: 160px; object-fit: cover; }
+    .game-card-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+    .game-card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .game-card-title { font-size: 20px; font-weight: 700; margin: 0; color: var(--text); }
+    .game-card-meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .platform-badge { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 20px; background: rgba(59,130,246,0.12); color: #60a5fa; border: 1px solid rgba(59,130,246,0.3); white-space: nowrap; }
+    .platform-badge.pc { background: rgba(34,197,94,0.1); color: #22c55e; border-color: rgba(34,197,94,0.3); }
+    .platform-badge.cross { background: rgba(124,92,255,0.12); color: var(--cta); border-color: rgba(124,92,255,0.3); }
+    .game-card-desc { font-size: 14px; line-height: 1.7; color: var(--muted); margin: 0; }
+    .game-card-footer { display: flex; align-items: center; gap: 16px; margin-top: 4px; flex-wrap: wrap; }
+    .game-price { font-size: 13px; font-weight: 600; color: var(--text); }
+    .game-verdict { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; }
+    .verdict-must { background: rgba(245,197,24,0.15); color: #f5c518; border: 1px solid rgba(245,197,24,0.3); }
+    .verdict-great { background: rgba(34,197,94,0.1); color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+    .verdict-good { background: rgba(124,92,255,0.1); color: var(--cta); border: 1px solid rgba(124,92,255,0.3); }
+    .verdict-skip { background: rgba(255,100,100,0.1); color: #f87171; border: 1px solid rgba(255,100,100,0.3); }
+
+    .category-header { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke); }
+    .category-icon { font-size: 24px; }
+    .category-title { font-size: 22px; font-weight: 700; margin: 0; }
+
+    .sim-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .sim-list-item { display: flex; gap: 16px; align-items: flex-start; padding: 14px 16px; background: rgba(255,255,255,0.03); border: 1px solid var(--stroke); border-radius: 12px; }
+    .sim-list-num { font-size: 22px; font-weight: 900; color: rgba(59,130,246,0.3); min-width: 32px; line-height: 1.2; }
+    .sim-list-content { flex: 1; }
+    .sim-list-title { font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+    .sim-list-desc { font-size: 13px; color: var(--muted); margin: 0 0 6px; line-height: 1.6; }
+    .sim-list-meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+    @media (max-width: 600px) {
+      .game-card { grid-template-columns: 1fr; }
+      .game-card-img { width: 100%; height: 180px; }
+    }  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://virtuaalnereaalsus.ee/mangud/parimad-psvr2-mangud-2026.html"
+    },
+        "headline": "Parimad PSVR2 mängud 2026 – mis tasub osta?",
+    "description": "PSVR2 parimad mängud hinnangute ja soovitustega. Horizon, Gran Turismo, Resident Evil – mis tasub osta ja mis jätab külmaks?",
+    "author": {
+      "@type": "Person",
+      "name": "Andres Liiv",
+      "url": "https://virtuaalnereaalsus.ee/autor/andres-liiv.html",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Domus Capital OÜ"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Domus Capital OÜ",
+      "url": "https://virtuaalnereaalsus.ee",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://virtuaalnereaalsus.ee/assets/logo/logo.webp"
+      }
+    },
+    "inLanguage": "et",
+    "datePublished": "2026-02-21",
+    "dateModified": "2026-02-21"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mis on parim PSVR2 mäng?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Horizon Call of the Mountain on parim eksklusiiv – loodud spetsiaalselt PSVR2 jaoks. Gran Turismo 7 VR on parim autosõidu VR-kogemus konsoolidel. Resident Evil Village VR on parim õuduskogemus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas PSVR2-l on piisavalt mänge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tippmänge on piisavalt – Horizon, Gran Turismo, RE Village, RE4 VR, Pistol Whip, Beat Saber, No Man's Sky. Aga koguvalik on väiksem kui Meta Horizon Store-il või SteamVR-il. Nišimängude valik on piiratum."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas RE4 VR on tasuta PSVR2 omanikele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jah – kui ostad Resident Evil 4 Remake, saad PSVR2 VR-režiimi tasuta uuendusena. See on üks parimaid tasuta lisandusi PSVR2 omanikele."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas Beat Saber on parem PSVR2-l või Quest 3-l?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sõltub prioriteedist. PSVR2-l on parem OLED ekraan ja haptika. Quest 3-l on suurem moodipood ja kohandatud laulude tugi – see on paljude Beat Saberi fännide jaoks olulisem argument."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kas PSVR1 mängud töötavad PSVR2-l?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. PSVR1 mängud ei ole ühilduvad PSVR2-ga. See on üks PSVR2 kurvetest otsustest – vana kataloog on kasutu uuel seadmel."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Parimad PSVR2 mängud 2026",
+    "description": "Parimad PlayStation VR2 mängud 2026 – eksklusiivid, simulaatorid, õudusmängud",
+    "numberOfItems": 3,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Horizon Call of the Mountain", "description": "Parim PSVR2 eksklusiiv – AAA-tasemel seiklus" },
+      { "@type": "ListItem", "position": 2, "name": "Gran Turismo 7 VR", "description": "Parim VR-simulaator – maailma täpseim autosõidusimulaator" },
+      { "@type": "ListItem", "position": 3, "name": "Resident Evil Village VR Mode", "description": "Parim VR-õudusmäng – RE4 remake täieliku VR-toega" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Avaleht", "item": "https://virtuaalnereaalsus.ee/"},
+      {"@type": "ListItem", "position": 2, "name": "Mängud", "item": "https://virtuaalnereaalsus.ee/mangud/index.html"},
+      {"@type": "ListItem", "position": 3, "name": "Parimad PSVR2 mängud 2026 – mis tasub osta?", "item": "https://virtuaalnereaalsus.ee/mangud/parimad-psvr2-mangud-2026.html"}
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" media="print" onload="this.media='all'">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w1qiihnlv2");
+</script>
+  <link rel="preload" as="image" href="/assets/img/mangud/psvr2-top-mangud-2026-eestis.webp" fetchpriority="high">
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+<header>
+  <div class="wrap">
+    <div class="headgrid">
+      <div class="row1">
+        <a href="/index.html" class="logo">
+          <img src="/assets/logo/logo.webp" alt="Virtuaalnereaalsus.ee" class="site-logo" loading="eager" width="388" height="227">
+        </a>
+        <button id="hamburger" aria-label="Ava menüü" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true" style="font-size:18px;">☰</span> Menüü</button>
+        <nav aria-label="Peamenüü">
+                    <ul id="nav-menu">
+            <li><a href="/index.html">Avaleht</a></li>
+            <li><a href="/ostujuhid/index.html">Ostujuhid</a></li>
+            <li><a href="/vordlused/index.html">Võrdlused</a></li>
+            <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+            <li><a href="/vr-tarvikud/index.html">Tarvikud</a></li>
+            <li><a href="/vr-eestis/index.html">VR Eestis</a></li>
+            <li><a href="/blog/index.html">Blogi</a></li>
+            <li><a href="/osta/" class="nav-cta">🛒 Osta</a></li>
+          </ul>
+        </nav>
+        <div class="lang"><span aria-current="page">ET</span><span title="Ingliskeelne versioon tulemas!" style="cursor:pointer;" onclick="alert('Ingliskeelne versioon on tulemas! 🚀')">EN</span></div>
+      </div>
+      <div class="row2">
+        <div class="slogan">VR-prillid • Ostujuhid • Mängud</div>
+        <div id="pagefind-container"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sticky-toc" id="stickyToc" aria-label="Lehe kiirnavigaatsioon">
+  <h3>📋 Kiirnavigaatsioon</h3>
+  <a href="#snippet">🎮 Parimad PSVR2 mängud 2026 – kiire v…</a>
+  <a href="#eksklusiivid">📌 PSVR2 eksklusiivid – mida mujalt ei…</a>
+  <a href="#seiklus">📌 Seiklus ja action</a>
+  <a href="#oudus">📌 Õudus ja pingelised</a>
+  <a href="#simulaatorid">📌 Simulaatorid PSVR2-l</a>
+  <a href="#crossplay">🎮 Crossplay mängud – saadaval ka Ques…</a>
+  <a href="#aus-hinnang">📚 Aus hinnang PSVR2 mängukataloogile</a>
+  <a href="#kkk">❓ Korduma kippuvad küsimused</a>
+</aside>
+
+<main class="wrap" data-pagefind-body>
+  <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+    <ol class="breadcrumb">
+      <li><a href="/index.html">Avaleht</a></li>
+      <li><a href="/mangud/index.html">Mängud &amp; Rakendused</a></li>
+      <li>Parimad PSVR2 mängud 2026 – mis tasub osta?</li>
+    </ol>
+  </nav>
+  <article>
+
+  <!-- HERO -->
+  <section class="card hero-card">
+    <div class="pad hero-flex">
+      <div class="hero-text">
+        <div class="kicker">PSVR2 mängud</div>
+        <h1><span class="gradient-text">Parimad PSVR2 mängud 2026 – mis tasub osta?</span></h1>
+        <p>
+          PSVR2 on võimas seade – OLED ekraan, haptika,
+          eye tracking. Aga seade on nii hea kui head on mängud,
+          mida sellel mängid. <strong>Mis on PSVR2 tugevaim argument
+          ja mis on platvormi nõrkus?</strong>
+        </p>
+        <p>
+          Siin on aus ülevaade kõigist olulistest PSVR2 mängudest –
+          must-play tiitlid, head lisad ja ka ausad sõnad
+          selle kohta, <strong>milles PlayStation Store'i
+          VR-kataloog alla jääb.</strong>
+        </p>
+        <p style="background: rgba(59,130,246,.08); padding: 12px; border-radius: 8px; border-left: 3px solid #60a5fa; margin-bottom: 0;">
+          <strong>Kiire vastus:</strong> Horizon Call of the Mountain +
+          Gran Turismo 7 VR + Resident Evil Village VR –
+          need kolm mängu on PSVR2 tugevaim argument.
+          Ülejäänud on lisad.
+        </p>
+      </div>
+      <figure class="hero-image" style="margin:0;padding:0;">
+        <img decoding="async" fetchpriority="high" width="1920" height="1080" src="/assets/img/mangud/psvr2-top-mangud-2026-eestis.webp" alt="PSVR2 parimad mängud" loading="eager" onerror="this.closest('.hero-image').style.display='none'">
+        <figcaption>Parimad PSVR2 mängud kasutavad täielikult ära haptilised kontrollerid ja OLED ekraani – see nimekiri aitab valida.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <div class="quick-links">
+    <a href="#eksklusiivid" class="quick-link">PSVR2 eksklusiivid</a>
+    <a href="#seiklus" class="quick-link">Seiklus ja action</a>
+    <a href="#oudus" class="quick-link">Õudus ja pingelised</a>
+    <a href="#simulaatorid" class="quick-link">Simulaatorid</a>
+    <a href="#crossplay" class="quick-link">Crossplay mängud</a>
+    <a href="#aus-hinnang" class="quick-link">Aus hinnang kataloogile</a>
+    <a href="#kkk" class="quick-link">KKK</a>
+  </div>
+
+
+  <!-- FEATURED SNIPPET -->
+  <section class="card" id="snippet" style="border-color: rgba(167,139,250,0.3); background: rgba(167,139,250,0.04);">
+    <div class="pad">
+      <h2>Parimad PSVR2 mängud 2026 – kiire vastus</h2>
+      <p><strong>Parimad PSVR2 mängud 2026 on:</strong></p>
+      <ol style="font-size: 14px; color: var(--muted); line-height: 1.8; padding-left: 20px; margin: 8px 0;">
+        <li><strong style="color: var(--text);">Horizon Call of the Mountain</strong> – parim eksklusiiv, AAA-tasemel seiklus</li>
+        <li><strong style="color: var(--text);">Gran Turismo 7 VR</strong> – parim simulaator, täpseim autosõidumäng VR-is</li>
+        <li><strong style="color: var(--text);">Resident Evil Village VR</strong> – parim õudusmäng, intensiivne ja viimistletud</li>
+      </ol>
+      <p style="font-size: 13px; color: var(--muted); margin-top: 8px;">Need kolm kasutavad maksimaalselt ära PSVR2 OLED-ekraani, haptika ja eye tracking'u võimalusi ning on platvormi tugevaimad tiitlid 2026. aastal.</p>
+    </div>
+  </section>
+
+  <!-- TOP 3 GRID -->
+  <section class="grid3" aria-label="PSVR2 top 3 mängu" style="margin-top: 18px;">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim eksklusiiv</div>
+        <h2 style="font-size: 1.5rem; margin: 8px 0;"><span class="gradient-text">Horizon Call of the Mountain</span></h2>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">Loodud algusest PSVR2 jaoks. Visuaalselt üks kaunimaid VR-mänge üldse.</p>
+        <p style="font-size: 13px; color: var(--muted);">Ainult PSVR2 • ~€40</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim simracing</div>
+        <h2 style="font-size: 1.5rem; margin: 8px 0;"><span class="gradient-text">Gran Turismo 7 VR</span></h2>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">Parim autosõidu VR-kogemus konsoolidel. PSVR2 haptika teeb iga kurvi elavaks.</p>
+        <p style="font-size: 13px; color: var(--muted);">Ainult PSVR2 • ~€70</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Parim õudus</div>
+        <h2 style="font-size: 1.5rem; margin: 8px 0;"><span class="gradient-text">Resident Evil Village VR</span></h2>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 8px;">Üks hirmutavamaid VR-kogemusi. Täielik RE Village mäng esimeses isikus VR-is.</p>
+        <p style="font-size: 13px; color: var(--muted);">Ainult PSVR2 • ~€40 (DLC)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EKSKLUSIIVID -->
+  <section class="card" id="eksklusiivid">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🎮</span>
+        <h2 class="category-title" style="margin:0;">PSVR2 eksklusiivid – mida mujalt ei saa</h2>
+      </div>
+      <p>
+        PSVR2 tugevaim argument on selle eksklusiivmängud –
+        mängud, mis on <strong>loodud spetsiaalselt PSVR2
+        jaoks algusest lõpuni</strong> ja kasutavad
+        täielikult ära eye tracking-ut, haptilisi kontrollereid
+        ja OLED ekraani.
+      </p>
+
+      <!-- Horizon -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/horizon-call-of-the-mountain-vr-mangud-psvr.webp" alt="Horizon Call of the Mountain PSVR2. VR-seiklusmäng PSVR mängukonsoolile." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Horizon Call of the Mountain</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Ainult PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            PSVR2 lipulaevamäng – loodud spetsiaalselt sellele seadmele.
+            Ronid kaljusid käsitsi, lased vibust masinakoletistele,
+            ujud jõgedes – <strong>kõik VR-i jaoks
+            täiuslikult disainitud.</strong> Visuaalselt üks
+            kaunimaid VR-mänge üldse: Horizon maailm
+            täielikus OLED-es, eye tracking-uga foveated rendering-uga.
+            Selle mängu juures mõistad, miks PSVR2 OLED ekraan loeb.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40 (sageli komplektis)</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gran Turismo 7 -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/gran-turismo-7-gt7-ralli-simulaator-vr-prillidega.webp" alt="Gran Turismo 7 VR PSVR2 rallisõit Playstation peakomplektiga." loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Gran Turismo 7 VR</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Ainult PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            Kogu Gran Turismo 7 – üle 400 auto ja kõik rajad –
+            täielikult VR-is mängitav. Istud Porsche, Ferrari,
+            Lamborghini kokpitis, näed armatuurlauda detailselt.
+            <strong>PSVR2 haptika on siin eriti muljetavaldav:</strong>
+            tunned rehvide murdumist, tee vibratsiooni,
+            erinevaid pinnakatteid. Autosõidufänni jaoks
+            on see PSVR2 ostmise põhjus iseenesest.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€70</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised eksklusiivid</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Kayak VR: Mirage</p>
+            <p class="sim-list-desc">Kajakisõit vapustavates loodusmaastikes – Antarktika, troopilised saared, jõed. Rahulik, visuaalselt tohutu. OLED ekraan teeb vee ja looduse eriti elavaks. Hea esimene PSVR2 kogemus.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="game-verdict verdict-great" style="font-size: 11px;">Suurepärane</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Star Wars: Tales from the Galaxy's Edge</p>
+            <p class="sim-list-desc">Tähesõdade universumis seiklemine VR-is – võitled droonidega, suhtled tuttavate tegelastega, uurid erinevaid planeedikeskkondi. Fännidele eriti põnev, aga ka VR-algajale ligipääsetav.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="game-verdict verdict-good" style="font-size: 11px;">Hea valik</span>
+              <span class="game-price">~€30</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SEIKLUS JA ACTION -->
+  <section class="card" id="seiklus" style="background: linear-gradient(135deg, rgba(59,130,246,0.06) 0%, rgba(124,92,255,0.06) 100%);">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">⚔️</span>
+        <h2 class="category-title" style="margin:0;">Seiklus ja action</h2>
+      </div>
+
+      <!-- Pistol Whip -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/pistol-whip-vr-seiklusmang-virtuaalprillidega.webp" alt="Pistol Whip PSVR2" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Pistol Whip</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">PSVR2</span>
+            <span class="platform-badge cross">Quest 3 / PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Action-rütmimäng, kus lased vaenlasi muusika taktis
+            ja kaldud kõrvale kuulide eest –
+            filmilik atmosfäär ja suurepärane muusika.
+            <strong>PSVR2 haptika lisab relvatunde,
+            mida Quest 3-l ei ole.</strong>
+            Üks parimaid mänge, mis näitab PSVR2
+            kontrolleri eeliseid.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€25</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat Saber -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/beat-saber-vr-mang-eestis-2026.webp" alt="Beat Saber PSVR2" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Beat Saber</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">PSVR2</span>
+            <span class="platform-badge cross">Quest 3 / PCVR</span>
+          </div>
+          <p class="game-card-desc">
+            Klassika, mis töötab kõigil platvormidel –
+            PSVR2-l on see eriti hea OLED ekraani tõttu,
+            mis teeb värvid eredamaks ja mustad
+            sügavamaks. <strong>Oluline hoiatus: PSVR2
+            moodipood on väiksem kui Quest 3 oma</strong> –
+            kohandatud laulud töötavad ainult PC-versiooniga.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€30</span>
+            <span class="game-verdict verdict-great">Suurepärane</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised seiklus- ja actionmängud</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Moss: Book II</p>
+            <p class="sim-list-desc">Jätkub hiire-kangelase Quilli seiklus suuremas ja keerukamas maailmas. PSVR2 OLED teeb miniatuurse maailma värvid eriti elavateks. Sobib ka lastele – armas ja ohutu.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="game-verdict verdict-great" style="font-size: 11px;">Suurepärane</span>
+              <span class="game-price">~€30</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Walkabout Mini Golf</p>
+            <p class="sim-list-desc">Lõõgastav minigolf fantastilistes keskkondades – kuni 4 mängijat korraga, ka üle interneti. Sobib igale vanusele. PSVR2-l on see pisut parem tänu teravamale ekraanile.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="platform-badge cross">Quest 3 / PCVR</span>
+              <span class="game-verdict verdict-good" style="font-size: 11px;">Hea valik</span>
+              <span class="game-price">~€15</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ÕUDUS -->
+  <section class="card" id="oudus">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">👻</span>
+        <h2 class="category-title" style="margin:0;">Õudus ja pingelised</h2>
+      </div>
+      <p>
+        PSVR2 OLED ekraan teeb õudusmängud eriti
+        intensiivseks – <strong>sügavad mustad toonid
+        loovad pimedad varjud, mida LCD ei suuda.</strong>
+        Kui tahad end hirmutada – see on platvorm selleks.
+      </p>
+
+      <!-- RE Village -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/resident-evil-village-vr-mode-oudusmang-virtuaalprillidega.webp" alt="Resident Evil Village VR PSVR2" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Resident Evil Village VR Mode</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Ainult PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            Terve Resident Evil Village mäng täielikus VR-is –
+            esimene isik, täielik haptika, Sense kontrollerite
+            adaptiivsed päästikud.
+            <strong>Üks hirmutavamaid VR-kogemusi üldse.</strong>
+            Lady Dimitrescu seisab sinu ees ja vaatab alla –
+            sa oled tegelikult lühike selle naise kõrval.
+            OLED must toon teeb õuduse eriti tihedaks.
+            Ainult täiskasvanutele – intensiivne.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">~€40 (Shadows of Rose DLC)</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RE 4 -->
+      <div class="game-card">
+        <img class="game-card-img" src="/assets/img/mangud/resident-evil-4-vr-mang-eestis-gold-edition.webp" alt="Resident Evil 4 VR PSVR2" loading="lazy">
+        <div class="game-card-body">
+          <div class="game-card-header">
+            <h3 class="game-card-title">Resident Evil 4 Remake VR Mode</h3>
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          </div>
+          <div class="game-card-meta">
+            <span class="platform-badge">Ainult PSVR2</span>
+          </div>
+          <p class="game-card-desc">
+            2023. aasta RE4 Remake saab tasuta VR-uuenduse PSVR2 omanikele.
+            Klassikaline õudus-action täielikus VR-is –
+            <strong>iga relva laadimine käsitsi, iga vastase
+            lähenemine näost näkku.</strong>
+            Haptiline tagasiside lisab relvatunde, mis teeb
+            iga kokkupõrke intensiivsemaks.
+            Pikk mäng – üle 20 tunni sisu.
+          </p>
+          <div class="game-card-footer">
+            <span class="game-price">Tasuta uuendus RE4 Remake omanikele</span>
+            <span class="game-verdict verdict-must">Must-play</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>Teised õudusmängud</h3>
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">The Walking Dead: Saints & Sinners 2</p>
+            <p class="sim-list-desc">Zombide ellujäämismäng füüsikapõhise võitlusega – lõikad, löö, viska. PSVR2 haptika teeb iga kontakti tuntavaks. Pikk mäng palju sisuga.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="platform-badge cross">Quest 3 / PCVR</span>
+              <span class="game-verdict verdict-great" style="font-size: 11px;">Suurepärane</span>
+              <span class="game-price">~€40</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">4</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Synth Riders</p>
+            <p class="sim-list-desc">Rütmimäng koos pinge ja kiirusega – mitte päris õudus, aga intensiivne. Hea alternatiiv Beat Saberile neile, kes tahavad erinevat muusikastiili.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="platform-badge cross">Quest 3 / PCVR</span>
+              <span class="game-verdict verdict-good" style="font-size: 11px;">Hea valik</span>
+              <span class="game-price">~€25</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SIMULAATORID -->
+  <section class="card" id="simulaatorid">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🏎️</span>
+        <h2 class="category-title" style="margin:0;">Simulaatorid PSVR2-l</h2>
+      </div>
+
+      <ul class="sim-list">
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">1</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Gran Turismo 7 VR ⭐⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Juba eksklusiivide all mainitud – aga väärib kordamist. Parim autosõidu VR-kogemus konsoolidel, periood. Kogu GT7 sisu täielikult VR-is.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">Ainult PSVR2</span>
+              <span class="game-verdict verdict-must" style="font-size: 11px;">Must-play</span>
+              <span class="game-price">~€70</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">2</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">No Man's Sky VR ⭐⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Lenda kosmoses, maandu planeetidel, ehita baasi – terve No Man's Sky täielikus VR-is. Mastaapide kogemus on halvastavalt vapustav. PSVR2-l töötab hästi.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="platform-badge pc">PCVR</span>
+              <span class="game-verdict verdict-must" style="font-size: 11px;">Must-play</span>
+              <span class="game-price">~€40</span>
+            </div>
+          </div>
+        </li>
+        <li class="sim-list-item">
+          <span class="sim-list-num" style="color: rgba(59,130,246,0.4);">3</span>
+          <div class="sim-list-content">
+            <p class="sim-list-title">Kayak VR: Mirage ⭐⭐⭐⭐</p>
+            <p class="sim-list-desc">Kajakisõit imeilusates loodusmaastikes. Rahulik, lõõgastav, visuaalselt üks parimaid PSVR2-l – OLED teeb vee ja looduse eriti elavateks.</p>
+            <div class="sim-list-meta">
+              <span class="platform-badge">PSVR2</span>
+              <span class="pc">PCVR</span>
+              <span class="game-verdict verdict-great" style="font-size: 11px;">Suurepärane</span>
+              <span class="game-price">~€20</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CROSSPLAY -->
+  <section class="card" id="crossplay">
+    <div class="pad">
+      <div class="category-header">
+        <span class="category-icon">🔄</span>
+        <h2 class="category-title" style="margin:0;">Crossplay mängud – saadaval ka Quest 3-l</h2>
+      </div>
+      <p>
+        Paljud PSVR2 mängud on saadaval ka teistel platvormidel.
+        <strong>Siin on oluline küsimus: kas PSVR2 versioon
+        on parem?</strong> Ausalt öeldes – mõnel juhul jah,
+        mõnel juhul mitte.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Mäng</th>
+            <th>PSVR2 eelis</th>
+            <th>Quest 3 eelis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Beat Saber</strong></td>
+            <td>OLED värvid, haptika</td>
+            <td>Suurem moodipood, kohandatud laulud</td>
+          </tr>
+          <tr>
+            <td><strong>Pistol Whip</strong></td>
+            <td>Haptika relvatunne, OLED</td>
+            <td>Juhtmevabadus</td>
+          </tr>
+          <tr>
+            <td><strong>Walkabout Mini Golf</strong></td>
+            <td>Teravama ekraan</td>
+            <td>Juhtmevabadus, odavam</td>
+          </tr>
+          <tr>
+            <td><strong>No Man's Sky VR</strong></td>
+            <td>OLED ekraan</td>
+            <td>PCVR-ina kõrgem graafika</td>
+          </tr>
+          <tr>
+            <td><strong>Synth Riders</strong></td>
+            <td>Haptika, OLED</td>
+            <td>Juhtmevabadus</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- AUS HINNANG KATALOOGILE -->
+  <section class="card" id="aus-hinnang" style="background: linear-gradient(135deg, rgba(255,100,100,0.05) 0%, rgba(124,92,255,0.05) 100%);">
+    <div class="pad">
+      <div class="kicker">Läbipaistvus</div>
+      <h2><span class="gradient-text">Aus hinnang PSVR2 mängukataloogile</span></h2>
+
+      <p>
+        PSVR2 on tehniline meistriteos – aga aus peab olema:
+        <strong>PlayStation Store VR-kataloog on PSVR2
+        suurim nõrkus.</strong>
+      </p>
+
+      <h3>Mida kataloog hästi teeb</h3>
+      <ul class="list">
+        <li>Tippmängud on tõeliselt tippklassi –
+        Horizon, Gran Turismo 7 VR, RE Village VR
+        on maailmatasemel kogemused</li>
+        <li>Eksklusiivid kasutavad PSVR2 võimekust
+        täielikult ära – eye tracking, haptika,
+        OLED – need mängud on tehtud selle seadme jaoks</li>
+        <li>Crossplay mängud töötavad hästi ja
+        sageli PSVR2 versioon on visuaalselt parem</li>
+      </ul>
+
+      <h3>Milles kataloog alla jääb</h3>
+      <ul class="list">
+        <li><strong>Maht on väiksem:</strong> PlayStation Store
+        VR-sektsioon ei suuda mahult võistelda
+        Meta Horizon Store-iga (~500 tiitlit) ega SteamVR-iga (5000+).
+        Nišimängude valik on märkimisväärselt väiksem</li>
+        <li><strong>Uued mängud ilmuvad aeglasemalt:</strong>
+        indie VR-arendajad eelistavad Quest 3 platvormi –
+        PSVR2 on kallim sihtmärk portimiseks</li>
+        <li><strong>Pole suurt sotsiaalset VR-platvormi:</strong>
+        VRChat, Rec Room, Gorilla Tag – need puuduvad PSVR2-lt
+        või on piiratud versioonidena</li>
+        <li><strong>Vanemad PS4 VR-mängud ei tööta:</strong>
+        PSVR1 mängud ei ole ühilduvad PSVR2-ga –
+        vana PSVR kataloog on kasutu</li>
+      </ul>
+
+      <div class="quote-box">
+        <strong>Kokkuvõte:</strong> PSVR2 kataloog on kui
+        luksusrestoran – vähem roogasid menüüs,
+        aga iga roog on erakordne.
+        Meta Horizon Store on rohkem nagu toidukeskus –
+        valik on tohutu, kvaliteet kõigub.
+        Kumb sobib sulle paremini sõltub sinu eelistustest.
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Järgmised sammud">
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">PSVR2 huvitab?</div>
+        <h2>PSVR2 täielik ülevaade</h2>
+        <p>
+          Tehnilised andmed, OLED ekraan, haptika,
+          eye tracking – kõik PSVR2 kohta ühes kohas.
+        </p>
+        <div class="btnrow">
+          <a class="btn good" href="/ostujuhid/sony-playstation-vr2-ulevaade.html">PSVR2 ülevaade</a>
+          <a class="btn" href="/ostujuhid/vr-prillid-eestis-kust-osta.html">Kust osta Eestis?</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <div class="kicker">Vaata ka</div>
+        <h2>Kõik parimad VR-mängud</h2>
+        <p>
+          Quest 3, PCVR ja PSVR2 parimad mängud –
+          kõik platvormid ühes kohas võrrelduna.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="/mangud/parimad-vr-mangud-2026.html">Kõik parimad VR-mängud</a>
+          <a class="btn" href="/mangud/vr-simulaatorid-mangud-2026.html">VR-simulaatorid</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KKK -->
+  <section class="card" id="kkk">
+    <div class="pad">
+      <h2>Korduma kippuvad küsimused</h2>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">Mis on parim PSVR2 mäng? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Horizon Call of the Mountain</strong> on parim
+        eksklusiiv – loodud spetsiaalselt PSVR2 jaoks.
+        <strong>Gran Turismo 7 VR</strong> on parim autosõidu
+        VR-kogemus konsoolidel.
+        <strong>Resident Evil Village VR</strong> on parim
+        õuduskogemus.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR2-l on piisavalt mänge? <span>▾</span></button>
+          <div class="faq-answer"><p>Tippmänge on piisavalt – Horizon, Gran Turismo, RE Village,
+        RE4 VR, Pistol Whip, Beat Saber, No Man's Sky.
+        <strong>Aga koguvalik on väiksem</strong> kui
+        Meta Horizon Store-il või SteamVR-il.
+        Nišimängude valik on piiratum.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas RE4 VR on tasuta PSVR2 omanikele? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Jah</strong> – kui ostad Resident Evil 4 Remake,
+        saad PSVR2 VR-režiimi tasuta uuendusena.
+        See on üks parimaid tasuta lisandusi PSVR2 omanikele.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas Beat Saber on parem PSVR2-l või Quest 3-l? <span>▾</span></button>
+          <div class="faq-answer"><p>Sõltub prioriteedist.
+        <strong>PSVR2-l</strong> on parem OLED ekraan ja haptika.
+        <strong>Quest 3-l</strong> on suurem moodipood ja
+        kohandatud laulude tugi – see on paljude Beat Saberi
+        fännide jaoks olulisem argument.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Kas PSVR1 mängud töötavad PSVR2-l? <span>▾</span></button>
+          <div class="faq-answer"><p><strong>Ei.</strong> PSVR1 mängud ei ole ühilduvad PSVR2-ga.
+        See on üks PSVR2 kurvetest otsustest – vana kataloog
+        on kasutu uuel seadmel.</p></div>
+        </div>
+      </div>
+</div>
+  </section>
+
+  <p class="meta-info">
+    <time datetime="2026-02-21">Avaldatud: 21. veebruar 2026</time>
+    •
+    <span>Lugemisaeg: ~9 min</span>
+  </p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="Footer navigatsioon">
+      <a href="/index.html">Avaleht</a>
+      <a href="/ostujuhid/index.html">Ostujuhid</a>
+      <a href="/vordlused/index.html">Võrdlused</a>
+      <a href="/mangud/index.html">Mängud &amp; Rakendused</a>
+      <a href="/blog/index.html">Blogi</a>
+    </nav>
+    <hr style="border-color:rgba(255,255,255,0.08);margin:12px 0;">
+    <div class="footrow">
+      <div>© <span id="year"></span> <a href="/" style="color:var(--cta);">virtuaalnereaalsus.ee</a> &nbsp;·&nbsp; <a href="/autor/andres-liiv.html" style="color:var(--muted);">Autor: Andres Liiv</a></div>
+      <div class="footlinks">
+        <a href="/kontakt.html">Kontakt</a>
+        <a href="/privaatsus.html">Privaatsus</a>
+        <a href="#" onclick="openAffiliateModal(); return false;">Affiliate avalikustus</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<button id="scrollTopBtn" aria-label="Tagasi üles">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+
+<div id="affiliateModal" class="modal" onclick="closeAffiliateModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeAffiliateModal(event)" aria-label="Sulge">✕</button>
+    <div class="pad" style="padding: 24px;">
+      <h3 style="margin-top: 0; margin-bottom: 16px; color: #7df9ff;">💡 Läbipaistvuse huvides</h3>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 20px; color: var(--muted);">See leht sisaldab affiliate-linke. Kui ostad meie soovitatud linkide kaudu, võime teenida väikese komisjonitasu ilma, et sinu hind muutuks.</p>
+      <p style="font-size: 15px; line-height: 1.7; margin-bottom: 0; color: var(--text);"><strong>Meie soovitused põhinevad alati ausatel hinnangutel.</strong></p>
+    </div>
+    <div style="padding: 0 24px 24px;">
+      <button class="btn primary" onclick="closeAffiliateModal(event)" style="width: 100%; margin-top: 8px;">Olen teadlik</button>
+    </div>
+  </div>
+</div>
+<script>
+  function openAffiliateModal() { document.getElementById('affiliateModal').classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeAffiliateModal(event) {
+    const modal = document.getElementById('affiliateModal');
+    if (event.target === modal || event.target.classList.contains('modal-close') || event.target.classList.contains('btn')) { modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const m = document.getElementById('affiliateModal'); if (m.classList.contains('show')) { m.classList.remove('show'); document.body.style.overflow = ''; }}});
+</script>
+<script>
+  let isScrollingByClick = false;
+  let scrollTimer = null;
+  const toc = document.getElementById('stickyToc');
+  if (toc) {
+    const tocLinks = toc.querySelectorAll('a[href^="#"]');
+    const sections = Array.from(tocLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const articleRight = document.querySelector('article') ? document.querySelector('article').getBoundingClientRect().right : 9999;
+      const tocLeft = toc.getBoundingClientRect().left;
+      const overlap = articleRight - tocLeft;
+
+      if (window.scrollY > 400 && overlap < 20) {
+        toc.classList.add('active');
+      } else {
+        toc.classList.remove('active');
+      }
+
+      let current = '';
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < 120) current = '#' + sec.id;
+      });
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === current);
+      });
+    });
+
+    tocLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          isScrollingByClick = true;
+          if (scrollTimer) clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => { isScrollingByClick = false; }, 1000);
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+</script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/pagefind/pagefind-ui.js" onload="
+  new PagefindUI({
+    element: '#pagefind-container',
+    showImages: false,
+    translations: {
+      placeholder: 'Otsi VR-seadet või teemat…',
+      zero_results: 'Tulemusi ei leitud sõnale &quot;[SEARCH_TERM]&quot;',
+      load_more: 'Lae rohkem tulemusi',
+      searching: 'Otsin…',
+      clear_search: 'Tühjenda',
+      search_label: 'Otsi sellelt saidilt',
+      filters_label: 'Filtrid'
+    }
+  });
+"></script>
+</body>
+</html>

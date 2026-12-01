@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /.vscode/
+
+Sitemap: https://virtuaalnereaalsus.ee/sitemap.xml
