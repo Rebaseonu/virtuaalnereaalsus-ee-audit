@@ -1,3 +1,4 @@
+
 # Virtuaalnereaalsus.ee – auditi tööseis
 
 Viimane uuendus: 02.12.2026
@@ -67,14 +68,17 @@ Muudatuste CSV:
 
 ## 5. Oluline seis
 
-- Samm 1 on edukalt rakendatud ja kontrollitud ainult koopias.
-- Päris töökausta pole muudetud.
+- Sammud 1, 1b, 2, 3, 4 ja 5 on testkoopias edukalt tehtud ning kontrollitud.
+- Kõik muudatused ja kontrollid on tehtud ainult koopias `~/Downloads/virtuaalnereaalsus-ee-copy`.
+- Päris veebilehe töökausta pole muudetud.
 - Avalikku veebilehte pole muudetud.
-- Sammud 1, 1b, 2, 3 ja 4 on testkoopias edukalt rakendatud ning kontrollitud.
+- Samm 5 kinnitas, et Pagefindi indeks on sama versiooniga taastoodetav ja tulemus vastab varasemale indeksile.
 
 ## 6. Järgmine tegevus
 
-Järgmine etapp on samm 5 – Pagefindi eraldi uurimine.
+Sammud 1, 1b, 2, 3, 4 ja 5 on lõpetatud ning kontrollitud.
+
+Järgmine tegevus määratakse auditi seniste tulemuste ülevaatamise põhjal.
 
 ## 7. Tööreeglid
 
@@ -146,7 +150,6 @@ Järgmine etapp on samm 5 – Pagefindi eraldi uurimine.
 
 **Järgmine etapp:** samm 4 – `devices.json` URL-ide kontroll.
 
-
 ## 11. Samm 4 – devices.json URL-ide parandamine
 
 **Kuupäev:** 02.12.2026
@@ -162,6 +165,33 @@ Järgmine etapp on samm 5 – Pagefindi eraldi uurimine.
 - Manifest: `~/Downloads/samm4-manifest-20261202-170252.json`
 - Sõltumatu SHA-256 kontroll: lähtefaili ja tulemuse kontrollsummad klappisid; varukoopia kontrollitud; 0 viga.
 - GitHubi auditirepos on lähteandmed, rakendusskript, manifest, muudatuste eelvaade ja varukoopia.
+
+**Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
+
+**Järgmine etapp:** samm 5 – Pagefindi eraldi uurimine.
+
+## 12. Samm 5 – Pagefindi indeksi kontroll ja taastootmine
+
+**Kuupäev:** 02.12.2026
+
+**Staatus:** testkoopias edukalt taastoodetud ja kontrollitud.
+
+- Vana Pagefindi kataloog varundati: `~/Downloads/pagefind-varukoopia-20261202`.
+- Varukoopia ja algse kataloogi sisu identsus kontrolliti.
+- Kasutati sama Pagefindi versiooni 1.5.2.
+- Käsk: `npx --yes pagefind@1.5.2 --site .`
+- Pagefind leidis 128 HTML-faili.
+- Indekseeriti 116 lehte ja 13 609 sõna eesti keeles.
+- Uue indeksi `pagefind-entry.json` kinnitas versiooni 1.5.2 ja 116 indekseeritud lehte.
+- Uues indeksis ei leitud `.html`-lõpulisi aadresse.
+- Uue ja vana Pagefindi kataloogi võrdlus käsuga `diff -rq` ei tuvastanud ühtegi erinevust.
+
+**Järeldus:** Pagefindi käsitsi muutmine ei ole vajalik. Olemasolev indeksi genereerimise käsk töötab korrektselt ja taastoodab vana indeksiga identse tulemuse.
+
+**Oluline:** kontroll ja indeksi genereerimine toimusid ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
+
+**Sammu 5 tulemus:** lõpetatud. Pagefindi eraldi parandusi ei ole vaja.
+
 
 **Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
 
