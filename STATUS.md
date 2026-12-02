@@ -70,11 +70,11 @@ Muudatuste CSV:
 - Samm 1 on edukalt rakendatud ja kontrollitud ainult koopias.
 - Päris töökausta pole muudetud.
 - Avalikku veebilehte pole muudetud.
-- Sammud 1, 1b, 2 ja 3 on testkoopias edukalt rakendatud ning kontrollitud.
+- Sammud 1, 1b, 2, 3 ja 4 on testkoopias edukalt rakendatud ning kontrollitud.
 
 ## 6. Järgmine tegevus
 
-Järgmine etapp on samm 4 – devices.json URL-ide kontroll ja parandamine. Samm 5 – Pagefind – jääb eraldi uurimiseks.
+Järgmine etapp on samm 5 – Pagefindi eraldi uurimine.
 
 ## 7. Tööreeglid
 
@@ -145,3 +145,24 @@ Järgmine etapp on samm 4 – devices.json URL-ide kontroll ja parandamine. Samm
 **Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
 
 **Järgmine etapp:** samm 4 – `devices.json` URL-ide kontroll.
+
+
+## 11. Samm 4 – devices.json URL-ide parandamine
+
+**Kuupäev:** 02.12.2026
+
+**Staatus:** testkoopias edukalt rakendatud ja sõltumatult kontrollitud.
+
+- Kontrollitud kuut seadmekirjet ja kuut sihtlehe canonical-aadressi.
+- Kõik kuus vana URL-i vastasid sihtlehtede canonical-aadressidele.
+- Parandatud 6 URL-väärtust failis `assets/data/devices.json`.
+- Muud JSON-väljad jäid muutmata.
+- JSON-i süntaks kontrollitud.
+- Varukoopia: `~/Downloads/samm4-varukoopia/devices.json`
+- Manifest: `~/Downloads/samm4-manifest-20261202-170252.json`
+- Sõltumatu SHA-256 kontroll: lähtefaili ja tulemuse kontrollsummad klappisid; varukoopia kontrollitud; 0 viga.
+- GitHubi auditirepos on lähteandmed, rakendusskript, manifest, muudatuste eelvaade ja varukoopia.
+
+**Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
+
+**Järgmine etapp:** samm 5 – Pagefindi eraldi uurimine.
