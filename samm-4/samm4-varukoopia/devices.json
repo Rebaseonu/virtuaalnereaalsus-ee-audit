@@ -1,0 +1,254 @@
+[
+  {
+    "id": "xreal-aura",
+    "name": "XREAL AURA",
+    "url": "/ostujuhid/xreal-aura-ulevaade.html",
+    "image": "/assets/img/ostujuhid/xreal-aura-xr-spatial-computing-vrprillid.webp",
+    "uses": {
+      "films": true,
+      "work": true,
+      "gaming": {
+        "standalone": true,
+        "pcVr": null
+      },
+      "travel": true
+    },
+    "workModes": {
+      "standalone": true,
+      "computer": true,
+      "phone": null
+    },
+    "fov": 70,
+    "maxHz": 120,
+    "displayType": "Micro-OLED",
+    "resolution": "1920 × 1200 / silm",
+    "optics": "X Prism optics",
+    "worldView": "optical",
+    "chargingWhileUse": null,
+    "lightweight": true,
+    "glassesFriendly": true,
+    "sixDof": true,
+    "handTracking": true,
+    "eyeTracking": false,
+    "iphone": null,
+    "mac": null,
+    "android": null,
+    "windows": null,
+    "price": {
+      "min": 1200,
+      "max": 1600,
+      "estimated": true
+    },
+    "status": "upcoming"
+  },
+  {
+    "id": "meta-quest-3",
+    "name": "Meta Quest 3",
+    "url": "/osta/meta-quest-3.html",
+    "image": "/assets/img/ostujuhid/meta-quest-3-vr-prillid-eestis-2026.webp",
+    "uses": {
+      "films": true,
+      "work": true,
+      "gaming": {
+        "standalone": true,
+        "pcVr": true
+      },
+      "travel": null
+    },
+    "workModes": {
+      "standalone": true,
+      "computer": true,
+      "phone": null
+    },
+    "fov": 110,
+    "maxHz": 120,
+    "displayType": "LCD",
+    "resolution": "2064 × 2208 / silm",
+    "optics": "Pancake",
+    "worldView": "passthrough",
+    "chargingWhileUse": true,
+    "lightweight": false,
+    "glassesFriendly": true,
+    "sixDof": true,
+    "handTracking": true,
+    "eyeTracking": false,
+    "iphone": null,
+    "mac": false,
+    "android": true,
+    "windows": true,
+    "price": {
+      "min": 595,
+      "max": 800,
+      "estimated": false
+    },
+    "status": "available"
+  },
+  {
+    "id": "meta-quest-3s",
+    "name": "Meta Quest 3S",
+    "url": "/osta/meta-quest-3s.html",
+    "image": "/assets/img/ostujuhid/meta-quest-3s-vr-prillid-virtuaalnereaalsus.webp",
+    "uses": {
+      "films": true,
+      "work": true,
+      "gaming": {
+        "standalone": true,
+        "pcVr": true
+      },
+      "travel": null
+    },
+    "workModes": {
+      "standalone": true,
+      "computer": true,
+      "phone": null
+    },
+    "fov": 96,
+    "maxHz": 120,
+    "displayType": "LCD",
+    "resolution": "1832 × 1920 / silm",
+    "optics": "Fresnel",
+    "worldView": "passthrough",
+    "chargingWhileUse": true,
+    "lightweight": false,
+    "glassesFriendly": true,
+    "sixDof": true,
+    "handTracking": true,
+    "eyeTracking": false,
+    "iphone": null,
+    "mac": false,
+    "android": true,
+    "windows": true,
+    "price": {
+      "min": 350,
+      "max": 450,
+      "estimated": false
+    },
+    "status": "available"
+  },
+  {
+    "id": "pico-4-ultra",
+    "name": "Pico 4 Ultra",
+    "url": "/osta/pico-4-ultra.html",
+    "image": "/assets/img/ostujuhid/pico-4-ultra-vr-prillide-arvustus-virtuaalnereaalsus.webp",
+    "uses": {
+      "films": true,
+      "work": true,
+      "gaming": {
+        "standalone": true,
+        "pcVr": true
+      },
+      "travel": null
+    },
+    "workModes": {
+      "standalone": true,
+      "computer": true,
+      "phone": null
+    },
+    "fov": 104,
+    "maxHz": 90,
+    "displayType": "LCD",
+    "resolution": "2160 × 2160 / silm",
+    "optics": "Pancake",
+    "worldView": "passthrough",
+    "chargingWhileUse": null,
+    "lightweight": false,
+    "glassesFriendly": null,
+    "sixDof": true,
+    "handTracking": true,
+    "eyeTracking": false,
+    "iphone": null,
+    "mac": null,
+    "android": null,
+    "windows": true,
+    "price": {
+      "min": 550,
+      "max": 680,
+      "estimated": false
+    },
+    "status": "available"
+  },
+  {
+    "id": "htc-vive-focus-vision",
+    "name": "HTC Vive Focus Vision",
+    "url": "/osta/htc-vive-focus-vision.html",
+    "image": "/assets/img/ostujuhid/htc-vive-focus-vision-5K-vr-prillid-eestis.webp",
+    "uses": {
+      "films": true,
+      "work": true,
+      "gaming": {
+        "standalone": true,
+        "pcVr": true
+      },
+      "travel": null
+    },
+    "workModes": {
+      "standalone": true,
+      "computer": true,
+      "phone": null
+    },
+    "fov": 120,
+    "maxHz": 120,
+    "displayType": "LCD",
+    "resolution": "2448 × 2448 / silm",
+    "optics": "Fresnel",
+    "worldView": "passthrough",
+    "chargingWhileUse": null,
+    "lightweight": false,
+    "glassesFriendly": null,
+    "sixDof": true,
+    "handTracking": true,
+    "eyeTracking": true,
+    "iphone": null,
+    "mac": null,
+    "android": null,
+    "windows": true,
+    "price": {
+      "min": 1450,
+      "max": 1570,
+      "estimated": false
+    },
+    "status": "available"
+  },
+  {
+    "id": "apple-vision-pro",
+    "name": "Apple Vision Pro",
+    "url": "/osta/apple-vision-pro.html",
+    "image": "/assets/img/ostujuhid/Apple-Vision-Pro-VR-MR-prillid-liitreaalsuse-tipptase-eestis.webp",
+    "uses": {
+      "films": true,
+      "work": true,
+      "gaming": {
+        "standalone": true,
+        "pcVr": null
+      },
+      "travel": null
+    },
+    "workModes": {
+      "standalone": true,
+      "computer": true,
+      "phone": null
+    },
+    "fov": null,
+    "maxHz": null,
+    "displayType": "Micro-OLED",
+    "resolution": "~23 miljonit pikslit kokku",
+    "optics": null,
+    "worldView": "passthrough",
+    "chargingWhileUse": null,
+    "lightweight": false,
+    "glassesFriendly": null,
+    "sixDof": true,
+    "handTracking": true,
+    "eyeTracking": true,
+    "iphone": null,
+    "mac": true,
+    "android": null,
+    "windows": null,
+    "price": {
+      "min": 3550,
+      "max": 3700,
+      "estimated": true
+    },
+    "status": "available"
+  }
+]

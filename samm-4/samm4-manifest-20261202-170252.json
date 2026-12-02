@@ -1,0 +1,46 @@
+{
+  "root": "/Users/user/Downloads/virtuaalnereaalsus-ee-copy",
+  "created": "2026-12-02T17:02:52.200198",
+  "file": "assets/data/devices.json",
+  "before_sha256": "3e94ee3599f43f623d1daae4d6b0c57d91790df41317fcb2b941d82d33943a7a",
+  "after_sha256": "d520a8e79faeb4ef1ad5e40326420403034ecf702b729c598867b52f7ba7e0f8",
+  "total_changes": 6,
+  "changes": [
+    {
+      "id": "xreal-aura",
+      "name": "XREAL AURA",
+      "old": "/ostujuhid/xreal-aura-ulevaade.html",
+      "new": "/ostujuhid/xreal-aura-ulevaade"
+    },
+    {
+      "id": "meta-quest-3",
+      "name": "Meta Quest 3",
+      "old": "/osta/meta-quest-3.html",
+      "new": "/osta/meta-quest-3"
+    },
+    {
+      "id": "meta-quest-3s",
+      "name": "Meta Quest 3S",
+      "old": "/osta/meta-quest-3s.html",
+      "new": "/osta/meta-quest-3s"
+    },
+    {
+      "id": "pico-4-ultra",
+      "name": "Pico 4 Ultra",
+      "old": "/osta/pico-4-ultra.html",
+      "new": "/osta/pico-4-ultra"
+    },
+    {
+      "id": "htc-vive-focus-vision",
+      "name": "HTC Vive Focus Vision",
+      "old": "/osta/htc-vive-focus-vision.html",
+      "new": "/osta/htc-vive-focus-vision"
+    },
+    {
+      "id": "apple-vision-pro",
+      "name": "Apple Vision Pro",
+      "old": "/osta/apple-vision-pro.html",
+      "new": "/osta/apple-vision-pro"
+    }
+  ]
+}
