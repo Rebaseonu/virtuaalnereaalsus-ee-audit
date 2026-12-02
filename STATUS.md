@@ -1,4 +1,3 @@
-
 # Virtuaalnereaalsus.ee – auditi tööseis
 
 Viimane uuendus: 02.12.2026
@@ -191,8 +190,3 @@ Järgmine tegevus määratakse auditi seniste tulemuste ülevaatamise põhjal.
 **Oluline:** kontroll ja indeksi genereerimine toimusid ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
 
 **Sammu 5 tulemus:** lõpetatud. Pagefindi eraldi parandusi ei ole vaja.
-
-
-**Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
-
-**Järgmine etapp:** samm 5 – Pagefindi eraldi uurimine.
