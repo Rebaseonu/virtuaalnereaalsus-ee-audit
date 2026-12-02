@@ -70,11 +70,11 @@ Muudatuste CSV:
 - Samm 1 on edukalt rakendatud ja kontrollitud ainult koopias.
 - Päris töökausta pole muudetud.
 - Avalikku veebilehte pole muudetud.
-- Samm 2 ei ole veel alanud.
+- Sammud 1, 1b, 2 ja 3 on testkoopias edukalt rakendatud ning kontrollitud.
 
 ## 6. Järgmine tegevus
 
-Järgmine etapp on samm 1b: parandada kuuel lehel olevad 8 JSON-LD URL-viidet, mis osutavad redirect-stubidele. Enne rakendamist teha eraldi kuivkäivitus ja kontrollida tulemused.
+Järgmine etapp on samm 4 – devices.json URL-ide kontroll ja parandamine. Samm 5 – Pagefind – jääb eraldi uurimiseks.
 
 ## 7. Tööreeglid
 
@@ -85,7 +85,7 @@ Järgmine etapp on samm 1b: parandada kuuel lehel olevad 8 JSON-LD URL-viidet, m
 5. Dokumenteerida iga etapi muudatused ja kontrollitulemused.
 6. CG, Claude ja Beam AI peavad lähtuma samast dokumenteeritud tööseisust.
 
-## 7. Samm 1b – JSON-LD redirect-stubide parandamine
+## 8. Samm 1b – JSON-LD redirect-stubide parandamine
 
 **Kuupäev:** 02.12.2026
 
@@ -101,9 +101,9 @@ Järgmine etapp on samm 1b: parandada kuuel lehel olevad 8 JSON-LD URL-viidet, m
 
 **Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud. Redirect-stub-failid jäid alles.
 
-**Järgmine etapp:** sammu 2 ettevalmistamine – päise, navigatsiooni ja jaluse siselinkide kontroll.
+**Järgmine etapp:** samm 2 – päise, peamenüü ja jaluse siselingid (vt peatükk 9).
 
-## 8. Samm 2 – päise, peamenüü ja jaluse siselingid
+## 9. Samm 2 – päise, peamenüü ja jaluse siselingid
 
 **Kuupäev:** 02.12.2026
 
@@ -122,4 +122,26 @@ Järgmine etapp on samm 1b: parandada kuuel lehel olevad 8 JSON-LD URL-viidet, m
 
 **Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
 
-**Järgmine etapp:** samm 3 – artiklite siselinkide kontroll ja ettevalmistamine.
+**Järgmine etapp:** samm 3 – artiklite siselingid (vt peatükk 10).
+
+## 10. Samm 3 – artiklite siselingid
+
+**Kuupäev:** 02.12.2026
+
+**Staatus:** testkoopias edukalt rakendatud ja sõltumatult kontrollitud.
+
+- Inventeeritud 906 siselinki 114 lähtefailis.
+- Kontrollitud 112 erineva siht-URL-i canonical-aadressid.
+- Kõik 906 vana URL-i vastasid sihtlehtede canonical-aadressidele.
+- Parandatud 906 linki 114 HTML-failis.
+- Kolm ankrut säilitati.
+- Päringuparameetritega linke ei esinenud.
+- Lähteandmete ja tegelike linkide kontroll: 906/906.
+- Varukoopia: `~/Downloads/samm3-varukoopia`
+- Manifest: `~/Downloads/samm3-manifest-20261202-162447.json`
+- Sõltumatu SHA-256 kontroll: 114/114 muudetud faili ja 114/114 varukoopiat korras, 0 viga.
+- GitHubi auditirepos on lähteandmed, rakendusskript, manifest ja täielik muudatuste eelvaade.
+
+**Oluline:** muudatused on tehtud ainult testkoopias `~/Downloads/virtuaalnereaalsus-ee-copy`. Algset veebilehe töökausta ja avalikku veebilehte ei ole muudetud.
+
+**Järgmine etapp:** samm 4 – `devices.json` URL-ide kontroll.
