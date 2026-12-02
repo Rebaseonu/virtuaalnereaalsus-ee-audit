@@ -1,0 +1,691 @@
+{
+  "root": "/Users/user/Downloads/virtuaalnereaalsus-ee-copy",
+  "created": "2026-12-02T16:24:47.903162",
+  "total_changes": 906,
+  "files": [
+    {
+      "path": "404.html",
+      "before_sha256": "67813c51808685031f164e049e2fc1c79014c269bb61ee1d3365a942d0549491",
+      "after_sha256": "f42d2e9657d95b0bd3eb72fadfefa9c3d8ecf27e83343d470484b2e275cd6ad5",
+      "changes": 6
+    },
+    {
+      "path": "autor/andres-liiv.html",
+      "before_sha256": "c6fdf46c12a36d40c9ac3bb212110b197cc7e6686a843f45c506f926c2ec2a1d",
+      "after_sha256": "70e60f5746010cd183ede00709a28498a58bdb52f7a83649172c53468b5fcee3",
+      "changes": 6
+    },
+    {
+      "path": "blog/android-xr.html",
+      "before_sha256": "c7fda004158023e663520ec8f51ddaf6b1007779439c320c489f416c66bfa060",
+      "after_sha256": "d0b1527ab925c047319329a12b24d2c1e3bdd0558b67f5763503121777c5058d",
+      "changes": 9
+    },
+    {
+      "path": "blog/fresnel-vs-pancake-vr-laatsed.html",
+      "before_sha256": "b5eddbd2c20edf85b8d132d749fd6234119d521a008e474c186fecc37c267b61",
+      "after_sha256": "d9cf6022c1efde6af0d5d7dea60e276a22dc30f3c9a407bb16c187316a0f683b",
+      "changes": 13
+    },
+    {
+      "path": "blog/index.html",
+      "before_sha256": "d09176ce37b5f158997d40246888b2cea2cf68d3834cac92298619764505bde9",
+      "after_sha256": "d560cb27c8e414a829454f00129a1faed54a0f773eb1875373bff960247bdb83",
+      "changes": 31
+    },
+    {
+      "path": "blog/kas-standalone-vr-piirab-arengut.html",
+      "before_sha256": "ecda64068c4db4c3bc0a3b075579a0b7947d39761bbe8efea93aea626e2f2467",
+      "after_sha256": "cca0f3415be4598ab7b3c298f3f6fb038f3c0b81588676879a7cb64a934b7e67",
+      "changes": 7
+    },
+    {
+      "path": "blog/kas-vr-asendab-tavamangimise.html",
+      "before_sha256": "23b680c6da0f91909f281efcc83b322e322ac0a8f67c454a5c4b46e72e5cc388",
+      "after_sha256": "14a1971e63ca0a20748b7ad552f258c0cd9957ca6d538e8c21f03b658400fa81",
+      "changes": 8
+    },
+    {
+      "path": "blog/kas-vr-mojutab-aju-keha-tervis.html",
+      "before_sha256": "0484728e419de7eac13846646d48c7f4b9c8b133fb8c4bcb13eeea49a447605f",
+      "after_sha256": "4adbb75d29a6559a7fa5e9c44ca0cb954ac16177f5a2920921e776b153a0bab1",
+      "changes": 6
+    },
+    {
+      "path": "blog/kas-vr-saab-kasutada-korteris.html",
+      "before_sha256": "9d81453f4fc9f9b2be17868bf8891b67211ed9c5cfda12d60d54d555088b8f73",
+      "after_sha256": "4ff772e1ec630f89c1a8bbf3f5454145e74281cb7ca709a482936a2658902493",
+      "changes": 6
+    },
+    {
+      "path": "blog/liitreaalsus-samm-edasi-virtuaalreaalsusest.html",
+      "before_sha256": "7528be7c0cb795deee080104a770f2c91e448b132a1d82607a6083d5cfbb04bb",
+      "after_sha256": "b689a420c8a01f3be4d3972dc2aa780d8c13a364ce3721891fc5584d0c4383cc",
+      "changes": 6
+    },
+    {
+      "path": "blog/meta-puffin-2026-ulevaade.html",
+      "before_sha256": "d56620abd2d6d9392d4dc94998edf0b884d35f117703a51ca737e5e7d4abeb8f",
+      "after_sha256": "03d5a120648f3c95674a9f99cf9a6b1588862af4d3ee541bd42a6aba9a9bba4b",
+      "changes": 5
+    },
+    {
+      "path": "blog/micro-oled-vs-lcd-vs-oled-vr-ekraan.html",
+      "before_sha256": "e7fab8c2a6a85654fd3fa51f243f0f4d2b26721adfc4774182001e98f2ce9b21",
+      "after_sha256": "35a459b434ba720bd16a3bc5d3916b7d2d39ef6f9229f5c0a17e94ac73cd966b",
+      "changes": 14
+    },
+    {
+      "path": "blog/minu-esimene-vr-kogemus.html",
+      "before_sha256": "029ff4272d504c1028ae6950c62975106ca8d44e11d85b7e7f0d5b42bc20e883",
+      "after_sha256": "fe72a0224b12a99a2e1190b352096069080dcd69d7bc0ae3b95777dc6a186d03",
+      "changes": 7
+    },
+    {
+      "path": "blog/oled-vs-lcd-vr-ekraan.html",
+      "before_sha256": "be38ddda1f2ea08baaa1722c89db1a1366236dbbec66efc6cec586b10a21c635",
+      "after_sha256": "d7d7179b3d8226e1678243244ff12b3b81d3851584b294ac7878cbc683e8a10a",
+      "changes": 6
+    },
+    {
+      "path": "blog/vr-aris-kasutamine-roi.html",
+      "before_sha256": "3ed9ca506d4d72b7f4b74bd7001f751d48cb485d4f5486e2ef4be0aab63d42cf",
+      "after_sha256": "dc38d16c6d35c7db2c749017d8a8e589b68a0817fda970d83d99501d9e274119",
+      "changes": 4
+    },
+    {
+      "path": "blog/vr-eestis-2026.html",
+      "before_sha256": "04d49ed3669ef6b808675c7c5d4306f59f8288b4c2cdc029d3506c932d6ff3c3",
+      "after_sha256": "f8e04ee5930a27a461bb0c552860dda838bb9288e3012ce480e3da0e8be39039",
+      "changes": 7
+    },
+    {
+      "path": "blog/vr-iiveldus-kuidas-valtida.html",
+      "before_sha256": "016b38d554c4fcf7b62c9fd085d5adb233eb60691406385e2c899b3e73a8fb57",
+      "after_sha256": "31196edf27b6106412c8431cd8220f0b80797d69af324c24e0bd5df54b6dfefa",
+      "changes": 6
+    },
+    {
+      "path": "blog/vr-kontoris-ja-klassiruumis.html",
+      "before_sha256": "e071f50093cefab6e2613672200bf8a4c0c2d8b5b53920ee7b9debe176615e04",
+      "after_sha256": "8a8f12cad529aef638df46cba426f183d3ee5f170c83c969a007b0505796ed3b",
+      "changes": 7
+    },
+    {
+      "path": "blog/vr-lastele-ja-perega.html",
+      "before_sha256": "ab91eb99d8c5fcb84f8ea7779660f4184644a1c4bf53873f99cd89bbb6f6bc13",
+      "after_sha256": "900c66f58cd4b5c9b17db83e7ba1c0bb86239f4f31651eb4b22b76989d8d89d6",
+      "changes": 7
+    },
+    {
+      "path": "blog/vr-oppimine-ja-haridus-2026.html",
+      "before_sha256": "de75934652f7ac2178ec76bbef7009bd433a9a9dc6bda4414336a5c60b0428a7",
+      "after_sha256": "a825ea9d7875971805004dd39dd9c6e98d4d580ec82514299ccb9946fedb0867",
+      "changes": 6
+    },
+    {
+      "path": "blog/vr-tulevik-mis-tuleb-ja-kuidas-valida.html",
+      "before_sha256": "6f9732dfbf84f1f8074f881422bc341549dcfe53d12e63fd2f5488f0c8e61a35",
+      "after_sha256": "75235805e99ed7fd4f0c1785aa5c1eff2029ced62e0e58b4b41aa3cc604422cb",
+      "changes": 10
+    },
+    {
+      "path": "blog/xr-tallinn-2026-konverents-eestis.html",
+      "before_sha256": "f9cf30fc3ec65843dbd4c70edfe00654b2a05c0ac9e16c632296bcc3928c46e7",
+      "after_sha256": "36d1a3b74084dc3d420ff20ba5cb1343cbfb4b4f575b5c8da0b77942d99eeaf4",
+      "changes": 3
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "7a66685b93d0a93c2f96fd509711c2bb619930ecad9ab7e1f28d3c7bbb9d23f0",
+      "after_sha256": "4486f053e5022e0cd325d3613eef0c9dbf77f7c38ab8a115c76e3307503bc998",
+      "changes": 52
+    },
+    {
+      "path": "kontakt.html",
+      "before_sha256": "cf8a88f0475f26acd7de7b6a281b6571c116adbbef7691862f46d22d47575025",
+      "after_sha256": "a4b8fb6551b627e2d6ddfb654fbc4925023839f8be75c2f0422c7af2765bcd7a",
+      "changes": 1
+    },
+    {
+      "path": "mangud/asgards-wrath-2-arvustus.html",
+      "before_sha256": "986ecceffbb1742ed470d91abc4571ba618c150800fc340d184df00a90665b74",
+      "after_sha256": "00daf57be4c226331ecfaa257ee933079f4235f20b6170a3804d1912a7ddc6c5",
+      "changes": 6
+    },
+    {
+      "path": "mangud/batman-arkham-shadow-arvustus.html",
+      "before_sha256": "f625744bc5b9c977ae9072a3d24b1e2e220e12f107bb818ac5a51ed03d62cec1",
+      "after_sha256": "12d1d8407d47a3bec0afd009f33f6e0b88b601c1a491bdc6abeb8b8531507c6e",
+      "changes": 6
+    },
+    {
+      "path": "mangud/beat-saber-hind-ostmine-quest3-psvr2.html",
+      "before_sha256": "49873c09178c1213d8047e0a6afed133fa89cfbae8a2d55179fe16eaabe17c29",
+      "after_sha256": "5f42d8072fab2117e8f993138b06570ecfb7fbd22e46006a054c4c47cb0d5960",
+      "changes": 2
+    },
+    {
+      "path": "mangud/half-life-alyx-arvustus.html",
+      "before_sha256": "4ec3f2d0928ef4b48a3a212237d9d3be91854a75c78481f50ad02f971d98bdaa",
+      "after_sha256": "a816f596e436161f65b6ec3e77c7bf1983f1e251c706e9672a0388da86c7e8f7",
+      "changes": 6
+    },
+    {
+      "path": "mangud/half-life-alyx-novr-tasuta-eestis.html",
+      "before_sha256": "e81847823bac7e7d563a0b21b67b29ca0b7d12392b9a9d7305944ce5df57ee81",
+      "after_sha256": "6621275d6f699f7efacf34a393338428a2f26ee98d88dfb4fe2db6ca35b411ff",
+      "changes": 2
+    },
+    {
+      "path": "mangud/index.html",
+      "before_sha256": "e71f85b8472a8c4e2a94f24be576753a2d9f6beec2bfebbc396b4f38d1dd1db5",
+      "after_sha256": "e75f1bd81234ed8a015bd16027ccf731a9cf9d6523a2b4b04abab485d772a148",
+      "changes": 22
+    },
+    {
+      "path": "mangud/parimad-psvr2-mangud-2026.html",
+      "before_sha256": "a563a7542900605a90a2533e4764b7549d2692caf406d96997554d8ffa050a69",
+      "after_sha256": "79b301fdf97e8d9b59ca8d2782e26f744bd1a7ee0dfa84024499baa637097189",
+      "changes": 4
+    },
+    {
+      "path": "mangud/parimad-vr-mangud-2026.html",
+      "before_sha256": "6037a6901c5c14c3dec6fadb8b66994d92dcdb6d2700b153331e14163ded7392",
+      "after_sha256": "4cddda09ea10ed1e0fd329542b80bfeb43c411f1d9eb82eadb038f308936bb4d",
+      "changes": 8
+    },
+    {
+      "path": "mangud/superhot-vr-arvustus.html",
+      "before_sha256": "43af51690642309f3970698d63c90245e3c5e904ad02913f5ad08e7287197978",
+      "after_sha256": "84d4c3216588884c2edec322a6962a0a712de10edfc3506102f611b4d854e28e",
+      "changes": 6
+    },
+    {
+      "path": "mangud/vr-anatoomia-rakendused.html",
+      "before_sha256": "a0ea3cc548819d7b8da2add28abc6bd148c07834dd5088de0f0375818d7e2536",
+      "after_sha256": "9494301cdbf7ec7459d2a37b81b8a9747364644970fafea4c507edf72fff7157",
+      "changes": 2
+    },
+    {
+      "path": "mangud/vr-oudusmangud-2026.html",
+      "before_sha256": "7eed1e323f2dcebf558c74da2f53ef1b24df030c73df813ef5f8a381fee9407e",
+      "after_sha256": "1bc91cfd56435744895865c07f050614d093f17d5ca70e135a6eec25d50e17c9",
+      "changes": 4
+    },
+    {
+      "path": "mangud/vr-peremangud-lastele-2026.html",
+      "before_sha256": "ab15052abbd404ebc678b8e12f713fbdc94ff071f4c709430b9dd52515d1fb2f",
+      "after_sha256": "9ce946d041ec4f55b9898d91c9dd13ebb7bd26a5e7ecb7d4e073242d66bf654c",
+      "changes": 4
+    },
+    {
+      "path": "mangud/vr-simulaatorid-mangud-2026.html",
+      "before_sha256": "25073491923c4ad70adae427feef0fbd78688aa2b0bec38c4a3107bd8a404680",
+      "after_sha256": "bb5a88695f5276d01e176e8ee3106721cc45d893b34735d6c9c94b9a98b766ce",
+      "changes": 4
+    },
+    {
+      "path": "mangud/vr-sport-fitness-mangud-2026.html",
+      "before_sha256": "632f04ba9e15e44e64bc1a49d21e7e3ed31830d67e896a12ec2d5718206f5cb6",
+      "after_sha256": "57a5549510376e20b2928e5f053b2293b74fc4aca9ac8db08cce7340ca9cdd77",
+      "changes": 4
+    },
+    {
+      "path": "mangud/vr-sport-mangud-meestele.html",
+      "before_sha256": "6ce7ee65e2753d04e9ac59b662a601a226e0ac14cd17b2d4985258f33a8dc918",
+      "after_sha256": "0e369e44bdf40c3ce35c0fe031013493c109d7aa972fef5b4b742d92cee6c257",
+      "changes": 5
+    },
+    {
+      "path": "osta/apple-vision-pro.html",
+      "before_sha256": "b39e40ed6be9c07ae19de75b2f9fc984b74913f402d822dbe87e6b8528c81d9e",
+      "after_sha256": "9413c3ed7c103929f799de3c7bb89be0e84901ac00c63829f062e83253ed2633",
+      "changes": 4
+    },
+    {
+      "path": "osta/htc-vive-focus-vision.html",
+      "before_sha256": "ae77bc74e5ace54cbe586d1956f7b1d4d4d8dff6d0431eced28e39c3475c7116",
+      "after_sha256": "d3b53ae0a1b316093b0ba53021c4079e5a0354cec9b698b854cba6b4221da569",
+      "changes": 4
+    },
+    {
+      "path": "osta/htc-vive-xr-elite.html",
+      "before_sha256": "b070eab6afd27dd453bd5733f946aa9dc4aec386d9a76ed2a1e8bda77ee550e7",
+      "after_sha256": "16afd6634f02597007434b8df3d2b41bb036956a690cabb9f6e2e85a21d42598",
+      "changes": 4
+    },
+    {
+      "path": "osta/index.html",
+      "before_sha256": "e767a3e04edc5e7ed6d5190bb3df5c3fffcae1db622693bc71b5f59bebd3bded",
+      "after_sha256": "8ddf024a9c6df3099b18a4a1490e039e8740aad05caf151271f66b1c9a2285d0",
+      "changes": 23
+    },
+    {
+      "path": "osta/meta-quest-2.html",
+      "before_sha256": "91940d395590fdcd6d154426ff88630ea2a1ffcb3808efcb099c44c78ca50f0f",
+      "after_sha256": "50edaf00888395095109d7fb91caa5a25d30fcc05fe0bf69fd043d6075035891",
+      "changes": 5
+    },
+    {
+      "path": "osta/meta-quest-3.html",
+      "before_sha256": "e35c3380f76a275df65d6caf4ae43b68844c7917a56cd4014745121f325b9bef",
+      "after_sha256": "8f8fe3f1fe7fe05477946b7d27b839b89348bf8928522a88c179fe7ac8023c85",
+      "changes": 4
+    },
+    {
+      "path": "osta/meta-quest-3s.html",
+      "before_sha256": "2b51e1fac4e5ded1531d7bde65105c1cb61ba6741d19f9889913f0e257d778f8",
+      "after_sha256": "72fddd407986eaa31518dca52c0b85f81e3c02c9a5f5cbb7cc945be449c652da",
+      "changes": 4
+    },
+    {
+      "path": "osta/pico-4-ultra.html",
+      "before_sha256": "111c7d5c508f578df9bc26d5d09d0477813690676a0230c373ae954366ec6fec",
+      "after_sha256": "c32226a352112ecc97f10a0902e9dc79158d8e90162f125146ada21bddf422dd",
+      "changes": 4
+    },
+    {
+      "path": "osta/samsung-galaxy-glasses.html",
+      "before_sha256": "4b7950a4e3474044a873d1b9a3ef155680de18968262cef570ae4297afe0a510",
+      "after_sha256": "cf7c0b990738b23aa9cf5ac6eb721985e16aa5f94f94c7847cb81974d392597b",
+      "changes": 5
+    },
+    {
+      "path": "osta/samsung-galaxy-xr.html",
+      "before_sha256": "93ac47b9222c24debf267d334b899f353467d853499a572e9dc315ab41863761",
+      "after_sha256": "2841e16dc30d4b82871d65e4fcf2b5d2b0b8c873f9eeb683245c62cc865187b2",
+      "changes": 6
+    },
+    {
+      "path": "osta/sony-psvr2.html",
+      "before_sha256": "f05cee722f81d43450f1c775b7918c485fecb13956d28224aaa640312d78da9d",
+      "after_sha256": "e1d93566bebcb0e5b4de640be85a6cdb0bafb7df9d40e9f74426e7dfa9255f8a",
+      "changes": 4
+    },
+    {
+      "path": "osta/valve-index.html",
+      "before_sha256": "583323760959b6d147d61adae7cc271afc09f3616512f9d64cdcdfe20c8c074e",
+      "after_sha256": "843d8387b82f76a4d90cb3f96b49933ef4c559428bfd7766b9cb1d8a99771a77",
+      "changes": 9
+    },
+    {
+      "path": "osta/valve-steam-frame.html",
+      "before_sha256": "52e25a233b55ff76a9a1bd4e6acae680fdd6d2e2ba43745d919827b807be063c",
+      "after_sha256": "9c9c560a6d58c49de696f634ba613630f504c1be4bd2d3a8e6c3f26575a3aa8f",
+      "changes": 3
+    },
+    {
+      "path": "ostujuhid/apple-vision-pro-ulevaade.html",
+      "before_sha256": "5ea43f953d1c7039b6930f3547d246087db7d240b1726f5139a12dc16bd066c1",
+      "after_sha256": "3689c80c9df149fb9bc55e51a5749e1531e22d834c11acad9a37b2c7b9b07ce8",
+      "changes": 5
+    },
+    {
+      "path": "ostujuhid/eesti-vr-prillide-poed-arkaaded-rent-2026.html",
+      "before_sha256": "cf55eefcbc20e9aa4bcfaddb15fc2cfeac26b5def0ea5efc73711d9159433788",
+      "after_sha256": "a762ef86903ba3940319012af961513e0adcd55ff137f474eb036045049eab9f",
+      "changes": 2
+    },
+    {
+      "path": "ostujuhid/htc-vive-focus-vision-ulevaade.html",
+      "before_sha256": "59c76a2233eede7821637c29ce881b1a4775a19f3789c467b34e8dde2c0d841d",
+      "after_sha256": "b17d039cc03ab2d14110aa27c0180eb46da61dc617ad6fe0d4a9ca558ab63ede",
+      "changes": 4
+    },
+    {
+      "path": "ostujuhid/htc-vive-xr-elite-ulevaade.html",
+      "before_sha256": "3260483ae5ab23c5d02db7d680dd71a84deefed4fda1e2519dea3e7e2a5437b2",
+      "after_sha256": "273b4b195b0c4b22f88b8a77b4a8e4b27c1e7e7e38713a3d8fb70dc4a370db25",
+      "changes": 5
+    },
+    {
+      "path": "ostujuhid/index.html",
+      "before_sha256": "4a1e2e04dbd3db2572036bad829ab44de742d18db8bd080452cbef3166777ce6",
+      "after_sha256": "e9c2be39f540d1e25a05a46b0e711a24cf14ebb69037d307308898f775837014",
+      "changes": 43
+    },
+    {
+      "path": "ostujuhid/kas-vr-prillid-tasub-osta-2026.html",
+      "before_sha256": "c6a21e40333d200dca74236f309ec83bc6414bd7dda2e755c5a44d04ed20c7cf",
+      "after_sha256": "c27d9b066739628484c6726515c661066e06bb2a900b15be8e6e6f637189a85e",
+      "changes": 9
+    },
+    {
+      "path": "ostujuhid/kuidas-valida-vr-prille.html",
+      "before_sha256": "57385709416a2b0207e3a0f4c79f82aed1301a732fec7a9fb6ca9ca5a89b2649",
+      "after_sha256": "9a7080ea403d839943df157d4d012cedaa47da0fa3d8e515e51956c44b911eea",
+      "changes": 12
+    },
+    {
+      "path": "ostujuhid/kuidas-valida-vr-prillid-pc-arvutiga.html",
+      "before_sha256": "5184aa25f1ead2f0d07b6440923fd6f8a40823c8759bc26ef81d186717b0f6ff",
+      "after_sha256": "0c42055d140a42fd690606174920d2b9f74d4131e56344de250a6256d3d7d85f",
+      "changes": 6
+    },
+    {
+      "path": "ostujuhid/kuidas-vr-tootab.html",
+      "before_sha256": "d6b58f0f4f4e3708b19fb424e8ca318bf37b4f28c1674b2c10c9b7a6602e53ed",
+      "after_sha256": "fe944959832b752a3f2b2d4e9b242ed42daa0d487a649362f0b5962a2ed2b2a3",
+      "changes": 7
+    },
+    {
+      "path": "ostujuhid/kust-osta-vr-prille-eestis-2026.html",
+      "before_sha256": "19665ca47c1cbad81fb2432169d699b50c9f7068e01efe29dc0d2d879061c0e6",
+      "after_sha256": "25d9a741b2a2d263d742bcd1baa86ac0c48ca11a0bfaf0b154d617345d7c9b96",
+      "changes": 8
+    },
+    {
+      "path": "ostujuhid/meta-glasses-ulevaade.html",
+      "before_sha256": "09c3a5696f264aa00477593f2c10e5ba847464b5a2f5fee5c83fe7e97a84d3e7",
+      "after_sha256": "b9676dcc4376b7b5b350f8b6a62b97baa386e421709de6459ab9e2c1a718403e",
+      "changes": 2
+    },
+    {
+      "path": "ostujuhid/meta-quest-2-ulevaade.html",
+      "before_sha256": "4634339436cf57b2c452838b525c4a0c9225cb20771a3828edd2c9a6780cc2b8",
+      "after_sha256": "512d9171825bd34cd20a76d8c2ceaf311ca58a30e2f062cf0093b12a1824175f",
+      "changes": 7
+    },
+    {
+      "path": "ostujuhid/meta-quest-3-arvustus.html",
+      "before_sha256": "ebb4bb2161726514f32a4391b74345e2d59454f23eecf50269b04e7e84fae31b",
+      "after_sha256": "faff4a22e8adee67462c60899ca8b478ac5ebef0c3b03b800965c6eba13c8c5a",
+      "changes": 3
+    },
+    {
+      "path": "ostujuhid/meta-quest-3s-ulevaade.html",
+      "before_sha256": "e3231b479fd22a0c58cd8d0ac6f74c166a123d8ac9d753c308161a16faf09f59",
+      "after_sha256": "414e597fcbf5433e1507220aea9914f8973d51f7ed60de800df1b36f02cec3a6",
+      "changes": 6
+    },
+    {
+      "path": "ostujuhid/mis-on-virtuaalne-reaalsus.html",
+      "before_sha256": "1e3429fc3d819b41b08d63af0c20b3d9c24ed4feea4af2c48f8f96b23c7a1132",
+      "after_sha256": "186cae39f6a4392984a6e086d9f245556bb8b8baa58de86cbd91bbaf43f9eeea",
+      "changes": 7
+    },
+    {
+      "path": "ostujuhid/parimad-quest-3-rakendused.html",
+      "before_sha256": "987c60d62eedb2dc3de3d09befd78476754e4e3ded4d4d0741d04c724ab0fc95",
+      "after_sha256": "23afba0177374fe44001648bdebfc5058a0c6ab06fb2cfd49fee9a21f9c354cc",
+      "changes": 6
+    },
+    {
+      "path": "ostujuhid/parimad-vr-prillid-2026.html",
+      "before_sha256": "c8b6a4e96e5c3311ab638096f9289adb83577aa39af4023d1dd3c7d9b41ac30b",
+      "after_sha256": "897a7eb2c35cc49a0ff71f51529e5282a296d36618e4d837c8b61da6cd4e396b",
+      "changes": 8
+    },
+    {
+      "path": "ostujuhid/parimad-vr-prillid-algajatele-2026.html",
+      "before_sha256": "ed54dc938eba95aa4af5c1bdfdfecb94946be763b25acf1a4e89499247afea7f",
+      "after_sha256": "12e75ca311dcefe081b67dbc564de553eb5d34bb97e4fc9f4be4bfc9c5a4b4f4",
+      "changes": 17
+    },
+    {
+      "path": "ostujuhid/pico-4-ultra-ulevaade.html",
+      "before_sha256": "9467da611c142d14fe0d71cb8571fe9cd61a4dbba4f6d77fa01f2decb5694794",
+      "after_sha256": "bf7aa850beef35eb96957195afb6d7c763ab4abdc9cbd6cfee0a251b4a0a74f6",
+      "changes": 8
+    },
+    {
+      "path": "ostujuhid/psvr2-15-kusimust-enne-ostu.html",
+      "before_sha256": "aabe79af349b00f80d40a4c1a719965e3a442debd4b38081a18567fcbed39ad0",
+      "after_sha256": "da5b5c8ac12406546c13d9231a7535368042226b6d23f9b538755d7a72d0a698",
+      "changes": 4
+    },
+    {
+      "path": "ostujuhid/samsung-galaxy-glasses-ulevaade.html",
+      "before_sha256": "995c9b8133f47479df05ea2a8351d3536c86eaf8c5ea357070d753b5a5b9a5aa",
+      "after_sha256": "80eb0d7ed74cfc574cb3452a3ad4be6b916fd45bff0b8e15a87d010a68c2bd43",
+      "changes": 5
+    },
+    {
+      "path": "ostujuhid/samsung-galaxy-xr-ulevaade.html",
+      "before_sha256": "4462f24353422b790bf3b7ebac7901daf813ca04f2700a9d8b10d1b642169f64",
+      "after_sha256": "b8221995ee4725d4c1e2d82cadfe0277adba84b0764a3617c4bd9cd93744811e",
+      "changes": 12
+    },
+    {
+      "path": "ostujuhid/sony-playstation-vr2-ulevaade.html",
+      "before_sha256": "ae62e54ec048aea063705463985a077b3ca333924a9d4f6e990180bab8c32fc6",
+      "after_sha256": "810e3a8f56892237d1f2fd146437be7cceb298462bddffa0fe632c736bfddd4e",
+      "changes": 6
+    },
+    {
+      "path": "ostujuhid/valve-index-ulevaade-arvustus.html",
+      "before_sha256": "e1e62bd1a2bef1e8858ac7ee162c374b2173481e198950e080f77ecf3e7f57fe",
+      "after_sha256": "ab5480c2a8daaeea37052c958c5851bbfcbb716d586cd571db38c229a9e1ef92",
+      "changes": 6
+    },
+    {
+      "path": "ostujuhid/valve-steam-frame-ulevaade.html",
+      "before_sha256": "ec5c647f0cd63387f857e1c6933ee0ff85edaa51f0f1cc29ae39b10518ce7e03",
+      "after_sha256": "b0828313b68aaeadbca42d06abec35a4adbc1b86265189c579e4480fd4263f2e",
+      "changes": 6
+    },
+    {
+      "path": "ostujuhid/vr-lisatarvikud-eestis.html",
+      "before_sha256": "27ca865ecdf3bbe36d6b6a169489b29de04b1ca69e2996235ecdca0312525dca",
+      "after_sha256": "7dcef0a188c15d0cd80adf77dbd526fa183fe0f1e8e04cf7fd272c26a7b77db6",
+      "changes": 18
+    },
+    {
+      "path": "ostujuhid/vr-moistete-terminite-selgitav-sonastik.html",
+      "before_sha256": "620f2e7d9ec76eeb0de135d379da14e5ed930f2f336fc7c7fbc8204c33009f6d",
+      "after_sha256": "a4f61ffd681c7741b0e98517e6828dae9ee712a712a5cc6103ca1a9463c2f1c6",
+      "changes": 5
+    },
+    {
+      "path": "ostujuhid/vr-prillid-eestis-kust-osta.html",
+      "before_sha256": "2af941a912e0d49d09e16a3c8bc27cf75c53dedfb60da50d16200257f30a24ff",
+      "after_sha256": "0bc3ab9aab9c81a90d83bbffb168930e85565d52dfd8453022edd315bcb96170",
+      "changes": 5
+    },
+    {
+      "path": "ostujuhid/vr-prillid-hind-2026-alla-400-euro.html",
+      "before_sha256": "db8fdb0d93e1a854afc6d1379044ad80195def83ff5dea3c9474b33fe939e669",
+      "after_sha256": "61dc59f41f01dbcdfb221028f477a9d64d17d9ebad6cffc546e41a67e0d65d96",
+      "changes": 8
+    },
+    {
+      "path": "ostujuhid/vr-prillid-lastele-ostujuhend-2026.html",
+      "before_sha256": "5f55472f38105c9b59f2e0fa055deb1553396379bc5a8479324d234444e663c7",
+      "after_sha256": "e32ec521d0b0829834ae8dce670f781ec7bb806d052abef1b59c1c26a757292e",
+      "changes": 4
+    },
+    {
+      "path": "ostujuhid/vr-varjatud-kulud.html",
+      "before_sha256": "cd7ec9d1360922442e89f721de8b44a6b4a351e792fff9845e8e85f46371621f",
+      "after_sha256": "832fca738937a769abaf4caf9fb9c9c7bacca3ac5b4057303828fc746f46d8b9",
+      "changes": 5
+    },
+    {
+      "path": "ostujuhid/xreal-aura-ulevaade.html",
+      "before_sha256": "8e40dd967245afb64db704fe6fd3e5038b8f39a6f9c50743489cc13c3e960c52",
+      "after_sha256": "abec4ae5bcba89a71c166f6763d4ab90281663e015205a39aa68dd5399dbcbdb",
+      "changes": 4
+    },
+    {
+      "path": "vordlused/apple-vision-pro-vs-meta-quest-3.html",
+      "before_sha256": "a02065a1f9a41cad32d5e9d92820b2671134da4e851097f4cbeff2ff433208b0",
+      "after_sha256": "cfa3773131990010bad0ecb2aac9264d039a7a1ff0c544b80c6a968fe4e15804",
+      "changes": 6
+    },
+    {
+      "path": "vordlused/index.html",
+      "before_sha256": "ab4c20b31b498516b98d14dedd76891c8e6cc8033ef0f64dad0bd899da0b7b06",
+      "after_sha256": "96c4a555526530dcbccdd0c56441a4a379461f25a8969ec68aa6d3d35c3f16f4",
+      "changes": 32
+    },
+    {
+      "path": "vordlused/meta-quest-3-vs-quest-3s.html",
+      "before_sha256": "410e0347d779f64f3e24ba7cc9c09fde331503df2c2dbdbcf0b86d9362c500a8",
+      "after_sha256": "23064d81a85c595f6e56a867609480344d65b0bb86ec6b41a6aeda563cb8e7d1",
+      "changes": 7
+    },
+    {
+      "path": "vordlused/psvr2-vs-psvr1-vordlus-analuus.html",
+      "before_sha256": "8721930bd922a8ece7ed38eaf7694c7b9920f1226946defe379a4c0270c241e2",
+      "after_sha256": "e38df00abb6744a15f9f5603ac6c81ee4ace71d3853eb82824309b3488e3641f",
+      "changes": 5
+    },
+    {
+      "path": "vordlused/quest-2-vs-quest-3-vordlus.html",
+      "before_sha256": "e411a02e923c5557827a0e896f076618f9ed059a6367d1d4b9f0f0c4a908065a",
+      "after_sha256": "55b8b0e00688bbe35237e1d3f3c01332a79ec9dc0812f530b2a17b78dc8374d1",
+      "changes": 6
+    },
+    {
+      "path": "vordlused/quest3-vs-htc-vive-xr-elite-vordlus.html",
+      "before_sha256": "026038ddc1c634214cb59ffeec4189a2b6ec1c329686b961f0a038dd4e14e761",
+      "after_sha256": "895e9e5b3c9739b94347cf2c504d1bf6d933657a8748c12d4ae48eb194f9e0ef",
+      "changes": 6
+    },
+    {
+      "path": "vordlused/quest3-vs-pico4-ultra-vordlus.html",
+      "before_sha256": "85fa6f4cab528a00340598fa9cb09ec31a58fdd0aa92f168bff3edc882c5690e",
+      "after_sha256": "e35e6eb1b1243322ca5bfaa5086701fb40982fc78cbe13b52e6c806285061a33",
+      "changes": 7
+    },
+    {
+      "path": "vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html",
+      "before_sha256": "cd9189221e43c82aa783446de6b1534299ccd35f244c58b3c2ddb12248b95d27",
+      "after_sha256": "36d880aaec75f05e04f5d3350568b9860dac9bb4162bf382c7c783543dd5162e",
+      "changes": 7
+    },
+    {
+      "path": "vordlused/samsung-galaxy-glasses-vs-meta-ray-ban-vordlus.html",
+      "before_sha256": "7d7cc40bcde39575df35df0f8b4ba6c1a7529b84561ceb58b722c5b5a0df00e2",
+      "after_sha256": "212975130b253697d662252a8d242da3e62cb1ebedf1c71d29a1ff55968af7ad",
+      "changes": 3
+    },
+    {
+      "path": "vordlused/samsung-galaxy-xr-vs-meta-quest-3-vordlus.html",
+      "before_sha256": "82cdea1daf81ed72e5dafd6d749c4e6f0d80bf0989628385fa322f5d77b9ef15",
+      "after_sha256": "53be62721d787251d39d537df15f7216369deae8029a581091ee5cc0b9663bbe",
+      "changes": 5
+    },
+    {
+      "path": "vordlused/samsung-galaxy-xr-vs-pico-4-ultra-vordlus.html",
+      "before_sha256": "88f6ed6c5cca88c663c52d4447142ae9fdc8d57c707452db0043ae3e552df08d",
+      "after_sha256": "aba31fab5aaaeb15acef8ff26fb4636ab39f2c2958969540e04a19ff508dd413",
+      "changes": 7
+    },
+    {
+      "path": "vordlused/valve-steam-frame-vs-meta-quest-3-vordlus.html",
+      "before_sha256": "d23c70ec685e61331f05d510f90f429b14cffa314f9840a3cf0456eda8475d9f",
+      "after_sha256": "e66839558deab8795e716e306e7bcb43dbcd779de5c01bdc3c0844b0a8396faa",
+      "changes": 6
+    },
+    {
+      "path": "vr-eestis/index.html",
+      "before_sha256": "62c74aac0e0265912f55fed35a8bcc49b7235948dcffeded51ca0d04157d8777",
+      "after_sha256": "70a921cb723a9bc5c19792ee0bb103e6ea4130b8e517f5d5bc85d901988b8768",
+      "changes": 17
+    },
+    {
+      "path": "vr-eestis/vr-firmauritused-eestis.html",
+      "before_sha256": "1ad9160bf8507d5f120f7bef2b23d1f73e2ba922ce24e4ad3e2d15ca2dd4fce6",
+      "after_sha256": "9ae2f231c72fc44e22694c2dd3b0693307eb2238838155a203f16e708190aa42",
+      "changes": 9
+    },
+    {
+      "path": "vr-eestis/vr-haridus-eestis.html",
+      "before_sha256": "18bff9d2de13f68f683086b58bd4b83b218c8eeb01e22896bf54beb60bdc9410",
+      "after_sha256": "313639fc37f40530cc4ab6ef44271c45fa1b03b414b83255dfddee1280a37ee1",
+      "changes": 5
+    },
+    {
+      "path": "vr-eestis/vr-mangukeskused-eestis.html",
+      "before_sha256": "931a679358e3b775fc450f38ac97f73b3314f4454039fd1d948862cf3dab96c5",
+      "after_sha256": "0c235d8c11001e177e0d0988b7c4543fa20f5c2a9290cd53f8a3ca1179712d77",
+      "changes": 6
+    },
+    {
+      "path": "vr-eestis/vr-parnus.html",
+      "before_sha256": "13d2cf91fd8de631c0ac3fd7b13426e01b53bdb9aaed4fc6559b0b1d0960aa44",
+      "after_sha256": "f6120a5907b93dc4a6ad7645368260c8e0136cc06838fafd34749a724f100fef",
+      "changes": 7
+    },
+    {
+      "path": "vr-eestis/vr-rent-eestis.html",
+      "before_sha256": "b30bb4455f69689fd4fd17a9f84d550d151399150854a8e8a733ac6462da7f73",
+      "after_sha256": "d3a75413be53c0c1149faca7c5bcd88f199de604061c964a1af2cc6edfe3a2e7",
+      "changes": 12
+    },
+    {
+      "path": "vr-eestis/vr-sunnipaevad-eestis.html",
+      "before_sha256": "c31c1ce4b63bc8579727e08d37d2211dfb58b7b675e0bb373d14ed7168693ef4",
+      "after_sha256": "370a11d4ebe7fe00a08274d954c83f3eb3cae17c4b9df9b1c575de39756d0193",
+      "changes": 10
+    },
+    {
+      "path": "vr-eestis/vr-tallinnas.html",
+      "before_sha256": "a8705a37fa3a08d6a9e7a61f757f51413b9cbe6951bfa4a01b866d63ffee23cd",
+      "after_sha256": "9cd890da19a5867660f671d37500530c293878ea8b5f68f3a9e3e7af731b395f",
+      "changes": 9
+    },
+    {
+      "path": "vr-eestis/vr-tartus.html",
+      "before_sha256": "1645e7a815907bffdb91d13d1e57223cce03e9431a2fa149eb85e3df8b0403db",
+      "after_sha256": "b0f5c844b71f9b9acba44fc37b3d9eafb757a279965687b77ac2319d188ee472",
+      "changes": 7
+    },
+    {
+      "path": "vr-eestis/vr-tervishoid-eestis.html",
+      "before_sha256": "8473f300332c5af8c7608bde757e542b15c4f5cf91451aa491b0a8f0a69111ef",
+      "after_sha256": "054712edc03269e7fe19c4a604a9b352fecf862631651dd9aa36342b399906fc",
+      "changes": 5
+    },
+    {
+      "path": "vr-tarvikud/index.html",
+      "before_sha256": "9426b3bfaae8d83bbe014d40575abc4803cde0364d33f4c88e329ccf94cf511b",
+      "after_sha256": "c260c20d4207009adce2bd49abfcf18eba5faf0590f6eafd486d7780fb9a3762",
+      "changes": 19
+    },
+    {
+      "path": "vr-tarvikud/vr-akud-ja-laadimine.html",
+      "before_sha256": "a09449d0ba77701930f3fa74f7ebfae71d5bf0db0c716d3bc8f7bd619e1a2994",
+      "after_sha256": "b13dea196699c8d1eca933480ff64ce5c106b65d06785bd4aa57df2d40ee5465",
+      "changes": 7
+    },
+    {
+      "path": "vr-tarvikud/vr-hoiustamine-ja-hooldus.html",
+      "before_sha256": "4a5049f28f12cbd87b818548ee2b0030c40e8082ed81e882db28ccc81b63619f",
+      "after_sha256": "07368883a20338611eb2677618b8cfd4fdffe3ae74cc6f8eecbac40a83eb6507",
+      "changes": 7
+    },
+    {
+      "path": "vr-tarvikud/vr-kaablid-ja-uhendus.html",
+      "before_sha256": "ea737127dbf9e36c7275df8b3dd6c62da4c002827531baf1f1adf6904cc4d1c2",
+      "after_sha256": "a3c9ec149d803fd1c72fee54b217895c5b2e451cfc0ae30bcd6f153bf88818e3",
+      "changes": 7
+    },
+    {
+      "path": "vr-tarvikud/vr-kontrollerid.html",
+      "before_sha256": "8489002457b7484eaf576c8e9c5eceeb120fb61d02417518464999331c1b0479",
+      "after_sha256": "74ad1625d5322f094e78569a3c4ea239a9e615832c0b2eef32286ac46c1d9852",
+      "changes": 7
+    },
+    {
+      "path": "vr-tarvikud/vr-korvaklapid-ja-heli.html",
+      "before_sha256": "f6f43cf56f2f217d01eb5c8672af7e3ce5e9bcb3ca4467f3f8116be2eca82a4c",
+      "after_sha256": "78cfce2ccd65db5521e024dad1b666a0a658d8ce1efee54b27f4bd204f1db38d",
+      "changes": 7
+    },
+    {
+      "path": "vr-tarvikud/vr-laatsed-ja-naokaitse.html",
+      "before_sha256": "c0b7291589355fa787aec0399aa7553f1848797ad7c3a72f07dc2e4bbb6fbd56",
+      "after_sha256": "96fb4facd143baa3cf092ab0a3e4cd08fe4455e5b7749c9d3aa5f52a4406749e",
+      "changes": 7
+    },
+    {
+      "path": "vr-tarvikud/vr-pearihmad.html",
+      "before_sha256": "8b9c6f3c72ec64542898d3fe921585f63660661b8462ba8a984a534321ebca1c",
+      "after_sha256": "fa722dea8ca0352148fcce80cb12bf7fc7dbf88e2a3267f4661cdc913bd573f3",
+      "changes": 11
+    }
+  ]
+}
