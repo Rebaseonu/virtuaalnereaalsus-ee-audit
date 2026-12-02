@@ -1,3 +1,4 @@
+
 # Virtuaalnereaalsus.ee – auditi tööseis
 
 Viimane uuendus: 02.12.2026
