@@ -1,0 +1,36 @@
+{
+  "created": "2026-12-02T13:22:47",
+  "csv_sha256": "38778ead032d78b192bc259b684f2e0f72918dc835f26b4898b53d4c4d21d489",
+  "files": {
+    "blog/vr-aris-kasutamine-roi.html": {
+      "before_sha256": "7abfef6a0f892ae407991c50bcba4665c25b0e9364a96831e7cf45c75dd6117e",
+      "after_sha256": "f11f58b44b02e3688784399aa6e53c6f0f603faf6093a7f54c7c7a3dd41949b1",
+      "changes": 2
+    },
+    "mangud/half-life-alyx-novr-tasuta-eestis.html": {
+      "before_sha256": "567fa344d3a997cf9c49acf3f4d0f48943f91d8a623c827afafef8bb924344c3",
+      "after_sha256": "07addaca873923991d7db7e55db662f3ee302f87db420221157244a730bf64a3",
+      "changes": 1
+    },
+    "ostujuhid/valve-index-ulevaade-arvustus.html": {
+      "before_sha256": "92624ef9f1d67dbeee56809ee30230da5be8760a2fc5c804227f179f55fd010c",
+      "after_sha256": "d0b287149e096eb09a3f646c6c86ba0055ce4058e4dfdc9cbc7429b60a4f4695",
+      "changes": 1
+    },
+    "ostujuhid/vr-moistete-terminite-selgitav-sonastik.html": {
+      "before_sha256": "006920bf46a6ac634bfce95af8c627bdf6538bb3d2e2235b80ebd6d8890791ef",
+      "after_sha256": "1b2f9e8981aafb65ed834af7c680942da31379e9b6552b250474aa89a2f0587f",
+      "changes": 2
+    },
+    "vordlused/quest-2-vs-quest-3-vordlus.html": {
+      "before_sha256": "d0dc26425d3e7bd990189e552eb5a6947b504a4e348535162df052a4973699f9",
+      "after_sha256": "f4add48d9a50fc92c1c77f59df2abc52cd0324f8e2490d2b30ca3443d404d7c9",
+      "changes": 1
+    },
+    "vordlused/quest3-vs-psvr2-vs-valve-index-vordlus.html": {
+      "before_sha256": "f3f552a542a7c34db1124af17cb58bcb25c8efba4fe021d8ad3b10184a29c2d0",
+      "after_sha256": "d585a7381b057166c1a2e28df5e8ac2b45df0ef78ce5ee386ab836a4880fd20c",
+      "changes": 1
+    }
+  }
+}
